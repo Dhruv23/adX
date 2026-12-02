@@ -164,6 +164,47 @@ _config: list[pytest.Config] = []
 
 def pytest_configure(config: pytest.Config) -> None:
     _config.append(config)
+    if os.environ.get("GITHUB_ACTIONS") and not hasattr(config, "workerinput"):
+        _start_heartbeat()
+
+
+#: Controller side of a CI run: test id -> monotonic start, and how many have finished.
+_running: dict[str, float] = {}
+_finished: list[int] = [0]
+
+
+def _start_heartbeat() -> None:
+    """Every five minutes, an annotation saying how far the run got and what is still
+    running: a step timeout throws the log away, and this is what is left to read."""
+    import threading
+    import time
+
+    started = time.monotonic()
+
+    def beat() -> None:
+        while True:
+            time.sleep(300)
+            now = time.monotonic()
+            oldest = sorted(_running.items(), key=lambda kv: kv[1])[:4]
+            running = ", ".join(f"{nodeid} ({now - t0:.0f} s)" for nodeid, t0 in oldest)
+            print(
+                f"\n::notice title=pytest progress::{now - started:.0f} s: "
+                f"{_finished[0]} done; running {running or 'nothing'}"[:900],
+                flush=True,
+            )
+
+    threading.Thread(target=beat, daemon=True).start()
+
+
+def pytest_runtest_logstart(nodeid: str, location: tuple[str, int | None, str]) -> None:
+    import time
+
+    _running[nodeid] = time.monotonic()
+
+
+def pytest_runtest_logfinish(nodeid: str, location: tuple[str, int | None, str]) -> None:
+    _running.pop(nodeid, None)
+    _finished[0] += 1
 
 
 def _hung(nodeid: str) -> None:

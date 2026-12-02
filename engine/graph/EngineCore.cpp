@@ -286,7 +286,8 @@ void EngineCore::liveController(const midi::MidiEvent& event) noexcept {
         return;
     }
     if (event.data1 == 101) {
-        bend.rpn = static_cast<std::uint16_t>((event.data2 << 7U) | (bend.rpn & 0x7FU));
+        bend.rpn = static_cast<std::uint16_t>((static_cast<unsigned>(event.data2) << 7U) |
+                                              (bend.rpn & 0x7FU));
     } else if (event.data1 == 100) {
         bend.rpn = static_cast<std::uint16_t>((bend.rpn & ~0x7FU) | event.data2);
     } else if (event.data1 == 6 && bend.rpn == 0) {

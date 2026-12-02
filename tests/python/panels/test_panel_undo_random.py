@@ -10,6 +10,7 @@ import random
 from collections.abc import Callable
 
 import numpy as np
+import pytest
 from PySide6.QtWidgets import QWidget
 
 import ui_input
@@ -125,6 +126,8 @@ def operations(studio: MainWindow, rng: random.Random) -> list[Callable[[], None
     ]
 
 
+# 249 s on a CI runner against the 300 s default watchdog.
+@pytest.mark.long(600)
 def test_undo_to_empty_from_every_panel(studio: MainWindow, tmp_path: pathlib.Path) -> None:
     rng = random.Random(6)
     ready(studio)
