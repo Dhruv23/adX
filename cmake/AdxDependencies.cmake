@@ -236,6 +236,10 @@ if(WIN32)
     # std::min and std::max elsewhere in the amalgamation (the archive hit this too).
     target_compile_definitions(adx_rubberband PRIVATE NOMINMAX)
 endif()
+if(APPLE)
+    # On Apple the amalgamation switches its FFT to vDSP (HAVE_VDSP).
+    target_link_libraries(adx_rubberband PUBLIC "-framework Accelerate")
+endif()
 
 # shine 3.1.1, the fixed-point MP3 encoder (LGPL-2.0). Pure C, no CMake upstream.
 # adx-license: shine | shine | LGPL-2.0 | MP3 encoding; linked statically, relinkable on request
