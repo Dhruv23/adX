@@ -122,7 +122,7 @@ work — moving scope between phases is still a change to FINAL_PLAN.md first
 | 11.5 — M-Vave FM-1 | XL | **Done** 2026-11-09 (hardware deferred: every hardware half `[~]`; CI green, run 42587701796; full check green, run 42592502730 on tag `phase-11.5-r2`) |
 | 11.6 — Editor polish | S | **Done** 2026-11-08 (CI green, run 42549504391; full check green, run 42554232881 on tag `phase-11.6`) |
 | 12 — Sound-design foundation | XL | **Done** 2026-11-13 (CI green, run 43405505161; full check green, run 43411178051 on tag `phase-12`; human gate closed by the user) |
-| 13 — Core Drums & Machines | M | Human gate closed 2026-11-21, retunes done; CI and the full check wait for the commit |
+| 13 — Core Drums & Machines | M | **Done** 2026-12-02 (human gate closed 2026-11-21; CI green, run 46901162447; full check green, run 46932726747 on tag `phase-13-r3`) |
 | 14 — Hyperpop | L | Built 2026-11-21 (local); human gate pending |
 | 15 — Hardcore | L | Built 2026-11-21 (local); human gate pending |
 | 16 — Classical | XL | Built 2026-11-21 (local); human gate pending |
