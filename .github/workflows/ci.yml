@@ -375,7 +375,7 @@ jobs:
       - name: Build errors
         if: failure() && steps.build.outcome == 'failure'
         run: |
-          cmake --build --preset ${{ matrix.preset }} 2>&1 | grep -E 'error:|undefined symbol|ld:' | head -60 | while IFS= read -r l; do echo "::error title=mac build::${l:0:400}"; done
+          cmake --build --preset ${{ matrix.preset }} 2>&1 | grep -E 'error:|undefined symbol|Undefined symbols|referenced from|ld:' | head -60 | while IFS= read -r l; do echo "::error title=mac build::${l:0:400}"; done
 
       - name: pytest
         if: ${{ matrix.python && !cancelled() && steps.install.outcome == 'success' }}
