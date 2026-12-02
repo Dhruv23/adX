@@ -424,8 +424,8 @@ private:
 #else
         // phase_20.md 4.4: the time-constraint policy; the cross-process workgroup join
         // only if sandbox_late_blocks_mac shows it is needed.
-        rt::nameThisThread("adX plugin audio");
-        static_cast<void>(rt::setRealtimeThreadPolicy(256.0 / 48000.0));
+        adx::rt::nameThisThread("adX plugin audio");
+        static_cast<void>(adx::rt::setRealtimeThreadPolicy(256.0 / 48000.0));
 #endif
         std::vector<void*> handles;
         std::vector<Hosted*> order;
