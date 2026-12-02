@@ -894,7 +894,9 @@ std::vector<bool> euclid(int k, int n, int r) {
     k = std::clamp(k, 0, n);
     std::vector<bool> pattern = bjorklund(k, n);
     const auto shift = static_cast<std::ptrdiff_t>(positiveMod(r, n));
-    std::ranges::rotate(pattern, pattern.begin() + shift);
+    // std::rotate: libc++'s ranges::rotate does not take vector<bool>'s proxy iterators.
+    std::rotate(pattern.begin(), pattern.begin() + shift,
+                pattern.end()); // NOLINT(modernize-use-ranges)
     return pattern;
 }
 

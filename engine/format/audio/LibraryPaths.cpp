@@ -35,7 +35,7 @@ std::filesystem::path appDataDirectory() {
     }
 #endif
     const std::string home = environment("HOME");
-    const std::filesystem::path base = home.empty() ? std::filesystem::path(".") : home;
+    const std::filesystem::path base(home.empty() ? std::string(".") : home);
 #if defined(__APPLE__)
     return base / "Library" / "Application Support" / "adX";
 #else

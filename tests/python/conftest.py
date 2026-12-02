@@ -253,7 +253,12 @@ def pytest_runtest_logreport(report: pytest.TestReport) -> None:
     """On GitHub Actions, each failure is also an ``::error`` annotation: it shows on the
     run's summary page, and the public API returns it, so a failure can be read without
     downloading the (authenticated) job log."""
-    if not os.environ.get("GITHUB_ACTIONS") or not report.failed:
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    if report.when == "call" and report.duration > 45.0:
+        # A step timeout kills the log with it; this says where the time went.
+        print(f"\n::warning title=slow test::{report.nodeid} took {report.duration:.0f} s")
+    if not report.failed:
         return
     path, line, _name = report.location
     text = str(report.longrepr) if report.longrepr is not None else "failed"

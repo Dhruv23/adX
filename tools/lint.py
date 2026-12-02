@@ -57,7 +57,12 @@ _CPP_SUFFIXES = (".cpp", ".h")
 #: equivalent for some of the /Zc: conformance switches adx_set_warnings passes.
 #: Their being unused is a fact about clang, not a finding about our code, and
 #: WarningsAsErrors: '*' would otherwise turn it into a failed gate.
-_TIDY_EXTRA_ARGS = ("--extra-arg=-Wno-unused-command-line-argument",)
+_TIDY_EXTRA_ARGS = (
+    "--extra-arg=-Wno-unused-command-line-argument",
+    # MSVC 14.52's STL rejects any Clang older than 22 (STL1000); the pinned clang-tidy
+    # is 20 and parses it fine. Microsoft's own escape hatch for exactly this.
+    "--extra-arg=-D_ALLOW_COMPILER_AND_STL_VERSION_MISMATCH",
+)
 
 
 def _fail(message: str) -> int:
