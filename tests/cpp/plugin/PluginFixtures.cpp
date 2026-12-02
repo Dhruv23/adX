@@ -1,4 +1,5 @@
 #include "tests/cpp/plugin/PluginFixtures.h"
+#include "engine/core/Environment.h"
 
 #include <catch2/catch_test_macros.hpp>
 
@@ -46,11 +47,11 @@ void useTestHost() {
 }
 
 ScopedEnv::ScopedEnv(std::string name, const std::string& value) : m_name(std::move(name)) {
-    REQUIRE(_putenv_s(m_name.c_str(), value.c_str()) == 0);
+    REQUIRE(adx::core::setEnvironment(m_name.c_str(), value.c_str()));
 }
 
 ScopedEnv::~ScopedEnv() {
-    static_cast<void>(_putenv_s(m_name.c_str(), ""));
+    static_cast<void>(adx::core::setEnvironment(m_name.c_str(), ""));
 }
 
 plugin::PluginId effectId(plugin::PluginFormat format) {

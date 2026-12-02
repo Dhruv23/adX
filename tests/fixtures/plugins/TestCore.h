@@ -30,13 +30,15 @@
 #include <thread>
 #include <vector>
 
-#ifndef WIN32_LEAN_AND_MEAN
-#    define WIN32_LEAN_AND_MEAN
+#if defined(_WIN32)
+#    ifndef WIN32_LEAN_AND_MEAN
+#        define WIN32_LEAN_AND_MEAN
+#    endif
+#    ifndef NOMINMAX
+#        define NOMINMAX
+#    endif
+#    include <windows.h>
 #endif
-#ifndef NOMINMAX
-#    define NOMINMAX
-#endif
-#include <windows.h>
 
 namespace adxtest {
 
@@ -68,6 +70,7 @@ constexpr std::array<char, 4> kStateMagic{'A', 'D', 'X', 'T'};
 
 /// The load-time misbehaviour, if ADX_TEST_PLUGIN asks for one.
 inline void misbehaveAtLoad() {
+#if defined(_WIN32)
     std::array<char, 64> value{};
     const DWORD length = GetEnvironmentVariableA("ADX_TEST_PLUGIN", value.data(),
                                                  static_cast<DWORD>(value.size()));
@@ -75,6 +78,13 @@ inline void misbehaveAtLoad() {
         return;
     }
     const std::string mode(value.data(), length);
+#else
+    const char* raw = std::getenv("ADX_TEST_PLUGIN"); // NOLINT(concurrency-mt-unsafe)
+    if (raw == nullptr || *raw == '\0') {
+        return;
+    }
+    const std::string mode(raw);
+#endif
     if (mode == "crash") {
         volatile int* null = nullptr;
         *null = 1; // an access violation, as a real plugin's would be
@@ -85,8 +95,13 @@ inline void misbehaveAtLoad() {
         }
         std::this_thread::sleep_for(std::chrono::seconds(seconds));
     } else if (mode == "dialog") {
+#if defined(_WIN32)
         MessageBoxA(nullptr, "adx_test_plugin: a modal dialog during the scan", "adX test",
                     MB_OK | MB_ICONINFORMATION);
+#else
+        // No modal API without a run loop here; a dialog blocks the scan like a hang.
+        std::this_thread::sleep_for(std::chrono::seconds(60));
+#endif
     }
 }
 

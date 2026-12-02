@@ -1,6 +1,8 @@
 // adx-thread: main
 #include "engine/plugin/PluginCache.h"
 
+#include "engine/core/Environment.h"
+
 #include <algorithm>
 #include <cstdlib>
 #include <filesystem>
@@ -17,14 +19,7 @@ namespace {
 constexpr int kCacheVersion = 1;
 
 std::string environment(const char* name) {
-    char* value = nullptr;
-    std::size_t size = 0;
-    if (_dupenv_s(&value, &size, name) != 0 || value == nullptr) {
-        return {};
-    }
-    std::string out(value);
-    std::free(value); // NOLINT(cppcoreguidelines-no-malloc): _dupenv_s allocates with malloc
-    return out;
+    return core::environment(name);
 }
 
 } // namespace

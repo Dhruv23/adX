@@ -1,6 +1,8 @@
 // adx-thread: main
 #include "engine/plugin/PluginHost.h"
 
+#include "engine/core/Environment.h"
+
 #include <algorithm>
 #include <cstdlib>
 #include <filesystem>
@@ -21,14 +23,7 @@ constexpr const char* kHostExecutable = "adx_plugin_host";
 #endif
 
 std::string environment(const char* name) {
-    char* value = nullptr;
-    std::size_t size = 0;
-    if (_dupenv_s(&value, &size, name) != 0 || value == nullptr) {
-        return {};
-    }
-    std::string out(value);
-    std::free(value); // NOLINT(cppcoreguidelines-no-malloc): _dupenv_s allocates with malloc
-    return out;
+    return core::environment(name);
 }
 
 } // namespace

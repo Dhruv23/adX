@@ -16,6 +16,7 @@
 #include <string>
 #include <vector>
 
+#include "engine/core/Environment.h"
 #include "engine/format/adx/Parser.h"
 #include "engine/format/audio/LibraryPaths.h"
 #include "engine/preset/PresetLibrary.h"
@@ -133,11 +134,11 @@ class EmptyStore {
 public:
     EmptyStore() : m_folder(fs::temp_directory_path() / "adx-empty-library-store") {
         fs::create_directories(m_folder);
-        REQUIRE(_putenv_s("ADX_LIBRARY_STORE", m_folder.string().c_str()) == 0);
+        REQUIRE(adx::core::setEnvironment("ADX_LIBRARY_STORE", m_folder.string().c_str()));
         adx::format::forgetLibraryFolders();
     }
     ~EmptyStore() {
-        static_cast<void>(_putenv_s("ADX_LIBRARY_STORE", ""));
+        static_cast<void>(adx::core::setEnvironment("ADX_LIBRARY_STORE", ""));
         adx::format::forgetLibraryFolders();
     }
     EmptyStore(const EmptyStore&) = delete;
