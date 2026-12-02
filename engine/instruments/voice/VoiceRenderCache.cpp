@@ -8,16 +8,19 @@ namespace adx::instruments {
 VoiceRenderCache::VoiceRenderCache(std::size_t workers) {
     m_workers.reserve(workers);
     for (std::size_t w = 0; w < workers; ++w) {
-        m_workers.emplace_back([this](const std::stop_token& stop) { work(stop); });
+        m_workers.emplace_back([this] { work(); });
     }
 }
 
 VoiceRenderCache::~VoiceRenderCache() {
-    for (std::jthread& worker : m_workers) {
-        worker.request_stop();
+    {
+        const std::scoped_lock lock(m_mutex);
+        m_stopping = true;
     }
     m_wake.notify_all();
-    m_workers.clear(); // joins
+    for (std::thread& worker : m_workers) {
+        worker.join();
+    }
 }
 
 VoiceRenderCache& VoiceRenderCache::global() {
@@ -60,13 +63,14 @@ std::size_t VoiceRenderCache::bytes() const {
     return m_bytes;
 }
 
-void VoiceRenderCache::work(const std::stop_token& stop) {
+void VoiceRenderCache::work() {
     while (true) {
         Job job;
         {
             std::unique_lock lock(m_mutex);
-            if (!m_wake.wait(lock, stop, [this] { return !m_queue.empty(); })) {
-                return; // stopping
+            m_wake.wait(lock, [this] { return m_stopping || !m_queue.empty(); });
+            if (m_stopping) {
+                return;
             }
             job = std::move(m_queue.front());
             m_queue.pop_front();

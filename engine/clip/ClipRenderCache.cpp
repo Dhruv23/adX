@@ -103,15 +103,19 @@ format::SampleBuffer renderClip(const format::SampleBuffer& source, const ClipRe
 
 ClipRenderCache::ClipRenderCache(unsigned workers) {
     for (unsigned i = 0; i < std::max(1U, workers); ++i) {
-        m_workers.emplace_back([this](const std::stop_token& stop) { work(stop); });
+        m_workers.emplace_back([this] { work(); });
     }
 }
 
 ClipRenderCache::~ClipRenderCache() {
-    for (std::jthread& worker : m_workers) {
-        worker.request_stop();
+    {
+        const std::scoped_lock lock(m_mutex);
+        m_stopping = true;
     }
     m_wake.notify_all();
+    for (std::thread& worker : m_workers) {
+        worker.join();
+    }
 }
 
 ClipRenderCache& ClipRenderCache::global() {
@@ -163,10 +167,11 @@ void ClipRenderCache::render(ClipRenderEntry& entry, const ClipRenderKey& key) {
     entry.m_handle.publish(entry.m_buffer->view());
 }
 
-void ClipRenderCache::work(const std::stop_token& stop) {
+void ClipRenderCache::work() {
     std::unique_lock lock(m_mutex);
-    while (!stop.stop_requested()) {
-        if (!m_wake.wait(lock, stop, [this] { return !m_queue.empty(); })) {
+    while (true) {
+        m_wake.wait(lock, [this] { return m_stopping || !m_queue.empty(); });
+        if (m_stopping) {
             return;
         }
         Job job = std::move(m_queue.front());
@@ -182,7 +187,7 @@ void ClipRenderCache::work(const std::stop_token& stop) {
             // Its file is still decoding: back of the queue, and give the decoder a
             // moment rather than spinning on it.
             m_queue.push_back(std::move(job));
-            m_wake.wait_for(lock, stop, std::chrono::milliseconds(2), [] { return false; });
+            m_wake.wait_for(lock, std::chrono::milliseconds(2), [this] { return m_stopping; });
             continue;
         }
         ++m_running;

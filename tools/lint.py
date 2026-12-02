@@ -183,6 +183,11 @@ def _run_parallel(commands: Sequence[Sequence[str]], labels: Sequence[str]) -> i
                 print("--- " + label, file=sys.stderr)
                 sys.stderr.write(result.stdout)
                 sys.stderr.write(result.stderr)
+                if os.environ.get("GITHUB_ACTIONS"):
+                    # Annotations are what the run page (and its API) shows without a log.
+                    for line in (result.stdout + result.stderr).splitlines():
+                        if ": error: " in line or ": warning: " in line:
+                            print(f"::error title=lint::{line[:900]}", flush=True)
     return failures
 
 

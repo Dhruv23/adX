@@ -101,17 +101,19 @@ private:
         std::weak_ptr<ClipRenderEntry> entry;
         ClipRenderKey key;
     };
-    void work(const std::stop_token& stop);
+    void work();
     static void render(ClipRenderEntry& entry, const ClipRenderKey& key);
 
     mutable std::mutex m_mutex;
-    std::condition_variable_any m_wake;
+    std::condition_variable m_wake;
     std::condition_variable m_idle;
     std::deque<Job> m_queue;
     std::size_t m_running{0};
     std::uint64_t m_done{0};
     std::unordered_map<std::string, std::weak_ptr<ClipRenderEntry>> m_entries;
-    std::vector<std::jthread> m_workers;
+    bool m_stopping{false}; // under m_mutex
+    // std::thread, not jthread: Apple's libc++ has no jthread (phase_20.md 4.1).
+    std::vector<std::thread> m_workers;
 };
 
 /// The whole pipeline on one buffer, synchronously: what a worker runs, exposed for
