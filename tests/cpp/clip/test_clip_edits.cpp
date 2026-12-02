@@ -90,7 +90,8 @@ TEST_CASE("clip_destructive_never_writes_source", "[clip][edits]") {
     std::uint64_t after = 0;
     REQUIRE(adx::format::hashFile(file, after));
     CHECK(after == before);
-    CHECK(fs::last_write_time(file) == stamp);
+    // Not decomposed: libc++ keeps file times as __int128, which Catch cannot print.
+    CHECK((fs::last_write_time(file) == stamp));
 }
 
 TEST_CASE("stretch_quality", "[clip][stretch]") {
