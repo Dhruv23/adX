@@ -25,7 +25,7 @@ extern "C" {
 
 /// The Qt version this DLL was built against. Python compares it with qVersion().
 // NOLINTNEXTLINE(readability-identifier-naming) - a C export; ctypes looks it up by name
-__declspec(dllexport) const char* adx_quick_qt_version() {
+Q_DECL_EXPORT const char* adx_quick_qt_version() {
     return kBuiltAgainst;
 }
 
@@ -33,7 +33,7 @@ __declspec(dllexport) const char* adx_quick_qt_version() {
 /// 1 when the running Qt is older than the one this was built against (a plugin built
 /// against a newer Qt is not loadable into an older one).
 // NOLINTNEXTLINE(readability-identifier-naming) - a C export; ctypes looks it up by name
-__declspec(dllexport) int adx_quick_register() {
+Q_DECL_EXPORT int adx_quick_register() {
     if (QT_VERSION_CHECK(QT_VERSION_MAJOR, QT_VERSION_MINOR, 0) >
         QT_VERSION_CHECK(QLibraryInfo::version().majorVersion(),
                          QLibraryInfo::version().minorVersion(), 0)) {
