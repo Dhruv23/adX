@@ -151,6 +151,7 @@ def residual_db(capture: np.ndarray, reference: np.ndarray) -> float:
     shift = align(capture, reference)
     c, r = (capture[shift:], reference) if shift >= 0 else (capture, reference[-shift:])
     n = min(len(c), len(r))
+    assert n > 0, f"nothing to compare: {len(capture)} captured frames, shift {shift}"
     diff = c[:n].astype(np.float64) - r[:n]
     return float(10 * np.log10(max(np.mean(diff**2), 1e-30)))
 
@@ -217,8 +218,11 @@ def test_live_plugin_crash(
             lambda s: any(n["kind"] == "restarted" for n in s["plugins"]["notices"]), timeout=30
         )
         turn(app, gain, 0.9, up=True)
+        # Three seconds from wherever the restart left the transport: a slow runner can
+        # already be past any fixed mark by now.
+        resumed = float(app.state()["transport"]["position_seconds"])
         app.capture_start()
-        app.wait_for("transport.position_seconds", predicate="gt", value=9.0, timeout=20)
+        app.wait_for("transport.position_seconds", predicate="gt", value=resumed + 3.0, timeout=20)
         after = app.capture_stop(evidence / "after.wav")
 
     captured, _ = read_wav(take["path"])
