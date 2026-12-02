@@ -7,6 +7,8 @@
 #include <string_view>
 
 #include "engine/audio/AudioThread.h"
+#include "engine/core/Charconv.h"
+#include "engine/rt/RealtimeThread.h"
 
 #if defined(_WIN32)
 #    ifndef NOMINMAX
@@ -41,7 +43,7 @@ std::uint32_t defaultRenderWorkers() {
     if (!value.empty()) {
         std::uint32_t parsed = 0;
         const auto [end, error] =
-            std::from_chars(value.data(), value.data() + value.size(), parsed);
+            adx::core::fromChars(value.data(), value.data() + value.size(), parsed);
         if (error == std::errc{} && end == value.data() + value.size()) {
             chosen = std::min(parsed, kMost);
             set = true;
@@ -102,7 +104,13 @@ void RenderWorkers::work(std::uint32_t lane, bool realtime) {
         }
     }
 #else
-    static_cast<void>(realtime);
+    rt::nameThisThread("adX render helper");
+    if (realtime) {
+        // A block at 256 frames and 48 kHz. The helpers do not know the device's block,
+        // and the policy only needs the right order of magnitude to keep them on a
+        // performance core (phase_20.md 4.4).
+        static_cast<void>(rt::setRealtimeThreadPolicy(256.0 / 48000.0));
+    }
 #endif
     std::uint64_t seen = m_crew.jobs();
     while (!m_stopping.load(std::memory_order_acquire)) {

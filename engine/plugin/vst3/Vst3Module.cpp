@@ -43,6 +43,13 @@ namespace {
 namespace st = Steinberg;
 namespace vst = Steinberg::Vst;
 
+// The editor's native window kind (phase_20.md 4.6).
+#if defined(__APPLE__)
+const st::FIDString kViewType = st::kPlatformTypeNSView;
+#else
+const st::FIDString kViewType = st::kPlatformTypeHWND;
+#endif
+
 /// "AV3S", then the component's state and the controller's, each length-prefixed: a
 /// VST3 plugin's state is two blobs, and a project keeps them as one.
 constexpr std::array<std::uint8_t, 4> kStateMagic{'A', 'V', '3', 'S'};
@@ -485,7 +492,7 @@ public:
         if (m_view == nullptr) {
             m_view = st::owned(m_controller->createView(vst::ViewType::kEditor));
             if ((m_view == nullptr) ||
-                m_view->isPlatformTypeSupported(st::kPlatformTypeHWND) != st::kResultTrue) {
+                m_view->isPlatformTypeSupported(kViewType) != st::kResultTrue) {
                 m_view = nullptr;
                 return false;
             }
@@ -499,7 +506,7 @@ public:
             }
             m_frame = st::owned(new PlugFrame(m_window));
             m_view->setFrame(m_frame);
-            if (m_view->attached(m_window.handle(), st::kPlatformTypeHWND) != st::kResultOk) {
+            if (m_view->attached(m_window.handle(), kViewType) != st::kResultOk) {
                 m_view->setFrame(nullptr);
                 m_view = nullptr;
                 m_window.destroy();

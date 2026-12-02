@@ -2,11 +2,16 @@
 //
 // The operating-system pieces the sandbox is built from: a named shared region, a
 // named auto-reset event, a child process with its stdin and stdout piped, and a
-// loaded library. Win32 behind the interface; nothing outside Platform.cpp includes
-// <windows.h>.
+// loaded library. Win32 or Darwin behind the interface; nothing outside Platform.cpp
+// includes <windows.h> or the Mach and POSIX headers.
 //
 // Event::set and Event::wait are the two calls the host's audio thread makes (§4.3):
-// one SetEvent and one bounded WaitForSingleObject. Neither allocates or locks.
+// one SetEvent and one bounded WaitForSingleObject, or on a Mac one
+// os_sync_wake_by_address_any and one bounded os_sync_wait_on_address (phase_20.md
+// 4.3). Neither allocates or locks.
+//
+// Handles are opaque: a HANDLE on Windows; on a Mac an Event's handle is the address of
+// its shared 32-bit word, and a pipe's is its file descriptor plus one.
 #pragma once
 
 #include <cstdint>
@@ -17,6 +22,7 @@
 namespace adx::plugin::bridge {
 
 /// A unique-enough name for this process's next kernel object: prefix, pid, counter.
+/// At most 30 bytes on a Mac, where shm_open names stop at 31 (PSHMNAMLEN).
 [[nodiscard]] std::string uniqueName(const char* prefix);
 
 class SharedRegion {
@@ -38,6 +44,9 @@ public:
 private:
     void* m_mapping{nullptr};
     void* m_view{nullptr};
+    std::size_t m_size{0};
+    std::string m_name; // POSIX: the creator unlinks it on close
+    bool m_owner{false};
 };
 
 class Event {
@@ -109,6 +118,9 @@ private:
     void* m_process{nullptr};
     void* m_stdinWrite{nullptr};
     void* m_stdoutRead{nullptr};
+    // POSIX: waitpid reaps once, so the result is kept.
+    mutable bool m_reaped{false};
+    mutable std::uint32_t m_exitCode{0};
 };
 
 /// The child's side of its stdio: the protocol's two pipes, taken away from the CRT so
@@ -135,9 +147,14 @@ public:
     [[nodiscard]] void* native() const noexcept {
         return m_module;
     }
+    /// The plugin's CFBundleRef on a Mac, when it was loaded as a bundle; null elsewhere.
+    [[nodiscard]] void* bundle() const noexcept {
+        return m_bundle;
+    }
 
 private:
     void* m_module{nullptr};
+    void* m_bundle{nullptr};
 };
 
 /// The file's last-write time (100 ns units) and size; false when it does not exist.
@@ -149,5 +166,10 @@ private:
 
 /// Monotonic microseconds.
 [[nodiscard]] std::int64_t nowMicros() noexcept;
+
+/// The child's guard against outliving its host (phase_20.md 4.3). Windows: a no-op
+/// (the host's job object does it). Darwin: a thread watching the parent's pid with a
+/// kqueue, exiting at once if the host dies without closing the pipe.
+void exitWithParent() noexcept;
 
 } // namespace adx::plugin::bridge

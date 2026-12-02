@@ -3,7 +3,7 @@
     py -3.12 tools/fetch_test_plugins.py [--list]
 
 Reads tools/test_plugins.toml, downloads each archive into the cache
-(%LOCALAPPDATA%/adx-test-plugins, or ADX_TEST_PLUGINS), checks its SHA-256 and refuses
+(<adx.paths.cache_dir()>/test-plugins, or ADX_TEST_PLUGINS), checks its SHA-256 and refuses
 a mismatch, then unpacks the listed bundles into <cache>/plugins/<name>/. Already
 fetched and verified archives are not downloaded again. Prints the plugins folder, which
 the real-plugin scenarios scan.
@@ -29,10 +29,15 @@ PINS = ROOT / "tools" / "test_plugins.toml"
 
 
 def cache() -> Path:
-    base = os.environ.get("ADX_TEST_PLUGINS") or str(
-        Path(os.environ.get("LOCALAPPDATA", Path.home())) / "adx-test-plugins"
-    )
-    return Path(base)
+    from adx import paths
+
+    forced = os.environ.get("ADX_TEST_PLUGINS")
+    if forced:
+        return Path(forced)
+    if sys.platform == "win32":
+        # Where it has always been on Windows, beside (not inside) the adX folder.
+        return paths.cache_dir().parent / "adx-test-plugins"
+    return paths.cache_dir() / "test-plugins"
 
 
 def pins() -> list[dict[str, object]]:

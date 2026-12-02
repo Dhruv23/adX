@@ -13,6 +13,7 @@
 #include <variant>
 #include <vector>
 
+#include "engine/core/Charconv.h"
 #include "engine/format/adx/NoteName.h"
 #include "engine/format/adx/V1Shim.h"
 #include "engine/format/adx/Value.h"
@@ -287,7 +288,7 @@ bool V2Parser::resolveInsert(std::string_view text, Span span, core::InsertId& o
     }
     const std::string_view digits = text.substr(kPrefix.size());
     std::uint32_t value = 0;
-    const auto result = std::from_chars(digits.data(), digits.data() + digits.size(), value);
+    const auto result = adx::core::fromChars(digits.data(), digits.data() + digits.size(), value);
     if (result.ec != std::errc{} || result.ptr != digits.data() + digits.size() || value == 0) {
         m_diag.add(code::kMalformedReference, span,
                    "'" + std::string(text) + "' is not an insert reference");
@@ -2364,7 +2365,7 @@ bool isVersion2(const Document& document) noexcept {
             std::int64_t version = 0;
             const char* begin = line.value.data();
             const char* end = begin + line.value.size();
-            const auto result = std::from_chars(begin, end, version);
+            const auto result = adx::core::fromChars(begin, end, version);
             return result.ec == std::errc{} && version >= 2;
         }
     }

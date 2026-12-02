@@ -6,6 +6,7 @@
 #include <charconv>
 #include <cmath>
 
+#include "engine/core/Charconv.h"
 #include "engine/plugin/Json.h"
 
 namespace adx::plugin {
@@ -219,8 +220,8 @@ bool fromJson(const json::Value& root, ScanResult& out, std::string& error) {
     static_cast<void>(formatFromString(root.str("format"), out.format));
     const std::string mtime = root.str("mtime");
     const std::string size = root.str("size");
-    std::from_chars(mtime.data(), mtime.data() + mtime.size(), out.mtime);
-    std::from_chars(size.data(), size.data() + size.size(), out.size);
+    adx::core::fromChars(mtime.data(), mtime.data() + mtime.size(), out.mtime);
+    adx::core::fromChars(size.data(), size.data() + size.size(), out.size);
     out.ok = root.flag("ok");
     out.error = root.str("error");
     if (const json::Value* plugins = root.get("plugins");

@@ -9,6 +9,7 @@
 #include <numbers>
 #include <utility>
 
+#include "engine/core/Charconv.h"
 #include "engine/dsp/Math.h"
 
 namespace adx::project {
@@ -398,7 +399,7 @@ private:
         double value = 0.0;
         const char* first = m_text.data() + start;
         const char* last = m_text.data() + m_pos;
-        const auto [end, error] = std::from_chars(first, last, value);
+        const auto [end, error] = adx::core::fromChars(first, last, value);
         if (error != std::errc{} || end != last) {
             return failed(start, m_pos - start,
                           "'" + std::string(m_text.substr(start, m_pos - start)) +

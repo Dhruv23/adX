@@ -33,10 +33,11 @@ MIRRORS = (
 
 
 def default_cache() -> pathlib.Path:
-    base = os.environ.get("ADX_CORPUS_DIR") or os.path.join(
-        os.environ.get("LOCALAPPDATA", str(pathlib.Path.home())), "adx-corpus"
-    )
-    return pathlib.Path(base) / "giantsteps-key"
+    from adx import paths
+
+    forced = os.environ.get("ADX_CORPUS_DIR")
+    base = pathlib.Path(forced) if forced else paths.cache_dir().parent / "adx-corpus"
+    return base / "giantsteps-key"
 
 
 def _get(url: str, timeout: float = 60.0) -> bytes:

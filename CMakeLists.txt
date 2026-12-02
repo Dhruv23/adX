@@ -15,6 +15,12 @@ project(adx
 
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
 
+# Objective-C++ only on a Mac, and only where Cocoa or CFBundle demands it: the VST3
+# SDK's bundle loader and the sandbox child's editor windows (phase_20.md 4.1).
+if(APPLE)
+    enable_language(OBJCXX)
+endif()
+
 # Set before any dependency is populated, and deliberately global rather than
 # per-target: the language standard is not a style preference, it is part of the
 # ABI. Catch2 declares its own sources as cxx_std_14, which means _MSVC_LANG reads

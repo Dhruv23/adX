@@ -1,6 +1,7 @@
 // adx-thread: main
 #include "engine/format/sfz/SfzParser.h"
 
+#include "engine/core/Charconv.h"
 #include <algorithm>
 #include <array>
 #include <charconv>
@@ -45,7 +46,7 @@ bool number(std::string_view text, double& out) noexcept {
     if (!text.empty() && text.front() == '+') {
         text.remove_prefix(1);
     }
-    const auto result = std::from_chars(text.data(), text.data() + text.size(), out);
+    const auto result = adx::core::fromChars(text.data(), text.data() + text.size(), out);
     return result.ec == std::errc{} && result.ptr == text.data() + text.size();
 }
 

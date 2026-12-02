@@ -19,6 +19,7 @@
 #include <algorithm>
 #include <array>
 #include <atomic>
+#include <chrono>
 #include <cstdio>
 #include <cstring>
 #include <deque>
@@ -30,15 +31,21 @@
 #include <thread>
 #include <vector>
 
-#ifndef WIN32_LEAN_AND_MEAN
-#    define WIN32_LEAN_AND_MEAN
-#endif
-#ifndef NOMINMAX
-#    define NOMINMAX
-#endif
-#include <windows.h>
+#if defined(_WIN32)
+#    ifndef WIN32_LEAN_AND_MEAN
+#        define WIN32_LEAN_AND_MEAN
+#    endif
+#    ifndef NOMINMAX
+#        define NOMINMAX
+#    endif
+#    include <windows.h>
 
-#include <ole2.h>
+#    include <ole2.h>
+#else
+#    include <cstdlib>
+#endif
+
+#include "engine/rt/RealtimeThread.h"
 
 #include "engine/plugin/Bridge/EditorWindow.h"
 #include "engine/plugin/Bridge/Platform.h"
@@ -72,16 +79,19 @@ struct Hosted {
     std::atomic<std::uint32_t> pending{0};
 };
 
+#if defined(_WIN32)
+constexpr std::size_t kMaxWaitHandles = MAXIMUM_WAIT_OBJECTS;
+#else
+constexpr std::size_t kMaxWaitHandles = 64; // the same cap as Windows'
+#endif
+
 class Child {
 public:
     explicit Child(bridge::ChildStdio stdio) : m_stdio(stdio) {
-        m_requestEvent = CreateEventW(nullptr, FALSE, FALSE, nullptr);
-        m_wake = CreateEventW(nullptr, FALSE, FALSE, nullptr);
+        static_cast<void>(m_requestEvent.create(bridge::uniqueName("adx-child-request")));
+        static_cast<void>(m_wake.create(bridge::uniqueName("adx-child-wake")));
     }
-    ~Child() {
-        CloseHandle(m_requestEvent);
-        CloseHandle(m_wake);
-    }
+    ~Child() = default;
     Child(const Child&) = delete;
     Child& operator=(const Child&) = delete;
     Child(Child&&) = delete;
@@ -91,7 +101,12 @@ public:
         std::thread reader([this] { readLoop(); });
         std::thread audio([this] { audioLoop(); });
         while (!m_quit) {
-            MsgWaitForMultipleObjects(1, &m_requestEvent, FALSE, 5, QS_ALLINPUT);
+#if defined(_WIN32)
+            void* const requestEvent = m_requestEvent.handle();
+            MsgWaitForMultipleObjects(1, &requestEvent, FALSE, 5, QS_ALLINPUT);
+#else
+            static_cast<void>(m_requestEvent.wait(5000));
+#endif
             bridge::pumpMessages();
             for (Request& request : takeRequests()) {
                 handle(request);
@@ -102,7 +117,7 @@ public:
             idle();
         }
         m_audioRunning = false;
-        SetEvent(m_wake);
+        m_wake.set();
         audio.join();
         {
             const std::scoped_lock lock(m_listMutex);
@@ -152,7 +167,7 @@ private:
             const std::scoped_lock lock(m_queueMutex);
             m_queue.push_back(std::move(request));
         }
-        SetEvent(m_requestEvent);
+        m_requestEvent.set();
     }
 
     std::vector<Request> takeRequests() {
@@ -336,7 +351,7 @@ private:
             m_hosted.push_back(std::move(hosted));
             m_listVersion.fetch_add(1);
         }
-        SetEvent(m_wake);
+        m_wake.set();
         result.write(out);
         return bridge::Status::Ok;
     }
@@ -355,7 +370,7 @@ private:
             m_hosted.erase(match);
             version = m_listVersion.fetch_add(1) + 1;
         }
-        SetEvent(m_wake);
+        m_wake.set();
         // The audio thread may still hold the pointer from its last list. Wait until it
         // has taken the new one; one stuck inside a hung plugin never will, and then the
         // instance is kept rather than freed under it - the host kills this child soon.
@@ -364,7 +379,7 @@ private:
                 m_graveyard.push_back(std::move(removed));
                 return;
             }
-            Sleep(1);
+            std::this_thread::sleep_for(std::chrono::milliseconds(1));
         }
         const std::scoped_lock lock(removed->busy);
         removed->plugin->closeEditor();
@@ -404,17 +419,24 @@ private:
     }
 
     void audioLoop() {
+#if defined(_WIN32)
         SetThreadPriority(GetCurrentThread(), THREAD_PRIORITY_TIME_CRITICAL);
+#else
+        // phase_20.md 4.4: the time-constraint policy; the cross-process workgroup join
+        // only if sandbox_late_blocks_mac shows it is needed.
+        rt::nameThisThread("adX plugin audio");
+        static_cast<void>(rt::setRealtimeThreadPolicy(256.0 / 48000.0));
+#endif
         std::vector<void*> handles;
         std::vector<Hosted*> order;
         while (m_audioRunning) {
-            handles.assign(1, m_wake);
+            handles.assign(1, m_wake.handle());
             order.clear();
             {
                 const std::scoped_lock lock(m_listMutex);
                 m_seenVersion.store(m_listVersion.load());
                 for (auto& hosted : m_hosted) {
-                    if (handles.size() < MAXIMUM_WAIT_OBJECTS) {
+                    if (handles.size() < kMaxWaitHandles) {
                         handles.push_back(hosted->go.handle());
                         order.push_back(hosted.get());
                     }
@@ -478,8 +500,8 @@ private:
     }
 
     bridge::ChildStdio m_stdio;
-    HANDLE m_requestEvent{nullptr};
-    HANDLE m_wake{nullptr};
+    bridge::Event m_requestEvent;
+    bridge::Event m_wake;
     std::mutex m_queueMutex;
     std::deque<Request> m_queue;
     std::mutex m_listMutex;
@@ -514,7 +536,11 @@ int scan(bridge::ChildStdio stdio, const std::string& formatName, const std::str
     // Exit without unloading: some plugins crash in their own teardown, and the scan is
     // already written.
     std::fflush(stderr);
+#if defined(_WIN32)
     TerminateProcess(GetCurrentProcess(), 0);
+#else
+    std::_Exit(0);
+#endif
     return 0;
 }
 
@@ -525,18 +551,26 @@ namespace {
 int run(int argc, char** argv) {
     // A crashing plugin must not open the Windows error dialog: the host is watching
     // for the exit, and a dialog would turn a crash into a hang.
+#if defined(_WIN32)
     SetErrorMode(SEM_FAILCRITICALERRORS | SEM_NOGPFAULTERRORBOX | SEM_NOOPENFILEERRORBOX);
     _set_abort_behavior(0, _WRITE_ABORT_MSG | _CALL_REPORTFAULT);
+#endif
     const bridge::ChildStdio stdio = bridge::claimStdio();
     const std::vector<std::string> args(argv + 1, argv + argc);
     if (args.size() == 3 && args[0] == "--scan") {
         return scan(stdio, args[1], args[2]);
     }
     if (!args.empty() && args[0] == "--serve") {
+#if defined(_WIN32)
         OleInitialize(nullptr); // plugin editors use COM and drag and drop
+#else
+        bridge::exitWithParent(); // no job object on a Mac (phase_20.md 4.3)
+#endif
         Child child(stdio);
         const int code = child.run();
+#if defined(_WIN32)
         OleUninitialize();
+#endif
         return code;
     }
     std::fprintf(stderr, "usage: adx_plugin_host --scan <clap|vst3> <path> | --serve\n");

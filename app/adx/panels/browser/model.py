@@ -10,7 +10,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from adx import dnd
+from adx import dnd, voicebank
 
 PROJECT_SUFFIXES = (".adx",)
 AUDIO_SUFFIXES = (".wav", ".flac", ".mp3", ".ogg", ".aif", ".aiff")
@@ -69,6 +69,10 @@ def tags_of(preset: dict[str, object]) -> tuple[str, ...]:
     return tuple(str(t) for t in raw) if isinstance(raw, list | tuple) else ()
 
 
+def _has_default_voicebank() -> bool:
+    return bool(voicebank.default_voicebank())
+
+
 def preset_entries(presets: list[dict[str, object]], tag: str = "") -> tuple[Entry, ...]:
     """The preset library, grouped by pack; ``tag`` keeps only presets carrying it."""
     packs: dict[str, list[Entry]] = {}
@@ -77,8 +81,11 @@ def preset_entries(presets: list[dict[str, object]], tag: str = "") -> tuple[Ent
         if tag and tag not in tags:
             continue
         kind = str(preset["kind"])
+        label = f"{preset['name']}  ({preset['type']})"
+        if preset["type"] == "voice" and not _has_default_voicebank():
+            label += f"  - {voicebank.NEEDS_A_BANK}"
         entry = Entry(
-            f"{preset['name']}  ({preset['type']})",
+            label,
             "preset",
             str(preset["path"]),
             dnd.Preset(str(preset["path"]), kind),
@@ -141,10 +148,9 @@ RACK_SUFFIX = ".adxrack"
 
 def audition_cache() -> Path:
     """Where tools/packs/audition.py writes each sound's preview."""
-    import os
+    from adx import paths
 
-    local = os.environ.get("LOCALAPPDATA")
-    return (Path(local) if local else Path.home() / ".cache") / "adX" / "audition"
+    return paths.cache_dir() / "audition"
 
 
 def _safe(name: str) -> str:

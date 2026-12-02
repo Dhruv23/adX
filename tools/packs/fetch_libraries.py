@@ -8,7 +8,7 @@ Libraries are data, not dependencies. Each is a git repository pinned to one com
 fetched shallow into ``<store>/<id>@<commit12>`` and checked file by file against a
 SHA-256 manifest committed under engine/preset/libraries/. A file that does not match
 is restored from the clone's own objects and checked again; a file that still does not
-match fails the run. The store is %LOCALAPPDATA%\\adX\\libraries, or ADX_LIBRARY_STORE.
+match fails the run. The store is <adx.paths.data_dir()>/libraries, or ADX_LIBRARY_STORE.
 
 ``fetch --write-manifest`` writes the manifest from what was fetched: the first fetch of
 a newly pinned commit, whose git object ids are already the upstream's word for it.
@@ -100,9 +100,9 @@ def store_root() -> Path:
     override = os.environ.get("ADX_LIBRARY_STORE")
     if override:
         return Path(override)
-    local = os.environ.get("LOCALAPPDATA")
-    base = Path(local) if local else Path.home() / ".local" / "share"
-    return base / "adX" / "libraries"
+    from adx import paths
+
+    return paths.data_dir() / "libraries"
 
 
 def manifest_path(lib: Library, manifests: Path = MANIFESTS) -> Path:

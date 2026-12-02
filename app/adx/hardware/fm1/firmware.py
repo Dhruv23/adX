@@ -60,10 +60,10 @@ def image_problem(data: bytes, package: FirmwarePackage) -> str:
 
 
 def _default_cache() -> Path:
-    base = os.environ.get("ADX_FM1_CACHE") or os.path.join(
-        os.environ.get("LOCALAPPDATA", str(Path.home())), "adx", "fm1"
-    )
-    return Path(base)
+    from adx import paths
+
+    forced = os.environ.get("ADX_FM1_CACHE")
+    return Path(forced) if forced else paths.data_dir() / "fm1"
 
 
 def _http_get(url: str) -> bytes:

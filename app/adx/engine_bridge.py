@@ -19,6 +19,7 @@ from __future__ import annotations
 import ctypes
 import functools
 import importlib.util
+import sys
 from collections.abc import Callable, Iterator
 from contextlib import contextmanager
 from dataclasses import dataclass
@@ -725,6 +726,12 @@ class Engine:
         """An audio clip still plays a silent stand-in (decoding, or rendering its
         stretch); :meth:`commit` swaps the real buffer in once it is ready."""
         return bool(self.native.audio_pending)
+
+    @_ffi
+    def wait_samples(self) -> None:
+        """Blocks until every sample a zone has asked for is decoded (until then such a
+        zone plays silence). An offline render waits the same way."""
+        self.native.wait_samples()
 
     @_ffi
     def midi_inputs(self) -> list[str]:
@@ -1451,6 +1458,12 @@ def render_to_file(project: Project, path: str, tail_seconds: float = 2.0) -> di
 
 
 @_ffi
+def voice_cache_stats() -> dict[str, int]:
+    """The Voice render cache: entries, sample bytes of finished renders, renders done."""
+    return {str(k): int(v) for k, v in _native.voice_cache_stats().items()}
+
+
+@_ffi
 def steps_of(
     project: Project, pattern: int, channel: int, step_ticks: int, steps: int
 ) -> npt.NDArray[np.uint32]:
@@ -1936,12 +1949,14 @@ _quick_loaded = False
 
 
 def quick_plugin_path() -> Path:
-    """Where adx_quick.dll is installed: beside the engine extension."""
+    """Where adx_quick is installed: beside the engine extension (a .dll on Windows,
+    a .dylib on a Mac)."""
     spec = importlib.util.find_spec("adx_engine")
     origin = spec.origin if spec is not None else None
     if origin is None:
         raise QuickPluginError("adx_engine is not installed")
-    return Path(origin).parent / "adx_quick.dll"
+    name = "adx_quick.dll" if sys.platform == "win32" else "libadx_quick.dylib"
+    return Path(origin).parent / name
 
 
 def _quick_library() -> ctypes.CDLL:
@@ -1958,7 +1973,10 @@ def _quick_library() -> ctypes.CDLL:
             "Run `python tools/fetch_qt.py`, then `pip install -e .` (phase_5.md 4.3)."
         )
     # The plugin's own imports (Qt6Quick.dll and friends) resolve against PySide6's Qt.
-    os.add_dll_directory(str(Path(PySide6.__file__).parent))
+    # On a Mac its rpath already points there, and dyld binds to the frameworks PySide6
+    # loaded by install name (phase_20.md 4.1).
+    if sys.platform == "win32":
+        os.add_dll_directory(str(Path(PySide6.__file__).parent))
     library = ctypes.CDLL(str(path))
     library.adx_quick_qt_version.restype = ctypes.c_char_p
     return library
@@ -2470,7 +2488,7 @@ class Plugins:
     @staticmethod
     @_ffi
     def available() -> bool:
-        """adx_plugin_host.exe is where the engine looks for it."""
+        """adx_plugin_host is where the engine looks for it."""
         return bool(_native.plugin_host_available())
 
     @staticmethod

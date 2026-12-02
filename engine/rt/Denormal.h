@@ -26,7 +26,51 @@
 #    define ADX_HAS_SSE_DENORMAL_CONTROL 0
 #endif
 
+#if defined(__aarch64__) || defined(_M_ARM64)
+#    define ADX_HAS_FPCR_DENORMAL_CONTROL 1
+#else
+#    define ADX_HAS_FPCR_DENORMAL_CONTROL 0
+#endif
+
 namespace adx::rt {
+
+#if ADX_HAS_FPCR_DENORMAL_CONTROL
+/// AArch64 FPCR.FZ (bit 24) flushes denormal inputs and outputs: FTZ and DAZ in one
+/// (phase_20.md 4.5). FPCR is 64 bits wide but only the low 32 hold defined fields.
+inline constexpr std::uint64_t kFpcrFlushToZero = std::uint64_t{1} << 24U;
+
+[[nodiscard]] inline std::uint64_t readFpcr() noexcept {
+    std::uint64_t value = 0;
+    asm volatile("mrs %0, fpcr" : "=r"(value));
+    return value;
+}
+
+inline void writeFpcr(std::uint64_t value) noexcept {
+    asm volatile("msr fpcr, %0" : : "r"(value));
+}
+#endif
+
+/// This thread's floating-point control word: MXCSR on x86, FPCR on arm64. Crew copies
+/// it to its workers so a helper thread rounds and flushes as its starter does.
+[[nodiscard]] inline std::uint64_t readFpControlWord() noexcept {
+#if ADX_HAS_SSE_DENORMAL_CONTROL
+    return _mm_getcsr();
+#elif ADX_HAS_FPCR_DENORMAL_CONTROL
+    return readFpcr();
+#else
+    return 0;
+#endif
+}
+
+inline void writeFpControlWord(std::uint64_t word) noexcept {
+#if ADX_HAS_SSE_DENORMAL_CONTROL
+    _mm_setcsr(static_cast<unsigned int>(word));
+#elif ADX_HAS_FPCR_DENORMAL_CONTROL
+    writeFpcr(word);
+#else
+    static_cast<void>(word);
+#endif
+}
 
 /// Sets FTZ and DAZ on construction and restores the previous MXCSR on destruction.
 ///
@@ -39,13 +83,19 @@ public:
     ScopedFlushDenormals() noexcept {
 #if ADX_HAS_SSE_DENORMAL_CONTROL
         m_savedCsr = _mm_getcsr();
-        _mm_setcsr(m_savedCsr | _MM_FLUSH_ZERO_ON | _MM_DENORMALS_ZERO_ON);
+        _mm_setcsr(static_cast<unsigned int>(m_savedCsr) | _MM_FLUSH_ZERO_ON |
+                   _MM_DENORMALS_ZERO_ON);
+#elif ADX_HAS_FPCR_DENORMAL_CONTROL
+        m_savedCsr = readFpcr();
+        writeFpcr(m_savedCsr | kFpcrFlushToZero);
 #endif
     }
 
     ~ScopedFlushDenormals() noexcept {
 #if ADX_HAS_SSE_DENORMAL_CONTROL
-        _mm_setcsr(m_savedCsr);
+        _mm_setcsr(static_cast<unsigned int>(m_savedCsr));
+#elif ADX_HAS_FPCR_DENORMAL_CONTROL
+        writeFpcr(m_savedCsr);
 #endif
     }
 
@@ -56,12 +106,12 @@ public:
 
     /// The control word as it was before this guard. Exposed so a test can assert
     /// the bits were actually changed and actually restored.
-    [[nodiscard]] std::uint32_t savedControlWord() const noexcept {
+    [[nodiscard]] std::uint64_t savedControlWord() const noexcept {
         return m_savedCsr;
     }
 
 private:
-    std::uint32_t m_savedCsr{0};
+    std::uint64_t m_savedCsr{0};
 };
 
 /// True when denormals are currently flushed on this thread. For tests.
@@ -70,6 +120,8 @@ private:
     const std::uint32_t csr = _mm_getcsr();
     return (csr & _MM_FLUSH_ZERO_MASK) == _MM_FLUSH_ZERO_ON &&
            (csr & _MM_DENORMALS_ZERO_MASK) == _MM_DENORMALS_ZERO_ON;
+#elif ADX_HAS_FPCR_DENORMAL_CONTROL
+    return (readFpcr() & kFpcrFlushToZero) != 0;
 #else
     return false;
 #endif

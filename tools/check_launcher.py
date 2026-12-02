@@ -27,7 +27,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LAUNCHER = ROOT / "adX.cmd"
+LAUNCHER = ROOT / ("adX.cmd" if sys.platform == "win32" else "adX.command")
 TIMEOUT_S = 90.0
 
 
@@ -39,12 +39,28 @@ def main() -> int:
     env = dict(os.environ, ADX_SMOKE=str(report))
     env.setdefault("ADX_SCREEN", "secondary")
     env.setdefault("ADX_BEHIND", "1")
-    started = subprocess.run(
-        ["cmd", "/c", str(LAUNCHER)], env=env, cwd=ROOT, capture_output=True, text=True
-    )
-    if started.returncode != 0:
-        print(f"check_launcher: adX.cmd failed:\n{started.stdout}{started.stderr}", file=sys.stderr)
-        return 1
+    if sys.platform == "win32":
+        started = subprocess.run(
+            ["cmd", "/c", str(LAUNCHER)], env=env, cwd=ROOT, capture_output=True, text=True
+        )
+        if started.returncode != 0:
+            print(
+                f"check_launcher: {LAUNCHER.name} failed:\n{started.stdout}{started.stderr}",
+                file=sys.stderr,
+            )
+            return 1
+    else:
+        # adX.command runs the app in its own process (it execs Python); as Finder does,
+        # start it and let it go (phase_20.md 4.8).
+        subprocess.Popen(
+            ["/bin/sh", str(LAUNCHER)],
+            env=env,
+            cwd=ROOT,
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            start_new_session=True,
+        )
     deadline = time.monotonic() + TIMEOUT_S
     while not report.exists() and time.monotonic() < deadline:
         time.sleep(0.5)
@@ -62,7 +78,7 @@ def main() -> int:
         print("check_launcher: " + "; ".join(problems), file=sys.stderr)
         return 1
     print(
-        f"check_launcher: adX.cmd opened adX {facts['version']} - "
+        f"check_launcher: {LAUNCHER.name} opened adX {facts['version']} - "
         f"{len(facts['panels'])} panels, {facts['status']}"
     )
     return drive()
@@ -77,7 +93,7 @@ def drive() -> int:
     project = ROOT / "tests" / "golden" / "single_tone.adx"
     capture = Path(tempfile.mkdtemp()) / "take.wav"
     try:
-        app = Driver.launch(project, via="adX.cmd", null_audio=True, timeout=TIMEOUT_S)
+        app = Driver.launch(project, via="launcher", null_audio=True, timeout=TIMEOUT_S)
         with app:
             app.wait_for("project.open", timeout=30)
             app.trigger("transport.play")
@@ -86,7 +102,7 @@ def drive() -> int:
             xruns = int(app.state()["audio"]["xruns"])
         pid = app.pid
     except DriverError as error:
-        print(f"check_launcher: driving adX.cmd failed: {error}", file=sys.stderr)
+        print(f"check_launcher: driving {LAUNCHER.name} failed: {error}", file=sys.stderr)
         return 1
     if _alive(pid):
         print("check_launcher: the driven app did not quit", file=sys.stderr)
@@ -97,7 +113,8 @@ def drive() -> int:
         print("check_launcher: the driven capture was silent", file=sys.stderr)
         return 1
     print(
-        f"check_launcher: drove adX.cmd - played {project.name}, captured {len(audio)} frames "
+        f"check_launcher: drove {LAUNCHER.name} - played {project.name}, captured "
+        f"{len(audio)} frames "
         f"(peak {peak:.3f}), {xruns} xrun(s), quit cleanly"
     )
     return 0

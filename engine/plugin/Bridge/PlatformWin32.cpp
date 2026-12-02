@@ -1,4 +1,6 @@
 // adx-thread: main
+//
+// Platform.h on Windows. The Darwin half is PlatformDarwin.cpp (phase_20.md 4.3).
 #include "engine/plugin/Bridge/Platform.h"
 
 #include "engine/plugin/Bridge/AudioLink.h"
@@ -102,7 +104,7 @@ SharedRegion::~SharedRegion() {
 }
 
 SharedRegion::SharedRegion(SharedRegion&& other) noexcept
-    : m_mapping(other.m_mapping), m_view(other.m_view) {
+    : m_mapping(other.m_mapping), m_view(other.m_view), m_size(other.m_size) {
     other.m_mapping = nullptr;
     other.m_view = nullptr;
 }
@@ -112,6 +114,7 @@ SharedRegion& SharedRegion::operator=(SharedRegion&& other) noexcept {
         close();
         m_mapping = other.m_mapping;
         m_view = other.m_view;
+        m_size = other.m_size;
         other.m_mapping = nullptr;
         other.m_view = nullptr;
     }
@@ -545,6 +548,8 @@ std::string thisModuleDirectory() {
     }
     return narrow(std::filesystem::path(path).parent_path().wstring());
 }
+
+void exitWithParent() noexcept {}
 
 std::int64_t nowMicros() noexcept {
     return std::chrono::duration_cast<std::chrono::microseconds>(

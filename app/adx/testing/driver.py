@@ -31,7 +31,9 @@ from typing import Any
 from adx.control.protocol import PROTOCOL_VERSION, TIMEOUT, Json
 
 ROOT = Path(__file__).resolve().parents[3]
-LAUNCHER = ROOT / "adX.cmd"
+# The double-click launcher: adX.cmd on Windows, adX.command on a Mac (phase_20.md 4.8).
+LAUNCHER = ROOT / ("adX.cmd" if sys.platform == "win32" else "adX.command")
+LAUNCHER_NAMES = ("adX.cmd", "adX.command", "launcher")
 
 
 class DriverError(RuntimeError):
@@ -175,7 +177,21 @@ class Driver:
         environment["ADX_SETTINGS_DIR"] = str(settings)
         arguments = (["--null-audio"] if null_audio else []) + ([str(project)] if project else [])
         process: subprocess.Popen[bytes] | None = None
-        if via == "adX.cmd":
+        if via in LAUNCHER_NAMES and sys.platform != "win32":
+            # adX.command execs the app in its own process: start it detached, as Finder
+            # would, with its output in a file.
+            log = control_file.parent / "launcher.log"
+            with log.open("wb") as out:
+                process = subprocess.Popen(
+                    ["/bin/sh", str(LAUNCHER), *arguments],
+                    env=environment,
+                    cwd=ROOT,
+                    stdin=subprocess.DEVNULL,
+                    stdout=out,
+                    stderr=subprocess.STDOUT,
+                    start_new_session=True,
+                )
+        elif via in LAUNCHER_NAMES:
             # The launcher's `start` hands its handles to the app, so a pipe here would stay
             # open until the app quits; a file does not hold the launcher up.
             log = control_file.parent / "launcher.log"
@@ -209,7 +225,7 @@ class Driver:
                 [sys.executable, "-m", "adx", "gui", *arguments], env=environment, cwd=ROOT, **quiet
             )
         else:
-            raise ValueError(f"via is 'adX.cmd' or 'gui', not {via!r}")
+            raise ValueError(f"via is the launcher ({LAUNCHER.name}) or 'gui', not {via!r}")
         deadline = time.monotonic() + timeout
         while not control_file.exists():
             if process is not None and process.poll() is not None:

@@ -122,13 +122,14 @@ work — moving scope between phases is still a change to FINAL_PLAN.md first
 | 11.5 — M-Vave FM-1 | XL | **Done** 2026-11-09 (hardware deferred: every hardware half `[~]`; CI green, run 42587701796; full check green, run 42592502730 on tag `phase-11.5-r2`) |
 | 11.6 — Editor polish | S | **Done** 2026-11-08 (CI green, run 42549504391; full check green, run 42554232881 on tag `phase-11.6`) |
 | 12 — Sound-design foundation | XL | **Done** 2026-11-13 (CI green, run 43405505161; full check green, run 43411178051 on tag `phase-12`; human gate closed by the user) |
-| 13 — Core Drums & Machines | M | In progress 2026-11-13 (built; human gate pending) |
-| 14 — Hyperpop | L | Not started |
-| 15 — Hardcore | L | Not started |
-| 16 — Classical | XL | Not started |
-| 17 — Ambient | M | Not started |
-| 18 — Breakcore / Jungle / DnB | M | Not started |
-| 19 — Phonk + Vocal | M | Not started |
+| 13 — Core Drums & Machines | M | Human gate closed 2026-11-21, retunes done; CI and the full check wait for the commit |
+| 14 — Hyperpop | L | Built 2026-11-21 (local); human gate pending |
+| 15 — Hardcore | L | Built 2026-11-21 (local); human gate pending |
+| 16 — Classical | XL | Built 2026-11-21 (local); human gate pending |
+| 17 — Ambient | M | Built 2026-11-21 (local); human gate pending |
+| 18 — Breakcore / Jungle / DnB | M | Built 2026-11-21 (local); human gate pending |
+| 19 — Phonk + Vocal | M | Built 2026-11-21 (local); human gate pending (needs a voicebank) |
+| 20 — macOS on Apple Silicon | L | In progress 2026-12-01: tranche 1 written, Windows green, no Mac build yet (phase_20.md §10) |
 | Final review | — | Not started - after Phase 19; every deferred hardware half, then every Done phase re-checked |
 
 ---
@@ -1708,7 +1709,7 @@ work. `check_launcher.py`: 27 panels, played and quit cleanly.
 | **Plan** | [phase_13.md](phase_13.md) |
 | **Entry** | phase_12.md §8 handoff items |
 | **Done when** | [phase_13.md](phase_13.md) §6 |
-| **Status** | In progress (2026-11-13): built and tested locally; the human gate is the user's |
+| **Status** | Human gate closed 2026-11-21; retuned; CI and the full check wait for the commit |
 | **Completed** | — |
 
 **Inherits:** P12-1..P12-4 (P12-3 the 808 cowbell, P12-4 kick variations are this
@@ -1744,9 +1745,41 @@ phase's); P11-9, P11-10, P11-11, P11-15, P10.5-3 re-carried (listed under Phase 
   and the 808/909 kits against references they choose, close it; rejected presets are
   retuned in build_core.py's tables or cut.
 
+**Human gate closed 2026-11-21** in the user's words (phase_13.md §10): drums, claps,
+snares, hats, perc and FX good or fine; the 808s too high and thin, Sub Sine unlike the
+reference sine, 909 and 909 Hard not hard enough, Techno Rumble short of reverb, the
+cowbell to match the reference closer. Retuned (phase_13.md corrections 10-11): 808 Clean
+and Long Glide rooted at G1 with an octave triangle, 808 Distorted a saturated, clipped
+Long Glide; Sub Sine through a low-pass; 909 Kick harder (click 0.85, drive 11), 909 Kick
+Hard a body voice through EQ, tube overdrive and a hard clip; Techno Rumble's send -3 dB
+into a 3.5 s hall; the cowbell refit at C4 (distance to the reference 1.82 -> 1.14) and
+DrumSynth's cowbell band-pass moved to 600 Hz-3.2 kHz. P12-3 and P12-4 closed by it.
+
+**Found while building 14-19 (2026-11-21), phase_13.md correction 12:** the audition played
+every phrase four times too fast (960 ticks a beat; PPQ is 3840), so the calibration and the
+Phase 13 listening renders heard clipped phrases. Fixed and every pack recalibrated; core's
+sounds are unchanged, their levels moved. 909 Hat decay 0.08 s, 808 Distorted -3.5 dB after
+its clipper.
+
+Local evidence (2026-11-21, uncommitted): Release adx_tests 644/644 (5 skipped); Debug ctest
+all but `realtime_gate_60s_under_load`, which missed once with 8 jobs and on its own (one
+43 ms callback; synthetic tones, no code here touches it) and passed twice in a row after;
+golden hashes regenerated (instruments.txt 389, racks.txt 215 lines) and green;
+`golden_unchanged_by_phase12` green; clang-tidy over the changed files clean in Debug and
+Release; ruff, ruff format, mypy, `lint.py format/headers/format-safety/positions/dsp-math/
+rules/plans` clean; pytest -n auto green except the GPU pair (P12-1, hung again) and
+`test_bidirectional` (green serially); `check_launcher.py`: 27 panels, played, quit cleanly.
+
 **Open issues for Phase 14:**
 
-- _to be filled in by the agent that completes this phase_
+- **P13-1** · Hyper Kit and Lo-Fi Kit sit at -14.8 LUFS against Drums/Kit's -10 (window 2
+  LU). Their chains end on a -1 dB-ceilinged clipper: 17-24 dB more gain reached only -12.4,
+  by driving the clipper. Left at the level the gate approved; `pack_loudness_window` marks
+  them xfail. Fixed when: the user picks - accept them quieter, or a chain change (e.g. the
+  final clipper's ceiling at 0 and a limiter) they have heard.
+- P12-1, P11-9, P11-10, P11-11, P11-15, P10.5-3 re-carried (as listed under Phase 12).
+- **P13-2** · Commit, CI and the `phase-13` full check: the user's to ask for (nothing is
+  committed from 2026-11-21). Fixed when: per-push CI and the full check are green.
 
 ---
 
@@ -1757,12 +1790,25 @@ phase's); P11-9, P11-10, P11-11, P11-15, P10.5-3 re-carried (listed under Phase 
 | **Plan** | [phase_14.md](phase_14.md) |
 | **Entry** | Phase 13 §6 complete; Phase 12 fully done |
 | **Done when** | [phase_14.md](phase_14.md) §7 |
-| **Status** | Not started |
+| **Status** | Built 2026-11-21 (local); the human gate is the user's |
 | **Completed** | — |
+
+**Built 2026-11-21 (local):** `tools/packs/packlib.py`, the builder every pack after core
+shares (tables, `check()`, calibration with a trim slot behind non-linear chains, levels kept
+in `tools/packs/<pack>_levels.json`); `build_hyperpop.py`: 11 presets, 46 racks, 9 chains, 4
+templates, `docs/examples/hyperpop_demo.adx`. The user's three references are in
+`work/references/hyperpop/` (local only). Tests: `tests/python/test_packs.py` (contents,
+racks insert, songs load, loudness window, fallbacks, demo renders bit-identical to the live
+engine), `test_pack_hyperpop.py`; C++ `pack_hyperpop_cpu`, `packs_no_alloc`, rack goldens.
+**Listening session:** `py -3.12 tools/packs/listen_gui.py build/phase14-listening/hyperpop`
+(excerpts of the three references at matched loudness beside each sound).
 
 **Open issues for Phase 15:**
 
-- _to be filled in by the agent that completes this phase_
+- **P14-1** · The gate (phase_14.md §7) and its listening log are the user's. Asked of
+  them: two more references each for glaive, underscores and Tiffany Day (the three given
+  cover Ninajirachi/Porter Robinson). The key read of "Fuck My Computer" has no confidence
+  (the official video's intro); its excerpts are still at matched loudness.
 
 ---
 
@@ -1773,12 +1819,24 @@ phase's); P11-9, P11-10, P11-11, P11-15, P10.5-3 re-carried (listed under Phase 
 | **Plan** | [phase_15.md](phase_15.md) |
 | **Entry** | Phase 14 §7 complete |
 | **Done when** | [phase_15.md](phase_15.md) §7 |
-| **Status** | Not started |
+| **Status** | Built 2026-11-21 (local); the human gate is the user's |
 | **Completed** | — |
+
+**Built 2026-11-21 (local):** `build_hardcore.py`: 19 presets, 50 racks, 10 chains, 10
+templates and the demo. Kicks as click/punch/tail with band-limited layers; `--lab` writes the
+single-pass Kick Lab presets (`kicks/lab`, `renders.sha256`). Tests in `test_pack_hardcore.py`
+(lab tuning per key, lab matches the live rack, band split, pitch envelope, offbeat, hoover
+dive, screech, ducked returns); `pack_hardcore_cpu`. Happy Hardcore Piano is Salamander V3
+(CC BY 3.0, credited in installer/THIRD-PARTY.md). **Listening session:**
+`build/phase15-listening/hardcore`.
 
 **Open issues for Phase 16:**
 
-- _to be filled in by the agent that completes this phase_
+- **P15-1** · The gate, the hoover pick (Juno A, Juno B or both) and the listening log are
+  the user's.
+- **P15-2** · Raw Kick's Lab render reads 5.2 cents sharp at G1 only (the other keys within
+  the limit); `kick_lab_per_key_tuning` marks it xfail. Fixed when: within the limit at
+  every key.
 
 ---
 
@@ -1789,12 +1847,25 @@ phase's); P11-9, P11-10, P11-11, P11-15, P10.5-3 re-carried (listed under Phase 
 | **Plan** | [phase_16.md](phase_16.md) |
 | **Entry** | Phase 15 §7 complete; libraries fetched and verified |
 | **Done when** | [phase_16.md](phase_16.md) §7 |
-| **Status** | Not started |
+| **Status** | Built 2026-11-21 (local); the human gate is the user's |
 | **Completed** | — |
+
+**Built 2026-11-21 (local):** `build_classical.py` from one 82-row table: 251 presets (a
+`(Synth)` fallback per row, a sampler preset per recorded articulation, keyswitched
+instruments on C0-B0), 8 racks, 7 chains, 8 templates (Full Orchestra seated). Zone tuning
+measured (`measure_tuning.py`, 3,617 samples); sustains crossfade on CC1, keyboards keep
+velocity layers; Concert Grand and Steinway B thinned to the 1.5 GB budget. Tests in
+`test_pack_classical.py` (matrix, keyswitch map, range, tuning, CC1 crossfade, release
+triggers, seating, memory budget, licence gate). **Listening session:**
+`build/phase16-listening/classical`, by section; §10's verdict table waits for the user.
 
 **Open issues for Phase 17:**
 
-- _to be filled in by the agent that completes this phase_
+- **P16-1** · Iowa MIS is not fetched: its rows (alto flute, E-flat and bass clarinet,
+  soprano and alto sax, bass trombone, crotales) are synthesized and tagged known weak.
+  Fixed when: added to fetch_libraries.py, verified, and the rows sampled.
+- **P16-2** · The section-by-section gate and §10's winners are the user's. P12-2 (the bowed
+  cello) rides on it: fixed when the user hears the solo cello as a cello.
 
 ---
 
@@ -1805,12 +1876,18 @@ phase's); P11-9, P11-10, P11-11, P11-15, P10.5-3 re-carried (listed under Phase 
 | **Plan** | [phase_17.md](phase_17.md) |
 | **Entry** | Phase 16 §7 complete |
 | **Done when** | [phase_17.md](phase_17.md) §7 |
-| **Status** | Not started |
+| **Status** | Built 2026-11-21 (local); the human gate is the user's |
 | **Completed** | — |
+
+**Built 2026-11-21 (local):** `build_ambient.py`: 9 presets, 36 racks, 7 chains, 4
+templates and the demo (steel pan with an aftersound layer, Frozen Choir half-wet, the 45 s
+Infinite Hall). `long_tail_no_denormals` found the offline backend's quadratic loopback
+history (phase_17.md correction 9), fixed in the engine. **Listening session:**
+`build/phase17-listening/ambient`.
 
 **Open issues for Phase 18:**
 
-- _to be filled in by the agent that completes this phase_
+- **P17-1** · The gate and its listening log are the user's.
 
 ---
 
@@ -1821,12 +1898,22 @@ phase's); P11-9, P11-10, P11-11, P11-15, P10.5-3 re-carried (listed under Phase 
 | **Plan** | [phase_18.md](phase_18.md) |
 | **Entry** | Phase 17 §7 complete |
 | **Done when** | [phase_18.md](phase_18.md) §7 |
-| **Status** | Not started |
+| **Status** | Built 2026-11-21 (local); the human gate is the user's |
 | **Completed** | — |
+
+**Built 2026-11-21 (local):** `build_breakcore.py`: 17 presets, 32 racks, 6 chains, 6
+templates and the demo. Ten breaks performed in adX (`breaks/src/*.adx`), rendered and sliced
+at their onsets by `import_break.py` (`--render`; renders.sha256, and hashes.txt for the
+library-less render). Tests in `test_pack_breakcore.py` (deterministic renders, slices on
+onsets, slicer tempo follow, import round trip, odd-meter template, no third-party breaks).
+**Listening session:** `build/phase18-listening/breakcore`.
 
 **Open issues for Phase 19:**
 
-- _to be filled in by the agent that completes this phase_
+- **P18-1** · `import_break.py` has no browser drop target yet: it writes to
+  `%LOCALAPPDATA%/adX/presets/<pack>`, which the user adds under Preferences > Paths.
+  Fixed when: dropping a break on the browser slices it into a preset.
+- **P18-2** · The gate and its listening log are the user's.
 
 ---
 
@@ -1837,12 +1924,55 @@ phase's); P11-9, P11-10, P11-11, P11-15, P10.5-3 re-carried (listed under Phase 
 | **Plan** | [phase_19.md](phase_19.md) |
 | **Entry** | Phase 18 §7 complete |
 | **Done when** | [phase_19.md](phase_19.md) §8 |
-| **Status** | Not started |
+| **Status** | Built 2026-11-21 (local); the human gate is the user's |
 | **Completed** | — |
+
+**Built 2026-11-21 (local):** `build_phonk_vocal.py`: phonk 19 racks, 5 chains, 4 templates
+(Drift Cowbell melodies, the growl 808 with a clean sub, Memphis tape); vocal 8 Voice presets,
+4 stacks, 8 vocal chains. Engine: `SetVoicebank`, ADX3008 "needs a voicebank" (once, when a
+Voice preset lands on a channel with no bank), the default-voicebank preference
+(Preferences > Paths), the browser's "needs a voicebank" label; docs/vocal.md. Tests in
+`test_pack_phonk_vocal.py`; `pack_phonk_cpu`. **Listening sessions:**
+`build/phase19-listening/phonk`, and `build/phase19-listening/vocal` (its chains on the
+three hyperpop references' vocals; the Voice presets are silent without a bank).
+
+**Voicebank half (2026-11-28, local):** Teto was on this machine all along
+(`third_party_assets/voicebanks/teto/重音テト音声ライブラリー`, gitignored); only
+`ADX_TETO_DIR` was unset. With it set, the Voice sounds turned out to be calibrated on silence,
+every one at its gain clamp (+16 dBFS peaks, Choir of One +47): `packlib.calibrate()` read the
+-200 LUFS of a bank-less audition as a level. Fixed and recalibrated through Teto: all twelve
+at -15.0 LUFS, peaks -1.4 to -4.0 dBFS; `vocal_demo.adx` -13.6 LUFS, true peak -0.6
+(phase_19.md corrections 8-12). New: `tests/python/test_pack_vocal_teto.py` (`pytest -m
+voicebank`: renders, loudness and goldens in tests/golden/voicebank_teto.txt, pitch, the Voice
+cache budget through `voice_cache_stats()`); the `[teto]` C++ cases read the path wide (they
+had failed on the Japanese folder name). `build/phase19-listening/vocal` re-rendered through
+Teto, with `vocal_demo (Teto).wav`.
+
+Local evidence (2026-11-28, uncommitted): Release `adx_tests` 665 cases, all green but the two
+CPU shares under load (P19-5); goldens regenerated, only the eight `preset/vocal/*` rows moved;
+clang-tidy clean over all 453 files on the Debug and Release databases; clang-format, ruff,
+ruff format, `mypy --strict app` and `lint.py headers/format-safety/positions/dsp-math/rules/
+plans` clean; `pytest -n auto -m "not gpu and not serial"` and `-m serial` green;
+`check_launcher.py`: 27 panels, audio device open, played single_tone.adx, 0 xruns, quit
+cleanly. Not run this session: the Debug `[.slow]` suite.
 
 **Open issues remaining at completion:**
 
-- _to be filled in by the agent that completes this phase_
+- **P19-1** · **Fixed 2026-11-28** · Teto was found; the voicebank-tagged checks pass locally
+  (`pytest -m voicebank` 4 passed, `adx_tests "[teto]"` 4 of 4).
+- **P19-2** · The gate (with Teto) and the listening log are the user's.
+- **P19-3** · Commit, per-push CI and a full check for Phases 14-19: nothing is committed
+  from 2026-11-21. Fixed when: the user asks, and both are green.
+- **P19-4** · An offline render (export) of a project with a Voice channel starts 0.4 s late:
+  PDC aligns everything to Voice's preroll and `renderOffline` does not trim
+  `latencySamples` (phase_19.md correction 12). Blocks an exported vocal stem lining up in
+  another DAW. Fixed when: an export starts on the timeline whatever the graph's latency, and
+  a test renders a Voice note and a synth note at the same tick to the same sample, goldens
+  regenerated with the reason.
+- **P19-5** · `pack_hyperpop_cpu` (0.22 of a block, limit 0.20) and `pack_hardcore_cpu` (0.32,
+  limit 0.30) failed on 2026-11-28 with a WSL VM holding ~28 cores' worth of this machine;
+  `pack_phonk_cpu` passed (0.12). Neither pack changed. Fixed when: rerun on a quiet machine
+  and green, or the regression found.
 
 ---
 

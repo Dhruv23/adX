@@ -1,5 +1,6 @@
 #include "engine/format/adx/NoteName.h"
 
+#include "engine/core/Charconv.h"
 #include <array>
 #include <charconv>
 
@@ -31,7 +32,7 @@ bool noteNameToMidi(std::string_view text, std::uint8_t& out, std::uint32_t& bad
         int value = 0;
         const char* begin = text.data();
         const char* end = begin + text.size();
-        const auto result = std::from_chars(begin, end, value);
+        const auto result = adx::core::fromChars(begin, end, value);
         if (result.ec != std::errc{} || result.ptr != end || value < 0 || value > 127) {
             badOffset = static_cast<std::uint32_t>(result.ptr - begin);
             return false;
@@ -65,7 +66,7 @@ bool noteNameToMidi(std::string_view text, std::uint8_t& out, std::uint32_t& bad
     int octave = 0;
     const char* begin = text.data() + index;
     const char* end = text.data() + text.size();
-    const auto result = std::from_chars(begin, end, octave);
+    const auto result = adx::core::fromChars(begin, end, octave);
     if (result.ec != std::errc{} || result.ptr != end) {
         badOffset = static_cast<std::uint32_t>(result.ptr - text.data());
         return false;

@@ -151,6 +151,12 @@ std::vector<Candidate> findPlugins(const std::vector<std::string>& directories) 
             });
             if (extension == ".clap" && it->is_regular_file(ec)) {
                 out.push_back(Candidate{.format = PluginFormat::Clap, .path = toUtf8(path)});
+#if defined(__APPLE__)
+            } else if (extension == ".clap" && it->is_directory(ec)) {
+                // On a Mac a .clap is a bundle, as a .vst3 is (phase_20.md 4.3).
+                out.push_back(Candidate{.format = PluginFormat::Clap, .path = toUtf8(path)});
+                it.disable_recursion_pending();
+#endif
             } else if (extension == ".vst3") {
                 // A bundle is a directory; its insides are the loader's business.
                 out.push_back(Candidate{.format = PluginFormat::Vst3, .path = toUtf8(path)});
@@ -168,6 +174,17 @@ std::vector<Candidate> findPlugins(const std::vector<std::string>& directories) 
 
 std::vector<std::string> defaultSearchPaths() {
     std::vector<std::string> out;
+#if defined(__APPLE__)
+    // The system folders, then the user's (phase_20.md 4.3). Audio Units are not hosted.
+    for (const char* format : {"CLAP", "VST3"}) {
+        out.push_back(std::string("/Library/Audio/Plug-Ins/") + format);
+    }
+    if (const std::string home = environment("HOME"); !home.empty()) {
+        for (const char* format : {"CLAP", "VST3"}) {
+            out.push_back(home + "/Library/Audio/Plug-Ins/" + format);
+        }
+    }
+#endif
     const std::string common = environment("COMMONPROGRAMFILES");
     const std::string local = environment("LOCALAPPDATA");
     if (!common.empty()) {

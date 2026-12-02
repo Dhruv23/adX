@@ -14,6 +14,12 @@ namespace {
 /// Kept far below the deque's growth: a crash loop must not eat memory.
 constexpr std::size_t kMaxNotices = 256;
 
+#if defined(_WIN32)
+constexpr const char* kHostExecutable = "adx_plugin_host.exe";
+#else
+constexpr const char* kHostExecutable = "adx_plugin_host";
+#endif
+
 std::string environment(const char* name) {
     char* value = nullptr;
     std::size_t size = 0;
@@ -36,7 +42,7 @@ PluginHost::PluginHost() {
     m_executable = environment("ADX_PLUGIN_HOST");
     if (m_executable.empty()) {
         m_executable =
-            (std::filesystem::path(bridge::thisModuleDirectory()) / "adx_plugin_host.exe").string();
+            (std::filesystem::path(bridge::thisModuleDirectory()) / kHostExecutable).string();
     }
 }
 

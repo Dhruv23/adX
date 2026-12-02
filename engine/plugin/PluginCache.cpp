@@ -7,6 +7,7 @@
 #include <fstream>
 #include <sstream>
 
+#include "engine/format/audio/LibraryPaths.h"
 #include "engine/plugin/Json.h"
 
 namespace adx::plugin {
@@ -32,11 +33,7 @@ std::string defaultCachePath() {
     if (std::string forced = environment("ADX_PLUGIN_CACHE"); !forced.empty()) {
         return forced;
     }
-    std::string base = environment("LOCALAPPDATA");
-    if (base.empty()) {
-        base = ".";
-    }
-    return (std::filesystem::path(base) / "adX" / "plugin-cache.json").string();
+    return (format::appDataDirectory() / "plugin-cache.json").string();
 }
 
 const ScanResult* PluginCache::find(std::string_view file) const noexcept {

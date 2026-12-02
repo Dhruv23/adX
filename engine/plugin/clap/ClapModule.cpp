@@ -18,6 +18,14 @@ namespace adx::plugin::clap {
 
 namespace {
 
+// The editor's native window kind: an HWND on Windows, an NSView on a Mac
+// (phase_20.md 4.6).
+#if defined(__APPLE__)
+constexpr const char* kWindowApi = CLAP_WINDOW_API_COCOA;
+#else
+constexpr const char* kWindowApi = CLAP_WINDOW_API_WIN32;
+#endif
+
 class ClapInstance;
 
 /// The host side of one plugin. CLAP hands every callback the clap_host it was given,
@@ -334,8 +342,7 @@ public:
         }
         d.audioInputs = m_inputChannels;
         d.audioOutputs = m_outputChannels;
-        d.hasEditor =
-            m_gui != nullptr && m_gui->is_api_supported(m_plugin, CLAP_WINDOW_API_WIN32, false);
+        d.hasEditor = m_gui != nullptr && m_gui->is_api_supported(m_plugin, kWindowApi, false);
         d.latency = latency();
         if (m_params != nullptr) {
             const uint32_t count = m_params->count(m_plugin);
@@ -443,11 +450,11 @@ public:
     }
 
     bool openEditor(std::uint64_t& window, std::uint32_t& width, std::uint32_t& height) override {
-        if (m_gui == nullptr || !m_gui->is_api_supported(m_plugin, CLAP_WINDOW_API_WIN32, false)) {
+        if (m_gui == nullptr || !m_gui->is_api_supported(m_plugin, kWindowApi, false)) {
             return false;
         }
         if (!m_editorOpen) {
-            if (!m_gui->create(m_plugin, CLAP_WINDOW_API_WIN32, false)) {
+            if (!m_gui->create(m_plugin, kWindowApi, false)) {
                 return false;
             }
             uint32_t w = 400;
@@ -458,8 +465,12 @@ public:
                 return false;
             }
             clap_window parent{};
-            parent.api = CLAP_WINDOW_API_WIN32;
+            parent.api = kWindowApi;
+#if defined(__APPLE__)
+            parent.cocoa = m_window.handle();
+#else
             parent.win32 = m_window.handle();
+#endif
             if (!m_gui->set_parent(m_plugin, &parent)) {
                 m_gui->destroy(m_plugin);
                 m_window.destroy();

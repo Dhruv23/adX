@@ -80,6 +80,7 @@ adx_add_cpp_test(adx_tests
         format/test_note_extensions.cpp
         format/test_zones.cpp
         format/test_decode.cpp
+        format/test_portable_path.cpp
         graph/GraphFixtures.cpp
         graph/test_buffers.cpp
         graph/test_cycle.cpp

@@ -6,6 +6,7 @@
 #include <cmath>
 #include <map>
 
+#include "engine/core/Charconv.h"
 #include "engine/dsp/Math.h"
 #include "engine/project/ParamRegistry.h"
 #include "engine/project/TypeCatalog.h"
@@ -60,7 +61,7 @@ std::string joinFrom(const std::vector<std::string_view>& parts, std::size_t fir
 /// `text` as a slot number from 1 within `slots`; null when it is not one.
 const core::SlotId* slotAt(const std::vector<core::SlotId>& slots, std::string_view text) {
     std::uint32_t n = 0;
-    const auto result = std::from_chars(text.data(), text.data() + text.size(), n);
+    const auto result = adx::core::fromChars(text.data(), text.data() + text.size(), n);
     if (result.ec != std::errc{} || result.ptr != text.data() + text.size() || n == 0 ||
         n > slots.size()) {
         return nullptr;

@@ -112,6 +112,22 @@ def test_python_function_length(tmp_path: pathlib.Path) -> None:
     assert len(lint_rules.long_python_functions(root)) == 1
 
 
+def test_paths_helper_only(tmp_path: pathlib.Path) -> None:
+    """phase_20.md 4.8: only app/adx/paths.py reads LOCALAPPDATA/APPDATA."""
+    root = _tree(
+        tmp_path,
+        {
+            "app/adx/paths.py": 'import os\nx = os.environ.get("LOCALAPPDATA")\n',
+            "app/adx/bad.py": 'import os\nx = os.environ.get("LOCALAPPDATA", "")\n',
+            "tools/packs/bad.py": 'import os\ny = os.environ["APPDATA"]\n',
+            "tools/fine.py": 'import os\nz = os.environ.get("HOME")\n',
+        },
+    )
+    findings = lint_rules.paths_helper_only(root)
+    assert [f.split(":")[0] for f in findings] == ["app/adx/bad.py", "tools/packs/bad.py"]
+    assert lint_rules.paths_helper_only(pathlib.Path(__file__).resolve().parents[2]) == []
+
+
 def test_color_roles_agree() -> None:
     """tokens.py names every engine colour role, index for index."""
     assert tokens.ROLE_NAMES == engine_bridge.COLOR_ROLES

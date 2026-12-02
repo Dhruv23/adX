@@ -1,6 +1,7 @@
 // adx-thread: main
 #include "engine/midi/PadController.h"
 
+#include "engine/core/Charconv.h"
 #include <algorithm>
 #include <charconv>
 #include <cmath>
@@ -66,7 +67,7 @@ bool toInt(std::string_view text, int& out) {
     if (!text.empty() && text.front() == '+') {
         text.remove_prefix(1);
     }
-    const auto result = std::from_chars(text.data(), text.data() + text.size(), out);
+    const auto result = adx::core::fromChars(text.data(), text.data() + text.size(), out);
     return result.ec == std::errc{} && result.ptr == text.data() + text.size();
 }
 
@@ -120,7 +121,7 @@ std::vector<std::uint8_t> hexBytes(std::string_view text, bool& ok) {
             ++end;
         }
         unsigned value = 0;
-        const auto result = std::from_chars(text.data() + i, text.data() + end, value, 16);
+        const auto result = adx::core::fromChars(text.data() + i, text.data() + end, value, 16);
         if (result.ec != std::errc{} || result.ptr != text.data() + end || value > 0xFF) {
             ok = false;
             return {};
@@ -159,7 +160,7 @@ bool parseColor(std::string_view text, PadColor& out) {
         color.velocity = static_cast<std::uint8_t>(value);
     } else if (head.size() == 7 && head.front() == '#') {
         unsigned value = 0;
-        const auto result = std::from_chars(head.data() + 1, head.data() + 7, value, 16);
+        const auto result = adx::core::fromChars(head.data() + 1, head.data() + 7, value, 16);
         if (result.ec != std::errc{} || result.ptr != head.data() + 7) {
             return false;
         }

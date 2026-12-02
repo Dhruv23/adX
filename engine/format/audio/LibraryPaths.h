@@ -5,7 +5,7 @@
 // Libraries are data, not dependencies: VSCO 2 CE, VCSL and the rest are fetched by
 // tools/packs/fetch_libraries.py into `<store>/<id>@<commit>`, and a zone names one of
 // their files without knowing where the store is or which commit is installed. The
-// store is %LOCALAPPDATA%\adX\libraries, or ADX_LIBRARY_STORE.
+// store is <appDataDirectory>/libraries, or ADX_LIBRARY_STORE.
 //
 // A library that is not installed resolves to an empty path: the zone has no sample,
 // the preset still loads, and the caller says so (preset::missingLibraries).
@@ -25,6 +25,11 @@ inline constexpr std::string_view kLibraryScheme = "lib://";
 
 /// The library a `lib://` path names; empty for any other path.
 [[nodiscard]] std::string libraryOf(std::string_view path);
+
+/// adX's per-user data folder: %LOCALAPPDATA%\adX on Windows,
+/// ~/Library/Application Support/adX on a Mac (phase_20.md 4.8), ~/.local/share/adX
+/// elsewhere. app/adx/paths.py names the same folder for the Python side.
+[[nodiscard]] std::filesystem::path appDataDirectory();
 
 /// Where the store is: ADX_LIBRARY_STORE, else the per-user default.
 [[nodiscard]] std::filesystem::path libraryStore();

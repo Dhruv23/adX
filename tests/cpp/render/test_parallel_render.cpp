@@ -9,6 +9,7 @@
 
 #include <catch2/catch_test_macros.hpp>
 
+#include <array>
 #include <atomic>
 #include <cstdint>
 #include <filesystem>
@@ -20,6 +21,8 @@
 #include "engine/graph/Crew.h"
 #include "engine/render/RenderHash.h"
 #include "engine/render/RenderWorkers.h"
+#include "engine/rt/Denormal.h"
+#include "engine/rt/RealtimeThread.h"
 #include "tests/cpp/render/GoldenHashes.h"
 #include "tests/cpp/render/RenderFixtures.h"
 
@@ -127,4 +130,43 @@ TEST_CASE("crew_runs_every_job_to_completion", "[graph][parallel]") {
         REQUIRE(job.done.load(std::memory_order_relaxed) == job.items);
     }
     CHECK(crew->jobs() >= 5000);
+}
+
+TEST_CASE("crew_fpcr_propagates", "[graph][parallel]") {
+    // phase_20.md 4.5: every lane that joins a job runs with the starter's FP control
+    // word (MXCSR, or FPCR on arm64), so a helper flushes denormals as the audio thread
+    // does. The starter flushes; each lane records whether it sees the same word.
+    adx::render::RenderWorkers workers(3, false);
+    adx::graph::Crew* crew = workers.crew();
+    REQUIRE(crew != nullptr);
+    struct Seen {
+        std::uint64_t want{0};
+        std::array<std::atomic<int>, adx::graph::Crew::kMaxLanes> lane{};
+    };
+    Seen seen;
+    const auto task = [](void* user, std::uint32_t lane) noexcept {
+        Seen& s = *static_cast<Seen*>(user);
+        s.lane.at(lane).store(adx::graph::readControlWord() == s.want ? 1 : -1,
+                              std::memory_order_relaxed);
+    };
+    const adx::rt::ScopedFlushDenormals flush;
+    seen.want = adx::graph::readControlWord();
+    for (int round = 0; round < 200; ++round) {
+        crew->run(task, &seen);
+    }
+    for (const auto& lane : seen.lane) {
+        CHECK(lane.load(std::memory_order_relaxed) != -1);
+    }
+}
+
+TEST_CASE("rt_policy_set", "[graph][parallel]") {
+    // phase_20.md 4.4: realtime helpers run under the time-constraint policy on Darwin.
+    // Elsewhere there is no such policy and the call says so.
+#if defined(__APPLE__)
+    CHECK(adx::rt::setRealtimeThreadPolicy(256.0 / 48000.0));
+    CHECK(adx::rt::hasRealtimeThreadPolicy());
+#else
+    CHECK_FALSE(adx::rt::setRealtimeThreadPolicy(256.0 / 48000.0));
+    CHECK_FALSE(adx::rt::hasRealtimeThreadPolicy());
+#endif
 }

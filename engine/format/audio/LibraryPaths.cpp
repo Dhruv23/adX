@@ -28,6 +28,21 @@ std::string environment(const char* name) {
 
 } // namespace
 
+std::filesystem::path appDataDirectory() {
+#if defined(_WIN32)
+    if (const std::string local = environment("LOCALAPPDATA"); !local.empty()) {
+        return std::filesystem::path(local) / "adX";
+    }
+#endif
+    const std::string home = environment("HOME");
+    const std::filesystem::path base = home.empty() ? std::filesystem::path(".") : home;
+#if defined(__APPLE__)
+    return base / "Library" / "Application Support" / "adX";
+#else
+    return base / ".local" / "share" / "adX";
+#endif
+}
+
 std::string libraryOf(std::string_view path) {
     if (!isLibraryPath(path)) {
         return {};
@@ -40,12 +55,7 @@ std::filesystem::path libraryStore() {
     if (const std::string store = environment("ADX_LIBRARY_STORE"); !store.empty()) {
         return store;
     }
-    if (const std::string local = environment("LOCALAPPDATA"); !local.empty()) {
-        return std::filesystem::path(local) / "adX" / "libraries";
-    }
-    const std::string home = environment("HOME");
-    return std::filesystem::path(home.empty() ? "." : home) / ".local" / "share" / "adX" /
-           "libraries";
+    return appDataDirectory() / "libraries";
 }
 
 std::filesystem::path libraryFolder(const std::filesystem::path& store, std::string_view id) {

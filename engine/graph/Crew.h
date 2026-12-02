@@ -107,7 +107,7 @@ private:
     // Written by the audio thread before m_generation moves; read by helpers after.
     Task m_task{nullptr};
     void* m_user{nullptr};
-    std::uint32_t m_csr{0};
+    std::uint64_t m_csr{0};
 
     // On their own cache lines: the audio thread and every helper hit these.
     alignas(64) std::atomic<std::uint64_t> m_generation{0};
@@ -124,9 +124,9 @@ private:
 /// One spin-wait iteration: a pause where the CPU has one.
 void cpuRelax() noexcept;
 
-/// The calling thread's floating-point control word, and setting it. 0 / no-op where
-/// there is no SSE.
-[[nodiscard]] std::uint32_t readControlWord() noexcept;
-void writeControlWord(std::uint32_t word) noexcept;
+/// The calling thread's floating-point control word (MXCSR, or FPCR on arm64), and
+/// setting it. 0 / no-op where there is neither.
+[[nodiscard]] std::uint64_t readControlWord() noexcept;
+void writeControlWord(std::uint64_t word) noexcept;
 
 } // namespace adx::graph

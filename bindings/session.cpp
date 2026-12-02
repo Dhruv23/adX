@@ -23,6 +23,7 @@
 #include "bindings/ProjectHandle.h"
 #include "engine/clip/ClipEdit.h"
 #include "engine/format/audio/LibraryPaths.h"
+#include "engine/format/audio/PortablePath.h"
 #include "engine/preset/Preset.h"
 #include "engine/preset/PresetLibrary.h"
 #include "engine/project/TypeCatalog.h"
@@ -60,16 +61,13 @@ template<class T> T* run(ProjectHandle& handle, std::unique_ptr<T> command) {
 
 /// A path as the pool should record it: relative to the project when it is inside the
 /// project's folder, absolute otherwise.
+/// How a dropped file is stored: relative with '/' inside the project's folder,
+/// absolute with '/' outside it, UTF-8 either way (phase_20.md 4.11, item 2).
 std::string poolPath(const project::Project& p, const std::filesystem::path& file) {
-    if (file.is_relative() || p.resources.baseDirectory.empty()) {
-        return file.generic_string();
+    if (file.is_relative()) {
+        return adx::format::utf8FromPath(file);
     }
-    const std::filesystem::path relative =
-        file.lexically_relative(std::filesystem::path(p.resources.baseDirectory));
-    if (relative.empty() || relative.begin()->string() == "..") {
-        return file.generic_string();
-    }
-    return relative.generic_string();
+    return adx::format::storedPath(adx::format::pathFromUtf8(p.resources.baseDirectory), file);
 }
 
 adx::preset::Preset loadOrThrow(const std::string& path, adx::format::DiagnosticList& diagnostics) {
@@ -231,8 +229,9 @@ void defineSessionQueries(py::class_<ProjectHandle>& project) {
                 }
                 const py::gil_scoped_release released;
                 grouped(handle, "Add zone", [&] {
-                    auto* sample = run(handle, std::make_unique<project::AddSample>(poolPath(
-                                                   handle.project, std::filesystem::path(path))));
+                    auto* sample =
+                        run(handle, std::make_unique<project::AddSample>(
+                                        poolPath(handle.project, adx::format::pathFromUtf8(path))));
                     std::vector<project::SampleZone> zones =
                         handle.project.find(core::ChannelId{channel})->instrument.zones;
                     project::SampleZone zone;
@@ -366,7 +365,7 @@ void defineDuplication(py::class_<ProjectHandle>& project) {
                     core::SampleId impulse;
                     if (!path.empty()) {
                         impulse = run(handle, std::make_unique<project::AddSample>(poolPath(
-                                                  handle.project, std::filesystem::path(path))))
+                                                  handle.project, adx::format::pathFromUtf8(path))))
                                       ->created();
                     }
                     run(handle,
@@ -459,6 +458,23 @@ void defineChannelPresets(py::class_<ProjectHandle>& project) {
         "phase_11.5.md 4.3). Channels with samples are not saved this way.");
 }
 
+/// A Voice preset holds settings only, never a bank (phase_19.md 1): with no voicebank
+/// on the channel it is silent, and says so once. The app's default-voicebank
+/// preference sets one (SetVoicebank) and drops this.
+void noteMissingVoicebank(const ProjectHandle& handle, std::uint32_t channel,
+                          const adx::preset::Preset& preset,
+                          adx::format::DiagnosticList& diagnostics) {
+    if (preset.type != "voice") {
+        return;
+    }
+    const project::Channel* target = handle.project.find(core::ChannelId{channel});
+    if (target != nullptr && target->instrument.voicebank.empty()) {
+        diagnostics.add(adx::format::code::kMissingVoicebank, adx::format::Span{},
+                        "'" + preset.name + "' needs a voicebank; the channel is silent",
+                        "Preferences > Paths > Default voicebank");
+    }
+}
+
 } // namespace
 
 void defineSession(py::class_<ProjectHandle>& project) {
@@ -500,8 +516,9 @@ void defineSession(py::class_<ProjectHandle>& project) {
                 const py::gil_scoped_release released;
                 core::ItemId created;
                 grouped(handle, "Add audio clip", [&] {
-                    auto* sample = run(handle, std::make_unique<project::AddSample>(poolPath(
-                                                   handle.project, std::filesystem::path(path))));
+                    auto* sample =
+                        run(handle, std::make_unique<project::AddSample>(
+                                        poolPath(handle.project, adx::format::pathFromUtf8(path))));
                     project::PlaylistItem item;
                     item.start = core::Ticks{std::max<std::int64_t>(0, start)};
                     item.length = core::Ticks{std::max<std::int64_t>(0, length)};
@@ -522,8 +539,9 @@ void defineSession(py::class_<ProjectHandle>& project) {
                 const py::gil_scoped_release released;
                 core::ChannelId created;
                 grouped(handle, "Add sampler channel", [&] {
-                    auto* sample = run(handle, std::make_unique<project::AddSample>(poolPath(
-                                                   handle.project, std::filesystem::path(path))));
+                    auto* sample =
+                        run(handle, std::make_unique<project::AddSample>(
+                                        poolPath(handle.project, adx::format::pathFromUtf8(path))));
                     project::Channel prototype;
                     prototype.name = name;
                     prototype.instrument.type = "sampler";
@@ -554,7 +572,8 @@ void defineSession(py::class_<ProjectHandle>& project) {
                     // beside the preset's own.
                     if (!adx::preset::missingLibraries(preset).empty()) {
                         adx::preset::PresetLibrary library;
-                        for (std::filesystem::path dir = std::filesystem::path(path).parent_path();
+                        for (std::filesystem::path dir =
+                                 adx::format::pathFromUtf8(path).parent_path();
                              !dir.empty() && dir != dir.parent_path(); dir = dir.parent_path()) {
                             if (std::filesystem::exists(dir / "pack.adxpack")) {
                                 adx::format::DiagnosticList scanned;
@@ -568,6 +587,7 @@ void defineSession(py::class_<ProjectHandle>& project) {
                         applyInstrumentPreset(handle, core::ChannelId{channel}, preset);
                     });
                 }
+                noteMissingVoicebank(handle, channel, preset, diagnostics);
                 return toPython(diagnostics);
             },
             py::arg("channel"), py::arg("path"),

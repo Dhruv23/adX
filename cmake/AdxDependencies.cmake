@@ -406,11 +406,20 @@ add_library(adx_vst3sdk STATIC
     "${adx_vst3_public}/vst/hosting/eventlist.cpp"
     "${adx_vst3_public}/vst/hosting/hostclasses.cpp"
     "${adx_vst3_public}/vst/hosting/module.cpp"
-    "${adx_vst3_public}/vst/hosting/module_win32.cpp"
     "${adx_vst3_public}/vst/hosting/parameterchanges.cpp"
     "${adx_vst3_public}/vst/hosting/pluginterfacesupport.cpp"
     "${adx_vst3_public}/vst/hosting/processdata.cpp"
 )
+# The platform's module loader: a DLL's InitDll/ExitDll on Windows; on a Mac a bundle's
+# bundleEntry/bundleExit through CFBundle, which is Objective-C++ (phase_20.md 4.3).
+if(APPLE)
+    target_sources(adx_vst3sdk PRIVATE "${adx_vst3_public}/vst/hosting/module_mac.mm")
+    set_source_files_properties("${adx_vst3_public}/vst/hosting/module_mac.mm"
+        PROPERTIES COMPILE_OPTIONS "-fobjc-arc")
+    target_link_libraries(adx_vst3sdk PUBLIC "-framework CoreFoundation" "-framework Foundation")
+else()
+    target_sources(adx_vst3sdk PRIVATE "${adx_vst3_public}/vst/hosting/module_win32.cpp")
+endif()
 target_include_directories(adx_vst3sdk SYSTEM PUBLIC "${adx_vst3sdk_root}")
 target_compile_definitions(adx_vst3sdk PUBLIC
     $<$<CONFIG:Debug>:DEVELOPMENT=1> $<$<NOT:$<CONFIG:Debug>>:RELEASE=1>)
@@ -430,9 +439,14 @@ endif()
 # iteration one used it (building it from source is impractical here); the model is
 # one file, pinned to the basic-pitch release it shipped in.
 if(ADX_ENABLE_ONNX)
+    if(APPLE)
+        set(adx_onnx_archive onnxruntime-osx-arm64-1.27.1.tgz)
+    else()
+        set(adx_onnx_archive onnxruntime-win-x64-1.27.1.zip)
+    endif()
     # adx-license: onnxruntime | ONNX Runtime | MIT | optional melody extractor
     FetchContent_Declare(onnxruntime
-        URL https://github.com/microsoft/onnxruntime/releases/download/v1.27.1/onnxruntime-win-x64-1.27.1.zip
+        URL https://github.com/microsoft/onnxruntime/releases/download/v1.27.1/${adx_onnx_archive}
     )
     # adx-license: basicpitch_model | Basic Pitch model | Apache-2.0 | optional melody extractor
     FetchContent_Declare(basicpitch_model
@@ -441,12 +455,20 @@ if(ADX_ENABLE_ONNX)
     )
     FetchContent_MakeAvailable(onnxruntime basicpitch_model)
     add_library(adx_onnxruntime SHARED IMPORTED GLOBAL)
-    set_target_properties(adx_onnxruntime PROPERTIES
-        IMPORTED_LOCATION "${onnxruntime_SOURCE_DIR}/lib/onnxruntime.dll"
-        IMPORTED_IMPLIB "${onnxruntime_SOURCE_DIR}/lib/onnxruntime.lib"
-        INTERFACE_INCLUDE_DIRECTORIES "${onnxruntime_SOURCE_DIR}/include"
-    )
-    set(ADX_ONNX_RUNTIME_DLL "${onnxruntime_SOURCE_DIR}/lib/onnxruntime.dll")
+    if(APPLE)
+        set(ADX_ONNX_RUNTIME_DLL "${onnxruntime_SOURCE_DIR}/lib/libonnxruntime.dylib")
+        set_target_properties(adx_onnxruntime PROPERTIES
+            IMPORTED_LOCATION "${ADX_ONNX_RUNTIME_DLL}"
+            INTERFACE_INCLUDE_DIRECTORIES "${onnxruntime_SOURCE_DIR}/include"
+        )
+    else()
+        set(ADX_ONNX_RUNTIME_DLL "${onnxruntime_SOURCE_DIR}/lib/onnxruntime.dll")
+        set_target_properties(adx_onnxruntime PROPERTIES
+            IMPORTED_LOCATION "${ADX_ONNX_RUNTIME_DLL}"
+            IMPORTED_IMPLIB "${onnxruntime_SOURCE_DIR}/lib/onnxruntime.lib"
+            INTERFACE_INCLUDE_DIRECTORIES "${onnxruntime_SOURCE_DIR}/include"
+        )
+    endif()
     set(ADX_ONNX_MODEL "${basicpitch_model_SOURCE_DIR}/nmp.onnx")
 endif()
 

@@ -816,6 +816,15 @@ Drift/Memphis/Brazilian phonk (cowbells, growl 808s, tape) extending STAKILLAZ.
 Voice-instrument singing presets, stacks and vocal chains, tuned against Kasane
 Teto; a bank is never shipped.
 
+### Phase 20 — macOS on Apple Silicon · L · [plan](plans/phase_20.md)
+Added 2026-11-27. M1 and later only, macOS 14.4+. Covers the build, CoreAudio and
+CoreMIDI, arm64 denormal control, audio workgroups for real-time threads, the
+sandbox's Darwin half (`shm_open`, `os_sync` events, `posix_spawn`, bundle loading),
+child-owned floating plugin editors, Mac conventions in the app, `adX.command`, an
+ad-hoc signed `.app`/`.dmg`, and a Mac CI job with BlackHole. Windows stays the
+reference: its golden hashes don't change, and the Mac has its own set plus a
+band-level cross-check. Doesn't depend on the final review.
+
 ### Final review — after Phase 19
 Every phase marked Done is reviewed once more, after Phase 19 is done. First, every hardware
 half deferred under §9's hardware rule is run on real hardware, in the order STATE.md
@@ -993,13 +1002,14 @@ of sync with each other and with the code.
 | [11.6 — Editor polish: scale parity, piano-roll cut, shortcuts page](plans/phase_11.6.md) | **Done** 2026-11-08 — CI green, run 42549504391; full check green, run 42554232881 on tag `phase-11.6` | Built 2026-11-08: Cut tool (`0`), every piano-roll tool key in the registry, 31 scales + custom scales + Lock, Preferences > Shortcuts; corrections in phase_11.6.md §9. Added 2026-11-08 at the user's request; §5.1 amended, §5.14 added. Pure software, no functional dependency past Phase 6; independent of Phase 11, 11.5 and 12–19. 30 scale presets + a custom-scale editor + a re-snap lock; a piano-roll Cut tool that discards notes after a bar instead of splitting them, which forces piano-roll tool keys into the action registry the way the playlist's already are; and the Shortcuts preferences page Phase 6 §4.10 built the backend for but never gave a UI. |
 | Sound-library plans | **Done** | 2026-10-25. `plans/phase_12.md` … `plans/phase_19.md` written from per-pack research; §5.12 added. |
 | [12 — Sound-design foundation](plans/phase_12.md) | Done 2026-11-13 | Engine gaps + pack tooling; gates every pack. |
-| [13 — Core Drums & Machines](plans/phase_13.md) | Not started | |
-| [14 — Hyperpop](plans/phase_14.md) | Not started | |
-| [15 — Hardcore](plans/phase_15.md) | Not started | |
-| [16 — Classical](plans/phase_16.md) | Not started | Largest asset set; ≤ 100 GB library budget. |
-| [17 — Ambient](plans/phase_17.md) | Not started | |
-| [18 — Breakcore / Jungle / DnB](plans/phase_18.md) | Not started | |
-| [19 — Phonk + Vocal](plans/phase_19.md) | Not started | |
+| [13 — Core Drums & Machines](plans/phase_13.md) | Human gate closed 2026-11-21; retuned; CI waits for the commit | |
+| [14 — Hyperpop](plans/phase_14.md) | Built 2026-11-21 (local); human gate pending | |
+| [15 — Hardcore](plans/phase_15.md) | Built 2026-11-21 (local); human gate pending | |
+| [16 — Classical](plans/phase_16.md) | Built 2026-11-21 (local); human gate pending | Largest asset set; ≤ 100 GB library budget. |
+| [17 — Ambient](plans/phase_17.md) | Built 2026-11-21 (local); human gate pending | |
+| [18 — Breakcore / Jungle / DnB](plans/phase_18.md) | Built 2026-11-21 (local); human gate pending | |
+| [19 — Phonk + Vocal](plans/phase_19.md) | Built 2026-11-21 (local); human gate pending | |
+| [20 — macOS on Apple Silicon](plans/phase_20.md) | Planned 2026-11-27 | M1+ only, macOS 14.4+. |
 | Final review (§7) | Not started | After Phase 19: every deferred hardware half run on real hardware, then every Done phase re-checked. List in `plans/STATE.md`. |
 
 ### Honest assessment of scale

@@ -7,6 +7,7 @@
 #include <limits>
 #include <utility>
 
+#include "engine/core/Charconv.h"
 #include "engine/format/adx/NoteName.h"
 
 namespace adx::format {
@@ -64,7 +65,7 @@ bool parseDouble(std::string_view text, Span span, DiagnosticList& diagnostics, 
     const char* begin = trimmed.data();
     const char* end = begin + trimmed.size();
     double value = 0.0;
-    const auto result = std::from_chars(begin, end, value);
+    const auto result = adx::core::fromChars(begin, end, value);
     if (result.ec != std::errc{} || result.ptr != end) {
         const auto offset = static_cast<std::uint32_t>(result.ptr - begin);
         diagnostics.add(code::kMalformedNumber,
@@ -89,7 +90,7 @@ bool parseInt64(std::string_view text, Span span, DiagnosticList& diagnostics, s
     const char* begin = trimmed.data();
     const char* end = begin + trimmed.size();
     std::int64_t value = 0;
-    const auto result = std::from_chars(begin, end, value);
+    const auto result = adx::core::fromChars(begin, end, value);
     if (result.ec != std::errc{} || result.ptr != end) {
         const auto offset = static_cast<std::uint32_t>(result.ptr - begin);
         diagnostics.add(code::kMalformedNumber,
@@ -288,7 +289,7 @@ bool parseColor(std::string_view text, Span span, DiagnosticList& diagnostics,
     for (std::size_t i = 0; i < 3; ++i) {
         const char* begin = trimmed.data() + (i * 2);
         unsigned int value = 0;
-        const auto result = std::from_chars(begin, begin + 2, value, 16);
+        const auto result = adx::core::fromChars(begin, begin + 2, value, 16);
         if (result.ec != std::errc{} || result.ptr != begin + 2) {
             diagnostics.add(code::kMalformedNumber,
                             subSpan(span, static_cast<std::uint32_t>(i * 2), 2), "not a hex pair");

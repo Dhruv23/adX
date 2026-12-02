@@ -10,6 +10,7 @@
 #include <variant>
 
 #include "engine/dsp/Math.h"
+#include "engine/format/audio/PortablePath.h"
 #include "engine/format/audio/SamplePool.h"
 #include "engine/instruments/voice/VoiceRenderCache.h"
 #include "engine/instruments/voice/WorldAnalysis.h"
@@ -61,15 +62,27 @@ std::filesystem::path bankPath(const project::Channel& channel,
     if (channel.instrument.voicebank.empty() || resources == nullptr) {
         return {};
     }
-    std::u8string u8;
-    for (const char c : channel.instrument.voicebank) {
-        u8.push_back(static_cast<char8_t>(c));
+    // phase_20.md 4.11: a bank path written on the other platform is looked for by its
+    // folder name beside the project, where a copied project folder puts it.
+    const format::PortablePath written = format::parsePortablePath(channel.instrument.voicebank);
+    const std::filesystem::path base = format::pathFromUtf8(resources->baseDirectory);
+    switch (written.kind) {
+    case format::PathKind::Absolute:
+        return written.local();
+    case format::PathKind::ForeignAbsolute: {
+        std::string folder = written.normalized;
+        while (folder.ends_with('/')) {
+            folder.pop_back();
+        }
+        const std::size_t slash = folder.rfind('/');
+        return base /
+               format::pathFromUtf8(slash == std::string::npos ? folder : folder.substr(slash + 1));
     }
-    std::filesystem::path relative{u8};
-    if (relative.is_absolute()) {
-        return relative;
+    case format::PathKind::Relative:
+    case format::PathKind::Library:
+        break;
     }
-    return std::filesystem::path(resources->baseDirectory) / relative;
+    return base / written.local();
 }
 
 /// The first tick at which `pattern` is placed, or 0 when it is not.

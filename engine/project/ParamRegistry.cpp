@@ -5,6 +5,7 @@
 #include <charconv>
 #include <vector>
 
+#include "engine/core/Charconv.h"
 #include "engine/project/Project.h"
 #include "engine/project/TypeCatalog.h"
 
@@ -90,7 +91,7 @@ struct Segment {
     }
     const char* begin = text.data();
     const char* end = begin + text.size();
-    const auto result = std::from_chars(begin, end, out);
+    const auto result = adx::core::fromChars(begin, end, out);
     return result.ec == std::errc{} && result.ptr == end;
 }
 

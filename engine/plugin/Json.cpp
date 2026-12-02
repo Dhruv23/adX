@@ -1,6 +1,7 @@
 // adx-thread: main
 #include "engine/plugin/Json.h"
 
+#include "engine/core/Charconv.h"
 #include <array>
 #include <charconv>
 #include <cstdio>
@@ -111,7 +112,7 @@ private:
         const char* begin = m_text.data() + m_at;
         const char* end = m_text.data() + m_text.size();
         double parsed = 0.0;
-        const auto result = std::from_chars(begin, end, parsed);
+        const auto result = adx::core::fromChars(begin, end, parsed);
         if (result.ec != std::errc{} || result.ptr == begin) {
             return fail("expected a value");
         }
@@ -145,7 +146,7 @@ private:
         }
         std::uint32_t code = 0;
         const auto result =
-            std::from_chars(m_text.data() + m_at, m_text.data() + m_at + 4, code, 16);
+            adx::core::fromChars(m_text.data() + m_at, m_text.data() + m_at + 4, code, 16);
         if (result.ec != std::errc{} || result.ptr != m_text.data() + m_at + 4) {
             return fail("bad \\u escape");
         }

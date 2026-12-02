@@ -6,6 +6,7 @@
 #include <fstream>
 #include <sstream>
 
+#include "engine/core/Charconv.h"
 #include "engine/format/adx/Lexer.h"
 #include "engine/format/adx/Value.h"
 #include "engine/project/TypeCatalog.h"
@@ -103,7 +104,7 @@ private:
 
     static bool byteRange(std::string_view text, std::uint8_t& low, std::uint8_t& high) {
         const auto whole = [](std::string_view part, int& out) {
-            const auto result = std::from_chars(part.data(), part.data() + part.size(), out);
+            const auto result = adx::core::fromChars(part.data(), part.data() + part.size(), out);
             return result.ec == std::errc{} && result.ptr == part.data() + part.size();
         };
         const std::size_t dots = text.find("..");
@@ -564,6 +565,19 @@ void resolveRackPresets(project::Rack& rack, const PresetLibrary& library,
                                 "', which is not an instrument preset in the library");
             layer.preset.clear();
             continue;
+        }
+        // A layer whose sound library is not installed plays the preset's FALLBACK, with
+        // one diagnostic, as a preset applied to a channel does (phase_12.md 4.7.3):
+        // never silence. The layer's own PARAM lines still go over it.
+        const bool fellBack = !missingLibraries(*preset).empty();
+        if (fellBack) {
+            preset = library.playable(*preset, diagnostics);
+            // The layer's PARAM lines were written for the sampled preset; on the fallback
+            // only the ones its type has still mean anything.
+            const project::TypeInfo* type = project::findInstrumentType(preset->type);
+            std::erase_if(layer.params, [type](const project::ParamValue& own) {
+                return type == nullptr || project::findParam(*type, own.name) == nullptr;
+            });
         }
         std::vector<project::ParamValue> params = preset->params;
         for (const project::ParamValue& own : layer.params) {

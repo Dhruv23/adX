@@ -10,6 +10,7 @@
 #include <system_error>
 #include <utility>
 
+#include "engine/core/Charconv.h"
 #include "engine/format/text/ShiftJis.h"
 
 namespace adx::instruments {
@@ -60,7 +61,7 @@ bool parseNumber(std::string_view text, double& out) {
         out = 0.0;
         return true; // UTAU writes an empty field for zero
     }
-    const auto [end, error] = std::from_chars(text.data(), text.data() + text.size(), out);
+    const auto [end, error] = adx::core::fromChars(text.data(), text.data() + text.size(), out);
     return error == std::errc{} && end == text.data() + text.size();
 }
 

@@ -19,6 +19,11 @@ tests can point them at a planted violation in a temporary tree and see them fir
 And one limit the plan gives Python as well as C++ (phase_5.md 9, Phase 0 4.5):
 
 - :func:`long_python_functions`  no function in app/ over 150 lines.
+
+And one for the Mac port (phase_20.md 4.8):
+
+- :func:`paths_helper_only`  no LOCALAPPDATA/APPDATA read in app/ or tools/ outside
+                             app/adx/paths.py, the one place per-user folders are named.
 """
 
 from __future__ import annotations
@@ -295,6 +300,27 @@ def panel_caches(root: Path) -> list[str]:
     return findings
 
 
+_APPDATA_READ = re.compile(r"""environ(?:\.get\(|\[)\s*['"](?:LOCAL)?APPDATA['"]""")
+_PATHS_HELPER = "app/adx/paths.py"
+#: Windows-only tools that look up Windows' own folders, not adX's.
+_PATHS_EXEMPT = {"tools/extract_reference.py"}
+
+
+def paths_helper_only(root: Path) -> list[str]:
+    """Reads of LOCALAPPDATA/APPDATA outside app/adx/paths.py (phase_20.md 4.8)."""
+    findings: list[str] = []
+    files = [*(root / "app").rglob("*.py"), *(root / "tools").glob("*.py")]
+    files += (root / "tools" / "packs").glob("*.py")
+    for path in sorted(files):
+        rel = _rel(path, root)
+        if rel == _PATHS_HELPER or rel in _PATHS_EXEMPT:
+            continue
+        for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+            if _APPDATA_READ.search(line):
+                findings.append(f"{rel}:{number}: reads APPDATA directly (use adx.paths)")
+    return findings
+
+
 CHECKS = {
     "no_panel_caches_project_state": panel_caches,
     "bridge_is_only_importer": bridge_importers,
@@ -302,6 +328,7 @@ CHECKS = {
     "gil_released_on_heavy_calls": gil_unreleased,
     "engine_has_no_pybind_include": engine_pybind,
     "python_function_length": long_python_functions,
+    "paths_helper_only": paths_helper_only,
 }
 
 

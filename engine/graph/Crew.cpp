@@ -4,12 +4,12 @@
 #include <algorithm>
 #include <chrono>
 
+#include "engine/rt/Denormal.h"
 #include "engine/rt/RtSection.h"
 
 #if defined(_M_X64) || defined(__x86_64__) || defined(_M_IX86) || defined(__i386__)
 #    define ADX_CREW_SSE 1
 #    include <emmintrin.h>
-#    include <xmmintrin.h>
 #else
 #    define ADX_CREW_SSE 0
 #endif
@@ -28,23 +28,17 @@ constexpr std::chrono::microseconds kSpin{50};
 void cpuRelax() noexcept {
 #if ADX_CREW_SSE
     _mm_pause();
+#elif defined(__aarch64__)
+    __builtin_arm_yield();
 #endif
 }
 
-std::uint32_t readControlWord() noexcept {
-#if ADX_CREW_SSE
-    return _mm_getcsr();
-#else
-    return 0;
-#endif
+std::uint64_t readControlWord() noexcept {
+    return rt::readFpControlWord();
 }
 
-void writeControlWord(std::uint32_t word) noexcept {
-#if ADX_CREW_SSE
-    _mm_setcsr(word);
-#else
-    static_cast<void>(word);
-#endif
+void writeControlWord(std::uint64_t word) noexcept {
+    rt::writeFpControlWord(word);
 }
 
 void Crew::configure(std::uint32_t lanes, std::span<float> scratch,

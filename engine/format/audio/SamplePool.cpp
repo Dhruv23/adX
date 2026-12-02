@@ -6,6 +6,7 @@
 
 #include "engine/format/audio/AudioFileLoader.h"
 #include "engine/format/audio/LibraryPaths.h"
+#include "engine/format/audio/PortablePath.h"
 #include "engine/project/Resources.h"
 
 namespace adx::format {
@@ -73,21 +74,34 @@ std::filesystem::path resolveSamplePath(const project::Resources& resources,
         // A library sample: in the store, or nowhere (an empty path is "no sample").
         return resolveLibraryPath(relative);
     }
-    const std::filesystem::path written{std::string(relative)};
-    const std::filesystem::path base{resources.baseDirectory};
+    // phase_20.md 4.11: a path absolute on the other platform (a Windows project on a
+    // Mac, or the reverse) is never opened as written; only its filename is searched.
+    const PortablePath portable = parsePortablePath(relative);
+    const bool foreign = portable.kind == PathKind::ForeignAbsolute;
+    const std::filesystem::path written = portable.local();
+    const std::filesystem::path name = pathFromUtf8(portable.filename());
+    const std::filesystem::path base = pathFromUtf8(resources.baseDirectory);
     std::vector<std::filesystem::path> candidates;
-    candidates.push_back(written.is_absolute() ? written : base / written);
-    candidates.push_back(base / "samples" / written.filename());
+    if (!foreign) {
+        candidates.push_back(portable.kind == PathKind::Absolute ? written : base / written);
+    }
+    candidates.push_back(base / "samples" / name);
     for (const std::string& folder : resources.searchPaths) {
-        const std::filesystem::path directory = std::filesystem::path{folder}.is_absolute()
-                                                    ? std::filesystem::path{folder}
-                                                    : base / folder;
-        candidates.push_back(directory / written.relative_path());
-        candidates.push_back(directory / written.filename());
+        const std::filesystem::path given = pathFromUtf8(folder);
+        const std::filesystem::path directory = given.is_absolute() ? given : base / given;
+        if (!foreign) {
+            candidates.push_back(directory / written.relative_path());
+        }
+        candidates.push_back(directory / name);
     }
     for (const std::filesystem::path& directory : library) {
-        candidates.push_back(directory / written.relative_path());
-        candidates.push_back(directory / written.filename());
+        if (!foreign) {
+            candidates.push_back(directory / written.relative_path());
+        }
+        candidates.push_back(directory / name);
+    }
+    if (foreign) {
+        candidates.push_back(base / name); // the project folder itself
     }
     for (const std::filesystem::path& candidate : candidates) {
         if (sampleExists(candidate)) {

@@ -12,6 +12,7 @@
 #include <string_view>
 #include <system_error>
 
+#include "engine/core/Charconv.h"
 #include "engine/core/Config.h"
 #include "engine/core/Version.h"
 
@@ -34,7 +35,7 @@ std::optional<int> parseComponent(std::string_view text) {
     int value = 0;
     const char* first = text.data();
     const char* last = text.data() + text.size();
-    const std::from_chars_result result = std::from_chars(first, last, value);
+    const std::from_chars_result result = adx::core::fromChars(first, last, value);
     if (result.ec != std::errc{} || result.ptr != last) {
         return std::nullopt;
     }
@@ -93,4 +94,34 @@ TEST_CASE("version_is_populated") {
     SECTION("the commit is recorded, even if only as \"unknown\"") {
         CHECK_FALSE(adx::gitSha().empty());
     }
+}
+
+TEST_CASE("charconv_floating_parse", "[core]") {
+    // phase_20.md 4.1: core::fromChars reads floating text as MSVC's std::from_chars
+    // does, whichever library compiled it (on older libc++ it is a strtod_l fallback).
+    const auto parse = [](std::string_view text, double& value) {
+        return adx::core::fromChars(text.data(), text.data() + text.size(), value);
+    };
+    double v = 7.0;
+    auto r = parse("0.1", v);
+    CHECK(r.ec == std::errc{});
+    CHECK(v == 0.1);
+    r = parse("-2.5e-3x", v);
+    CHECK(r.ec == std::errc{});
+    CHECK(v == -2.5e-3);
+    CHECK(*r.ptr == 'x');
+    v = 7.0;
+    CHECK(parse("+1", v).ec == std::errc::invalid_argument);
+    CHECK(parse(" 1", v).ec == std::errc::invalid_argument);
+    CHECK(parse("", v).ec == std::errc::invalid_argument);
+    CHECK(v == 7.0);
+    r = parse("0x10", v);
+    CHECK(r.ec == std::errc{});
+    CHECK(v == 0.0);
+    CHECK(*r.ptr == 'x');
+    CHECK(parse("1e999", v).ec == std::errc::result_out_of_range);
+    float f = 0.0F;
+    const std::string_view third = "0.333333343";
+    CHECK(adx::core::fromChars(third.data(), third.data() + third.size(), f).ec == std::errc{});
+    CHECK(f == 0.333333343F);
 }
