@@ -45,8 +45,10 @@ private:
     void* m_mapping{nullptr};
     void* m_view{nullptr};
     std::size_t m_size{0};
+#if !defined(_WIN32)
     std::string m_name; // POSIX: the creator unlinks it on close
     bool m_owner{false};
+#endif
 };
 
 class Event {
@@ -118,9 +120,11 @@ private:
     void* m_process{nullptr};
     void* m_stdinWrite{nullptr};
     void* m_stdoutRead{nullptr};
+#if !defined(_WIN32)
     // POSIX: waitpid reaps once, so the result is kept.
     mutable bool m_reaped{false};
     mutable std::uint32_t m_exitCode{0};
+#endif
 };
 
 /// The child's side of its stdio: the protocol's two pipes, taken away from the CRT so

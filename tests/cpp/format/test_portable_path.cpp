@@ -2,6 +2,7 @@
 // project moved from one to the other finds its samples by name.
 #include <catch2/catch_test_macros.hpp>
 
+#include <array>
 #include <filesystem>
 #include <fstream>
 #include <string>
@@ -21,14 +22,15 @@ TEST_CASE("portable_path_parse", "[format][portable]") {
         PathKind onWindows;
         PathKind onPosix;
     };
-    const Row rows[] = {
-        {R"(D:\a\b.wav)", PathKind::Absolute, PathKind::ForeignAbsolute},
-        {"D:/a/b.wav", PathKind::Absolute, PathKind::ForeignAbsolute},
-        {R"(\\srv\s\b.wav)", PathKind::Absolute, PathKind::ForeignAbsolute},
-        {"/Users/x/b.wav", PathKind::ForeignAbsolute, PathKind::Absolute},
-        {"samples/b.wav", PathKind::Relative, PathKind::Relative},
-        {R"(samples\b.wav)", PathKind::Relative, PathKind::Relative},
-        {"lib://core/b.wav", PathKind::Library, PathKind::Library},
+    using enum PathKind;
+    const std::array rows{
+        Row{.written = R"(D:\a\b.wav)", .onWindows = Absolute, .onPosix = ForeignAbsolute},
+        Row{.written = "D:/a/b.wav", .onWindows = Absolute, .onPosix = ForeignAbsolute},
+        Row{.written = R"(\\srv\s\b.wav)", .onWindows = Absolute, .onPosix = ForeignAbsolute},
+        Row{.written = "/Users/x/b.wav", .onWindows = ForeignAbsolute, .onPosix = Absolute},
+        Row{.written = "samples/b.wav", .onWindows = Relative, .onPosix = Relative},
+        Row{.written = R"(samples\b.wav)", .onWindows = Relative, .onPosix = Relative},
+        Row{.written = "lib://core/b.wav", .onWindows = Library, .onPosix = Library},
     };
     for (const Row& row : rows) {
         INFO(row.written);

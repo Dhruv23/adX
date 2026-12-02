@@ -40,14 +40,14 @@ PortablePath parsePortablePath(std::string_view written, PathHost host) {
     const std::string_view text = out.normalized;
     const bool windowsAbsolute = hasDrive(text) || text.starts_with("//");
     const bool posixAbsolute = text.starts_with('/') && !text.starts_with("//");
-    if (host == PathHost::Windows) {
-        out.kind = windowsAbsolute ? PathKind::Absolute
-                   : posixAbsolute ? PathKind::ForeignAbsolute
-                                   : PathKind::Relative;
+    const bool native = host == PathHost::Windows ? windowsAbsolute : posixAbsolute;
+    const bool foreign = host == PathHost::Windows ? posixAbsolute : windowsAbsolute;
+    if (native) {
+        out.kind = PathKind::Absolute;
+    } else if (foreign) {
+        out.kind = PathKind::ForeignAbsolute;
     } else {
-        out.kind = posixAbsolute     ? PathKind::Absolute
-                   : windowsAbsolute ? PathKind::ForeignAbsolute
-                                     : PathKind::Relative;
+        out.kind = PathKind::Relative;
     }
     return out;
 }

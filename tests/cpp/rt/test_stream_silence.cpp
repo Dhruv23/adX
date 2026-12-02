@@ -331,7 +331,7 @@ TEST_CASE("asio_device_enumeration", "[rt][audio][.device]") {
 TEST_CASE("denormal_flush_arm64", "[rt]") {
     // phase_20.md 4.5, run on both architectures: inside the guard a result that would
     // be denormal is zero; outside it the control word is back as it was.
-    volatile float tiny = 1e-38F;
+    const volatile float tiny = 1e-38F;
     const std::uint64_t before = adx::rt::readFpControlWord();
     {
         const adx::rt::ScopedFlushDenormals guard;

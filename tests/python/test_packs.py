@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import os
 import pathlib
+import re
 import subprocess
 import sys
 import time
@@ -113,16 +114,16 @@ def test_pack_songs_load(song: pathlib.Path) -> None:
     assert project.channels()
 
 
-def _sampled(sound: pathlib.Path) -> bool:
+def _libraries(sound: pathlib.Path) -> set[str]:
+    """Every lib://<name>/ the sound reads, its own zones or a preset it layers (sampler or
+    slicer alike)."""
+    pattern = re.compile(r"lib://([^/\"]+)/")
     text = sound.read_text(encoding="utf-8")
-    if "lib://" in text:
-        return True
-    sampled = {
-        f"{p['pack']}/{p['name']}"
-        for p in engine_bridge.scan_presets([PACKS])
-        if p["type"] == "sampler" and "lib://" in pathlib.Path(str(p["path"])).read_text("utf-8")
-    }
-    return any(f'PRESET="{name}"' in text for name in sampled)
+    names = set(pattern.findall(text))
+    for p in engine_bridge.scan_presets([PACKS]):
+        if f'PRESET="{p["pack"]}/{p["name"]}"' in text:
+            names |= set(pattern.findall(pathlib.Path(str(p["path"])).read_text("utf-8")))
+    return names
 
 
 @pytest.mark.parametrize("sound", all_sounds(), ids=ident)
@@ -138,10 +139,10 @@ def test_pack_loudness_window(sound: pathlib.Path) -> None:
     text = sound.read_text("utf-8")
     if "TYPE=voice" in text or sound.parent.name == "stacks":
         pytest.skip("a Voice sound is silent without the user's voicebank (phase_19.md 6)")
-    if _sampled(sound):
-        needed = [lib for lib in LIBRARIES if f"lib://{lib}/" in sound.read_text("utf-8")]
-        if not needed or not all((store_root() / LIBRARIES[n].folder).is_dir() for n in needed):
-            pytest.skip("samples a library that is not in the library store")
+    needed = _libraries(sound)
+    folders = [LIBRARIES[n].folder if n in LIBRARIES else n for n in needed]
+    if folders and not all((store_root() / f).is_dir() for f in folders):
+        pytest.skip("samples a library that is not in the library store")
     result = audition.audition(sound, out=REPO / "build" / "packs-audition")
     target = taxonomy.category(result["category"]).loudness_target
     assert abs(float(result["lufs"]) - target) <= taxonomy.LOUDNESS_WINDOW, (
@@ -242,5 +243,11 @@ def test_pack_demo_renders(pack: str, tmp_path: pathlib.Path) -> None:
     finally:
         engine.stop()
     captured = np.asarray(result["samples"], dtype=np.float32).reshape(-1, 2)
-    assert float(np.abs(captured).max()) > 0.01
+    sys.path.insert(0, str(REPO / "tools" / "packs"))
+    from fetch_libraries import LIBRARIES, store_root
+
+    folders = [LIBRARIES[n].folder if n in LIBRARIES else n for n in _libraries(demo)]
+    if all((store_root() / f).is_dir() for f in folders):
+        # Without its libraries (CI) a sampled demo may be silent; it must still match.
+        assert float(np.abs(captured).max()) > 0.01
     assert glitch.bit_identical(captured, offline[: len(captured)])

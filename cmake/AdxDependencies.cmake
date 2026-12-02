@@ -111,7 +111,12 @@ set(RTAUDIO_BUILD_TESTING OFF CACHE BOOL "" FORCE)
 set(RTAUDIO_BUILD_PYTHON OFF CACHE BOOL "" FORCE)
 # ASIO (Phase 9, phase_9.md §4.9): a device-API flag on the same backend class, not a
 # new backend. The ASIO host files come with RtAudio.
-set(RTAUDIO_API_ASIO ${ADX_ENABLE_ASIO} CACHE BOOL "" FORCE)
+# ASIO is Windows-only; its host files need windows.h (phase_20.md 4.2).
+if(ADX_ENABLE_ASIO AND WIN32)
+    set(RTAUDIO_API_ASIO ON CACHE BOOL "" FORCE)
+else()
+    set(RTAUDIO_API_ASIO OFF CACHE BOOL "" FORCE)
+endif()
 FetchContent_MakeAvailable(rtaudio)
 
 # Phase 9: MIDI devices. RtAudio's sibling - same author, same licence, WinMM on Windows

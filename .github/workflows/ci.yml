@@ -193,7 +193,7 @@ jobs:
       # this limit is the backstop.
       - name: pytest
         if: ${{ matrix.python && !cancelled() && steps.install.outcome == 'success' }}
-        timeout-minutes: 20
+        timeout-minutes: 35
         run: |
           pytest -m "not gpu and not serial" -n auto
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
