@@ -1,0 +1,461 @@
+# phase_15.md 5: happy_hardcore_175. A 175 BPM template from the hardcore pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 175
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Fm Rave Piano]
+INSTRUMENT=fm
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM level=-8.78
+PARAM algorithm=5
+PARAM op1.ratio=1
+PARAM op1.decay=1.5
+PARAM op1.sustain=0.1
+PARAM op2.ratio=1
+PARAM op2.level=0.45
+PARAM op2.decay=0.8
+PARAM op2.sustain=0.1
+PARAM op3.ratio=1
+PARAM op3.level=0.6
+PARAM op3.decay=1.2
+PARAM op3.sustain=0
+PARAM op4.ratio=14
+PARAM op4.level=0.2
+PARAM op4.decay=0.1
+PARAM op4.sustain=0
+
+[CHANNEL Happy Hardcore Kick/click]
+INSTRUMENT=drumsynth
+OUTPUT=insert.3
+POLYPHONY=16
+VOLUME=0.7079459
+PAN=0
+PARAM model=0
+PARAM click=1
+PARAM decay=0.01
+PARAM pitchDrop=0
+PARAM tone=0.95
+PARAM sub=0
+
+[CHANNEL Happy Hardcore Kick/punch]
+INSTRUMENT=drumsynth
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=0.63095737
+PAN=0
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=30
+PARAM pitchTime=0.035
+PARAM decay=0.08
+PARAM tune=0
+PARAM click=0.6
+
+[CHANNEL Happy Hardcore Kick/tail]
+INSTRUMENT=va
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM pitchEnv.amount=28
+PARAM pitchEnv.time=0.025
+PARAM env.attack=0.001
+PARAM env.decay=0.2
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHANNEL Hoover (Juno A)/low]
+INSTRUMENT=va
+OUTPUT=insert.5
+POLYPHONY=16
+VOLUME=0.4275629
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.9
+PARAM osc2.fine=0
+PARAM osc2.pulseWidth=0.5
+PARAM lfo2.rate=6.5
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.6
+PARAM pitchEnv.amount=-12
+PARAM pitchEnv.time=0.18
+PARAM filter.type=0
+PARAM filter.cutoff=3500
+PARAM filter.resonance=0.4
+PARAM env.attack=0.005
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=2
+PARAM glide=0.05
+PARAM osc1.octave=-1
+PARAM osc2.octave=-1
+
+[CHANNEL Hoover (Juno A)/mid]
+INSTRUMENT=va
+OUTPUT=insert.5
+POLYPHONY=16
+VOLUME=0.6776415
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.9
+PARAM osc2.fine=0
+PARAM osc2.pulseWidth=0.5
+PARAM lfo2.rate=6.5
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.6
+PARAM pitchEnv.amount=-12
+PARAM pitchEnv.time=0.18
+PARAM filter.type=0
+PARAM filter.cutoff=3500
+PARAM filter.resonance=0.4
+PARAM env.attack=0.005
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=2
+PARAM glide=0.05
+
+[CHANNEL Hoover (Juno A)/high]
+INSTRUMENT=va
+OUTPUT=insert.5
+POLYPHONY=16
+VOLUME=0.33962527
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.9
+PARAM osc2.fine=0
+PARAM osc2.pulseWidth=0.5
+PARAM lfo2.rate=6.5
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.6
+PARAM pitchEnv.amount=-12
+PARAM pitchEnv.time=0.18
+PARAM filter.type=0
+PARAM filter.cutoff=3500
+PARAM filter.resonance=0.4
+PARAM env.attack=0.005
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=2
+PARAM glide=0.05
+PARAM osc1.octave=1
+PARAM osc2.octave=1
+
+[PATTERN Happy Hardcore Kick 1a]
+LENGTH=8:0:0
+NOTES "Happy Hardcore Kick/click"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Happy Hardcore Kick/punch"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Happy Hardcore Kick/tail"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+
+[PATTERN Fm Rave Piano 2a]
+LENGTH=8:0:0
+NOTES "Fm Rave Piano"
+  F4 0:0:0 0:0:1800 104
+  A4 0:0:0 0:0:1800 104
+  C5 0:0:0 0:0:1800 104
+  F4 0:1:0 0:0:1800 104
+  A4 0:1:0 0:0:1800 104
+  C5 0:1:0 0:0:1800 104
+  G4 0:2:0 0:0:3720 104
+  A#4 0:2:0 0:0:3720 104
+  D5 0:2:0 0:0:3720 104
+  F4 1:0:0 0:0:1800 104
+  A4 1:0:0 0:0:1800 104
+  C5 1:0:0 0:0:1800 104
+  F4 1:1:0 0:0:1800 104
+  A4 1:1:0 0:0:1800 104
+  C5 1:1:0 0:0:1800 104
+  G4 1:2:0 0:0:3720 104
+  A#4 1:2:0 0:0:3720 104
+  D5 1:2:0 0:0:3720 104
+  F4 2:0:0 0:0:1800 104
+  A4 2:0:0 0:0:1800 104
+  C5 2:0:0 0:0:1800 104
+  F4 2:1:0 0:0:1800 104
+  A4 2:1:0 0:0:1800 104
+  C5 2:1:0 0:0:1800 104
+  G4 2:2:0 0:0:3720 104
+  A#4 2:2:0 0:0:3720 104
+  D5 2:2:0 0:0:3720 104
+  F4 3:0:0 0:0:1800 104
+  A4 3:0:0 0:0:1800 104
+  C5 3:0:0 0:0:1800 104
+  F4 3:1:0 0:0:1800 104
+  A4 3:1:0 0:0:1800 104
+  C5 3:1:0 0:0:1800 104
+  G4 3:2:0 0:0:3720 104
+  A#4 3:2:0 0:0:3720 104
+  D5 3:2:0 0:0:3720 104
+  F4 4:0:0 0:0:1800 104
+  A4 4:0:0 0:0:1800 104
+  C5 4:0:0 0:0:1800 104
+  F4 4:1:0 0:0:1800 104
+  A4 4:1:0 0:0:1800 104
+  C5 4:1:0 0:0:1800 104
+  G4 4:2:0 0:0:3720 104
+  A#4 4:2:0 0:0:3720 104
+  D5 4:2:0 0:0:3720 104
+  F4 5:0:0 0:0:1800 104
+  A4 5:0:0 0:0:1800 104
+  C5 5:0:0 0:0:1800 104
+  F4 5:1:0 0:0:1800 104
+  A4 5:1:0 0:0:1800 104
+  C5 5:1:0 0:0:1800 104
+  G4 5:2:0 0:0:3720 104
+  A#4 5:2:0 0:0:3720 104
+  D5 5:2:0 0:0:3720 104
+  F4 6:0:0 0:0:1800 104
+  A4 6:0:0 0:0:1800 104
+  C5 6:0:0 0:0:1800 104
+  F4 6:1:0 0:0:1800 104
+  A4 6:1:0 0:0:1800 104
+  C5 6:1:0 0:0:1800 104
+  G4 6:2:0 0:0:3720 104
+  A#4 6:2:0 0:0:3720 104
+  D5 6:2:0 0:0:3720 104
+  F4 7:0:0 0:0:1800 104
+  A4 7:0:0 0:0:1800 104
+  C5 7:0:0 0:0:1800 104
+  F4 7:1:0 0:0:1800 104
+  A4 7:1:0 0:0:1800 104
+  C5 7:1:0 0:0:1800 104
+  G4 7:2:0 0:0:3720 104
+  A#4 7:2:0 0:0:3720 104
+  D5 7:2:0 0:0:3720 104
+
+[PATTERN Hoover Juno A 3a]
+LENGTH=8:0:0
+NOTES "Hoover (Juno A)/low"
+  F3 0:0:0 0:1:3720 104
+  A#3 0:2:0 0:1:3720 104
+  F3 1:0:0 0:1:3720 104
+  A#3 1:2:0 0:1:3720 104
+  F3 2:0:0 0:1:3720 104
+  A#3 2:2:0 0:1:3720 104
+  F3 3:0:0 0:1:3720 104
+  A#3 3:2:0 0:1:3720 104
+  F3 4:0:0 0:1:3720 104
+  A#3 4:2:0 0:1:3720 104
+  F3 5:0:0 0:1:3720 104
+  A#3 5:2:0 0:1:3720 104
+  F3 6:0:0 0:1:3720 104
+  A#3 6:2:0 0:1:3720 104
+  F3 7:0:0 0:1:3720 104
+  A#3 7:2:0 0:1:3720 104
+NOTES "Hoover (Juno A)/mid"
+  F3 0:0:0 0:1:3720 104
+  A#3 0:2:0 0:1:3720 104
+  F3 1:0:0 0:1:3720 104
+  A#3 1:2:0 0:1:3720 104
+  F3 2:0:0 0:1:3720 104
+  A#3 2:2:0 0:1:3720 104
+  F3 3:0:0 0:1:3720 104
+  A#3 3:2:0 0:1:3720 104
+  F3 4:0:0 0:1:3720 104
+  A#3 4:2:0 0:1:3720 104
+  F3 5:0:0 0:1:3720 104
+  A#3 5:2:0 0:1:3720 104
+  F3 6:0:0 0:1:3720 104
+  A#3 6:2:0 0:1:3720 104
+  F3 7:0:0 0:1:3720 104
+  A#3 7:2:0 0:1:3720 104
+NOTES "Hoover (Juno A)/high"
+  F3 0:0:0 0:1:3720 104
+  A#3 0:2:0 0:1:3720 104
+  F3 1:0:0 0:1:3720 104
+  A#3 1:2:0 0:1:3720 104
+  F3 2:0:0 0:1:3720 104
+  A#3 2:2:0 0:1:3720 104
+  F3 3:0:0 0:1:3720 104
+  A#3 3:2:0 0:1:3720 104
+  F3 4:0:0 0:1:3720 104
+  A#3 4:2:0 0:1:3720 104
+  F3 5:0:0 0:1:3720 104
+  A#3 5:2:0 0:1:3720 104
+  F3 6:0:0 0:1:3720 104
+  A#3 6:2:0 0:1:3720 104
+  F3 7:0:0 0:1:3720 104
+  A#3 7:2:0 0:1:3720 104
+
+[PLAYLIST]
+TRACK 1 name="Happy Hardcore Kick 1a"
+  PATTERN "Happy Hardcore Kick 1a" 0:0:0
+TRACK 2 name="Fm Rave Piano 2a"
+  PATTERN "Fm Rave Piano 2a" 0:0:0
+TRACK 3 name="Hoover Juno A 3a"
+  PATTERN "Hoover Juno A 3a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Happy Hardcore Kick"
+  SLOT 1 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 2 Clipper mode=0 drive=10
+  SLOT 3 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
+  SLOT 4 Clipper mode=0 drive=12
+  SLOT 5 ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+  SLOT 6 OTT depth=0.2
+  SLOT 7 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 8 Limiter ceiling=-0.5
+  SLOT 9 ParametricEq output=2.69
+INSERT 3 name="Happy Hardcore Kick/click"
+  SLOT 10 ParametricEq band1.type=4 band1.freq=1000 band1.q=0.9
+INSERT 4 name="Happy Hardcore Kick/punch"
+  SLOT 11 ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+INSERT 5 name="Hoover (Juno A)"
+  SLOT 12 Ensemble voices=4 mode=2 rate=0.8 depth=0.8 width=1
+  SEND 1 insert.6 level=0.25118864
+INSERT 6 name="Hoover (Juno A)/space"
+  SLOT 13 Hall size=0.7 decay=2.5
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.2
+ROUTE insert.4 -> insert.2
+ROUTE insert.5 -> insert.1
+ROUTE insert.6 -> insert.1
+
+[MACRO Happy Hardcore Kick/Pitch]
+VALUE=0.5
+TARGET channel."Happy Hardcore Kick/tail".pitchEnv.amount range=16.8..36.4
+
+[MACRO Happy Hardcore Kick/Decay]
+VALUE=0.5
+TARGET channel."Happy Hardcore Kick/tail".env.decay range=0.1..0.32
+
+[MACRO Happy Hardcore Kick/Punch]
+VALUE=0.5
+TARGET channel."Happy Hardcore Kick/tail".pitchEnv.time range=0.0125..0.05
+
+[MACRO Happy Hardcore Kick/Drive]
+VALUE=0.5
+TARGET insert.2.slot.2.drive range=4..16
+TARGET insert.2.slot.4.drive range=6..20
+
+[MACRO Happy Hardcore Kick/Tone]
+VALUE=0.5
+TARGET insert.2.slot.3.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO Happy Hardcore Kick/Body]
+VALUE=0.5
+TARGET insert.2.slot.5.band2.gain range=-6..6
+
+[MACRO Hoover (Juno A)/Brightness]
+VALUE=0.5
+TARGET channel."Hoover (Juno A)/low".filter.cutoff range=1200..9000 curve=exponential(0.4)
+TARGET channel."Hoover (Juno A)/mid".filter.cutoff range=1200..9000 curve=exponential(0.4)
+TARGET channel."Hoover (Juno A)/high".filter.cutoff range=1200..9000 curve=exponential(0.4)
+
+[MACRO Hoover (Juno A)/Vibrato]
+VALUE=0.5
+TARGET channel."Hoover (Juno A)/low".lfo2.rate range=2..12
+TARGET channel."Hoover (Juno A)/mid".lfo2.rate range=2..12
+TARGET channel."Hoover (Juno A)/high".lfo2.rate range=2..12

@@ -1,0 +1,46 @@
+# phase_16.md: French Horn Sustain. Sustain.
+[PRESET]
+NAME="French Horn Sustain"
+TYPE=sampler
+PACK=classical
+CATEGORY=Brass
+TAGS=brass, sustain, sampled
+ROOT_HINT=F#3
+FALLBACK="classical/French Horn (Synth)"
+
+[PARAMS]
+gain=-2.33
+env.attack=0.001
+env.release=0.7
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_A#1_v1_1.wav" key=45..47 root=46 vel=0..127 gain=18 xfout=33..49
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_A0_v1_1.wav" key=33..34 root=33 vel=0..127 gain=11
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav" key=55..58 root=57 vel=0..127 gain=18 xfout=33..49 tune=7.0
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_C1_v1_1.wav" key=35..37 root=36 vel=0..127 gain=18 xfout=33..49
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav" key=59..66 root=60 vel=0..127 gain=19 xfout=22..38
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_D#1_v1_1.wav" key=38..40 root=39 vel=0..127 gain=18 xfout=33..49
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_D2_v1_1.wav" key=48..51 root=50 vel=0..127 gain=19 xfout=22..38
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_D4_v1_1.wav" key=67..75 root=74 vel=0..127 gain=11 tune=-6.0
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav" key=52..54 root=53 vel=0..127 gain=18 xfout=33..49 tune=3.5
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_F4_v1_1.wav" key=76..77 root=77 vel=0..127 gain=11
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_G1_v1_1.wav" key=41..44 root=43 vel=0..127 gain=18 xfout=33..49
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_A#1_v2_1.wav" key=45..47 root=46 vel=0..127 gain=11 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav" key=55..58 root=57 vel=0..127 gain=11 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_C1_v2_1.wav" key=35..37 root=36 vel=0..127 gain=11 xfin=34..50 xfout=75..91 tune=-4.5
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav" key=59..66 root=60 vel=0..127 gain=14 xfin=23..39 xfout=54..70
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_D#1_v2_1.wav" key=38..40 root=39 vel=0..127 gain=11 xfin=34..50 xfout=75..91 tune=10.5
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav" key=48..51 root=50 vel=0..127 gain=14 xfin=23..39 xfout=54..70 tune=9.0
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav" key=52..54 root=53 vel=0..127 gain=11 xfin=34..50 xfout=75..91 tune=6.5
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_G1_v2_1.wav" key=41..44 root=43 vel=0..127 gain=11 xfin=34..50 xfout=75..91 tune=-3.5
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_A#1_v3_1.wav" key=45..47 root=46 vel=0..127 gain=4 xfin=76..92 tune=4.0
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_A2_v3_1.wav" key=55..58 root=57 vel=0..127 gain=4 xfin=76..92 tune=4.5
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_C1_v3_1.wav" key=35..37 root=36 vel=0..127 gain=4 xfin=76..92
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_C3_v3_1.wav" key=59..66 root=60 vel=0..127 gain=8 xfin=55..71 xfout=86..102
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_D#1_v3_1.wav" key=38..40 root=39 vel=0..127 gain=4 xfin=76..92
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_D2_v3_1.wav" key=48..51 root=50 vel=0..127 gain=8 xfin=55..71 xfout=86..102
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_F2_v3_1.wav" key=52..54 root=53 vel=0..127 gain=4 xfin=76..92 tune=7.0
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_G1_v3_1.wav" key=41..44 root=43 vel=0..127 gain=4 xfin=76..92 tune=8.0
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_C3_v4_1.wav" key=59..66 root=60 vel=0..127 gain=3 xfin=87..103 tune=7.0
+ZONE "lib://vsco2ce/Brass/F Horn/sus/MOHorn_sus_D2_v4_1.wav" key=48..51 root=50 vel=0..127 gain=3 xfin=87..103 tune=-6.5

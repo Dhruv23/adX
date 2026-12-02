@@ -1,0 +1,28 @@
+# phase_14.md: Computer Startup.
+[RACK]
+NAME="Computer Startup"
+PACK=hyperpop
+CATEGORY=FX/Texture
+TAGS=computer, startup, sweep
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER sweep]
+TYPE=fm
+KEYS=0..127
+GAIN=-1.84
+PARAM algorithm=1
+PARAM op1.sustain=1
+PARAM op2.ratio=2.01
+PARAM op2.level=0.5
+PARAM op2.sustain=1
+PARAM pitchEnv.amount=-24
+PARAM pitchEnv.time=1.5
+PARAM pitchEnv.curve=1
+
+[CHAIN]
+SLOT Resonator voices=3 note1=0 note2=7 note3=12 feedback=0.8
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.8 decay=3

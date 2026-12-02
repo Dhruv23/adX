@@ -1,0 +1,7 @@
+# phase_14.md: supersaws, 808s, plucks, guitars, GM nostalgia, vocal chains, glitch FX.
+[PACK]
+ID=hyperpop
+NAME="Hyperpop"
+VERSION=1
+REQUIRES=adx>=0.1, core
+LICENCE=CC0-1.0

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Not started |
+| **Status** | Built 2026-11-21; voicebank half run with Teto 2026-11-28 (§12, 8-12). The gate and the listening log are the user's |
 | **Governs** | `engine/preset/packs/phonk/` (Memphis, drift and Brazilian phonk; extends `stakillaz`) and `engine/preset/packs/vocal/` (Voice-instrument settings, vocal stacks and vocal chains); the default-voicebank preference |
 | **FINAL_PLAN refs** | §5.3 (Voice), §5.9, §5.12, §7 Phase 19 |
 | **Entry criteria** | [phase_18.md](phase_18.md) §7 complete |
@@ -162,9 +162,9 @@ Filter BP), `Telephone`.
 ## 7. Tests
 
 `pack_phonk_*`, `pack_vocal_*` (loads/golden/no_alloc/cpu/demo_renders). Vocal
-goldens run with the **Teto reference bank locally** (`ctest -L voicebank`,
-never in CI). CI renders them through the bank-less path and asserts the
-diagnostic. Also:
+goldens run with the **Teto reference bank locally** (`pytest -m voicebank`,
+`tests/python/test_pack_vocal_teto.py`, and `adx_tests "[teto]"`; never in CI).
+CI renders them through the bank-less path and asserts the diagnostic. Also:
 
 | Test | Asserts |
 |---|---|
@@ -178,7 +178,8 @@ diagnostic. Also:
 
 ## 8. Definition of done
 
-- [ ] §7 passes (voicebank-tagged tests locally with Teto).
+- [x] §7 passes (voicebank-tagged tests locally with Teto). 2026-11-28: `pytest -m voicebank`
+      4 passed, `adx_tests "[teto]"` 4 of 4, with `ADX_TETO_DIR` at the bank (§12, 8-12).
 - [ ] Listening log (§10). (judgement)
 - [ ] `docs/examples/phonk_demo.adx` and `docs/examples/vocal_demo.adx` (the latter needs a bank to sound; it says so in a comment line).
 - [ ] **Human gate:** the user approves the cowbells and 808s against their
@@ -207,3 +208,59 @@ diagnostic. Also:
 [UTAU (Wikipedia)](https://en.wikipedia.org/wiki/Utau) ·
 [UTAU flags list (fan-made, bank-specific)](https://meadonroe.deviantart.com/art/List-of-UTAU-Flags-683232677) ·
 [Porter Robinson — Avanna on "Sad Machine"](https://en.wikipedia.org/wiki/Porter_Robinson)
+
+---
+
+## 12. Corrections
+
+1. **Generated** by `tools/packs/build_phonk_vocal.py` (packlib), both packs.
+2. **A Voice preset with no bank says so in the engine**: `apply_preset` adds `ADX3008`
+   (warning) when the channel is left without a voicebank, so the browser, scripts and the
+   API all see it. `adx.voicebank.apply_preset` sets the default-voicebank preference
+   (Preferences > Paths > Default voicebank) with the new `SetVoicebank` command in the
+   same undo step and drops the diagnostic; the browser marks Voice presets "needs a
+   voicebank" while no default is set.
+3. **stakillaz's chains are effect presets**, which a rack slot cannot name: Memphis Tape
+   Bus and Blown Bus write their settings inline.
+4. **Stack offsets are a per-layer Delay** (12-25 ms, dry 0); Harmony Third is a major third
+   (PITCH=400) - the scale's own third is the piano roll's scale-degree transpose.
+5. **Voice stacks are left out of the rack goldens**: they render silence without a bank.
+   The Voice presets' goldens play the harness's stand-in clip, as `instrument/voice` does.
+6. **Teto is not on this machine** (`ADX_TETO_DIR` unset): the voicebank-tagged checks skip
+   and are the user's to run (STATE.md P19-1). *Wrong (2026-11-28):* the bank was there all
+   along, at `third_party_assets/voicebanks/teto/重音テト音声ライブラリー` (gitignored, where
+   phase_4.md put it); only the variable was unset. See 8-12.
+7. **Phonk 808 Growl's mid layer**: 8 dB over the sub and high-passed at 300 Hz (was 80 Hz,
+    level with the sub): 300 Hz-3 kHz carries the growl, the sub's octave stays the sine's.
+    `phonk_808_layers` compared the wrong way round, and `render_notes` placed notes a beat
+    apart where the cowbell test read them a bar apart; both fixed.
+8. **Every Voice sound was calibrated on silence.** Without a bank an audition measures -200
+   LUFS, and `packlib.calibrate()` took that for a level (its guard tested only `isfinite`),
+   so it chased a +185 dB error to the clamp: the eight voices at `level=12`, each stack layer
+   at `GAIN=24`. Through Teto that is +16 dBFS peak for a voice and +47 dBFS for Choir of One.
+   `calibrate()` now treats <= -150 LUFS as silence, sings Voice sounds through `ADX_TETO_DIR`,
+   and skips them when it is unset. Recalibrated through Teto: voices -7.1 to -8.4 dB, stacks
+   -1.5 to -11.5 dB per layer (offsets kept); all twelve at -15.0 LUFS with -3.2 to -4.0 dBFS
+   peaks (Choir of One -1.4). `vocal_demo.adx` through Teto: -13.6 LUFS, true peak -0.6 dBFS.
+   The eight `preset/vocal/*` rows in tests/golden/instruments.txt moved with the levels;
+   nothing else did.
+9. **The Teto C++ tests could not read a Japanese path.** `tests::environment()` reads through
+   the ANSI code page, so `ADX_TETO_DIR` pointing at the bank's own folder arrived as `?`s and
+   all four `[teto]` cases failed. `tests::environmentPath()` reads it wide.
+10. **The Voice cache had no budget to measure against**, and no size: `VoiceRenderCache` now
+    counts `entries()` and `bytes()` (bound as `voice_cache_stats()`). The budget is set here,
+    since no plan stated one: a stack's 16-bar phrase may leave at most twice its four layers'
+    dry mono samples in the cache, and 64 MiB. `voice_stack_cache_budget_teto` holds Choir of
+    One to it; the bank-less test keeps only the four-layer limit.
+11. **The voicebank half is a pytest module, not a ctest label** (there was no `voicebank`
+    label): `tests/python/test_pack_vocal_teto.py`, marker `voicebank`. Every voice and stack
+    through Teto, audible, finite, no overs, in the loudness window and equal to
+    tests/golden/voicebank_teto.txt; Robotic and Natural in tune at C4, G4 and C5 (15 and 35
+    cents); Choir of One's cache budget. `audition.py`, `listening_pack.py` and
+    `listening_session.py` take a `voicebank` (default `ADX_TETO_DIR`), so the listening
+    session now sings: `build/phase19-listening/vocal`, with `vocal_demo (Teto).wav`.
+12. **An offline render of a project with a Voice channel starts 0.4 s late.** PDC aligns the
+    other channels to Voice's preroll (P4-6), and `renderOffline` reports `latencySamples` but
+    does not trim it, so an exported stem or mix lands 0.4 s behind the timeline. Not changed
+    here: trimming moves golden hashes outside the packs and is Phase 8's export behaviour.
+    STATE.md P19-4.

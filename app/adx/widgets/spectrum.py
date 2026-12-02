@@ -9,7 +9,7 @@ from PySide6.QtCore import QPointF
 from PySide6.QtGui import QColor, QPainter, QPaintEvent, QPolygonF
 from PySide6.QtWidgets import QWidget
 
-from adx.theme.tokens import DARK, Theme
+from adx.theme.tokens import Theme, active
 
 MIN_HZ, MAX_HZ = 20.0, 20000.0
 FLOOR_DB = -90.0
@@ -22,7 +22,7 @@ class Spectrum(QWidget):
         super().__init__(parent)
         self.sample_rate = sample_rate
         self._db: npt.NDArray[np.float32] = np.zeros(0, dtype=np.float32)
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self.setMinimumSize(160, 80)
 
     def set_theme(self, theme: Theme) -> None:

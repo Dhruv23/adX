@@ -52,6 +52,8 @@ class Preferences:
     autosave_minutes: int = 5
     #: How the project's file follows the project: on-save, live or off (phase_7.md).
     sync_mode: str = "on-save"
+    #: The UTAU voicebank folder a Voice preset plays when it names none (phase_19.md 6).
+    default_voicebank: str = ""
 
     @classmethod
     def load(cls, settings: QSettings) -> Preferences:

@@ -1,0 +1,38 @@
+# phase_14.md: Y2K Trance Lead.
+[RACK]
+NAME="Y2K Trance Lead"
+PACK=hyperpop
+CATEGORY=Lead
+TAGS=trance, wavetable, y2k
+TEMPO_HINT=150
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=wavetable
+KEYS=0..127
+GAIN=2.88
+PARAM table=0
+PARAM position=0.33
+PARAM unison.voices=7
+PARAM unison.detune=28
+PARAM unison.spread=0.85
+PARAM filter.type=0
+PARAM filter.cutoff=2400
+PARAM filter.envAmount=3.2
+PARAM filterEnv.decay=0.35
+PARAM filterEnv.sustain=0.4
+PARAM env.attack=0.003
+PARAM env.sustain=0.85
+PARAM env.release=0.3
+
+[CHAIN]
+SLOT Delay sync=5 feedback=0.4 pingPong=1 mix=0.3
+
+[SEND space]
+LEVEL=-15
+SLOT Hall size=0.7 decay=2.2 predelay=12
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET layer.saw.filter.cutoff range=800..9000 curve=exponential(0.4)

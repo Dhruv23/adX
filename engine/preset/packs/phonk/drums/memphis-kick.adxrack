@@ -1,0 +1,20 @@
+# phase_19.md: Memphis Kick.
+[RACK]
+NAME="Memphis Kick"
+PACK=phonk
+CATEGORY=Drums/Kick
+TAGS=kick, memphis
+TEMPO_HINT=70
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER kick]
+PRESET="core/808 Kick Long"
+KEYS=0..127
+PARAM keyTrack=0
+PARAM tune=-5
+
+[CHAIN]
+SLOT Tape wow.depth=0.3 flutter.depth=0.15 hiss=0.06 age=0.6 saturation=0.4
+SLOT Saturation model=1 drive=8
+SLOT ParametricEq output=-2.76

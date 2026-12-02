@@ -1,0 +1,21 @@
+# phase_18.md: Jungle Pad.
+[RACK]
+NAME="Jungle Pad"
+PACK=breakcore
+CATEGORY=Pad
+TAGS=pad, jungle, strings
+ROOT_HINT=C3
+FALLBACK="classical/Violin Section (Synth)"
+VERSION=1
+
+[LAYER strings]
+PRESET="classical/Violin Section Sustain"
+KEYS=0..127
+GAIN=-0.84
+
+[CHAIN]
+SLOT Filter type=1 cutoff=2000
+
+[SEND space]
+LEVEL=-6
+SLOT Hall size=0.9 decay=5

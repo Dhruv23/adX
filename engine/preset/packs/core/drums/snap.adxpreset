@@ -1,4 +1,4 @@
-# phase_13.md 4.1: Snap.
+# phase_13.md 4.1: Snap. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="Snap"
 TYPE=drumsynth
@@ -7,7 +7,8 @@ CATEGORY=Drums/Clap
 TAGS=snap
 
 [PARAMS]
-level=7.76
+level=12.00
 model=3
-decay=0.05
-tone=0.9
+decay=0.4822
+tone=0.0154
+noise=0.577

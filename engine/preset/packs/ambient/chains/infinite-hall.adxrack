@@ -1,0 +1,14 @@
+# phase_17.md: Infinite Hall. An effect-only rack.
+[RACK]
+NAME="Infinite Hall"
+PACK=ambient
+CATEGORY=Chain/Space
+TAGS=hall, infinite, freeze
+VERSION=1
+
+[CHAIN]
+SLOT Hall size=1 decay=45 damping=0.3
+
+[MACRO Amount]
+VALUE=0.5
+TARGET chain.1.freeze range=0..1

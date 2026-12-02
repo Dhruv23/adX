@@ -1,0 +1,23 @@
+# phase_17.md: Wine Glasses, Versilian Community Sample Library (SFZ)'s Wine Glasses - Slow.
+[PRESET]
+NAME="Wine Glasses"
+TYPE=sampler
+CATEGORY=Keys/Mallet
+ROOT_HINT=C5
+TAGS=wine glasses, glass
+FALLBACK="ambient/Glass Harmonica (Synth)"
+PACK=ambient
+
+[PARAMS]
+gain=-1.76
+env.attack=0.004
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Slow/glass1_D#4_Slow_1_Main.wav" key=74..76 root=75 vel=0..127 tune=-28 gain=31.22141
+ZONE "lib://vcsl/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Slow/glass2_F#4_Slow_1_Main.wav" key=77..80 root=78 vel=0..127 tune=10 gain=32.07166
+ZONE "lib://vcsl/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Slow/glass3_A#4_Slow_1_Main.wav" key=81..84 root=82 vel=0..127 tune=-53 gain=27.662424
+ZONE "lib://vcsl/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Slow/glass4_D5_Slow_2_Main.wav" key=85..87 root=86 vel=0..127 tune=-5 gain=29.998108
+ZONE "lib://vcsl/Idiophones/Friction Idiophones/Wine Glasses/Releases/Slow/glass1_D#4_Slow_1_Decay.wav" key=74..76 root=75 vel=0..127 tune=-33 gain=-6.34639 trigger=release
+ZONE "lib://vcsl/Idiophones/Friction Idiophones/Wine Glasses/Releases/Slow/glass2_F#4_Slow_1_Decay.wav" key=77..80 root=78 vel=0..127 tune=19 gain=4.307952 trigger=release
+ZONE "lib://vcsl/Idiophones/Friction Idiophones/Wine Glasses/Releases/Slow/glass3_A#4_Slow_1_Decay.wav" key=81..84 root=82 vel=0..127 tune=-55 gain=10.226574 trigger=release
+ZONE "lib://vcsl/Idiophones/Friction Idiophones/Wine Glasses/Releases/Slow/glass4_D5_Slow_2_Decay.wav" key=85..87 root=86 vel=0..127 gain=-3.975967 trigger=release

@@ -1,0 +1,50 @@
+# phase_19.md: Choir of One. Four layers: four cache entries, the Voice cache's budget (voice_stack_cache_budget).
+[RACK]
+NAME="Choir of One"
+PACK=vocal
+CATEGORY=Choir/Vocal
+TAGS=voice, choir, stack
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER a]
+PRESET="vocal/Natural"
+KEYS=0..127
+GAIN=-4.69
+PAN=-0.4
+PITCH=-8
+PARAM gender=-20
+
+[LAYER b]
+PRESET="vocal/Natural"
+KEYS=0..127
+GAIN=-4.69
+PAN=-0.15
+PITCH=4
+PARAM gender=-5
+SLOT Delay timeMs=8 feedback=0 pingPong=0 dry=0 level=1
+
+[LAYER c]
+PRESET="vocal/Natural"
+KEYS=0..127
+GAIN=-4.69
+PAN=0.15
+PITCH=-4
+PARAM gender=10
+SLOT Delay timeMs=17 feedback=0 pingPong=0 dry=0 level=1
+
+[LAYER d]
+PRESET="vocal/Natural"
+KEYS=0..127
+GAIN=-4.69
+PAN=0.4
+PITCH=8
+PARAM gender=30
+SLOT Delay timeMs=25 feedback=0 pingPong=0 dry=0 level=1
+
+[CHAIN]
+SLOT Ensemble voices=4 mode=2
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.8 decay=3

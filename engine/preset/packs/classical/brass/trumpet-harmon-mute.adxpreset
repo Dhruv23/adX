@@ -1,0 +1,32 @@
+# phase_16.md: Trumpet Harmon Mute. Harmon Mute.
+[PRESET]
+NAME="Trumpet Harmon Mute"
+TYPE=sampler
+PACK=classical
+CATEGORY=Brass
+TAGS=brass, harmon mute, sampled
+ROOT_HINT=G#4
+FALLBACK="classical/Trumpet (Synth)"
+
+[PARAMS]
+gain=-2.71
+env.attack=0.001
+env.release=0.6
+
+[ZONES]
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A#2_v1_rr1.wav" key=58 root=58 vel=0..62 gain=23
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A#3_v1_rr1.wav" key=69..71 root=70 vel=0..62 gain=23
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A4_v1_rr1.wav" key=79..84 root=81 vel=0..62 gain=23 tune=-7.5
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_C3_v1_rr1.wav" key=59..61 root=60 vel=0..62 gain=23
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D#3_v1_rr1.wav" key=62..65 root=63 vel=0..62 gain=23
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D4_v1_rr1.wav" key=72..75 root=74 vel=0..62 gain=23 tune=4.0
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_F4_v1_rr1.wav" key=76..78 root=77 vel=0..62 gain=23
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_G#3_v1_rr1.wav" key=66..68 root=68 vel=0..62 gain=23
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A#2_v3_rr1.wav" key=58 root=58 vel=63..127 gain=8 tune=4.0
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A#3_v3_rr1.wav" key=69..71 root=70 vel=63..127 gain=8
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A4_v3_rr1.wav" key=79..84 root=81 vel=63..127 gain=8
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_C3_v3_rr1.wav" key=59..61 root=60 vel=63..127 gain=8 tune=-5.0
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D#3_v3_rr1.wav" key=62..65 root=63 vel=63..127 gain=8
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D4_v3_rr1.wav" key=72..75 root=74 vel=63..127 gain=8
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_F4_v3_rr1.wav" key=76..78 root=77 vel=63..127 gain=8
+ZONE "lib://vsco2ce/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_G#3_v3_rr1.wav" key=66..68 root=68 vel=63..127 gain=8

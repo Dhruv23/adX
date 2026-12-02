@@ -1,0 +1,30 @@
+# phase_14.md: Detuned Pitch Lead.
+[RACK]
+NAME="Detuned Pitch Lead"
+PACK=hyperpop
+CATEGORY=Lead
+TAGS=sloppy, detuned, random
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+GAIN=3.02
+PARAM osc1.wave=1
+PARAM osc2.level=0
+PARAM mod.1.source=9
+PARAM mod.1.dest=1
+PARAM mod.1.amount=0.0009
+PARAM voice.mode=1
+PARAM glide=0.03
+PARAM filter.type=1
+PARAM filter.cutoff=6000
+PARAM env.sustain=0.8
+
+[CHAIN]
+SLOT Ensemble voices=3 mode=0 rate=0.4 depth=0.4
+
+[SEND space]
+LEVEL=-15
+SLOT Hall size=0.7 decay=2.2 predelay=12

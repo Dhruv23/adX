@@ -1,0 +1,54 @@
+# phase_16.md: Orchestral Triangle. Sustain.
+[PRESET]
+NAME="Orchestral Triangle"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, sustain, sampled
+ROOT_HINT=F4
+FALLBACK="classical/Orchestral Triangle (Synth)"
+
+[PARAMS]
+gain=12.00
+env.attack=0.004
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_Hit_v1_rr1_Mid.wav" key=60 root=60 vel=0..83 start=184 gain=32.54 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_Hit_v1_rr2_Mid.wav" key=60 root=60 vel=0..83 start=184 gain=30.08 rr=1:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_Hit_v2_rr1_Mid.wav" key=60 root=60 vel=84..127 start=189 gain=16.00 rr=2:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_Hit_v2_rr2_Mid.wav" key=60 root=60 vel=84..127 start=184 gain=15.50 rr=2:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_HitFM_v1_rr1_Mid.wav" key=61 root=61 vel=0..127 start=183 gain=20.43 rr=3:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_HitFM_v1_rr2_Mid.wav" key=61 root=61 vel=0..127 start=187 gain=20.40 rr=3:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_HitM_v1_rr2_Mid.wav" key=62 root=62 vel=0..127 start=187 gain=18.35 rr=4:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_HitM_v1_rr4_Mid.wav" key=62 root=62 vel=0..127 start=183 gain=23.14 rr=4:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_Roll_rr1_Mid.wav" key=63 root=63 vel=0..127 start=207 gain=20.42
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_hitFM_v2_rr1_Mid.wav" key=64 root=64 vel=0..127 start=181 gain=20.23 rr=5:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle1_hitFM_v2_rr2_Mid.wav" key=64 root=64 vel=0..127 start=181 gain=20.61 rr=5:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_Hit_v1_rr1_Mid.wav" key=65 root=65 vel=0..83 start=178 gain=26.13 rr=6:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_Hit_v1_rr2_Mid.wav" key=65 root=65 vel=0..83 start=182 gain=25.40 rr=6:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_Hit_v2_rr1_Mid.wav" key=65 root=65 vel=84..127 start=180 gain=16.17 rr=7:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_Hit_v2_rr2_Mid.wav" key=65 root=65 vel=84..127 start=183 gain=18.22 rr=7:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_HitFM_v1_rr1_Mid.wav" key=66 root=66 vel=0..83 start=182 gain=20.95 rr=8:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_HitFM_v1_rr2_Mid.wav" key=66 root=66 vel=0..83 start=187 gain=23.75 rr=8:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_HitFM_v2_rr1_Mid.wav" key=66 root=66 vel=84..127 start=183 gain=18.31 rr=9:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_HitFM_v2_rr2_Mid.wav" key=66 root=66 vel=84..127 start=186 gain=19.56 rr=9:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_HitM_v1_rr1_Mid.wav" key=67 root=67 vel=0..83 start=186 gain=25.82 rr=10:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_HitM_v1_rr2_Mid.wav" key=67 root=67 vel=0..83 start=177 gain=31.26 rr=10:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_HitM_v2_rr1_Mid.wav" key=67 root=67 vel=84..127 start=188 gain=16.07 rr=11:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_HitM_v2_rr2_Mid.wav" key=67 root=67 vel=84..127 start=184 gain=16.74 rr=11:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle3_Roll_v2_rr1_Mid.wav" key=68 root=68 vel=0..127 start=200 gain=20.42
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_Hit_v1_rr1_Mid.wav" key=69 root=69 vel=0..83 start=183 gain=30.29 rr=12:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_Hit_v1_rr2_Mid.wav" key=69 root=69 vel=0..83 start=178 gain=24.78 rr=12:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_Hit_v2_rr1_Mid.wav" key=69 root=69 vel=84..127 start=189 gain=16.55 rr=13:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_Hit_v2_rr2_Mid.wav" key=69 root=69 vel=84..127 start=188 gain=16.82 rr=13:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_HitFM_v1_rr1_Mid.wav" key=70 root=70 vel=0..83 start=183 gain=19.71 rr=14:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_HitFM_v1_rr2_Mid.wav" key=70 root=70 vel=0..83 start=193 gain=23.81 rr=14:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_HitFM_v2_rr1_Mid.wav" key=70 root=70 vel=84..127 start=185 gain=18.98 rr=15:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_HitFM_v2_rr2_Mid.wav" key=70 root=70 vel=84..127 start=184 gain=19.93 rr=15:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_HitM_v1_rr1_Mid.wav" key=71 root=71 vel=0..83 start=184 gain=21.75 rr=16:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_HitM_v1_rr2_Mid.wav" key=71 root=71 vel=0..83 start=184 gain=23.13 rr=16:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_HitM_v2_rr1_Mid.wav" key=71 root=71 vel=84..127 start=183 gain=17.29 rr=17:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_HitM_v2_rr2_Mid.wav" key=71 root=71 vel=84..127 start=184 gain=20.62 rr=17:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Triangles/Triangle6_Roll_v2_rr1_Mid.wav" key=72 root=72 vel=0..127 start=190 gain=20.42

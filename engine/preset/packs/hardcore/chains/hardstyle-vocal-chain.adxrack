@@ -1,0 +1,21 @@
+# phase_15.md: Hardstyle Vocal Chain. An effect-only rack.
+[RACK]
+NAME="Hardstyle Vocal Chain"
+PACK=hardcore
+CATEGORY=Chain/Vocal
+TAGS=vocal, hardstyle
+VERSION=1
+
+[CHAIN]
+SLOT Compressor threshold=-20 ratio=4
+SLOT Saturation model=0 drive=6
+
+[SEND reverb]
+LEVEL=-10
+SLOT Hall size=0.7 decay=2
+SLOT VolumeShaper length=2 shape=0 depth=0.9
+
+[SEND delay]
+LEVEL=-14
+SLOT Delay sync=6 feedback=0.3
+SLOT VolumeShaper length=2 shape=0 depth=0.9

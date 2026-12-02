@@ -1,0 +1,14 @@
+# phase_16.md: Concert Snare (Synth). The fallback.
+[PRESET]
+NAME="Concert Snare (Synth)"
+TYPE=drumsynth
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=4.98
+model=1
+character=0
+decay=0.25

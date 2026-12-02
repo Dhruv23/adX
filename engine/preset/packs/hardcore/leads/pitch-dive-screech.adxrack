@@ -1,0 +1,53 @@
+# phase_15.md: Pitch-Dive Screech. It starts an octave up and dives onto the note over 0.3 s.
+[RACK]
+NAME="Pitch-Dive Screech"
+PACK=hardcore
+CATEGORY=Lead
+TAGS=screech, pitch dive
+TEMPO_HINT=157
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.level=1
+PARAM osc2.fine=0
+PARAM unison.voices=6
+PARAM unison.detune=25
+PARAM lfo1.rate=20
+PARAM lfo1.sync=0
+PARAM mod.1.source=3
+PARAM mod.1.dest=1
+PARAM mod.1.amount=0.0375
+PARAM filter.type=1
+PARAM filter.cutoff=6000
+PARAM env.attack=0.003
+PARAM env.sustain=1
+PARAM env.release=0.15
+PARAM voice.mode=2
+PARAM glide=0.08
+PARAM pitchEnv.amount=12
+PARAM pitchEnv.time=0.3
+
+[CHAIN]
+SLOT Filter type=7 cutoff=1200 resonance=0.5 lfo.rate=3 lfo.depth=1.5
+SLOT Resonator voices=2 note1=0 note2=12 feedback=0.7 mix=0.3
+SLOT Clipper mode=1 drive=16
+SLOT Shaper drive=8 knot2=-0.9 knot6=0.9
+SLOT OTT depth=0.5
+SLOT ParametricEq output=0.56
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET layer.saw.filter.cutoff range=1500..12000 curve=exponential(0.4)
+
+[MACRO Vibrato]
+VALUE=0.5
+TARGET layer.saw.mod.1.amount range=0..0.08
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.3.drive range=6..30

@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Open Hat.
+# phase_13.md 4.1: 808 Open Hat. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Open Hat"
 TYPE=drumsynth
@@ -7,7 +7,9 @@ CATEGORY=Drums/Hat
 TAGS=808, hat, open
 
 [PARAMS]
-level=-0.71
+level=5.50
 model=2
-decay=0.45
-tone=0.7
+decay=0.5127
+tone=0
+noise=0.0315
+tune=4.5382

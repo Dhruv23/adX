@@ -1,0 +1,15 @@
+# phase_18.md: Ghost Hat.
+[RACK]
+NAME="Ghost Hat"
+PACK=breakcore
+CATEGORY=Drums/Hat
+TAGS=hat, ghost
+ROOT_HINT=F#2
+FALLBACK="core/808 Closed Hat"
+VERSION=1
+
+[LAYER hat]
+PRESET="core/Acoustic Hat"
+KEYS=0..127
+GAIN=-1.92
+PARAM velocity=0.4

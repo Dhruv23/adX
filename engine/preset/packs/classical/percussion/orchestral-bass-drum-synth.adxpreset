@@ -1,0 +1,16 @@
+# phase_16.md: Orchestral Bass Drum (Synth). The fallback.
+[PRESET]
+NAME="Orchestral Bass Drum (Synth)"
+TYPE=drumsynth
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=0.18
+model=0
+character=0
+decay=1.8
+tune=-12
+click=0.2

@@ -1,0 +1,42 @@
+# phase_16.md: Soprano Recorder. Keyswitches (C0 = 12): Sustain 12, Staccato 13.
+[PRESET]
+NAME="Soprano Recorder"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, keyswitch, sampled
+ROOT_HINT=C6
+FALLBACK="classical/Soprano Recorder (Synth)"
+
+[PARAMS]
+gain=-5.26
+env.attack=0.005
+env.release=0.3
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_C4_rr1_Main.wav" key=72..73 root=72 vel=0..127 start=854 gain=13.783835 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_D4_rr1_Main.wav" key=74..75 root=74 vel=0..127 start=371 gain=15.958565 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_E4_rr1_Main.wav" key=76..77 root=76 vel=0..127 start=325 gain=11.143976 tune=-8.5 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_F#4_rr1_Main.wav" key=78..79 root=78 vel=0..127 start=132 gain=12.515612 tune=-11.0 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_G#4_rr1_Main.wav" key=80..81 root=80 vel=0..127 start=291 gain=19.737556 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_A#4_rr1_Main.wav" key=82..83 root=82 vel=0..127 start=413 gain=11.343692 tune=-10.0 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_C5_rr1_Main.wav" key=84..85 root=84 vel=0..127 start=202 gain=9.439442 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_D5_rr1_Main.wav" key=86..87 root=86 vel=0..127 start=201 gain=7.886456 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_E5_rr1_Main.wav" key=88..89 root=88 vel=0..127 start=194 gain=17.98752 tune=-4.5 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_F#5_rr1_Main.wav" key=90 root=90 vel=0..127 start=305 gain=15.744581 tune=-4.5 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_G5_rr1_Main.wav" key=91..92 root=91 vel=0..127 start=419 gain=8.790412 tune=-7.0 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_A#5_rr1_Main.wav" key=93..95 root=94 vel=0..127 start=380 gain=10.265266 tune=-11.0 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Sustain/SopRecorder_Sus_C6_rr1_Main.wav" key=96..98 root=96 vel=0..127 start=248 gain=15.330327 tune=-9.5 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_C4_rr1_Main.wav" key=72..73 root=72 vel=0..127 start=658 gain=17.960836 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_D4_rr1_Main.wav" key=74..75 root=74 vel=0..127 start=605 tune=-5.0 gain=12.82098 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_E4_rr1_Main.wav" key=76..77 root=76 vel=0..127 start=118 tune=-6.0 gain=11.499818 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_F#4_rr1_Main.wav" key=78..79 root=78 vel=0..127 start=111 tune=12.0 gain=15.872738 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_G#4_rr1_Main.wav" key=80..81 root=80 vel=0..127 start=287 tune=-10.5 gain=12.682155 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_A#4_rr1_Main.wav" key=82..83 root=82 vel=0..127 start=133 tune=-9.0 gain=13.863774 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_C5_rr1_Main.wav" key=84..85 root=84 vel=0..127 start=135 tune=-4.5 gain=10.368891 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_D5_rr1_Main.wav" key=86..87 root=86 vel=0..127 start=152 tune=4.0 gain=8.572414 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_E5_rr1_Main.wav" key=88..89 root=88 vel=0..127 start=273 gain=15.428501 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_F#5_rr1_Main.wav" key=90 root=90 vel=0..127 start=219 tune=-9.0 gain=12.382358 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_G5_rr1_Main.wav" key=91..92 root=91 vel=0..127 start=131 tune=-9.5 gain=11.348169 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Soprano Recorder/Staccato/SopRecorder_Stac_A#5_rr1_Main.wav" key=93..98 root=94 vel=0..127 start=78 gain=11.421533 sw=12..23:13

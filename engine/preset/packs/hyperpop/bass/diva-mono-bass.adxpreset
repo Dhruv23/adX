@@ -1,0 +1,22 @@
+# phase_14.md: Diva Mono Bass.
+[PRESET]
+NAME="Diva Mono Bass"
+TYPE=va
+PACK=hyperpop
+CATEGORY=Bass/Synth
+TAGS=mono, warm, ladder
+ROOT_HINT=C2
+
+[PARAMS]
+level=5.72
+osc1.wave=1
+osc2.level=0
+filter.type=0
+filter.cutoff=600
+filter.resonance=0.35
+filter.envAmount=4.8
+filterEnv.decay=0.25
+filterEnv.sustain=0.1
+env.sustain=0.9
+voice.mode=2
+glide=0.04

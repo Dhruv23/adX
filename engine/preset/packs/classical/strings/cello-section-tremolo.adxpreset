@@ -1,0 +1,42 @@
+# phase_16.md: Cello Section Tremolo. Tremolo.
+[PRESET]
+NAME="Cello Section Tremolo"
+TYPE=sampler
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, tremolo, sampled
+ROOT_HINT=G#3
+FALLBACK="classical/Cello Section (Synth)"
+
+[PARAMS]
+gain=-4.76
+env.attack=0.001
+env.release=0.8
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_A2_v1_1.wav" key=55..57 root=57 vel=0..127 gain=26 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_B1_v1_1.wav" key=45..48 root=47 vel=0..127 gain=30
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_B3_v1_1.wav" key=69..72 root=71 vel=0..127 gain=26 xfout=54..70 tune=18.5
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_C3_v1_1.wav" key=60..61 root=60 vel=0..127 gain=26 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_D2_v1_1.wav" key=49..51 root=50 vel=0..127 gain=26 xfout=54..70 tune=12.0
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_D4_v1_1.wav" key=73..75 root=74 vel=0..127 gain=26 xfout=54..70 tune=-5.5
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_E1_v1_1.wav" key=38..41 root=40 vel=0..127 gain=26 xfout=54..70 tune=55.5
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_E3_v1_1.wav" key=62..65 root=64 vel=0..127 gain=26 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_F2_v1_1.wav" key=52..54 root=53 vel=0..127 gain=26 xfout=54..70 tune=18.0
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_F4_v1_1.wav" key=76..77 root=77 vel=0..127 gain=26 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_G1_v1_1.wav" key=42..44 root=43 vel=0..127 gain=26 xfout=54..70 tune=10.5
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_G3_v1_1.wav" key=66..68 root=67 vel=0..127 gain=26 xfout=54..70 tune=11.0
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_A2_v2_1.wav" key=55..57 root=57 vel=0..127 gain=4 xfin=55..71 tune=-15.5
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_B2_v2_1.wav" key=58..59 root=59 vel=0..127 gain=8 tune=-21.5
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_B3_v2_1.wav" key=69..72 root=71 vel=0..127 gain=4 xfin=55..71 tune=15.0
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_C1_v2_1.wav" key=36..37 root=36 vel=0..127 gain=4 tune=5.5
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_C3_v2_1.wav" key=60..61 root=60 vel=0..127 gain=4 xfin=55..71 tune=29.0
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_D2_v2_1.wav" key=49..51 root=50 vel=0..127 gain=4 xfin=55..71 tune=4.0
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_D4_v2_1.wav" key=73..75 root=74 vel=0..127 gain=4 xfin=55..71 tune=22.5
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_E1_v2_1.wav" key=38..41 root=40 vel=0..127 gain=4 xfin=55..71 tune=-16.5
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_E3_v2_1.wav" key=62..65 root=64 vel=0..127 gain=4 xfin=55..71 tune=-34.0
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_F2_v2_1.wav" key=52..54 root=53 vel=0..127 gain=4 xfin=55..71 tune=-24.5
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_F4_v2_1.wav" key=76..77 root=77 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_G1_v2_1.wav" key=42..44 root=43 vel=0..127 gain=4 xfin=55..71 tune=21.0
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_G3_v2_1.wav" key=66..68 root=67 vel=0..127 gain=4 xfin=55..71 tune=9.5

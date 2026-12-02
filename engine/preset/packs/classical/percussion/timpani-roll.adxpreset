@@ -1,0 +1,26 @@
+# phase_16.md: Timpani Roll. Roll.
+[PRESET]
+NAME="Timpani Roll"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, roll, sampled
+ROOT_HINT=G#2
+FALLBACK="classical/Timpani (Synth)"
+
+[PARAMS]
+gain=7.11
+env.attack=0.005
+env.release=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Percussion/Timpani/Rolls/Timpani1_Roll_v3_rr1_Sum.wav" key=36..43 root=42 vel=0..80 gain=14
+ZONE "lib://vsco2ce/Percussion/Timpani/Rolls/Timpani2_Roll_v3_rr1_Sum.wav" key=44..47 root=46 vel=0..80 gain=14
+ZONE "lib://vsco2ce/Percussion/Timpani/Rolls/Timpani3_Roll_v3_rr1_Sum.wav" key=48..50 root=49 vel=0..80 gain=14
+ZONE "lib://vsco2ce/Percussion/Timpani/Rolls/Timpani4_Roll_v3_rr1_Sum.wav" key=51..52 root=52 vel=0..80 gain=14
+ZONE "lib://vsco2ce/Percussion/Timpani/Rolls/Timpani5_Roll_v3_rr1_Sum.wav" key=53..60 root=54 vel=0..80 gain=14
+ZONE "lib://vsco2ce/Percussion/Timpani/Rolls/Timpani5_Roll_v4_rr1_Sum.wav" key=53..60 root=54 vel=81..127 gain=4
+ZONE "lib://vsco2ce/Percussion/Timpani/Rolls/Timpani1_Roll_v5_rr1_Sum.wav" key=36..43 root=42 vel=81..127 gain=4
+ZONE "lib://vsco2ce/Percussion/Timpani/Rolls/Timpani2_Roll_v5_rr1_Sum.wav" key=44..47 root=46 vel=81..127 gain=4
+ZONE "lib://vsco2ce/Percussion/Timpani/Rolls/Timpani3_Roll_v5_rr1_Sum.wav" key=48..50 root=49 vel=81..127 gain=4
+ZONE "lib://vsco2ce/Percussion/Timpani/Rolls/Timpani4_Roll_v5_rr1_Sum.wav" key=51..52 root=52 vel=81..127 gain=4

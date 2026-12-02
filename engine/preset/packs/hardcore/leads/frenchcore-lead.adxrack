@@ -1,0 +1,28 @@
+# phase_15.md: Frenchcore Lead.
+[RACK]
+NAME="Frenchcore Lead"
+PACK=hardcore
+CATEGORY=Lead
+TAGS=frenchcore, gated, supersaw
+TEMPO_HINT=198
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.level=1
+PARAM unison.voices=6
+PARAM unison.detune=30
+PARAM env.sustain=1
+
+[CHAIN]
+SLOT VolumeShaper length=0 shape=0 depth=1
+SLOT Clipper mode=1 drive=10
+SLOT ParametricEq output=-9.61
+
+[SEND space]
+LEVEL=-12
+SLOT Hall size=0.6 decay=2

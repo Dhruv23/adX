@@ -12,7 +12,8 @@ from PySide6.QtCore import QRectF
 from PySide6.QtGui import QColor, QPainter, QPaintEvent
 from PySide6.QtWidgets import QWidget
 
-from adx.theme.tokens import DARK, Theme
+from adx.theme.tokens import Theme, active
+from adx.widgets.faces import paint_meter_bar
 
 FLOOR_DB = -60.0
 
@@ -36,7 +37,7 @@ class LevelMeter(QWidget):
         self._rms = (0.0, 0.0)
         self._peak = (0.0, 0.0)
         self._hold = [FLOOR_DB, FLOOR_DB]
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self.setMinimumSize(18, 80)
         self.setToolTip(label)
 
@@ -61,16 +62,14 @@ class LevelMeter(QWidget):
         height = self.height()
         for i in range(2):
             x = 1 + i * (width + 1)
-            painter.fillRect(QRectF(x, 0, width, height), QColor(theme.raised))
-            rms = fraction(to_db(self._rms[i])) * height
-            peak = fraction(to_db(self._peak[i])) * height
-            color = (
-                QColor(theme.roles["wave_fill"])
-                if to_db(self._peak[i]) < -3
-                else QColor(theme.danger)
+            paint_meter_bar(
+                painter,
+                theme,
+                QRectF(x, 0, width, height),
+                fraction(to_db(self._rms[i])),
+                to_db(self._peak[i]),
+                fraction(to_db(self._peak[i])),
             )
-            painter.fillRect(QRectF(x, height - rms, width, rms), color)
-            painter.fillRect(QRectF(x, height - peak, width, 1), QColor(theme.text))
             hold = fraction(self._hold[i]) * height
             painter.fillRect(QRectF(x, height - hold, width, 2), QColor(theme.accent))
         painter.end()

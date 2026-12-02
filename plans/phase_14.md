@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Not started |
+| **Status** | Built 2026-11-21: code, tests and the listening session ready; the human gate and the listening log are the user's |
 | **Governs** | `engine/preset/packs/hyperpop/` |
 | **FINAL_PLAN refs** | §5.9, §5.12, §7 Phase 14 |
 | **Entry criteria** | [phase_13.md](phase_13.md) §6 complete; Phase 12 fully done (this pack needs `physical`, PitchCorrect, OTT, Wavetable warp) |
@@ -231,3 +231,45 @@ These double as `docs/examples/hyperpop_demo.adx` material.
 ## 10. Listening-session log
 
 *(filled in during the phase: artist · reference · sound · what matched · what did not)*
+
+---
+
+## 11. Corrections
+
+Where the build differs from the plan above, and why.
+
+1. **The pack is generated** by `tools/packs/build_hyperpop.py` on the shared
+   `tools/packs/packlib.py` (every Phase 14-19 builder's): recipe tables in, files under
+   `engine/preset/packs/hyperpop/` out, committed. Every parameter, slot type, layer preset
+   and macro target is checked against the engine's type catalogue before anything is
+   written; macro names must be their category's (`taxonomy.macro_names_ok`).
+2. **Talkbox Lead** morphs vowels with FormantFilter over the saw instead of a keyed
+   Vocoder: a rack cannot key from a vocal it does not hold. `Vocal-to-Synth` is the vocoder.
+3. **The GM set ships synthesized**, through a 22.05 kHz / 12-bit Bitcrush stage, instead
+   of 22.05 kHz multisample renders: a render lives in the library store and would play its
+   fallback in CI. The macros are the taxonomy's - Brightness (the sample rate: Era) and
+   the category's drive-like slot (the bits: Crunch). `GM Bank` is the real `gm` player
+   beside them for the A/B. `gm_set_rendered_deterministic` renders one through
+   render_multisample.py twice and compares the bytes.
+4. **Wavetables are the built-in banks** (Classic, Pulse, Harmonic, Formant), not the
+   generated `.wav` tables: a preset's own table is its first zone, which the golden
+   harness does not load.
+5. **The 808s sit at G1** and layer a low-passed saw for body: the Phase 13 gate's "too
+   high pitched ... needs more body" (phase_13.md correction 10).
+6. **Racks whose chain saturates end in a trim**: a ParametricEq with every band off but
+   its output. Calibration moves it; raising a layer's gain into a clipper barely moves
+   the loudness, so those racks could not reach their window.
+7. **Vocal chains cannot set PitchCorrect's key**: `key=` on a rack slot is the sidechain
+   key (`key=rack`). Hard Tune is C major by default; set the key on the slot. The builder
+   now refuses any other `key=`.
+8. **Choir Chop Pad and Reverse Vocal Swell are synthesized** (additive formant choir;
+   grains of a tone): a sampled choir chop would need a library sample to chop.
+9. **Hyper Kit is "Hyper Kit Crushed"**: a rack cannot name a rack, so it is core's 909
+   voices again, a semitone up, through a harder chain.
+10. **References** (the user's, 2026-11-21: "Fuck My Computer", "WannaCry", "MEANT TO
+    BE") are in `work/references/hyperpop/`, ignored by git. `tools/packs/listening_session.py`
+    cuts each at the moment a sound's family is most exposed and puts it beside the sound
+    at matched loudness, with key and tempo from Phase 10's analyzers. glaive, underscores
+    and Tiffany Day each want two more references (§3 asks for three per artist).
+11. **Calibrated on the corrected audition** (phase_13.md correction 12): every level here
+    was set again once the audition played its phrases at the right speed.

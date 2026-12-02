@@ -1,0 +1,38 @@
+# phase_16.md: Rank Organ (Synth). Additive registration: principal 8', 4' and a mixture. The fallback.
+[PRESET]
+NAME="Rank Organ (Synth)"
+TYPE=additive
+PACK=classical
+CATEGORY=Keys/Organ
+TAGS=keys, synthesized
+ROOT_HINT=F#4
+
+[PARAMS]
+level=-17.80
+harmonic.1=0
+harmonic.2=1
+harmonic.3=0
+harmonic.4=1
+harmonic.5=0
+harmonic.6=0.75
+harmonic.7=0
+harmonic.8=0.75
+harmonic.9=0
+harmonic.10=0
+harmonic.11=0
+harmonic.12=0
+harmonic.13=0
+harmonic.14=0
+harmonic.15=0
+harmonic.16=0
+harmonic.17=0
+harmonic.18=0
+harmonic.19=0
+harmonic.20=0
+harmonic.21=0
+harmonic.22=0
+harmonic.23=0
+harmonic.24=0
+env.attack=0.005
+env.sustain=1
+env.release=0.05

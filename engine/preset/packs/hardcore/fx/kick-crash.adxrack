@@ -1,0 +1,23 @@
+# phase_15.md: Kick Crash.
+[RACK]
+NAME="Kick Crash"
+PACK=hardcore
+CATEGORY=FX/Impact
+TAGS=crash, impact, drop
+ROOT_HINT=C2
+FALLBACK="core/808 Cymbal"
+VERSION=1
+
+[LAYER crash]
+PRESET="core/Crash"
+KEYS=0..127
+GAIN=6.31
+
+[LAYER drop]
+PRESET="core/Sub Drop"
+KEYS=0..127
+GAIN=3.31
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.9 decay=5

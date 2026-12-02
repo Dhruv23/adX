@@ -1,0 +1,18 @@
+# phase_19.md: Phonk Piano Lo-Fi.
+[RACK]
+NAME="Phonk Piano Lo-Fi"
+PACK=phonk
+CATEGORY=Keys/Piano
+TAGS=piano, lofi, cassette
+ROOT_HINT=C4
+FALLBACK="classical/Upright (Synth)"
+VERSION=1
+
+[LAYER piano]
+PRESET="classical/Upright"
+KEYS=0..127
+
+[CHAIN]
+SLOT Tape wow.depth=0.5 flutter.depth=0.3 age=0.8 hiss=0.08 saturation=0.5
+SLOT Bitcrush bits=12
+SLOT ParametricEq output=-5.92

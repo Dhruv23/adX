@@ -6,7 +6,7 @@ from PySide6.QtCore import QRectF, Qt, Signal
 from PySide6.QtGui import QColor, QMouseEvent, QPainter, QPaintEvent
 from PySide6.QtWidgets import QWidget
 
-from adx.theme.tokens import DARK, Theme
+from adx.theme.tokens import DARK, Theme, active
 
 _BLACK = {1, 3, 6, 8, 10}
 
@@ -22,7 +22,7 @@ class PianoKeyboard(QWidget):
         self._pixels_per_semitone = 14.0
         self._scale_root = 0
         self._scale_mask = 0
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self.setFixedWidth(DARK.metrics.keyboard_width)
 
     def set_theme(self, theme: Theme) -> None:

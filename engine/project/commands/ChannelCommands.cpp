@@ -251,6 +251,39 @@ bool RenameChannel::coalesceWith(const Command& next) {
     return true;
 }
 
+// --- SetVoicebank -------------------------------------------------------------
+
+SetVoicebank::SetVoicebank(core::ChannelId id, std::string folder)
+    : m_id(id), m_folder(std::move(folder)) {}
+
+void SetVoicebank::apply(Project& project) {
+    Channel* channel = project.find(m_id);
+    if (channel == nullptr) {
+        return;
+    }
+    m_previous = channel->instrument.voicebank;
+    channel->instrument.voicebank = m_folder;
+}
+
+void SetVoicebank::revert(Project& project) {
+    Channel* channel = project.find(m_id);
+    if (channel != nullptr) {
+        channel->instrument.voicebank = m_previous;
+    }
+}
+
+std::string_view SetVoicebank::name() const noexcept {
+    return "Set voicebank";
+}
+
+CommandId SetVoicebank::kind() const noexcept {
+    return CommandId::kSetInstrument;
+}
+
+DirtyMask SetVoicebank::dirty() const noexcept {
+    return dirty::kChannels;
+}
+
 // --- SetChannelColor ---------------------------------------------------------
 
 SetChannelColor::SetChannelColor(core::ChannelId id, Color color) : m_id(id), m_color(color) {}

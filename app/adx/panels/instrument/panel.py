@@ -152,7 +152,17 @@ class InstrumentPanel(DockPanel):
             self, "Load preset", "", "adX presets (*.adxpreset)"
         )
         if path and self.channel:
-            self.session.call(self.session.require().apply_preset, self.channel, path)
+            from adx import voicebank
+
+            project = self.session.require()
+            with self.session.group(f"Apply {path.rsplit('/', 1)[-1]}"):
+                self.session.call(
+                    voicebank.apply_preset,
+                    project,
+                    self.channel,
+                    path,
+                    self.session.build_and_execute,
+                )
 
     def apply_theme(self, theme: Theme) -> None:
         """Nothing themed beyond the stylesheet."""

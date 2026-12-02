@@ -1,0 +1,11 @@
+# phase_17.md: Lo-Fi Room. An effect-only rack.
+[RACK]
+NAME="Lo-Fi Room"
+PACK=ambient
+CATEGORY=Chain/Space
+TAGS=room, lofi
+VERSION=1
+
+[CHAIN]
+SLOT Hall size=0.35 decay=0.8 mix=0.3
+SLOT Bitcrush bits=14 mix=0.2

@@ -1,0 +1,17 @@
+# phase_14.md: Latex Perc.
+[PRESET]
+NAME="Latex Perc"
+TYPE=physical
+PACK=hyperpop
+CATEGORY=Drums/Perc
+TAGS=metallic, sophie, perc
+ROOT_HINT=C4
+
+[PARAMS]
+level=-9.12
+model=2
+modes.table=13
+exciter.hardness=0.85
+modes.decay=0.35
+pitchEnv.amount=7
+pitchEnv.time=0.015

@@ -1,0 +1,21 @@
+# phase_16.md: Orchestral FX Perc Vibrato. Vibrato. One kit of the one-shots; castanets are the short clap fallback (gap).
+[PRESET]
+NAME="Orchestral FX Perc Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, vibrato, sampled
+ROOT_HINT=C4
+FALLBACK="classical/Orchestral FX Perc (Synth)"
+
+[PARAMS]
+gain=3.51
+env.attack=0.004
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraslap/Legacy/vibraslap_rr1.wav" key=60 root=60 vel=0..127 start=643 gain=19.852957 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraslap/Legacy/vibraslap_rr3.wav" key=60 root=60 vel=0..127 gain=19.296963 rr=1:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraslap/Legacy/vibraslap_rr2.wav" key=60 root=60 vel=0..127 start=575 gain=18.79006 rr=1:2
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraslap/Legacy/vibraslap_rr4.wav" key=60 root=60 vel=0..127 gain=22.508596 rr=1:3

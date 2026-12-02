@@ -1,0 +1,210 @@
+{
+  "bass/frenchcore-bass.adxrack": {
+    "@trim": -7.76
+  },
+  "bass/hard-dance-offbeat.adxrack": {
+    "@trim": 3.43
+  },
+  "bass/hardstyle-sub.adxrack": {
+    "sub": 2.63
+  },
+  "bass/jumpstyle-bass.adxrack": {
+    "@trim": 13.05
+  },
+  "bass/reese-rumble.adxrack": {
+    "@trim": -0.76
+  },
+  "bass/tekk-bass-rolling.adxrack": {
+    "@trim": 18.25
+  },
+  "bass/tekk-bass.adxrack": {
+    "@trim": 16.03
+  },
+  "fx/atmos-choir.adxrack": {
+    "choir": -9.38
+  },
+  "fx/countdown-blip.adxpreset": {
+    "level": -1.99
+  },
+  "fx/kick-crash.adxrack": {
+    "crash": 6.31,
+    "drop": 3.31
+  },
+  "fx/reverse-kick-fx.adxrack": {
+    "@trim": 13.03,
+    "click": -8.0,
+    "punch": -4.0
+  },
+  "fx/riser-hardstyle.adxrack": {
+    "noise": -2.95,
+    "pitch": -8.95
+  },
+  "fx/screech-riser.adxrack": {
+    "@trim": 0.0
+  },
+  "keys/fm-rave-piano.adxpreset": {
+    "level": -8.78
+  },
+  "keys/happy-hardcore-piano-bright.adxrack": {
+    "@trim": 7.5
+  },
+  "keys/happy-hardcore-piano.adxpreset": {
+    "gain": 3.17
+  },
+  "keys/piano-stab.adxrack": {
+    "@trim": 6.76
+  },
+  "kicks/euphoric-kick-long.adxrack": {
+    "@trim": 15.24,
+    "click": -8.0,
+    "punch": -4.0
+  },
+  "kicks/euphoric-kick.adxrack": {
+    "@trim": 16.42,
+    "click": -8.0,
+    "punch": -4.0
+  },
+  "kicks/frenchcore-kick.adxrack": {
+    "@trim": 5.09,
+    "punch": -4.0,
+    "resonance": -10.0
+  },
+  "kicks/gabber-kick.adxrack": {
+    "@trim": 13.19
+  },
+  "kicks/gated-kick.adxrack": {
+    "@trim": -1.14,
+    "click": -6.0,
+    "punch": -4.0
+  },
+  "kicks/happy-hardcore-kick.adxrack": {
+    "@trim": 2.69,
+    "click": -3.0,
+    "punch": -4.0
+  },
+  "kicks/hard-dance-kick.adxrack": {
+    "@trim": 16.58,
+    "click": -8.0,
+    "punch": -4.0
+  },
+  "kicks/hardtekk-kick.adxrack": {
+    "@trim": 23.93,
+    "click": -8.0,
+    "punch": -4.0
+  },
+  "kicks/jumpstyle-kick.adxrack": {
+    "@trim": 13.89
+  },
+  "kicks/raw-kick-long.adxrack": {
+    "@trim": -1.5,
+    "click": -6.0,
+    "punch": -4.0
+  },
+  "kicks/raw-kick.adxrack": {
+    "@trim": -1.03,
+    "click": -6.0,
+    "punch": -4.0
+  },
+  "kicks/reverse-bass.adxrack": {
+    "@trim": -2.52
+  },
+  "kicks/synth-kick.adxpreset": {
+    "level": 5.32
+  },
+  "kicks/tok-kick.adxrack": {
+    "@trim": 19.94,
+    "click": -2.0,
+    "punch": -4.0
+  },
+  "kicks/uk-hardcore-kick.adxrack": {
+    "@trim": 16.2,
+    "click": -6.0,
+    "punch": -4.0
+  },
+  "kicks/uptempo-kick.adxrack": {
+    "@trim": -5.51,
+    "click": -6.0,
+    "punch": -4.0
+  },
+  "kicks/zaag-kick.adxrack": {
+    "@trim": -5.32,
+    "click": -6.0,
+    "punch": -4.0
+  },
+  "leads/air-screech.adxrack": {
+    "@trim": -3.87
+  },
+  "leads/chip-lead.adxrack": {},
+  "leads/euphoric-chords.adxrack": {
+    "@trim": 2.35,
+    "air": -9.0,
+    "noise": -18.0
+  },
+  "leads/euphoric-lead.adxrack": {
+    "@trim": 2.22,
+    "air": -9.0,
+    "noise": -18.0
+  },
+  "leads/euphoric-pad.adxrack": {
+    "@trim": -2.92,
+    "air": -9.0,
+    "noise": -18.0
+  },
+  "leads/euphoric-pluck.adxrack": {
+    "@trim": 2.09,
+    "air": -9.0,
+    "noise": -18.0
+  },
+  "leads/fm-screech.adxrack": {
+    "@trim": -0.6
+  },
+  "leads/frenchcore-lead.adxrack": {
+    "@trim": -9.61
+  },
+  "leads/gabber-alarm.adxrack": {
+    "@trim": -15.42
+  },
+  "leads/happy-supersaw-stab.adxrack": {
+    "@trim": 6.81,
+    "air": -9.0,
+    "noise": -18.0
+  },
+  "leads/hoover-heavy.adxrack": {
+    "high": -9.15,
+    "low": -7.15,
+    "mid": -3.15,
+    "sine": -9.15
+  },
+  "leads/hoover-juno-a.adxrack": {
+    "high": -9.38,
+    "low": -7.38,
+    "mid": -3.38
+  },
+  "leads/hoover-juno-b.adxrack": {
+    "high": -6.0,
+    "low": -4.0
+  },
+  "leads/jumpstyle-square.adxrack": {
+    "@trim": 2.1
+  },
+  "leads/laser.adxrack": {
+    "saw": 5.82
+  },
+  "leads/mentasm-stab.adxrack": {
+    "high": -4.41,
+    "low": -2.41,
+    "mid": 1.59
+  },
+  "leads/pitch-dive-screech.adxrack": {
+    "@trim": 0.56
+  },
+  "leads/rave-organ-stab.adxrack": {
+    "organ": -8.77
+  },
+  "leads/rawstyle-screech.adxrack": {
+    "@trim": 0.75
+  },
+  "leads/trashwave-screech.adxrack": {
+    "@trim": -3.74
+  }
+}

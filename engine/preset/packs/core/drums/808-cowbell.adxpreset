@@ -1,14 +1,17 @@
-# phase_13.md 4.1: 808 Cowbell.
+# phase_13.md 4.1: 808 Cowbell. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Cowbell"
 TYPE=drumsynth
 PACK=core
 CATEGORY=Drums/Perc
 TAGS=808, cowbell, phonk, melodic
+ROOT_HINT=C4
 
 [PARAMS]
-level=1.82
+level=-1.59
 model=6
 character=0
-decay=0.25
+decay=0.6364
+tone=0.1381
 keyTrack=1
+tune=0

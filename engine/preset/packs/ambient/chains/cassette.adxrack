@@ -1,0 +1,11 @@
+# phase_17.md: Cassette. An effect-only rack.
+[RACK]
+NAME="Cassette"
+PACK=ambient
+CATEGORY=Chain/Bus
+TAGS=tape, cassette
+VERSION=1
+
+[CHAIN]
+SLOT Tape wow.depth=0.5 flutter.depth=0.35 saturation=0.5 age=0.8 hiss=0.1
+SLOT Filter type=1 cutoff=9000

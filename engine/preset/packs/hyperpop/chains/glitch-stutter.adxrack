@@ -1,0 +1,11 @@
+# phase_14.md: Glitch Stutter. An effect-only rack.
+[RACK]
+NAME="Glitch Stutter"
+PACK=hyperpop
+CATEGORY=Chain/Bus
+TAGS=glitch, stutter
+VERSION=1
+
+[CHAIN]
+SLOT GrossBeat pattern=5 length=1 depth=1
+SLOT VolumeShaper length=0 shape=0 depth=0.7

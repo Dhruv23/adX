@@ -1,0 +1,17 @@
+# phase_19.md: Robotic. Tuned for Kasane Teto; other banks may want gender or breathiness moved.
+[PRESET]
+NAME="Robotic"
+TYPE=voice
+PACK=vocal
+CATEGORY=Choir/Vocal
+TAGS=voice, utau, robotic, hard tune
+ROOT_HINT=C4
+
+[PARAMS]
+level=-8.09
+gender=0
+breathiness=20
+peakCompression=100
+vibrato.depth=0
+vibrato.rate=5.5
+vibrato.delay=0.3

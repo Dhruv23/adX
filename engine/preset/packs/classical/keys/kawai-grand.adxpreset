@@ -1,0 +1,238 @@
+# phase_16.md: Kawai Grand. Sustain.
+[PRESET]
+NAME="Kawai Grand"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, sustain, sampled
+ROOT_HINT=E4
+FALLBACK="classical/Kawai Grand (Synth)"
+
+[PARAMS]
+gain=5.16
+env.attack=0.004
+env.release=0.4
+
+[ZONES]
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#-1_v2_rr1_Player.wav" key=21..23 root=22 vel=0..65 tune=81 gain=21.839388
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#-1_v3_rr1_Player.wav" key=21..23 root=22 vel=66..99 gain=10.368743
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#-1_v4_rr1_Player.wav" key=21..23 root=22 vel=100..127 gain=1.525999
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v1_rr1_Player.wav" key=24..25 root=24 vel=0..54 start=122 tune=10.0 gain=34.950783
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v2_rr1_Player.wav" key=24..25 root=24 vel=55..83 tune=10.0 gain=20.900335
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v3_rr1_Player.wav" key=24..25 root=24 vel=84..106 tune=10.0 gain=9.579039
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v4_rr1_Player.wav" key=24..25 root=24 vel=107..127 tune=9.0 gain=2.004889
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#0_v1_rr1_Player.wav" key=26..28 root=27 vel=0..54 start=12 tune=19.0 gain=31.82813
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#0_v2_rr1_Player.wav" key=26..28 root=27 vel=55..83 tune=19.0 gain=23.296688
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#0_v3_rr1_Player.wav" key=26..28 root=27 vel=84..106 start=41 tune=18.0 gain=10.197922
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#0_v4_rr1_Player.wav" key=26..28 root=27 vel=107..127 start=19 tune=16.5 gain=3.920419
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#0_v1_rr1_Player.wav" key=29..31 root=30 vel=0..54 tune=7.0 gain=25.26882
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#0_v2_rr1_Player.wav" key=29..31 root=30 vel=55..83 tune=7.0 gain=18.664722
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#0_v3_rr1_Player.wav" key=29..31 root=30 vel=84..106 tune=6.5 gain=9.286635
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#0_v4_rr1_Player.wav" key=29..31 root=30 vel=107..127 tune=6.0 gain=2.804685
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A0_v1_rr1_Player.wav" key=32..34 root=33 vel=0..54 tune=5.0 gain=29.55867
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A0_v2_rr1_Player.wav" key=32..34 root=33 vel=55..83 tune=4.0 gain=17.284496
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A0_v3_rr1_Player.wav" key=32..34 root=33 vel=84..106 tune=4.0 gain=7.073447
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A0_v4_rr1_Player.wav" key=32..34 root=33 vel=107..127 tune=3.5 gain=0.378294
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v1_rr1_Player.wav" key=35..37 root=36 vel=0..54 tune=12.5 gain=35.923733
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v2_rr1_Player.wav" key=35..37 root=36 vel=55..83 tune=12.5 gain=23.510525
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v3_rr1_Player.wav" key=35..37 root=36 vel=84..106 tune=12.0 gain=8.413683
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v4_rr1_Player.wav" key=35..37 root=36 vel=107..127 tune=11.5 gain=5.142279
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#1_v1_rr1_Player.wav" key=38..40 root=39 vel=0..54 tune=8.5 gain=32.042953
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#1_v2_rr1_Player.wav" key=38..40 root=39 vel=55..83 start=29 tune=8.5 gain=23.740416
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#1_v3_rr1_Player.wav" key=38..40 root=39 vel=84..106 tune=8.5 gain=9.676535
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#1_v4_rr1_Player.wav" key=38..40 root=39 vel=107..127 tune=8.0 gain=4.667401
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#1_v1_rr1_Player.wav" key=41..43 root=42 vel=0..54 tune=3.5 gain=28.104141
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#1_v2_rr1_Player.wav" key=41..43 root=42 vel=55..83 gain=17.866701 tune=4.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#1_v3_rr1_Player.wav" key=41..43 root=42 vel=84..106 gain=6.638552
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#1_v4_rr1_Player.wav" key=41..43 root=42 vel=107..127 gain=2.110978
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A1_v1_rr1_Player.wav" key=44..46 root=45 vel=0..54 tune=7.0 gain=29.975782
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A1_v2_rr1_Player.wav" key=44..46 root=45 vel=55..83 start=8 tune=5.0 gain=17.146194
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A1_v3_rr1_Player.wav" key=44..46 root=45 vel=84..106 gain=5.607244 tune=4.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A1_v4_rr1_Player.wav" key=44..46 root=45 vel=107..127 gain=1.249936 tune=4.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v1_rr1_Player.wav" key=47..49 root=48 vel=0..54 start=13 tune=5.0 gain=30.30452
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v2_rr1_Player.wav" key=47..49 root=48 vel=55..83 gain=19.134562
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v3_rr1_Player.wav" key=47..49 root=48 vel=84..106 gain=7.76506
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v4_rr1_Player.wav" key=47..49 root=48 vel=107..127 tune=3.5 gain=6.263698
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D2_v1_rr1_Player.wav" key=50..51 root=50 vel=0..54 tune=4.5 gain=34.6808
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D2_v2_rr1_Player.wav" key=50..51 root=50 vel=55..83 tune=4.0 gain=19.862661
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D2_v3_rr1_Player.wav" key=50..51 root=50 vel=84..106 tune=3.5 gain=6.842527
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D2_v4_rr1_Player.wav" key=50..51 root=50 vel=107..127 tune=3.5 gain=3.361686
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v1_rr1_Player.wav" key=52..53 root=52 vel=0..54 tune=5.0 gain=28.524275
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v2_rr1_Player.wav" key=52..53 root=52 vel=55..83 tune=5.5 gain=18.87808
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v3_rr1_Player.wav" key=52..53 root=52 vel=84..106 gain=4.197586 tune=4.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v4_rr1_Player.wav" key=52..53 root=52 vel=107..127 tune=4.5 gain=1.449978
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#2_v1_rr1_Player.wav" key=54..55 root=54 vel=0..54 gain=35.038937
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#2_v2_rr1_Player.wav" key=54..55 root=54 vel=55..83 gain=27.445576
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#2_v3_rr1_Player.wav" key=54..55 root=54 vel=84..106 gain=5.651899
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#2_v4_rr1_Player.wav" key=54..55 root=54 vel=107..127 gain=3.184964
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v1_rr1_Player.wav" key=56..57 root=56 vel=0..54 gain=41.453472 tune=4.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v2_rr1_Player.wav" key=56..57 root=56 vel=55..83 tune=3.5 gain=29.339401
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v3_rr1_Player.wav" key=56..57 root=56 vel=84..106 gain=8.925344
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v4_rr1_Player.wav" key=56..57 root=56 vel=107..127 gain=5.684761
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#2_v1_rr1_Player.wav" key=58..59 root=58 vel=0..54 tune=5.5 gain=29.621038
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#2_v2_rr1_Player.wav" key=58..59 root=58 vel=55..83 start=9 tune=5.0 gain=19.402016
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#2_v3_rr1_Player.wav" key=58..59 root=58 vel=84..106 tune=3.5 gain=5.817463
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#2_v4_rr1_Player.wav" key=58..59 root=58 vel=107..127 gain=2.571727
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v1_rr1_Player.wav" key=60..61 root=60 vel=0..54 tune=3.5 gain=33.589725
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v2_rr1_Player.wav" key=60..61 root=60 vel=55..83 tune=3.5 gain=19.087673
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v3_rr1_Player.wav" key=60..61 root=60 vel=84..106 start=500 gain=7.169652
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v4_rr1_Player.wav" key=60..61 root=60 vel=107..127 start=500 gain=2.633245
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D3_v1_rr1_Player.wav" key=62..63 root=62 vel=0..54 start=31 tune=10.0 gain=43.216076
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D3_v2_rr1_Player.wav" key=62..63 root=62 vel=55..83 tune=10.0 gain=27.30109
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D3_v3_rr1_Player.wav" key=62..63 root=62 vel=84..106 gain=11.104181 tune=7.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D3_v4_rr1_Player.wav" key=62..63 root=62 vel=107..127 tune=6.5 gain=7.79512
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v1_rr1_Player.wav" key=64..65 root=64 vel=0..54 tune=7.5 gain=39.163586
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v2_rr1_Player.wav" key=64..65 root=64 vel=55..83 tune=7.0 gain=20.728455
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v3_rr1_Player.wav" key=64..65 root=64 vel=84..106 tune=5.0 gain=4.541133
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v4_rr1_Player.wav" key=64..65 root=64 vel=107..127 tune=5.5 gain=1.96678
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#3_v1_rr1_Player.wav" key=66..67 root=66 vel=0..54 tune=7.5 gain=40.668922
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#3_v2_rr1_Player.wav" key=66..67 root=66 vel=55..83 tune=7.5 gain=20.91923
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#3_v3_rr1_Player.wav" key=66..67 root=66 vel=84..106 tune=6.5 gain=5.780529
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#3_v4_rr1_Player.wav" key=66..67 root=66 vel=107..127 tune=5.5 gain=0.093811
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v1_rr1_Player.wav" key=68..69 root=68 vel=0..54 start=21 tune=3.5 gain=33.830173
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v2_rr1_Player.wav" key=68..69 root=68 vel=55..83 gain=23.402498
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v3_rr1_Player.wav" key=68..69 root=68 vel=84..106 tune=-4.0 gain=7.708984
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v4_rr1_Player.wav" key=68..69 root=68 vel=107..127 gain=2.494582
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#3_v1_rr1_Player.wav" key=70..71 root=70 vel=0..54 tune=6.5 gain=41.17207
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#3_v2_rr1_Player.wav" key=70..71 root=70 vel=55..83 tune=6.5 gain=30.115845
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#3_v3_rr1_Player.wav" key=70..71 root=70 vel=84..106 start=500 tune=3.5 gain=11.869994
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#3_v4_rr1_Player.wav" key=70..71 root=70 vel=107..127 start=500 tune=3.5 gain=6.610338
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v1_rr1_Player.wav" key=72..73 root=72 vel=0..54 gain=36.00089
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v2_rr1_Player.wav" key=72..73 root=72 vel=55..83 tune=3.5 gain=19.829626
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v3_rr1_Player.wav" key=72..73 root=72 vel=84..106 gain=8.582979
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v4_rr1_Player.wav" key=72..73 root=72 vel=107..127 gain=1.525515
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D4_v1_rr1_Player.wav" key=74..75 root=74 vel=0..54 gain=42.493572
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D4_v2_rr1_Player.wav" key=74..75 root=74 vel=55..83 gain=16.54574
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D4_v3_rr1_Player.wav" key=74..75 root=74 vel=84..106 gain=6.115904
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D4_v4_rr1_Player.wav" key=74..75 root=74 vel=107..127 gain=-3.131871
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v1_rr1_Player.wav" key=76..77 root=76 vel=0..54 gain=39.034138
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v2_rr1_Player.wav" key=76..77 root=76 vel=55..83 gain=25.41122
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v3_rr1_Player.wav" key=76..77 root=76 vel=84..106 gain=8.725338
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v4_rr1_Player.wav" key=76..77 root=76 vel=107..127 gain=2.667019
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#4_v1_rr1_Player.wav" key=78..79 root=78 vel=0..54 start=15 gain=41.583157
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#4_v2_rr1_Player.wav" key=78..79 root=78 vel=55..83 gain=30.756353
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#4_v3_rr1_Player.wav" key=78..79 root=78 vel=84..106 gain=8.227426
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#4_v4_rr1_Player.wav" key=78..79 root=78 vel=107..127 tune=-4.0 gain=1.664776
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v1_rr1_Player.wav" key=80..81 root=80 vel=0..54 gain=45.801754
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v2_rr1_Player.wav" key=80..81 root=80 vel=55..83 gain=37.365578
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v3_rr1_Player.wav" key=80..81 root=80 vel=84..106 gain=13.5014
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v4_rr1_Player.wav" key=80..81 root=80 vel=107..127 gain=3.98282
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#4_v1_rr1_Player.wav" key=82 root=82 vel=0..65 tune=-3.5 gain=36.39744
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#4_v2_rr1_Player.wav" key=82 root=82 vel=66..99 tune=-3.5 gain=26.459402
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#4_v3_rr1_Player.wav" key=82 root=82 vel=100..127 tune=-3.5 gain=8.407723
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_B4_v3_rr1_Player.wav" key=83 root=83 vel=0..127 tune=-4.5 gain=11.281442
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v1_rr1_Player.wav" key=84..85 root=84 vel=0..54 gain=31.884073
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v2_rr1_Player.wav" key=84..85 root=84 vel=55..83 gain=15.687743
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v3_rr1_Player.wav" key=84..85 root=84 vel=84..106 gain=2.862177
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v4_rr1_Player.wav" key=84..85 root=84 vel=107..127 gain=-0.173042
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#5_v2_rr1_Player.wav" key=86..88 root=87 vel=0..83 gain=23.993893
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#5_v3_rr1_Player.wav" key=86..88 root=87 vel=84..106 tune=3.5 gain=12.184266
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#5_v4_rr1_Player.wav" key=86..88 root=87 vel=107..127 gain=6.222417
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#5_v2_rr1_Player.wav" key=89..91 root=90 vel=0..83 gain=23.015978
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#5_v3_rr1_Player.wav" key=89..91 root=90 vel=84..106 gain=7.068024
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#5_v4_rr1_Player.wav" key=89..91 root=90 vel=107..127 gain=1.142036
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A5_v2_rr1_Player.wav" key=92..94 root=93 vel=0..83 gain=22.561737
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A5_v3_rr1_Player.wav" key=92..94 root=93 vel=84..106 gain=9.216527
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A5_v4_rr1_Player.wav" key=92..94 root=93 vel=107..127 gain=5.809594
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v1_rr1_Player.wav" key=95..97 root=96 vel=0..54 gain=36.45892
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v2_rr1_Player.wav" key=95..97 root=96 vel=55..83 gain=14.403192
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v3_rr1_Player.wav" key=95..97 root=96 vel=84..106 gain=2.975836
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v4_rr1_Player.wav" key=95..97 root=96 vel=107..127 gain=1.656427
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#6_v2_rr1_Player.wav" key=98..100 root=99 vel=0..83 tune=-6.0 gain=20.127586
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#6_v3_rr1_Player.wav" key=98..100 root=99 vel=84..106 tune=-5.5 gain=9.129479
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_D#6_v4_rr1_Player.wav" key=98..100 root=99 vel=107..127 gain=5.090563
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#6_v3_rr1_Player.wav" key=101..102 root=102 vel=0..83 tune=-12.0 gain=10.074102
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_F#6_v4_rr1_Player.wav" key=101..102 root=102 vel=84..127 gain=6.443251 tune=-8.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G6_v2_rr1_Player.wav" key=103..104 root=103 vel=0..127 gain=18.516851 tune=-6.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A6_v1_rr1_Player.wav" key=105..106 root=105 vel=0..54 gain=40.569763
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A6_v2_rr1_Player.wav" key=105..106 root=105 vel=55..83 gain=17.243853 tune=9.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A6_v3_rr1_Player.wav" key=105..106 root=105 vel=84..106 gain=7.157161 tune=9.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A6_v4_rr1_Player.wav" key=105..106 root=105 vel=107..127 tune=8.5 gain=4.909673
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v1_rr1_Player.wav" key=107..109 root=108 vel=0..54 gain=28.696638
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v2_rr1_Player.wav" key=107..109 root=108 vel=55..83 gain=21.385057
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v3_rr1_Player.wav" key=107..109 root=108 vel=84..106 gain=5.32497
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v4_rr1_Player.wav" key=107..109 root=108 vel=107..127 tune=-4.5 gain=1.917036
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A#-1_v2_rr1_Player.wav" key=21..23 root=22 vel=0..65 gain=5.789155 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A#-1_v3_rr1_Player.wav" key=21..23 root=22 vel=66..99 tune=72 gain=-4.585154 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A#-1_v4_rr1_Player.wav" key=21..23 root=22 vel=100..127 tune=68 gain=0.880717 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C0_v2_rr1_Player.wav" key=24..25 root=24 vel=0..65 tune=-26 gain=9.389691 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C0_v3_rr1_Player.wav" key=24..25 root=24 vel=66..99 tune=-13 gain=-5.841294 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C0_v4_rr1_Player.wav" key=24..25 root=24 vel=100..127 tune=-18 gain=2.597919 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#0_v2_rr1_Player.wav" key=26..28 root=27 vel=0..65 tune=-77 gain=9.300019 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#0_v3_rr1_Player.wav" key=26..28 root=27 vel=66..99 tune=-22 gain=0.085036 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#0_v4_rr1_Player.wav" key=26..28 root=27 vel=100..127 tune=-21 gain=-6.080903 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#0_v2_rr1_Player.wav" key=29..31 root=30 vel=0..65 tune=-80 gain=12.371708 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#0_v3_rr1_Player.wav" key=29..31 root=30 vel=66..99 tune=-11 gain=-1 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#0_v4_rr1_Player.wav" key=29..31 root=30 vel=100..127 tune=-8 gain=-6.481525 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A0_v2_rr1_Player.wav" key=32..34 root=33 vel=0..65 tune=-23 gain=12.59275 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A0_v3_rr1_Player.wav" key=32..34 root=33 vel=66..99 tune=-21 gain=-7.04889 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A0_v4_rr1_Player.wav" key=32..34 root=33 vel=100..127 tune=-10 gain=-6.872536 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C1_v2_rr1_Player.wav" key=35..37 root=36 vel=0..65 gain=12.26707 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C1_v3_rr1_Player.wav" key=35..37 root=36 vel=66..99 tune=-20 gain=0.554564 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C1_v4_rr1_Player.wav" key=35..37 root=36 vel=100..127 tune=-4 gain=-3.909714 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#1_v2_rr1_Player.wav" key=38..40 root=39 vel=0..65 tune=-3 gain=12.755435 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#1_v3_rr1_Player.wav" key=38..40 root=39 vel=66..99 gain=4.332663 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#1_v4_rr1_Player.wav" key=38..40 root=39 vel=100..127 tune=5 gain=-5.79945 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#1_v2_rr1_Player.wav" key=41..43 root=42 vel=0..65 tune=-2 gain=6.252359 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#1_v3_rr1_Player.wav" key=41..43 root=42 vel=66..99 tune=-11 gain=-4 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#1_v4_rr1_Player.wav" key=41..43 root=42 vel=100..127 tune=-6 gain=-8.201443 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A1_v2_rr1_Player.wav" key=44..46 root=45 vel=0..65 tune=-10 gain=10.294896 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A1_v3_rr1_Player.wav" key=44..46 root=45 vel=66..99 tune=-5 gain=-1.324133 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A1_v4_rr1_Player.wav" key=44..46 root=45 vel=100..127 tune=-5 gain=-9.06386 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C2_v2_rr1_Player.wav" key=47..49 root=48 vel=0..65 tune=-10 gain=13.183509 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C2_v3_rr1_Player.wav" key=47..49 root=48 vel=66..99 tune=-9 gain=3.871622 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C2_v4_rr1_Player.wav" key=47..49 root=48 vel=100..127 tune=-5 gain=-6.39898 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D2_v2_rr1_Player.wav" key=50 root=50 vel=0..83 tune=-8 gain=13.810426 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D2_v3_rr1_Player.wav" key=50 root=50 vel=84..127 tune=-5 gain=1.203714 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#2_v3_rr1_Player.wav" key=51 root=51 vel=0..83 tune=-14 gain=0.959567 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#2_v4_rr1_Player.wav" key=51 root=51 vel=84..127 tune=-8 gain=-5.358626 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_E2_v2_rr1_Player.wav" key=52..53 root=52 vel=0..83 tune=-6 gain=3.471023 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_E2_v3_rr1_Player.wav" key=52..53 root=52 vel=84..127 tune=-5 gain=-1 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#2_v2_rr1_Player.wav" key=54..55 root=54 vel=0..65 tune=-10 gain=18.019375 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#2_v3_rr1_Player.wav" key=54..55 root=54 vel=66..99 gain=2.807412 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#2_v4_rr1_Player.wav" key=54..55 root=54 vel=100..127 tune=-1 gain=-5 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_G#2_v2_rr1_Player.wav" key=56 root=56 vel=0..83 tune=-7 gain=18.106003 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_G#2_v3_rr1_Player.wav" key=56 root=56 vel=84..127 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A2_v4_rr1_Player.wav" key=57 root=57 vel=0..127 gain=-11.493906 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A#2_v2_rr1_Player.wav" key=58..59 root=58 vel=0..83 tune=-4 gain=7.001435 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A#2_v3_rr1_Player.wav" key=58..59 root=58 vel=84..127 tune=-4 gain=-1.534394 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C3_v2_rr1_Player.wav" key=60..61 root=60 vel=0..65 tune=-11 gain=10.620343 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C3_v3_rr1_Player.wav" key=60..61 root=60 vel=66..99 tune=-4 gain=-3 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C3_v4_rr1_Player.wav" key=60..61 root=60 vel=100..127 tune=-3 gain=-4 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D3_v2_rr1_Player.wav" key=62 root=62 vel=0..83 gain=5.891759 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D3_v3_rr1_Player.wav" key=62 root=62 vel=84..127 tune=-1 gain=4.801559 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#3_v4_rr1_Player.wav" key=63 root=63 vel=0..127 tune=-2 gain=1.533578 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_E3_v2_rr1_Player.wav" key=64..65 root=64 vel=0..83 tune=4 gain=8.645267 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_E3_v3_rr1_Player.wav" key=64..65 root=64 vel=84..127 tune=1 gain=-1.843863 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#3_v2_rr1_Player.wav" key=66..67 root=66 vel=0..65 tune=-7 gain=7.346029 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#3_v3_rr1_Player.wav" key=66..67 root=66 vel=66..99 tune=-3 gain=-5.381328 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#3_v4_rr1_Player.wav" key=66..67 root=66 vel=100..127 tune=-11 gain=-9.438571 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_G#3_v2_rr1_Player.wav" key=68 root=68 vel=0..83 tune=-7 gain=7.996301 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_G#3_v3_rr1_Player.wav" key=68 root=68 vel=84..127 tune=-4 gain=-2.589577 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A3_v4_rr1_Player.wav" key=69 root=69 vel=0..127 tune=-9 gain=-3.195032 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A#3_v2_rr1_Player.wav" key=70..71 root=70 vel=0..83 tune=-7 gain=6.475573 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A#3_v3_rr1_Player.wav" key=70..71 root=70 vel=84..127 tune=-7 gain=3.091442 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C4_v2_rr1_Player.wav" key=72..73 root=72 vel=0..65 tune=-32 gain=9.879569 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C4_v3_rr1_Player.wav" key=72..73 root=72 vel=66..99 tune=-24 gain=3.708645 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C4_v4_rr1_Player.wav" key=72..73 root=72 vel=100..127 tune=-19 gain=-3.573204 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D4_v2_rr1_Player.wav" key=74..75 root=74 vel=0..65 gain=7.210296 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D4_v3_rr1_Player.wav" key=74..75 root=74 vel=66..99 tune=-12 gain=3.990273 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D4_v4_rr1_Player.wav" key=74..75 root=74 vel=100..127 tune=-5 gain=-11.089923 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_E4_v2_rr1_Player.wav" key=76..77 root=76 vel=0..65 tune=-14 gain=11.164955 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_E4_v3_rr1_Player.wav" key=76..77 root=76 vel=66..99 tune=-17 gain=7.714479 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_E4_v4_rr1_Player.wav" key=76..77 root=76 vel=100..127 tune=-5 gain=-3.04346 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#4_v2_rr1_Player.wav" key=78..79 root=78 vel=0..65 start=8 gain=4.707192 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#4_v3_rr1_Player.wav" key=78..79 root=78 vel=66..99 tune=-7 gain=-1.552081 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_F#4_v4_rr1_Player.wav" key=78..79 root=78 vel=100..127 tune=-2 gain=-4.669107 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_G#4_v2_rr1_Player.wav" key=80..81 root=80 vel=0..65 tune=-32 gain=6.392286 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_G#4_v3_rr1_Player.wav" key=80..81 root=80 vel=66..99 tune=-6 gain=0.987598 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_G#4_v4_rr1_Player.wav" key=80..81 root=80 vel=100..127 tune=-25 gain=0.597484 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_A#4_v2_rr1_Player.wav" key=82 root=82 vel=0..127 gain=6.039622 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_B4_v3_rr1_Player.wav" key=83 root=83 vel=0..83 tune=-21 gain=-5.651337 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_B4_v4_rr1_Player.wav" key=83 root=83 vel=84..127 gain=-6.944537 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C5_v2_rr1_Player.wav" key=84..85 root=84 vel=0..65 tune=-6 gain=5.889919 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C5_v3_rr1_Player.wav" key=84..85 root=84 vel=66..99 tune=-12 gain=9.202692 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_C5_v4_rr1_Player.wav" key=84..85 root=84 vel=100..127 tune=-1 gain=-1.867749 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#5_v2_rr1_Player.wav" key=86..88 root=87 vel=0..65 gain=9.045777 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#5_v3_rr1_Player.wav" key=86..88 root=87 vel=66..99 tune=-15 gain=6.846901 trigger=release rtdecay=4
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Kawai/Releases/GPiano_rel_D#5_v4_rr1_Player.wav" key=86..88 root=87 vel=100..127 tune=-9 gain=-0.354477 trigger=release rtdecay=4

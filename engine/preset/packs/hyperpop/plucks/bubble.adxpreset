@@ -1,0 +1,20 @@
+# phase_14.md: Bubble.
+[PRESET]
+NAME="Bubble"
+TYPE=va
+PACK=hyperpop
+CATEGORY=Pluck
+TAGS=bubble, sophie, pitch
+ROOT_HINT=C5
+
+[PARAMS]
+level=0.26
+osc1.wave=0
+osc2.level=0
+pitchEnv.amount=-12
+pitchEnv.time=0.04
+pitchEnv.curve=1
+env.attack=0.001
+env.decay=0.12
+env.sustain=0
+env.release=0.05

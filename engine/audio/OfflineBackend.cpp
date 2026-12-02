@@ -95,7 +95,12 @@ std::span<const float> OfflineBackend::renderFrames(std::uint64_t frames) {
         static_cast<std::size_t>(frames) * static_cast<std::size_t>(m_config.outputChannels);
     m_rendered.assign(totalSamples, 0.0F);
     if (m_loopback) {
-        m_history.reserve(m_history.size() + totalSamples);
+        // Geometric: reserving the exact size on every call copies the whole history
+        // each block, and a long offline run goes quadratic.
+        const std::size_t need = m_history.size() + totalSamples;
+        if (m_history.capacity() < need) {
+            m_history.reserve(std::max(need, m_history.capacity() * 2));
+        }
     }
 
     // The calling thread *is* the audio thread for the duration of a render.

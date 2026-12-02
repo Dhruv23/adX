@@ -1,0 +1,10 @@
+# phase_15.md: Drop Silence Cut. Silence for the last quarter of a bar: the breath before the drop.
+[RACK]
+NAME="Drop Silence Cut"
+PACK=hardcore
+CATEGORY=Chain/Bus
+TAGS=drop, silence, gate
+VERSION=1
+
+[CHAIN]
+SLOT VolumeShaper length=4 shape=0 steps=4095 depth=1

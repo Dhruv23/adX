@@ -1,0 +1,24 @@
+# phase_15.md: Gabber Alarm.
+[RACK]
+NAME="Gabber Alarm"
+PACK=hardcore
+CATEGORY=Lead
+TAGS=gabber, alarm, distorted
+TEMPO_HINT=180
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=2
+PARAM osc2.wave=1
+PARAM osc2.level=0.8
+PARAM pitchEnv.amount=7
+PARAM pitchEnv.time=0.05
+PARAM env.sustain=0.9
+
+[CHAIN]
+SLOT Distortion drive=24
+SLOT ParametricEq band1.type=4 band1.freq=200 band2.type=1 band2.freq=1500 band2.gain=4
+SLOT ParametricEq output=-15.42

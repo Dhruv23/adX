@@ -1,0 +1,34 @@
+# phase_15.md: Tekk Bass Rolling.
+[RACK]
+NAME="Tekk Bass Rolling"
+PACK=hardcore
+CATEGORY=Bass/Synth
+TAGS=tekk, rolling, 1/16
+TEMPO_HINT=165
+ROOT_HINT=F1
+VERSION=1
+
+[LAYER bass]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.wave=0
+PARAM osc2.octave=-1
+PARAM osc2.fine=0
+PARAM osc2.level=0.8
+PARAM filter.type=1
+PARAM filter.cutoff=700
+PARAM filter.keyTrack=0.5
+PARAM env.attack=0.002
+PARAM env.decay=0.08
+PARAM env.sustain=0.3
+PARAM env.release=0.05
+PARAM voice.mode=1
+
+[CHAIN]
+SLOT Overdrive drive=18 tone=3000 mode=1 level=-16
+SLOT ParametricEq output=18.25
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=6..30

@@ -1,0 +1,18 @@
+# phase_15.md: Countdown Blip.
+[PRESET]
+NAME="Countdown Blip"
+TYPE=fm
+PACK=hardcore
+CATEGORY=FX/Impact
+TAGS=blip, countdown
+ROOT_HINT=C5
+
+[PARAMS]
+level=-1.99
+algorithm=1
+op1.decay=0.1
+op1.sustain=0
+op2.ratio=2
+op2.level=0.4
+op2.decay=0.08
+op2.sustain=0

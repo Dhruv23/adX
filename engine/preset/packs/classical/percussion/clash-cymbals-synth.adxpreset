@@ -1,0 +1,13 @@
+# phase_16.md: Clash Cymbals (Synth). The fallback.
+[PRESET]
+NAME="Clash Cymbals (Synth)"
+TYPE=drumsynth
+PACK=classical
+CATEGORY=Drums/Cymbal
+TAGS=percussion, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=1.22
+model=7
+decay=3

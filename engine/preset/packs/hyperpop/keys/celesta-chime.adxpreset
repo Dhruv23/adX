@@ -1,0 +1,15 @@
+# phase_14.md: Celesta Chime.
+[PRESET]
+NAME="Celesta Chime"
+TYPE=physical
+PACK=hyperpop
+CATEGORY=Keys/Mallet
+TAGS=celesta, chime, glock
+ROOT_HINT=C5
+
+[PARAMS]
+level=-8.15
+model=2
+modes.table=5
+exciter.hardness=0.6
+modes.decay=1.8

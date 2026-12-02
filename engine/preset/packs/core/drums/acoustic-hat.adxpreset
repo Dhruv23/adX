@@ -9,7 +9,7 @@ FALLBACK="core/808 Closed Hat"
 PACK=core
 
 [PARAMS]
-gain=-1.59
+gain=3.89
 env.attack=0.004
 env.release=10
 

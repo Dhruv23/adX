@@ -1,0 +1,56 @@
+# phase_17.md: Aria Pan Echo.
+[RACK]
+NAME="Aria Pan Echo"
+PACK=ambient
+CATEGORY=Keys/Mallet
+TAGS=pan drum, ping pong, echo
+TEMPO_HINT=96
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER pan]
+TYPE=physical
+KEYS=0..127
+GAIN=5.70
+PARAM model=2
+PARAM modes.table=8
+PARAM exciter.hardness=0.2
+PARAM modes.decay=1.6
+PARAM modes.decayTilt=0.6
+PARAM env.release=1.5
+SLOT Filter type=1 cutoff=3000 resonance=0.05
+
+[LAYER aftersound]
+TYPE=va
+KEYS=0..127
+GAIN=-8.30
+PARAM osc1.wave=0
+PARAM osc1.octave=1
+PARAM osc1.semi=7
+PARAM osc2.level=0
+PARAM env.attack=0.002
+PARAM env.decay=2.56
+PARAM env.sustain=0
+PARAM env.release=2.4
+SLOT Filter type=1 cutoff=3000 resonance=0.05
+
+[LAYER coupling]
+TYPE=physical
+KEYS=0..127
+GAIN=-18.30
+PITCH=1200
+PARAM model=2
+PARAM modes.table=8
+PARAM exciter.hardness=0.2
+PARAM modes.decay=1.6
+PARAM modes.decayTilt=0.6
+PARAM env.release=1.5
+SLOT Filter type=1 cutoff=3000 resonance=0.05
+
+[CHAIN]
+SLOT ParametricEq band1.type=1 band1.freq=300 band1.gain=-2 band1.q=0.8
+SLOT Delay sync=5 feedback=0.45 pingPong=1 mix=0.35
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.9 decay=4.5

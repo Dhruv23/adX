@@ -53,4 +53,12 @@ Fetched by `tools/packs/fetch_libraries.py` into the user's library store at a p
 
 | Pack | Asset | Licence | Shipped | Credit |
 |---|---|---|---|---|
+| ambient | `lib://vcsl/` | CC0-1.0 | yes | Versilian Studios |
+| breakcore | `lib://vcsl/` | CC0-1.0 | yes | Versilian Studios |
+| breakcore | `lib://rendered/breakcore/` | CC0-1.0 | yes | adX (rendered) |
+| classical | `lib://vsco2ce/` | CC0-1.0 | yes | Versilian Studios |
+| classical | `lib://vcsl/` | CC0-1.0 | yes | Versilian Studios |
+| classical | `lib://salamander/` | CC-BY-3.0 | yes | Alexander Holm |
 | core | `lib://vcsl/` | CC0-1.0 | yes | Versilian Studios |
+| hardcore | `lib://salamander/` | CC-BY-3.0 | yes | Alexander Holm |
+| hardcore | `lib://rendered/hardcore/` | CC0-1.0 | yes | adX (rendered) |

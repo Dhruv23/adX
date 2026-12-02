@@ -1,0 +1,19 @@
+# phase_14.md: Plucked Synth Harp.
+[RACK]
+NAME="Plucked Synth Harp"
+PACK=hyperpop
+CATEGORY=Pluck
+TAGS=harp, pluck, physical
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER harp]
+TYPE=physical
+KEYS=0..127
+GAIN=6.80
+PARAM model=0
+PARAM string.brightness=0.8
+PARAM string.decay=2.5
+
+[CHAIN]
+SLOT Ensemble voices=3 mode=1 rate=0.4 depth=0.4

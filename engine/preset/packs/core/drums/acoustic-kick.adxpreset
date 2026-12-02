@@ -9,7 +9,7 @@ FALLBACK="core/909 Kick"
 PACK=core
 
 [PARAMS]
-gain=1.50
+gain=4.77
 env.attack=0.004
 env.release=2
 

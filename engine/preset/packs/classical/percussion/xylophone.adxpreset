@@ -1,0 +1,24 @@
+# phase_16.md: Xylophone. Sustain.
+[PRESET]
+NAME="Xylophone"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, sustain, sampled
+ROOT_HINT=D5
+FALLBACK="classical/Xylophone (Synth)"
+
+[PARAMS]
+gain=-3.49
+env.attack=0.005
+env.release=7
+
+[ZONES]
+ZONE "lib://vsco2ce/Percussion/Xylo/Xylo_Medium_C4_ff_01_far.wav" key=58..63 root=60 vel=0..127 gain=8 tune=-12.5
+ZONE "lib://vsco2ce/Percussion/Xylo/Xylo_Medium_C5_ff_01_far.wav" key=70..75 root=72 vel=0..127 gain=8 tune=-15.5
+ZONE "lib://vsco2ce/Percussion/Xylo/Xylo_Medium_C6_ff_01_far.wav" key=82..87 root=84 vel=0..127 gain=8 tune=-17.0
+ZONE "lib://vsco2ce/Percussion/Xylo/Xylo_Medium_C7_ff_01_far.wav" key=94..96 root=96 vel=0..127 gain=8 tune=-17.5
+ZONE "lib://vsco2ce/Percussion/Xylo/Xylo_Medium_G3_ff_01_far.wav" key=55..57 root=55 vel=0..127 gain=8 tune=-13.0
+ZONE "lib://vsco2ce/Percussion/Xylo/Xylo_Medium_G4_ff_01_far.wav" key=64..69 root=67 vel=0..127 gain=8 tune=-13.5
+ZONE "lib://vsco2ce/Percussion/Xylo/Xylo_Medium_G5_ff_01_far.wav" key=76..81 root=79 vel=0..127 gain=8 tune=-16.0
+ZONE "lib://vsco2ce/Percussion/Xylo/Xylo_Medium_G6_ff_01_far.wav" key=88..93 root=91 vel=0..127 gain=8 tune=-18.5

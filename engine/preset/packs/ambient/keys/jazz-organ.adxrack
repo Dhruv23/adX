@@ -1,0 +1,16 @@
+# phase_17.md: Jazz Organ.
+[RACK]
+NAME="Jazz Organ"
+PACK=ambient
+CATEGORY=Keys/Organ
+TAGS=organ, jazz, rotary
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER organ]
+PRESET="classical/Hammond 888"
+KEYS=0..127
+GAIN=-0.64
+
+[CHAIN]
+SLOT Rotary speed=0 drive=2

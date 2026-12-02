@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 909 Kick.
+# phase_13.md 4.1: 909 Kick. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="909 Kick"
 TYPE=drumsynth
@@ -7,11 +7,14 @@ CATEGORY=Drums/Kick
 TAGS=909, kick
 
 [PARAMS]
-level=-2.33
+level=-0.67
 model=0
 character=1
-pitchDrop=24
-pitchTime=0.025
-click=0.7
-decay=0.45
-drive=2
+pitchDrop=34
+pitchTime=0.035
+click=0.85
+decay=0.26
+drive=11
+sub=0.2355
+tone=0.5
+tune=0

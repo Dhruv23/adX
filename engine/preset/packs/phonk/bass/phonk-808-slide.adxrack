@@ -1,0 +1,34 @@
+# phase_19.md: Phonk 808 Slide.
+[RACK]
+NAME="Phonk 808 Slide"
+PACK=phonk
+CATEGORY=Bass/808
+TAGS=808, slide, glide
+TEMPO_HINT=150
+ROOT_HINT=G1
+VERSION=1
+
+[LAYER sub]
+PRESET="core/Sub Sine"
+KEYS=0..127
+GAIN=1.61
+SLOT Filter type=1 cutoff=120 resonance=0
+
+[LAYER mid]
+PRESET="core/808 Long Glide"
+KEYS=0..127
+GAIN=1.61
+PARAM glide=0.25
+PARAM voice.mode=2
+SLOT Overdrive drive=28 tone=4000 tightness=40 mode=1 level=-18
+SLOT Clipper mode=1 drive=8
+SLOT ParametricEq band1.type=4 band1.freq=300 band1.q=0.9
+
+[MACRO Drive]
+VALUE=0.5
+TARGET layer.mid.chain.1.drive range=12..40
+
+[MACRO Glide]
+VALUE=0.5
+TARGET layer.mid.glide range=0.05..0.4
+TARGET layer.sub.glide range=0.05..0.4

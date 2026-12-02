@@ -1,0 +1,25 @@
+# phase_16.md: Bass Clarinet (Synth). Known weak until a CC0 recording appears.
+[PRESET]
+NAME="Bass Clarinet (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, synthesized, known weak
+ROOT_HINT=G3
+
+[PARAMS]
+level=-2.38
+model=3
+tube.kind=1
+breath.pressure=0.85
+breath.noise=0.08
+reed.stiffness=0.4
+jet.ratio=0.32
+env.attack=0.04
+env.sustain=1
+env.release=0.15
+lfo1.rate=5
+lfo1.delay=0.4
+mod.1.source=3
+mod.1.dest=1
+mod.1.amount=0.002

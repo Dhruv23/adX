@@ -1,0 +1,47 @@
+# phase_16.md: Violin Solo Vibrato. Vibrato.
+[PRESET]
+NAME="Violin Solo Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, vibrato, sampled
+ROOT_HINT=D#5
+FALLBACK="classical/Violin Solo (Synth)"
+
+[PARAMS]
+gain=-4.57
+env.attack=0.001
+env.release=0.8
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_p.wav" key=56..58 root=57 vel=0..127 gain=21 xfout=54..70 tune=-6.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_p.wav" key=68..70 root=69 vel=0..127 gain=21 xfout=54..70 tune=-9.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_p.wav" key=80..82 root=81 vel=0..127 gain=21 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_p.wav" key=92..94 root=93 vel=0..127 gain=21 xfout=54..70 tune=4.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_p.wav" key=59..61 root=60 vel=0..127 tune=-21.5 gain=21 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_p.wav" key=71..73 root=72 vel=0..127 gain=21 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_p.wav" key=83..85 root=84 vel=0..127 gain=21 xfout=54..70 tune=-7.5
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_p.wav" key=95..96 root=96 vel=0..127 gain=21 xfout=54..70 tune=-4.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_p.wav" key=62..65 root=64 vel=0..127 gain=21 xfout=54..70 tune=-8.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_p.wav" key=74..77 root=76 vel=0..127 gain=21 xfout=54..70 tune=-6.5
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_p.wav" key=86..89 root=88 vel=0..127 gain=21 xfout=54..70 tune=-11.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_p.wav" key=55 root=55 vel=0..127 gain=21 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_p.wav" key=66..67 root=67 vel=0..127 gain=21 xfout=54..70 tune=7.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_p.wav" key=78..79 root=79 vel=0..127 gain=21 xfout=54..70 tune=-9.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_p.wav" key=90..91 root=91 vel=0..127 gain=21 xfout=54..70 tune=-4.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_f.wav" key=56..58 root=57 vel=0..127 gain=6 xfin=55..71 tune=-4.5
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav" key=68..70 root=69 vel=0..127 gain=6 xfin=55..71 tune=-14.5
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_f.wav" key=80..82 root=81 vel=0..127 gain=6 xfin=55..71 tune=5.5
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_f.wav" key=92..94 root=93 vel=0..127 gain=6 xfin=55..71 tune=-8.5
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav" key=59..61 root=60 vel=0..127 gain=6 xfin=55..71 tune=14.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav" key=71..73 root=72 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_f.wav" key=83..85 root=84 vel=0..127 gain=6 xfin=55..71 tune=20.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_f.wav" key=95..96 root=96 vel=0..127 gain=6 xfin=55..71 tune=19.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav" key=62..65 root=64 vel=0..127 gain=6 xfin=55..71 tune=-3.5
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav" key=74..77 root=76 vel=0..127 gain=6 xfin=55..71 tune=-26.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_f.wav" key=86..89 root=88 vel=0..127 gain=6 xfin=55..71 tune=-17.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav" key=55 root=55 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav" key=66..67 root=67 vel=0..127 gain=6 xfin=55..71 tune=-11.0
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_f.wav" key=78..79 root=79 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_f.wav" key=90..91 root=91 vel=0..127 gain=6 xfin=55..71 tune=29.5

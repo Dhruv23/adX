@@ -1,0 +1,22 @@
+# phase_16.md: Orchestral FX Perc Non-Vibrato. Non-Vibrato. One kit of the one-shots; castanets are the short clap fallback (gap).
+[PRESET]
+NAME="Orchestral FX Perc Non-Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, non-vibrato, sampled
+ROOT_HINT=E4
+FALLBACK="classical/Orchestral FX Perc (Synth)"
+
+[PARAMS]
+gain=1.69
+env.attack=0.004
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Bell Tree/Stroke/BellTree_Stroke_1_Mid.wav" key=60 root=60 vel=0..127 start=290 gain=25
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Bell Tree/Stroke/BellTree_Stroke_10_Mid.wav" key=61 root=61 vel=0..127 start=330 gain=25
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Bell Tree/Stroke/BellTree_Stroke_3_Mid.wav" key=62 root=62 vel=0..127 start=290 gain=25
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Bell Tree/Stroke/BellTree_Stroke_4_Mid.wav" key=63 root=63 vel=0..127 start=307 gain=25
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Bell Tree/Stroke/BellTree_Stroke_6_Mid.wav" key=64 root=64 vel=0..127 start=317 gain=25

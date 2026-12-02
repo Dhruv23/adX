@@ -50,6 +50,16 @@ std::size_t VoiceRenderCache::rendersDone() const {
     return m_done;
 }
 
+std::size_t VoiceRenderCache::entries() const {
+    const std::scoped_lock lock(m_mutex);
+    return m_entries.size();
+}
+
+std::size_t VoiceRenderCache::bytes() const {
+    const std::scoped_lock lock(m_mutex);
+    return m_bytes;
+}
+
 void VoiceRenderCache::work(const std::stop_token& stop) {
     while (true) {
         Job job;
@@ -74,6 +84,7 @@ void VoiceRenderCache::work(const std::stop_token& stop) {
             const std::scoped_lock lock(m_mutex);
             --m_running;
             ++m_done;
+            m_bytes += entry.samples.capacity() * sizeof(float);
             if (m_queue.empty() && m_running == 0) {
                 m_idle.notify_all();
             }

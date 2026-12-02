@@ -1,0 +1,28 @@
+# phase_15.md: kick_uk. Paste it onto a kit channel; the keys are General MIDI's.
+[PROJECT]
+ADX_VERSION=2
+
+[TEMPO]
+0:0:0 172
+
+[CHANNEL Drums]
+INSTRUMENT=drumsynth
+PARAM model=5
+OUTPUT=insert.1
+
+[PATTERN kick_uk]
+LENGTH=1:0:0
+NOTES Drums
+  C2 0:0:0 0:0:480 100
+  C2 0:1:0 0:0:480 100
+  C2 0:2:0 0:0:480 100
+  C2 0:3:0 0:0:480 100
+  D2 0:1:0 0:0:480 100
+  D2 0:3:0 0:0:480 100
+  A#2 0:0:1920 0:0:480 100
+  A#2 0:1:1920 0:0:480 100
+  A#2 0:2:1920 0:0:480 100
+  A#2 0:3:1920 0:0:480 100
+
+[MIXER]
+INSERT 1 name="Master"

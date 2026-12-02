@@ -1,0 +1,98 @@
+# phase_15.md: Mentasm Stab.
+[RACK]
+NAME="Mentasm Stab"
+PACK=hardcore
+CATEGORY=Lead
+TAGS=mentasm, rave, stab
+TEMPO_HINT=145
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER low]
+TYPE=va
+KEYS=0..127
+GAIN=-2.41
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.9
+PARAM osc2.fine=0
+PARAM osc2.pulseWidth=0.5
+PARAM lfo2.rate=6.5
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.6
+PARAM pitchEnv.amount=5
+PARAM pitchEnv.time=0.04
+PARAM filter.type=0
+PARAM filter.cutoff=3500
+PARAM filter.resonance=0.4
+PARAM env.attack=0.005
+PARAM env.sustain=0.2
+PARAM env.release=0.3
+PARAM voice.mode=0
+PARAM glide=0.05
+PARAM env.decay=0.3
+PARAM osc1.octave=-1
+PARAM osc2.octave=-1
+
+[LAYER mid]
+TYPE=va
+KEYS=0..127
+GAIN=1.59
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.9
+PARAM osc2.fine=0
+PARAM osc2.pulseWidth=0.5
+PARAM lfo2.rate=6.5
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.6
+PARAM pitchEnv.amount=5
+PARAM pitchEnv.time=0.04
+PARAM filter.type=0
+PARAM filter.cutoff=3500
+PARAM filter.resonance=0.4
+PARAM env.attack=0.005
+PARAM env.sustain=0.2
+PARAM env.release=0.3
+PARAM voice.mode=0
+PARAM glide=0.05
+PARAM env.decay=0.3
+
+[LAYER high]
+TYPE=va
+KEYS=0..127
+GAIN=-4.41
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.9
+PARAM osc2.fine=0
+PARAM osc2.pulseWidth=0.5
+PARAM lfo2.rate=6.5
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.6
+PARAM pitchEnv.amount=5
+PARAM pitchEnv.time=0.04
+PARAM filter.type=0
+PARAM filter.cutoff=3500
+PARAM filter.resonance=0.4
+PARAM env.attack=0.005
+PARAM env.sustain=0.2
+PARAM env.release=0.3
+PARAM voice.mode=0
+PARAM glide=0.05
+PARAM env.decay=0.3
+PARAM osc1.octave=1
+PARAM osc2.octave=1
+
+[CHAIN]
+SLOT Ensemble voices=4 mode=2 rate=0.8 depth=0.8 width=1
+
+[SEND space]
+LEVEL=-12
+SLOT Hall size=0.7 decay=2.5
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET layer.low.filter.cutoff range=1200..9000 curve=exponential(0.4)
+TARGET layer.mid.filter.cutoff range=1200..9000 curve=exponential(0.4)
+TARGET layer.high.filter.cutoff range=1200..9000 curve=exponential(0.4)

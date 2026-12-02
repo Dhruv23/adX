@@ -243,6 +243,15 @@ void channelCommands(py::module_& c) {
         py::arg("channel"), py::arg("name"));
     // GIL: trivial - builds a closure
     c.def(
+        "SetVoicebank",
+        [](std::uint32_t channel, const std::string& folder) {
+            return made("SetVoicebank", [=](const project::Project&) {
+                return make<project::SetVoicebank>(core::ChannelId{channel}, folder);
+            });
+        },
+        py::arg("channel"), py::arg("folder"));
+    // GIL: trivial - builds a closure
+    c.def(
         "SetChannelColor",
         [](std::uint32_t channel, const std::string& color) {
             return made("SetChannelColor", [=](const project::Project&) {

@@ -1,0 +1,27 @@
+# phase_15.md: Jumpstyle Kick.
+[RACK]
+NAME="Jumpstyle Kick"
+PACK=hardcore
+CATEGORY=Drums/Kick
+TAGS=kick, jumpstyle, hardstyle
+TEMPO_HINT=145
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER tail]
+PRESET="core/909 Kick"
+KEYS=0..127
+PARAM decay=0.3
+
+[CHAIN]
+SLOT Overdrive drive=10 tone=6000 level=-14
+SLOT Limiter ceiling=-0.5
+SLOT ParametricEq output=13.89
+
+[MACRO Decay]
+VALUE=0.5
+TARGET layer.tail.decay range=0.15..0.5
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=4..20

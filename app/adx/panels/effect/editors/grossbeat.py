@@ -17,7 +17,7 @@ from PySide6.QtWidgets import QWidget
 from adx import engine_bridge
 from adx.panels.effect.generic_editor import slot_target
 from adx.session import Session
-from adx.theme.tokens import DARK
+from adx.theme.tokens import active
 
 PATTERNS = (
     "Off",
@@ -52,8 +52,8 @@ class TimeMap(QWidget):
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
         painter.setRenderHint(QPainter.RenderHint.Antialiasing)
-        painter.fillRect(self.rect(), QColor(DARK.raised))
-        painter.setPen(QColor(DARK.border))
+        painter.fillRect(self.rect(), QColor(active().raised))
+        painter.setPen(QColor(active().border))
         for beat in range(1, self.beats):
             x = beat / self.beats * self.width()
             painter.drawLine(QPointF(x, 0), QPointF(x, self.height()))
@@ -68,9 +68,9 @@ class TimeMap(QWidget):
                 path.moveTo(point)
             else:
                 path.lineTo(point)
-        painter.setPen(QPen(QColor(DARK.accent), 2))
+        painter.setPen(QPen(QColor(active().accent), 2))
         painter.drawPath(path)
-        painter.setPen(QColor(DARK.text_dim))
+        painter.setPen(QColor(active().text_dim))
         painter.drawText(
             QRectF(4, 2, 300, 14),
             Qt.AlignmentFlag.AlignLeft,

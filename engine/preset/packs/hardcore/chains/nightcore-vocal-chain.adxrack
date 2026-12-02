@@ -1,0 +1,12 @@
+# phase_15.md: Nightcore Vocal Chain. An effect-only rack.
+[RACK]
+NAME="Nightcore Vocal Chain"
+PACK=hardcore
+CATEGORY=Chain/Vocal
+TAGS=vocal, nightcore, 170
+VERSION=1
+
+[CHAIN]
+SLOT PitchShifter semitones=4
+SLOT FormantFilter shift=-2 set=1 mix=0.5
+SLOT Compressor threshold=-18 ratio=4

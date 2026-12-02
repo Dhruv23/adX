@@ -1,0 +1,38 @@
+# phase_16.md: Pipe Organ Mute. Mute.
+[PRESET]
+NAME="Pipe Organ Mute"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Organ
+TAGS=keys, mute, sampled
+ROOT_HINT=F4
+FALLBACK="classical/Pipe Organ (Synth)"
+
+[PARAMS]
+gain=-8.23
+env.attack=0.004
+env.release=0.5
+velocity=0
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C1_rr1.wav" key=36..37 root=36 vel=0..127 start=1365 tune=8.0 gain=27
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#1_rr1.wav" key=38..40 root=39 vel=0..127 gain=25.169846
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#1_rr1.wav" key=41..43 root=42 vel=0..127 start=1538 gain=27
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A1_rr1.wav" key=44..46 root=45 vel=0..127 start=3434 gain=21
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C2_rr1.wav" key=47..49 root=48 vel=0..127 start=2095 gain=18.449312
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#2_rr1.wav" key=50..52 root=51 vel=0..127 start=3710 gain=23
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#2_rr1.wav" key=53..55 root=54 vel=0..127 start=2217 tune=-4.5 gain=19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A2_rr1.wav" key=56..58 root=57 vel=0..127 start=1751 tune=-4.0 gain=24
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C3_rr1.wav" key=59..61 root=60 vel=0..127 start=1876 gain=22
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#3_rr1.wav" key=62..64 root=63 vel=0..127 start=3062 gain=19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#3_rr1.wav" key=65..67 root=66 vel=0..127 start=1042 gain=19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A3_rr1.wav" key=68..70 root=69 vel=0..127 start=1917 tune=3.5 gain=21.640202
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C4_rr1.wav" key=71..73 root=72 vel=0..127 start=1633 tune=3.5 gain=24.279572
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#4_rr1.wav" key=74..76 root=75 vel=0..127 start=2384 gain=19.446667
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#4_rr1.wav" key=77..79 root=78 vel=0..127 start=1629 gain=20.875902
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A4_rr1.wav" key=80..82 root=81 vel=0..127 start=1871 gain=19.130972
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C5_rr1.wav" key=83..85 root=84 vel=0..127 start=1976 gain=16.799337 tune=3.5
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#5_rr1.wav" key=86..88 root=87 vel=0..127 start=1653 tune=8.0 gain=22.84397
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#5_rr1.wav" key=89..91 root=90 vel=0..127 start=1896 tune=4.0 gain=18.999193
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A5_rr1.wav" key=92..94 root=93 vel=0..127 start=2103 gain=20.194445
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C6_rr1.wav" key=95..97 root=96 vel=0..127 start=1785 gain=24.38581

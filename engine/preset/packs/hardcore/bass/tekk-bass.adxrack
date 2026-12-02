@@ -1,0 +1,35 @@
+# phase_15.md: Tekk Bass.
+[RACK]
+NAME="Tekk Bass"
+PACK=hardcore
+CATEGORY=Bass/Synth
+TAGS=tekk, offbeat, distorted
+TEMPO_HINT=165
+ROOT_HINT=F1
+VERSION=1
+
+[LAYER bass]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.wave=0
+PARAM osc2.octave=-1
+PARAM osc2.fine=0
+PARAM osc2.level=0.8
+PARAM filter.type=1
+PARAM filter.cutoff=700
+PARAM filter.keyTrack=0.5
+PARAM env.attack=0.002
+PARAM env.decay=0.15
+PARAM env.sustain=0.6
+PARAM env.release=0.05
+PARAM voice.mode=1
+
+[CHAIN]
+SLOT Overdrive drive=18 tone=3000 mode=1 level=-16
+SLOT VolumeShaper length=2 shape=0 depth=0.9
+SLOT ParametricEq output=16.03
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=6..30

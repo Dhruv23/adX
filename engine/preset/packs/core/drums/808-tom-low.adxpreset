@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Tom Low.
+# phase_13.md 4.1: 808 Tom Low. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Tom Low"
 TYPE=drumsynth
@@ -7,7 +7,11 @@ CATEGORY=Drums/Perc
 TAGS=808, tom
 
 [PARAMS]
-level=-4.47
+level=-1.06
 model=4
-tune=-7
-decay=0.5
+tune=-6.9236
+decay=0.6099
+click=0.328
+pitchDrop=48
+pitchTime=0.1035
+tone=0.674

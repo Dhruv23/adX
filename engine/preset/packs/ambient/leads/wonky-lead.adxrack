@@ -1,0 +1,40 @@
+# phase_17.md: Wonky Lead. Per-note random detune; the mod wheel brings in vibrato.
+[RACK]
+NAME="Wonky Lead"
+PACK=ambient
+CATEGORY=Lead
+TAGS=wonky, sloppy, microkorg
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+GAIN=6.98
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.level=1
+PARAM osc2.fine=7
+PARAM filter.type=0
+PARAM filter.cutoff=900
+PARAM filter.resonance=0.45
+PARAM filter.envAmount=4.8
+PARAM filterEnv.decay=0.3
+PARAM filterEnv.sustain=0.2
+PARAM env.sustain=0.85
+PARAM voice.mode=2
+PARAM glide=0.045
+PARAM mod.1.source=9
+PARAM mod.1.dest=1
+PARAM mod.1.amount=0.0006
+PARAM mod.2.source=7
+PARAM mod.2.dest=1
+PARAM mod.2.amount=0.004
+PARAM lfo1.rate=5.5
+PARAM mod.3.source=3
+PARAM mod.3.dest=1
+PARAM mod.3.amount=0
+
+[MACRO Vibrato]
+VALUE=0.5
+TARGET layer.saw.mod.wheel range=0..1

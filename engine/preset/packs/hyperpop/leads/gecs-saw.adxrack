@@ -1,0 +1,53 @@
+# phase_14.md: Gecs Saw.
+[RACK]
+NAME="Gecs Saw"
+PACK=hyperpop
+CATEGORY=Lead
+TAGS=supersaw, distorted, glide
+TEMPO_HINT=160
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.octave=1
+PARAM osc2.fine=0
+PARAM osc2.level=0.35
+PARAM unison.voices=8
+PARAM unison.detune=32
+PARAM unison.spread=0.9
+PARAM filter.type=1
+PARAM filter.cutoff=9000
+PARAM filter.resonance=0.1
+PARAM env.attack=0.003
+PARAM env.decay=0.4
+PARAM env.sustain=0.8
+PARAM env.release=0.25
+PARAM voice.mode=2
+PARAM glide=0.04
+
+[CHAIN]
+SLOT OTT depth=0.45
+SLOT Clipper mode=0 drive=4 ceiling=-1
+SLOT Overdrive drive=22 tone=6000 level=-16
+SLOT Bitcrush bits=11 mix=0.2
+SLOT ParametricEq output=3.86
+
+[SEND space]
+LEVEL=-15
+SLOT Hall size=0.7 decay=2.2 predelay=12
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET layer.saw.filter.cutoff range=2000..16000 curve=exponential(0.4)
+
+[MACRO Detune]
+VALUE=0.5
+TARGET layer.saw.unison.detune range=12..60
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.3.drive range=8..36

@@ -1,0 +1,34 @@
+# phase_18.md 4.1: Ride Shuffle, rendered from breaks/src/ride-shuffle.adx and sliced at its onsets.
+[PRESET]
+NAME="Ride Shuffle Slices"
+TYPE=slicer
+PACK=breakcore
+CATEGORY=Drums/Break
+TAGS=break, sliced
+ROOT_HINT=C3
+TEMPO_HINT=140
+FALLBACK="breakcore/Break Fallback"
+
+[PARAMS]
+choke=1
+oneShot=1
+env.release=0.01
+
+[ZONES]
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=48 root=48 start=0 end=1024
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=49 root=49 start=1024 end=10752
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=50 root=50 start=10752 end=17408
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=51 root=51 start=17408 end=21504
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=52 root=52 start=21504 end=27648
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=53 root=53 start=27648 end=48384
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=54 root=54 start=48384 end=62208
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=55 root=55 start=62208 end=95232
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=56 root=56 start=95232 end=103936
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=57 root=57 start=103936 end=112128
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=58 root=58 start=112128 end=124416
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=59 root=59 start=124416 end=131584
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=60 root=60 start=131584 end=136960
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=61 root=61 start=136960 end=144640
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=62 root=62 start=144640 end=158208
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=63 root=63 start=158208 end=161536
+ZONE "lib://rendered/breakcore/ride-shuffle.wav" key=64 root=64 start=161536 end=164571

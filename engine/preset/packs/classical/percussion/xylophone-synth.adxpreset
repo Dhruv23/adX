@@ -1,0 +1,17 @@
+# phase_16.md: Xylophone (Synth). The fallback.
+[PRESET]
+NAME="Xylophone (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, synthesized
+ROOT_HINT=D6
+
+[PARAMS]
+level=-5.48
+model=2
+modes.table=3
+exciter.hardness=0.8
+modes.decay=0.8
+modes.decayTilt=1
+env.release=0.8

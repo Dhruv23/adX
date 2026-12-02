@@ -1,0 +1,28 @@
+# phase_19.md: Drift Cowbell. core's 808 cowbell, key-tracked, played as the melody (C5 region).
+[RACK]
+NAME="Drift Cowbell"
+PACK=phonk
+CATEGORY=Drums/Perc
+TAGS=cowbell, drift phonk, melodic
+TEMPO_HINT=150
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER bell]
+PRESET="core/808 Cowbell"
+KEYS=0..127
+PARAM keyTrack=1
+PARAM decay=0.35
+
+[CHAIN]
+SLOT Overdrive drive=16 tone=5000 tightness=200 mode=1 level=-16
+SLOT ParametricEq band1.type=1 band1.freq=2000 band1.gain=4
+SLOT ParametricEq output=2.67
+
+[SEND room]
+LEVEL=-16
+SLOT Hall size=0.35 decay=0.7 predelay=6
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=6..30

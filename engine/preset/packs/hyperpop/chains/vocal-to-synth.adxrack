@@ -1,0 +1,12 @@
+# phase_14.md: Vocal-to-Synth. An effect-only rack.
+[RACK]
+NAME="Vocal-to-Synth"
+PACK=hyperpop
+CATEGORY=Chain/Vocal
+TAGS=vocal, vocoder, synth
+VERSION=1
+
+[CHAIN]
+SLOT Vocoder bands=32 carrier=1 carrierPitch=110 sibilance=0.3
+SLOT Ensemble voices=4 mode=2 rate=0.4 depth=0.5
+SLOT Filter type=1 cutoff=6000 resonance=0.1

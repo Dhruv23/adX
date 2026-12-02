@@ -1,0 +1,41 @@
+# phase_16.md: Concert Snare. Sustain.
+[PRESET]
+NAME="Concert Snare"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, sustain, sampled
+ROOT_HINT=C#4
+FALLBACK="classical/Concert Snare (Synth)"
+
+[PARAMS]
+gain=2.62
+env.attack=0.004
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitNS_v2_rr1_Mid.wav" key=60 root=60 vel=0..65 start=199 gain=22.85761 rr=1:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitNS_v2_rr2_Mid.wav" key=60 root=60 vel=0..65 start=206 gain=21.859781 rr=1:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitNS_v4_rr1_Mid.wav" key=60 root=60 vel=66..99 start=211 gain=14.657715 rr=2:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitNS_v4_rr2_Mid.wav" key=60 root=60 vel=66..99 start=208 gain=12.858739 rr=2:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitNS_v5_rr1_Mid.wav" key=60 root=60 vel=100..127 start=212 gain=12.259584 rr=3:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitNS_v5_rr2_Mid.wav" key=60 root=60 vel=100..127 start=212 gain=11.768738 rr=3:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitSN_v2_rr1_Mid.wav" key=61 root=61 vel=0..54 start=199 gain=23.58946 rr=4:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitSN_v2_rr2_Mid.wav" key=61 root=61 vel=0..54 start=203 gain=25.528137 rr=4:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitSN_v3_rr1_Mid.wav" key=61 root=61 vel=55..83 start=204 gain=19.429642 rr=5:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitSN_v3_rr2_Mid.wav" key=61 root=61 vel=55..83 start=207 gain=19.737717 rr=5:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitSN_v4_rr1_Mid.wav" key=61 root=61 vel=84..106 start=207 gain=13.834479 rr=6:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitSN_v4_rr2_Mid.wav" key=61 root=61 vel=84..106 start=206 gain=12.816525 rr=6:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitSN_v5_rr1_Mid.wav" key=61 root=61 vel=107..127 start=211 gain=9.653849 rr=7:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_HitSN_v5_rr2_Mid.wav" key=61 root=61 vel=107..127 start=212 gain=9.561457 rr=7:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_Xstick_v2_rr1_Mid.wav" key=62 root=62 vel=0..127 start=176 gain=14.450128 rr=8:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_Xstick_v2_rr2_Mid.wav" key=62 root=62 vel=0..127 start=190 gain=15.58705 rr=8:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_rollNS_v3_rr1_Mid.wav" key=63 root=63 vel=0..127 start=222 gain=19.20208 xfout=75..91
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_rollNS_v4_rr1_Mid.wav" key=63 root=63 vel=0..127 start=204 gain=12.180086 xfin=76..92
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_rollSN_v3_rr1_Mid.wav" key=64 root=64 vel=0..127 start=209 gain=19.037785 xfout=75..91
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_rollSN_v4_rr1_Mid.wav" key=64 root=64 vel=0..127 start=180 gain=12.254301 xfin=76..92
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_stick_v3_rr1_Mid.wav" key=65 root=65 vel=0..127 start=186 gain=14.009209 rr=9:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_stick_v3_rr2_Mid.wav" key=65 root=65 vel=0..127 start=186 gain=16.118538 rr=9:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_taps_v4_rr1_Mid.wav" key=66 root=66 vel=0..127 start=164 gain=15.097087 rr=10:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 2/Snare3M_taps_v4_rr2_Mid.wav" key=66 root=66 vel=0..127 start=163 gain=14.903986 rr=10:1

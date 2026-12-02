@@ -1,0 +1,22 @@
+# phase_17.md: Distant Brass Swell.
+[RACK]
+NAME="Distant Brass Swell"
+PACK=ambient
+CATEGORY=Brass
+TAGS=brass, distant, swell
+ROOT_HINT=C3
+FALLBACK="classical/French Horn (Synth)"
+VERSION=1
+
+[LAYER horn]
+PRESET="classical/French Horn Sustain"
+KEYS=0..127
+GAIN=1.82
+PARAM env.attack=1
+
+[CHAIN]
+SLOT Filter type=1 cutoff=1500
+
+[SEND space]
+LEVEL=-3
+SLOT Hall size=1 decay=8 predelay=60

@@ -1,0 +1,12 @@
+# phase_18.md: Break Bus. An effect-only rack.
+[RACK]
+NAME="Break Bus"
+PACK=breakcore
+CATEGORY=Chain/Bus
+TAGS=break, bus, fat
+VERSION=1
+
+[CHAIN]
+SLOT Compressor threshold=-18 ratio=6 attack=2 release=60
+SLOT Saturation model=1 drive=6
+SLOT Clipper mode=0 drive=3 ceiling=-1

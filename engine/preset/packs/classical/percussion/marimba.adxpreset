@@ -1,0 +1,26 @@
+# phase_16.md: Marimba. Sustain.
+[PRESET]
+NAME="Marimba"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, sustain, sampled
+ROOT_HINT=G4
+FALLBACK="classical/Marimba (Synth)"
+
+[PARAMS]
+gain=10.31
+env.attack=0.005
+env.release=8
+
+[ZONES]
+ZONE "lib://vsco2ce/Percussion/Marimba/Marimba_hit_Outrigger_B2_loud_01.wav" key=57..61 root=59 vel=0..127 gain=6
+ZONE "lib://vsco2ce/Percussion/Marimba/Marimba_hit_Outrigger_B4_loud_01.wav" key=81..85 root=83 vel=0..127 gain=6
+ZONE "lib://vsco2ce/Percussion/Marimba/Marimba_hit_Outrigger_C2_loud_01.wav" key=45..51 root=48 vel=0..127 gain=6 tune=-3.5
+ZONE "lib://vsco2ce/Percussion/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav" key=69..75 root=72 vel=0..127 gain=6 tune=-4.5
+ZONE "lib://vsco2ce/Percussion/Marimba/Marimba_hit_Outrigger_C6_loud_01.wav" key=93..96 root=96 vel=0..127 gain=6
+ZONE "lib://vsco2ce/Percussion/Marimba/Marimba_hit_Outrigger_F1_loud_01.wav" key=41..44 root=41 vel=0..127 gain=6
+ZONE "lib://vsco2ce/Percussion/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav" key=62..68 root=65 vel=0..127 gain=6
+ZONE "lib://vsco2ce/Percussion/Marimba/Marimba_hit_Outrigger_F5_loud_01.wav" key=86..92 root=89 vel=0..127 gain=6
+ZONE "lib://vsco2ce/Percussion/Marimba/Marimba_hit_Outrigger_G2_loud_01.wav" key=52..56 root=55 vel=0..127 gain=6
+ZONE "lib://vsco2ce/Percussion/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav" key=76..80 root=79 vel=0..127 gain=6

@@ -115,6 +115,7 @@ inline constexpr std::uint16_t kUnknownPatternRef = 3004;
 inline constexpr std::uint16_t kRoutingCycle = 3005;
 inline constexpr std::uint16_t kMissingSampleFile = 3006;
 inline constexpr std::uint16_t kMalformedReference = 3007;
+inline constexpr std::uint16_t kMissingVoicebank = 3008;
 
 // 4xxx - v1 migration.
 inline constexpr std::uint16_t kV1UnresolvedAutomation = 4001;

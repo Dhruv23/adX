@@ -1,0 +1,36 @@
+# phase_16.md: Flute Non-Vibrato. Non-Vibrato.
+[PRESET]
+NAME="Flute Non-Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, non-vibrato, sampled
+ROOT_HINT=F5
+FALLBACK="classical/Flute (Synth)"
+
+[PARAMS]
+gain=-2.58
+env.attack=0.001
+env.release=0.7
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_A3_v1_1.wav" key=67..70 root=69 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_A4_v1_1.wav" key=79..82 root=81 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_A5_v1_1.wav" key=91..94 root=93 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_C3_v1_1.wav" key=60..61 root=60 vel=0..127 gain=12 xfout=54..70 tune=3.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav" key=71..73 root=72 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_C5_v1_1.wav" key=83..85 root=84 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_C6_v1_1.wav" key=95..96 root=96 vel=0..127 gain=8
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_E3_v1_1.wav" key=62..66 root=64 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav" key=74..78 root=76 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_E5_v1_1.wav" key=86..90 root=88 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_C5_v2_1.wav" key=83..85 root=84 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_E5_v2_1.wav" key=86..90 root=88 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_A3_v3_1.wav" key=67..70 root=69 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_A4_v3_1.wav" key=79..82 root=81 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_A5_v3_1.wav" key=91..94 root=93 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_C3_v3_1.wav" key=60..61 root=60 vel=0..127 gain=4 xfin=55..71 tune=5.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_C4_v3_1.wav" key=71..73 root=72 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_E3_v3_1.wav" key=62..66 root=64 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Flute/susNV/LDFlute_susNV_E4_v3_1.wav" key=74..78 root=76 vel=0..127 gain=4 xfin=55..71

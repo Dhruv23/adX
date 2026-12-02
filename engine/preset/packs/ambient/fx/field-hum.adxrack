@@ -1,0 +1,40 @@
+# phase_17.md: Field Hum. Play G1 for 50 Hz mains, A#1 for 60 Hz.
+[RACK]
+NAME="Field Hum"
+PACK=ambient
+CATEGORY=FX/Texture
+TAGS=hum, mains, field
+ROOT_HINT=G1
+VERSION=1
+
+[LAYER hum]
+TYPE=additive
+KEYS=0..127
+GAIN=-4.04
+PARAM harmonic.1=1
+PARAM harmonic.2=0.5
+PARAM harmonic.3=0.35
+PARAM harmonic.4=0.2
+PARAM harmonic.5=0.12
+PARAM harmonic.6=0
+PARAM harmonic.7=0
+PARAM harmonic.8=0
+PARAM harmonic.9=0
+PARAM harmonic.10=0
+PARAM harmonic.11=0
+PARAM harmonic.12=0
+PARAM harmonic.13=0
+PARAM harmonic.14=0
+PARAM harmonic.15=0
+PARAM harmonic.16=0
+PARAM harmonic.17=0
+PARAM harmonic.18=0
+PARAM harmonic.19=0
+PARAM harmonic.20=0
+PARAM harmonic.21=0
+PARAM harmonic.22=0
+PARAM harmonic.23=0
+PARAM harmonic.24=0
+PARAM env.attack=0.5
+PARAM env.sustain=1
+PARAM env.release=1

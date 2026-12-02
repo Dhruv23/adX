@@ -1,0 +1,27 @@
+# phase_14.md: Squeak Lead.
+[RACK]
+NAME="Squeak Lead"
+PACK=hyperpop
+CATEGORY=Lead
+TAGS=formant, squeak, sophie
+TEMPO_HINT=160
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER saw]
+TYPE=wavetable
+KEYS=0..127
+PARAM table=3
+PARAM lfo1.sync=4
+PARAM mod.1.source=3
+PARAM mod.1.dest=11
+PARAM mod.1.amount=0.7
+PARAM pitchEnv.amount=5
+PARAM pitchEnv.time=0.03
+PARAM env.attack=0.002
+PARAM env.sustain=0.8
+PARAM env.release=0.1
+
+[CHAIN]
+SLOT Clipper mode=0 drive=6 ceiling=-1
+SLOT ParametricEq output=0

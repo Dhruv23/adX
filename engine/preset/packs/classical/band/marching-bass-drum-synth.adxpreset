@@ -1,0 +1,15 @@
+# phase_16.md: Marching Bass Drum (Synth). The fallback.
+[PRESET]
+NAME="Marching Bass Drum (Synth)"
+TYPE=drumsynth
+PACK=classical
+CATEGORY=Drums/Kick
+TAGS=band, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=5.41
+model=0
+character=0
+decay=0.9
+tune=-7

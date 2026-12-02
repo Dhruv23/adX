@@ -1,0 +1,10 @@
+# phase_18.md: Jungle Room. An effect-only rack.
+[RACK]
+NAME="Jungle Room"
+PACK=breakcore
+CATEGORY=Chain/Space
+TAGS=room, jungle
+VERSION=1
+
+[CHAIN]
+SLOT Hall size=0.45 decay=0.8 predelay=4

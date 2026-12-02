@@ -1,0 +1,17 @@
+# phase_16.md: Timpani (VCSL) (Synth). VCSL's 204-sample set. The fallback.
+[PRESET]
+NAME="Timpani (VCSL) (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, synthesized
+ROOT_HINT=C#3
+
+[PARAMS]
+level=-16.46
+model=2
+modes.table=7
+exciter.hardness=0.4
+modes.decay=2.5
+modes.decayTilt=1
+env.release=2

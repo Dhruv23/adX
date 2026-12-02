@@ -1,0 +1,23 @@
+# phase_14.md: Gear Grind.
+[RACK]
+NAME="Gear Grind"
+PACK=hyperpop
+CATEGORY=FX/Texture
+TAGS=grind, gears, granular
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER grains]
+TYPE=granular
+KEYS=0..127
+PARAM source=2
+PARAM density=80
+PARAM size=40
+PARAM spray=0.4
+PARAM pitchJitter=200
+PARAM env.sustain=1
+
+[CHAIN]
+SLOT Filter type=5 cutoff=300 resonance=0.5 lfo.sync=2 lfo.depth=1
+SLOT Clipper mode=1 drive=10
+SLOT ParametricEq output=-4.53

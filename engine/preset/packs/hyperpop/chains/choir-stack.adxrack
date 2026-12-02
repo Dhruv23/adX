@@ -1,0 +1,30 @@
+# phase_14.md: Choir Stack. An effect-only rack.
+[RACK]
+NAME="Choir Stack"
+PACK=hyperpop
+CATEGORY=Chain/Vocal
+TAGS=vocal, choir, stack
+VERSION=1
+
+[CHAIN]
+SLOT Hall size=0.8 decay=4 mix=0.3
+
+[SEND octave up]
+LEVEL=-6
+SLOT PitchShifter semitones=12
+SLOT Ensemble voices=3 mode=0
+
+[SEND octave down]
+LEVEL=-8
+SLOT PitchShifter semitones=-12
+SLOT Ensemble voices=3 mode=0
+
+[SEND fifth]
+LEVEL=-9
+SLOT PitchShifter semitones=7
+SLOT Ensemble voices=3 mode=0
+
+[SEND unison]
+LEVEL=-6
+SLOT PitchShifter cents=8
+SLOT Ensemble voices=3 mode=1

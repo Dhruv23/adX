@@ -9,7 +9,7 @@ FALLBACK="core/808 Cymbal"
 PACK=core
 
 [PARAMS]
-gain=5.99
+gain=10.91
 env.attack=0.004
 env.release=10
 

@@ -1,0 +1,21 @@
+# phase_16.md: Piccolo Staccato. Staccato.
+[PRESET]
+NAME="Piccolo Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, staccato, sampled
+ROOT_HINT=A5
+FALLBACK="classical/Piccolo (Synth)"
+
+[PARAMS]
+gain=-7.67
+env.attack=0.005
+env.release=2
+
+[ZONES]
+ZONE "lib://vsco2ce/Woodwinds/Piccolo/Stac/piccolo_A#4_staccato1.wav" key=70..74 root=70 vel=0..127 gain=10 tune=29.5
+ZONE "lib://vsco2ce/Woodwinds/Piccolo/Stac/piccolo_A#5_staccato1.wav" key=81..86 root=82 vel=0..127 gain=10 tune=18.0
+ZONE "lib://vsco2ce/Woodwinds/Piccolo/Stac/piccolo_A#6_staccato1.wav" key=93..94 root=94 vel=0..127 gain=10 tune=7.5
+ZONE "lib://vsco2ce/Woodwinds/Piccolo/Stac/piccolo_G5_staccato1.wav" key=75..80 root=79 vel=0..127 gain=10
+ZONE "lib://vsco2ce/Woodwinds/Piccolo/Stac/piccolo_G6_staccato1.wav" key=87..92 root=91 vel=0..127 gain=10

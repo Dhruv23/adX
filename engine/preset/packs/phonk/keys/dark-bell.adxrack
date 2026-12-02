@@ -1,0 +1,27 @@
+# phase_19.md: Dark Bell.
+[RACK]
+NAME="Dark Bell"
+PACK=phonk
+CATEGORY=Keys/Mallet
+TAGS=bell, dark, fm
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER bell]
+TYPE=fm
+KEYS=0..127
+PARAM algorithm=1
+PARAM op1.decay=1.5
+PARAM op1.sustain=0
+PARAM op2.ratio=3.5
+PARAM op2.level=0.5
+PARAM op2.decay=0.7
+PARAM op2.sustain=0
+
+[CHAIN]
+SLOT Tape wow.depth=0.3 flutter.depth=0.15 hiss=0.06 age=0.6 saturation=0.4
+SLOT ParametricEq output=-9.85
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.8 decay=3

@@ -1,0 +1,12 @@
+# phase_18.md: DnB Master. An effect-only rack.
+[RACK]
+NAME="DnB Master"
+PACK=breakcore
+CATEGORY=Chain/Master
+TAGS=master, dnb
+VERSION=1
+
+[CHAIN]
+SLOT Compressor threshold=-8 ratio=2 attack=20 release=150
+SLOT Clipper mode=0 drive=2 ceiling=-0.5
+SLOT Limiter ceiling=-0.3

@@ -1,0 +1,28 @@
+# phase_16.md: Alto Recorder Staccato. Staccato.
+[PRESET]
+NAME="Alto Recorder Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, staccato, sampled
+ROOT_HINT=E5
+FALLBACK="classical/Alto Recorder (Synth)"
+
+[PARAMS]
+gain=-2.47
+env.attack=0.004
+env.release=10
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_F#3_rr1_Main.wav" key=65..67 root=66 vel=0..127 start=589 gain=19.69619
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_G#3_rr1_Main.wav" key=68..69 root=68 vel=0..127 start=561 tune=-4.5 gain=21.246723
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_A#3_rr1_Main.wav" key=70..71 root=70 vel=0..127 start=602 gain=17.152645
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_C4_rr1_Main.wav" key=72..73 root=72 vel=0..127 start=590 tune=12.5 gain=18.26092
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_D4_rr1_Main.wav" key=74..75 root=74 vel=0..127 start=113 tune=-5.0 gain=13.785405
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_E4_rr1_Main.wav" key=76..77 root=76 vel=0..127 start=106 gain=11.39843
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_F#4_rr1_Main.wav" key=78..79 root=78 vel=0..127 start=183 gain=16.126408
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_G#4_rr1_Main.wav" key=80..81 root=80 vel=0..127 start=362 gain=18.141895
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_A#4_rr1_Main.wav" key=82..83 root=82 vel=0..127 start=432 gain=11.930354 tune=5.5
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_C5_rr1_Main.wav" key=84..85 root=84 vel=0..127 start=475 gain=17.295029
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_D5_rr1_Main.wav" key=86..87 root=86 vel=0..127 start=404 gain=14.012229
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_E5_rr1_Main.wav" key=88..91 root=88 vel=0..127 start=343 gain=15.304126

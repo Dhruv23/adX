@@ -1,0 +1,35 @@
+# phase_18.md 4.1: Tight Funk, rendered from breaks/src/tight-funk.adx and sliced at its onsets.
+[PRESET]
+NAME="Tight Funk Slices"
+TYPE=slicer
+PACK=breakcore
+CATEGORY=Drums/Break
+TAGS=break, sliced
+ROOT_HINT=C3
+TEMPO_HINT=100
+FALLBACK="breakcore/Break Fallback"
+
+[PARAMS]
+gain=1.54
+choke=1
+oneShot=1
+env.release=0.01
+
+[ZONES]
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=48 root=48 start=0 end=2048
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=49 root=49 start=2048 end=8704
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=50 root=50 start=8704 end=15104
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=51 root=51 start=15104 end=23296
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=52 root=52 start=23296 end=29440
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=53 root=53 start=29440 end=37632
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=54 root=54 start=37632 end=43520
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=55 root=55 start=43520 end=52224
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=56 root=56 start=52224 end=58112
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=57 root=57 start=58112 end=66560
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=58 root=58 start=66560 end=72448
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=59 root=59 start=72448 end=80896
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=60 root=60 start=80896 end=87040
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=61 root=61 start=87040 end=95488
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=62 root=62 start=95488 end=101120
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=63 root=63 start=101120 end=109568
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=64 root=64 start=109568 end=115200

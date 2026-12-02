@@ -53,6 +53,13 @@ public:
     /// Renders done since construction, for tests: a cache hit does not count.
     [[nodiscard]] std::size_t rendersDone() const;
 
+    /// Entries held, rendered or queued.
+    [[nodiscard]] std::size_t entries() const;
+
+    /// Sample memory held by finished renders. Nothing is evicted (P4-7), so this only
+    /// grows; phase_19.md's `voice_stack_cache_budget` measures a stack against it.
+    [[nodiscard]] std::size_t bytes() const;
+
 private:
     struct Job {
         std::shared_ptr<Entry> entry;
@@ -66,6 +73,7 @@ private:
     std::deque<Job> m_queue;
     std::size_t m_running{0};
     std::size_t m_done{0};
+    std::size_t m_bytes{0};
     std::unordered_map<std::uint64_t, std::shared_ptr<Entry>> m_entries;
     std::vector<std::jthread> m_workers;
 };

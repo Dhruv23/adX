@@ -1,0 +1,24 @@
+# phase_16.md: Tam-tam. Sustain.
+[PRESET]
+NAME="Tam-tam"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, sustain, sampled
+ROOT_HINT=C4
+FALLBACK="classical/Tam-tam (Synth)"
+
+[PARAMS]
+gain=2.99
+env.attack=0.004
+env.release=2
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Gong 1/gong_p.wav" key=60 root=60 vel=0..127 gain=16.259537 xfout=46..62
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Gong 1/gong_mf.wav" key=60 root=60 vel=0..127 start=1082 gain=6.612755 xfin=47..63 xfout=75..91
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Gong 1/gong_f.wav" key=60 root=60 vel=0..127 start=1502 gain=3.076233 xfin=76..92 xfout=98..114
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Gong 1/gong_fff.wav" key=60 root=60 vel=0..127 start=1021 gain=0.660906 xfin=99..115
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Gong 1/gong_2_mp.wav" key=61 root=61 vel=0..127 gain=8.546455 xfout=75..91
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Gong 1/gong_2_f.wav" key=61 root=61 vel=0..127 start=647 gain=2.488936 xfin=76..92
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Gong 1/gong_scrape_mf.wav" key=62 root=62 vel=0..127 start=889 gain=5

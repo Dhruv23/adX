@@ -1,0 +1,30 @@
+# phase_14.md: Nurture Air Pad.
+[RACK]
+NAME="Nurture Air Pad"
+PACK=hyperpop
+CATEGORY=Pad
+TAGS=warm, airy, tape
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER pad]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc1.fine=-7
+PARAM osc2.wave=1
+PARAM osc2.fine=7
+PARAM osc2.level=1
+PARAM filter.type=1
+PARAM filter.cutoff=1800
+PARAM env.attack=1.2
+PARAM env.sustain=1
+PARAM env.release=2
+
+[CHAIN]
+SLOT Tape wow.depth=0.2 flutter.depth=0.1 age=0.3
+SLOT ParametricEq output=-13.67
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.9 decay=5

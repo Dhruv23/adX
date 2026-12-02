@@ -1,0 +1,17 @@
+# phase_19.md: Ballad. Tuned for Kasane Teto; other banks may want gender or breathiness moved.
+[PRESET]
+NAME="Ballad"
+TYPE=voice
+PACK=vocal
+CATEGORY=Choir/Vocal
+TAGS=voice, utau, ballad, vibrato
+ROOT_HINT=C4
+
+[PARAMS]
+level=-8.04
+gender=0
+breathiness=60
+peakCompression=86
+vibrato.depth=30
+vibrato.rate=5
+vibrato.delay=0.5

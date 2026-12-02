@@ -9,7 +9,7 @@ FALLBACK="core/909 Snare"
 PACK=core
 
 [PARAMS]
-gain=7.18
+gain=8.64
 env.attack=0.004
 env.release=10
 

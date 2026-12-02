@@ -1,0 +1,16 @@
+# phase_15.md: Gym Vocal Chain. An effect-only rack.
+[RACK]
+NAME="Gym Vocal Chain"
+PACK=hardcore
+CATEGORY=Chain/Vocal
+TAGS=vocal, pop, gym hardstyle
+VERSION=1
+
+[CHAIN]
+SLOT PitchShifter semitones=3
+SLOT PitchCorrect scale=1 retune=0 formant=1
+SLOT Compressor threshold=-18 ratio=4
+
+[SEND space]
+LEVEL=-12
+SLOT Hall size=0.7 decay=2.5

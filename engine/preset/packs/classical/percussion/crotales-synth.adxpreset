@@ -1,0 +1,17 @@
+# phase_16.md: Crotales (Synth). Iowa MIS not fetched (P16-1): synthesized. Known weak until a CC0 recording appears.
+[PRESET]
+NAME="Crotales (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, synthesized, known weak
+ROOT_HINT=C7
+
+[PARAMS]
+level=-4.77
+model=2
+modes.table=1
+exciter.hardness=0.9
+modes.decay=4
+modes.decayTilt=1
+env.release=2

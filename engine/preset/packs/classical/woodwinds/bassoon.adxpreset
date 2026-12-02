@@ -1,0 +1,109 @@
+# phase_16.md: Bassoon. Keyswitches (C0 = 12): Sustain 12, Vibrato 19, Staccato 13.
+[PRESET]
+NAME="Bassoon"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, keyswitch, sampled
+ROOT_HINT=F#3
+FALLBACK="classical/Bassoon (Synth)"
+
+[PARAMS]
+gain=-1.94
+env.attack=0.001
+env.release=0.7
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_A#0_v1_1.wav" key=34..35 root=34 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_A#1_v1_1.wav" key=46 root=46 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_A1_v1_1.wav" key=43..45 root=45 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_A3_v1_1.wav" key=69..70 root=69 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_C#1_v1_1.wav" key=36..38 root=37 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_C2_v1_1.wav" key=47..51 root=48 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_C3_v1_1.wav" key=58..61 root=60 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_C4_v1_1.wav" key=71..73 root=72 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_D#3_v1_1.wav" key=62..65 root=63 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_F1_v1_1.wav" key=39..42 root=41 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_G#3_v1_1.wav" key=66..68 root=68 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_G2_v1_1.wav" key=52..57 root=55 vel=0..127 gain=6 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_A#0_v2_1.wav" key=34..35 root=34 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_A#1_v2_1.wav" key=46 root=46 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_A1_v2_1.wav" key=43..45 root=45 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_A3_v2_1.wav" key=69..70 root=69 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_C#1_v2_1.wav" key=36..38 root=37 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_C2_v2_1.wav" key=47..51 root=48 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_C3_v2_1.wav" key=58..61 root=60 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_C4_v2_1.wav" key=71..73 root=72 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_D#3_v2_1.wav" key=62..65 root=63 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_D#4_v2_1.wav" key=74..75 root=75 vel=0..127 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_F1_v2_1.wav" key=39..42 root=41 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_G#3_v2_1.wav" key=66..68 root=68 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/sus/PSBassoon_G2_v2_1.wav" key=52..57 root=55 vel=0..127 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_A1_v1_1.wav" key=44..46 root=45 vel=0..127 gain=12 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_A3_v1_1.wav" key=68..70 root=69 vel=0..127 gain=12 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C2_v1_1.wav" key=47..51 root=48 vel=0..127 gain=12 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C3_v1_1.wav" key=59..61 root=60 vel=0..127 gain=13 xfout=33..49 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C4_v1_1.wav" key=71..72 root=72 vel=0..127 gain=12 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_E3_v1_1.wav" key=62..65 root=64 vel=0..127 gain=13 xfout=33..49 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G1_v1_1.wav" key=36..43 root=43 vel=0..127 gain=12 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G2_v1_1.wav" key=52..55 root=55 vel=0..127 gain=12 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G3_v1_1.wav" key=66..67 root=67 vel=0..127 gain=12 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_A1_v2_1.wav" key=44..46 root=45 vel=0..127 gain=4 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_A2_v2_1.wav" key=56..58 root=57 vel=0..127 gain=8 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_A3_v2_1.wav" key=68..70 root=69 vel=0..127 gain=4 xfin=55..71 tune=4.0 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C2_v2_1.wav" key=47..51 root=48 vel=0..127 gain=4 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C3_v2_1.wav" key=59..61 root=60 vel=0..127 gain=8 xfin=34..50 xfout=75..91 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C3_v2_2.wav" key=59..61 root=60 vel=0..127 gain=3 xfin=76..92 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C4_v2_1.wav" key=71..72 root=72 vel=0..127 gain=4 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_E3_v2_1.wav" key=62..65 root=64 vel=0..127 gain=8 xfin=34..50 xfout=75..91 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_E3_v2_2.wav" key=62..65 root=64 vel=0..127 gain=3 xfin=76..92 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G1_v2_1.wav" key=36..43 root=43 vel=0..127 gain=4 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G2_v2_1.wav" key=52..55 root=55 vel=0..127 gain=4 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G3_v2_1.wav" key=66..67 root=67 vel=0..127 gain=4 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_A1_v1_rr1.wav" key=43..46 root=45 vel=0..62 gain=12 rr=1:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_A2_v1_rr1.wav" key=56..58 root=57 vel=0..62 gain=12 rr=2:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C2_v1_rr1.wav" key=47..49 root=48 vel=0..62 gain=12 rr=3:0 tune=-4.5 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C3_v1_rr1.wav" key=59..61 root=60 vel=0..62 gain=12 rr=4:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C4_v1_rr1.wav" key=70..72 root=72 vel=0..62 gain=12 rr=5:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_E2_v1_rr1.wav" key=52..53 root=52 vel=0..62 gain=12 rr=6:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_E3_v1_rr1.wav" key=62..65 root=64 vel=0..62 gain=12 rr=7:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_F1_v1_rr1.wav" key=40..42 root=41 vel=0..62 gain=12 rr=8:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_G2_v1_rr1.wav" key=54..55 root=55 vel=0..62 gain=12 rr=9:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_G3_v1_rr1.wav" key=66..69 root=67 vel=0..62 gain=12 rr=10:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_A#0_v2_rr1.wav" key=34..35 root=34 vel=0..127 gain=10 rr=11:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_A1_v2_rr1.wav" key=43..46 root=45 vel=63..127 rr=12:0 tune=3.5 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_A2_v2_rr1.wav" key=56..58 root=57 vel=63..127 rr=13:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C2_v2_rr1.wav" key=47..49 root=48 vel=63..127 rr=14:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C3_v2_rr1.wav" key=59..61 root=60 vel=63..127 rr=15:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C4_v2_rr1.wav" key=70..72 root=72 vel=63..127 rr=16:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_D#2_v2_rr1.wav" key=50..51 root=51 vel=0..127 gain=10 rr=17:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_D1_v2_rr1.wav" key=36..39 root=38 vel=0..127 gain=10 rr=18:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_E2_v2_rr1.wav" key=52..53 root=52 vel=63..127 rr=19:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_E3_v2_rr1.wav" key=62..65 root=64 vel=63..127 rr=20:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_F1_v2_rr1.wav" key=40..42 root=41 vel=63..127 rr=21:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_G2_v2_rr1.wav" key=54..55 root=55 vel=63..127 rr=22:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_G3_v2_rr1.wav" key=66..69 root=67 vel=63..127 rr=23:0 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_A1_v1_rr2.wav" key=43..46 root=45 vel=0..62 gain=12 rr=1:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_A2_v1_rr2.wav" key=56..58 root=57 vel=0..62 gain=12 rr=2:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C2_v1_rr2.wav" key=47..49 root=48 vel=0..62 gain=12 rr=3:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C3_v1_rr2.wav" key=59..61 root=60 vel=0..62 gain=12 rr=4:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C4_v1_rr2.wav" key=70..72 root=72 vel=0..62 gain=12 rr=5:1 tune=-3.5 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_E2_v1_rr2.wav" key=52..53 root=52 vel=0..62 gain=12 rr=6:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_E3_v1_rr2.wav" key=62..65 root=64 vel=0..62 gain=12 rr=7:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_F1_v1_rr2.wav" key=40..42 root=41 vel=0..62 gain=12 rr=8:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_G2_v1_rr2.wav" key=54..55 root=55 vel=0..62 gain=12 rr=9:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_G3_v1_rr2.wav" key=66..69 root=67 vel=0..62 gain=12 rr=10:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_A#0_v2_rr2.wav" key=34..35 root=34 vel=0..127 gain=10 rr=11:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_A1_v2_rr2.wav" key=43..46 root=45 vel=63..127 rr=12:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_A2_v2_rr2.wav" key=56..58 root=57 vel=63..127 rr=13:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C2_v2_rr2.wav" key=47..49 root=48 vel=63..127 rr=14:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C3_v2_rr2.wav" key=59..61 root=60 vel=63..127 rr=15:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_C4_v2_rr2.wav" key=70..72 root=72 vel=63..127 rr=16:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_D#2_v2_rr2.wav" key=50..51 root=51 vel=0..127 gain=10 rr=17:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_D1_v2_rr2.wav" key=36..39 root=38 vel=0..127 gain=10 rr=18:1 tune=3.5 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_E2_v2_rr2.wav" key=52..53 root=52 vel=63..127 rr=19:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_E3_v2_rr2.wav" key=62..65 root=64 vel=63..127 rr=20:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_F1_v2_rr2.wav" key=40..42 root=41 vel=63..127 rr=21:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_G2_v2_rr2.wav" key=54..55 root=55 vel=63..127 rr=22:1 sw=12..23:13
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/stac/PSBassoon_G3_v2_rr2.wav" key=66..69 root=67 vel=63..127 rr=23:1 sw=12..23:13

@@ -1,0 +1,25 @@
+# phase_16.md: Orchestral FX Perc Pizzicato. Pizzicato. One kit of the one-shots; castanets are the short clap fallback (gap).
+[PRESET]
+NAME="Orchestral FX Perc Pizzicato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, pizzicato, sampled
+ROOT_HINT=C4
+FALLBACK="classical/Orchestral FX Perc (Synth)"
+
+[PARAMS]
+gain=4.68
+env.attack=0.004
+env.release=10
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Anvil/Anvil_Hit1_v1_rr1_Mid.wav" key=60 root=60 vel=0..65 start=261 gain=38.328724
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Anvil/Anvil_Hit1_v2_rr1_Mid.wav" key=60 root=60 vel=66..99 start=253 gain=15.879058
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Anvil/Anvil_Hit1_v3_rr1_Mid.wav" key=60 root=60 vel=100..127 start=258 gain=4.720475
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Anvil/Anvil_Hit2_v1_rr1_Mid.wav" key=61 root=61 vel=0..65 start=262 gain=33.896046
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Anvil/Anvil_Hit2_v2_rr1_Mid.wav" key=61 root=61 vel=66..99 start=259 gain=18.08902
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Anvil/Anvil_Hit2_v3_rr1_Mid.wav" key=61 root=61 vel=100..127 start=260 gain=4.311018
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Anvil/Anvil_Hit3_v1_rr1_Mid.wav" key=62 root=62 vel=0..65 start=263 gain=27.353874
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Anvil/Anvil_Hit3_v2_rr1_Mid.wav" key=62 root=62 vel=66..99 start=261 gain=20.951849
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Anvil/Anvil_Hit3_v3_rr1_Mid.wav" key=62 root=62 vel=100..127 start=260 gain=4.137325

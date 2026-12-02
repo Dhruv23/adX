@@ -81,10 +81,15 @@ enum class AdditiveParam : std::uint32_t {
     Count = HarmonicPhase1 + kAdditiveHarmonics,
 };
 
+/// `level` (dB), after the modulation block so nothing before it moved (phase_16.md
+/// 12): the output gain a pack's calibration sets. 0 dB is a gain of exactly 1.
+inline constexpr std::uint32_t kAdditiveLevelParam =
+    static_cast<std::uint32_t>(AdditiveParam::Count) + kModParamCount;
+
 /// One descriptor per AdditiveParam, in enum order, then the modulation layer's
-/// (AdditiveParams.cpp; phase_12.md 4.3).
+/// (AdditiveParams.cpp; phase_12.md 4.3), then `level`.
 extern const std::array<project::ParamDescriptor,
-                        static_cast<std::size_t>(AdditiveParam::Count) + kModParamCount>
+                        static_cast<std::size_t>(AdditiveParam::Count) + kModParamCount + 1>
     kAdditiveParams;
 
 inline constexpr ModLayout kAdditiveMod =

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Not started |
+| **Status** | Built 2026-11-21: code, tests, Lab renders and the listening session ready; the human gate, the hoover pick and the listening log are the user's |
 | **Governs** | `engine/preset/packs/hardcore/` — kicks of every hard-dance style, the Kick Lab racks, leads, screeches, hoovers, pianos, basslines, FX, bus and master chains |
 | **FINAL_PLAN refs** | §5.9 (extends the STAKILLAZ suite), §5.12, §7 Phase 15 |
 | **Entry criteria** | [phase_14.md](phase_14.md) §7 complete (the euphoric leads reuse its supersaw work) |
@@ -343,3 +343,38 @@ Genres and artists: [MusicRadar — 24 happy hardcore tips](https://www.musicrad
 ## 11. Listening-session log
 
 *(artist · reference · element · parameters extracted · match verdict)*
+
+---
+
+## 12. Corrections
+
+1. **Generated** by `tools/packs/build_hardcore.py` (packlib). `--lab` renders every
+   live kick through kick_lab.py, E1-E2, into the library store's `rendered/hardcore/`,
+   writes `kicks/lab/<kick>-lab.adxpreset` (fallback `Synth Kick`) and the renders'
+   SHA-256 in `kicks/lab/renders.sha256`. **One pass**, not two: the live rack's chain
+   already holds both distortion stages, and `kick_lab_matches_live_rack` needs the Lab
+   render to be the live rack's sound (-60 dB residual).
+2. **Ducked returns pump on the beat** (VolumeShaper, a quarter note, depth 0.9) instead of
+   a keyed Ducker: inside a rack `key=rack` keys from the rack's own sound, the lead, not
+   the kick. For a kick that is not four on the floor, key a Ducker from it in the project.
+3. **Frenchcore's resonance layer is a keyed sine**, not a Resonator: the Resonator rings at
+   its own fixed note and detuned the kick away from the key.
+4. **The punch and click layers are band-limited** (high-pass 90 Hz and 1 kHz): DrumSynth's
+   body ends near 50 Hz whatever the key, and at E1 pulled the tuned tail sharp.
+5. **kick_lab_per_key_tuning covers kicks whose tail is the note** (0.25 s or longer):
+   Euphoric, Euphoric Long, Raw, Raw Long, Zaag, Gated, Hard Dance. The short ones (Tok,
+   UK, Happy, Uptempo, Frenchcore, Hardtekk) are punches more than pitches. The
+   measurement is the peak of the windowed DTFT from where the pitch envelope is within a
+   cent (plus the chain's ~20 ms delay of the sweep at E1). Raw Kick reads 5.2 cents sharp
+   at G1 only (STATE.md P15-2).
+6. **The hoovers are VA, not wavetables**: Juno A is a saw times a pulse whose width an LFO
+   moves at 6.5 Hz (the PWM saw), Juno B two counter-detuned saws. Both ship; the gate keeps
+   one or both.
+7. **Kick macros use the Drums slots**: Pitch (the tail's pitch punch), Decay (tail length),
+   Punch (punch time), Drive (both stages), Tone (EQ 2), Body (the sub shelf); the plan's
+   Click and Reverse Tail are left to the layer gains.
+8. **Happy Hardcore Piano is Salamander Grand V3** (CC BY 3.0, credited); its fallback is
+   FM Rave Piano.
+9. **Recalibrated on the corrected audition** (phase_13.md correction 12). Happy Hardcore
+    Piano had no `[PARAMS]` section, so calibration's level change went nowhere; one is now
+    written when missing.

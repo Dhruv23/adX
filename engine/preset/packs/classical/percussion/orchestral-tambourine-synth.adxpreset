@@ -1,0 +1,13 @@
+# phase_16.md: Orchestral Tambourine (Synth). The fallback.
+[PRESET]
+NAME="Orchestral Tambourine (Synth)"
+TYPE=drumsynth
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=-2.36
+model=10
+tone=0.8

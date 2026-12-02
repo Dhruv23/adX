@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Kick Long.
+# phase_13.md 4.1: 808 Kick Long. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Kick Long"
 TYPE=drumsynth
@@ -7,13 +7,15 @@ CATEGORY=Bass/808
 TAGS=808, kick, bass
 
 [PARAMS]
-level=1.58
+level=2.89
 model=0
 character=0
-tune=-5
+tune=4.4551
 decay=1.6
-pitchDrop=5
+pitchDrop=5.1111
 pitchTime=0.06
-click=0.3
+click=0.4325
 keyTrack=1
-drive=3
+drive=1.5682
+sub=0.379
+tone=0

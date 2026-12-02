@@ -59,6 +59,7 @@ constexpr auto kCodes = std::to_array<DiagnosticCode>({
     {code::kUnknownPatternRef, Severity::Error, "Reference to an unknown pattern."},
     {code::kRoutingCycle, Severity::Error, "Routing cycle."},
     {code::kMissingSampleFile, Severity::Warning, "Referenced sample file does not exist."},
+    {code::kMissingVoicebank, Severity::Warning, "A Voice channel has no voicebank."},
     {code::kMalformedReference, Severity::Error, "Malformed reference."},
 
     {code::kV1UnresolvedAutomation, Severity::Warning, "A v1 automation target did not resolve."},

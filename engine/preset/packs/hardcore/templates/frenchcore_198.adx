@@ -1,0 +1,263 @@
+# phase_15.md 5: frenchcore_198. A 198 BPM template from the hardcore pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 198
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Frenchcore Kick/punch]
+INSTRUMENT=drumsynth
+OUTPUT=insert.3
+POLYPHONY=16
+VOLUME=0.63095737
+PAN=0
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=30
+PARAM pitchTime=0.035
+PARAM decay=0.08
+PARAM tune=0
+PARAM click=0.6
+
+[CHANNEL Frenchcore Kick/tail]
+INSTRUMENT=va
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM pitchEnv.amount=30
+PARAM pitchEnv.time=0.03
+PARAM env.attack=0.001
+PARAM env.decay=0.18
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHANNEL Frenchcore Kick/resonance]
+INSTRUMENT=va
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=0.31622776
+PAN=0
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM env.attack=0.002
+PARAM env.decay=0.4
+PARAM env.sustain=0
+PARAM filter.drive=2
+
+[CHANNEL Frenchcore Lead/saw]
+INSTRUMENT=va
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.level=1
+PARAM unison.voices=6
+PARAM unison.detune=30
+PARAM env.sustain=1
+
+[PATTERN Frenchcore Kick 1a]
+LENGTH=8:0:0
+NOTES "Frenchcore Kick/punch"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Frenchcore Kick/tail"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Frenchcore Kick/resonance"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+
+[PATTERN Frenchcore Lead 2a]
+LENGTH=8:0:0
+NOTES "Frenchcore Lead/saw"
+  F4 0:0:0 0:0:3720 104
+  G#4 0:1:0 0:0:3720 104
+  C5 0:2:0 0:0:3720 104
+  A#4 0:3:0 0:0:3720 104
+  F4 1:0:0 0:0:3720 104
+  G#4 1:1:0 0:0:3720 104
+  C5 1:2:0 0:0:3720 104
+  A#4 1:3:0 0:0:3720 104
+  F4 2:0:0 0:0:3720 104
+  G#4 2:1:0 0:0:3720 104
+  C5 2:2:0 0:0:3720 104
+  A#4 2:3:0 0:0:3720 104
+  F4 3:0:0 0:0:3720 104
+  G#4 3:1:0 0:0:3720 104
+  C5 3:2:0 0:0:3720 104
+  A#4 3:3:0 0:0:3720 104
+  F4 4:0:0 0:0:3720 104
+  G#4 4:1:0 0:0:3720 104
+  C5 4:2:0 0:0:3720 104
+  A#4 4:3:0 0:0:3720 104
+  F4 5:0:0 0:0:3720 104
+  G#4 5:1:0 0:0:3720 104
+  C5 5:2:0 0:0:3720 104
+  A#4 5:3:0 0:0:3720 104
+  F4 6:0:0 0:0:3720 104
+  G#4 6:1:0 0:0:3720 104
+  C5 6:2:0 0:0:3720 104
+  A#4 6:3:0 0:0:3720 104
+  F4 7:0:0 0:0:3720 104
+  G#4 7:1:0 0:0:3720 104
+  C5 7:2:0 0:0:3720 104
+  A#4 7:3:0 0:0:3720 104
+
+[PLAYLIST]
+TRACK 1 name="Frenchcore Kick 1a"
+  PATTERN "Frenchcore Kick 1a" 0:0:0
+TRACK 2 name="Frenchcore Lead 2a"
+  PATTERN "Frenchcore Lead 2a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Frenchcore Kick"
+  SLOT 1 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 2 Clipper mode=1 drive=20
+  SLOT 3 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
+  SLOT 4 Shaper drive=10 knot2=-0.9 knot6=0.9
+  SLOT 5 ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+  SLOT 6 OTT depth=0.2
+  SLOT 7 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 8 Limiter ceiling=-0.5
+  SLOT 9 OTT depth=0.3
+  SLOT 10 ParametricEq output=5.09
+INSERT 3 name="Frenchcore Kick/punch"
+  SLOT 11 ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+INSERT 4 name="Frenchcore Lead"
+  SLOT 12 VolumeShaper length=0 shape=0 depth=1
+  SLOT 13 Clipper mode=1 drive=10
+  SLOT 14 ParametricEq output=-9.61
+  SEND 1 insert.5 level=0.25118864
+INSERT 5 name="Frenchcore Lead/space"
+  SLOT 15 Hall size=0.6 decay=2
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.2
+ROUTE insert.4 -> insert.1
+ROUTE insert.5 -> insert.1
+
+[MACRO Frenchcore Kick/Pitch]
+VALUE=0.5
+TARGET channel."Frenchcore Kick/tail".pitchEnv.amount range=18..39
+
+[MACRO Frenchcore Kick/Decay]
+VALUE=0.5
+TARGET channel."Frenchcore Kick/tail".env.decay range=0.09..0.288
+
+[MACRO Frenchcore Kick/Punch]
+VALUE=0.5
+TARGET channel."Frenchcore Kick/tail".pitchEnv.time range=0.015..0.06
+
+[MACRO Frenchcore Kick/Drive]
+VALUE=0.5
+TARGET insert.2.slot.2.drive range=10..30
+TARGET insert.2.slot.4.drive range=4..20
+
+[MACRO Frenchcore Kick/Tone]
+VALUE=0.5
+TARGET insert.2.slot.3.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO Frenchcore Kick/Body]
+VALUE=0.5
+TARGET insert.2.slot.5.band2.gain range=-6..6

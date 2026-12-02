@@ -1,0 +1,17 @@
+# phase_16.md: Tam-tam (Synth). The fallback.
+[PRESET]
+NAME="Tam-tam (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=-22.15
+model=2
+modes.table=13
+exciter.hardness=0.3
+modes.decay=8
+modes.decayTilt=0.5
+env.release=2

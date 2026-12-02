@@ -1,0 +1,28 @@
+# phase_14.md: Digital Bell Lead.
+[RACK]
+NAME="Digital Bell Lead"
+PACK=hyperpop
+CATEGORY=Lead
+TAGS=fm, bell, digital, glassy
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER bell]
+TYPE=fm
+KEYS=0..127
+GAIN=-2.16
+PARAM algorithm=5
+PARAM op1.ratio=1
+PARAM op1.decay=1.2
+PARAM op1.sustain=0.3
+PARAM op2.ratio=3.5
+PARAM op2.level=0.55
+PARAM op2.decay=0.6
+PARAM op2.sustain=0
+PARAM mod.1.source=5
+PARAM mod.1.dest=14
+PARAM mod.1.amount=0.5
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.8 decay=3 shimmer=0.25 shimmerInterval=1

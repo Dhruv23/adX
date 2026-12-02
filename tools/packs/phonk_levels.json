@@ -1,0 +1,64 @@
+{
+  "bass/brazilian-808.adxrack": {
+    "mid": -8.11,
+    "sub": -8.11
+  },
+  "bass/phonk-808-growl.adxrack": {
+    "mid": 9.16,
+    "sub": 1.16
+  },
+  "bass/phonk-808-slide.adxrack": {
+    "mid": 1.61,
+    "sub": 1.61
+  },
+  "drums/drift-cowbell-wide.adxrack": {
+    "@trim": 2.98
+  },
+  "drums/drift-cowbell.adxrack": {
+    "@trim": 2.67
+  },
+  "drums/memphis-cowbell.adxrack": {
+    "@trim": 0.79
+  },
+  "drums/memphis-kick.adxrack": {
+    "@trim": -2.76
+  },
+  "drums/phonk-hat-roll.adxrack": {
+    "@trim": -2.05
+  },
+  "drums/phonk-snare.adxrack": {
+    "@trim": -1.31,
+    "clap": -4.0
+  },
+  "drums/tamborzao-perc.adxrack": {
+    "@trim": 3.87
+  },
+  "fx/phonk-impact.adxrack": {
+    "@trim": -9.19,
+    "crash": -8.0
+  },
+  "fx/phonk-riser.adxrack": {
+    "@trim": -3.13
+  },
+  "fx/vinyl-bed.adxrack": {
+    "@trim": -5.93
+  },
+  "keys/dark-bell.adxrack": {
+    "@trim": -9.85
+  },
+  "keys/phonk-piano-lo-fi.adxrack": {
+    "@trim": -5.92
+  },
+  "kits/phonk-kit.adxrack": {
+    "@trim": 6.57
+  },
+  "leads/cowbell-saturated-lead.adxrack": {
+    "@trim": -2.18
+  },
+  "leads/drift-lead-screech.adxrack": {
+    "@trim": -3.72
+  },
+  "pads/yabujin-pad.adxrack": {
+    "@trim": -8.34
+  }
+}

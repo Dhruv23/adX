@@ -1,0 +1,11 @@
+# phase_15.md: Kick Bus. An effect-only rack.
+[RACK]
+NAME="Kick Bus"
+PACK=hardcore
+CATEGORY=Chain/Kick
+TAGS=kick, bus
+VERSION=1
+
+[CHAIN]
+SLOT Clipper mode=0 drive=3
+SLOT Limiter ceiling=-0.5

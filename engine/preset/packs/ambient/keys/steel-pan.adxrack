@@ -1,0 +1,56 @@
+# phase_17.md: Steel Pan.
+[RACK]
+NAME="Steel Pan"
+PACK=ambient
+CATEGORY=Keys/Mallet
+TAGS=steel pan, mallet, caribbean
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER pan]
+TYPE=physical
+KEYS=0..127
+GAIN=5.46
+PARAM model=2
+PARAM modes.table=8
+PARAM exciter.hardness=0.35
+PARAM modes.decay=1.6
+PARAM modes.decayTilt=0
+PARAM env.release=1.5
+
+[LAYER aftersound]
+TYPE=va
+KEYS=0..127
+GAIN=-8.54
+PARAM osc1.wave=0
+PARAM osc1.octave=1
+PARAM osc1.semi=7
+PARAM osc2.level=0
+PARAM env.attack=0.002
+PARAM env.decay=2.56
+PARAM env.sustain=0
+PARAM env.release=2.4
+
+[LAYER coupling]
+TYPE=physical
+KEYS=0..127
+GAIN=-18.54
+PITCH=1200
+PARAM model=2
+PARAM modes.table=8
+PARAM exciter.hardness=0.2
+PARAM modes.decay=1.6
+PARAM modes.decayTilt=0
+PARAM env.release=1.5
+
+[CHAIN]
+SLOT ParametricEq band1.type=1 band1.freq=300 band1.gain=-2 band1.q=0.8
+
+[SEND room]
+LEVEL=-14
+SLOT Hall size=0.35 decay=0.8 predelay=8
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET layer.pan.exciter.hardness range=0.1..0.8
+TARGET layer.coupling.exciter.hardness range=0.05..0.5

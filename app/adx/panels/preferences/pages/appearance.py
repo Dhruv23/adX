@@ -20,8 +20,10 @@ class AppearancePage(QWidget):
         self.prefs = prefs
         form = QFormLayout(self)
         self.theme = QComboBox()
-        self.theme.addItems(list(THEMES))
-        self.theme.setCurrentText(prefs.theme)
+        for name, theme in THEMES.items():
+            self.theme.addItem(theme.label or name, name)
+        index = self.theme.findData(prefs.theme)
+        self.theme.setCurrentIndex(max(0, index))
         form.addRow("Theme", self.theme)
         self.floor = QComboBox()
         self.floor.addItems([f"{f:.0f} dB" for f in FLOORS])
@@ -32,5 +34,5 @@ class AppearancePage(QWidget):
 
     def apply(self) -> None:
         """Write this page's fields."""
-        self.prefs.theme = self.theme.currentText()
+        self.prefs.theme = str(self.theme.currentData())
         self.prefs.meter_floor_db = FLOORS[self.floor.currentIndex()]

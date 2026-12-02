@@ -1057,6 +1057,7 @@ a CI failure (`diagnostics_all_codes_documented`).
 | `ADX3005` | Error | Routing cycle; the message names the cycle. |
 | `ADX3006` | Warning | Referenced sample file does not exist on disk. |
 | `ADX3007` | Error | Malformed reference. |
+| `ADX3008` | Warning | A Voice preset was applied to a channel with no voicebank; it is silent (Phase 19). |
 
 ### 10.5 v1 migration — `4xxx`
 

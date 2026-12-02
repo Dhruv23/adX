@@ -1,0 +1,32 @@
+# phase_18.md: Hoover DnB. hardcore's Hoover (Juno A), an octave down and low-passed.
+[RACK]
+NAME="Hoover DnB"
+PACK=breakcore
+CATEGORY=Bass/Synth
+TAGS=hoover, dnb
+TEMPO_HINT=174
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER hoover]
+TYPE=va
+KEYS=0..127
+GAIN=5.04
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.9
+PARAM osc1.octave=-1
+PARAM osc2.octave=-1
+PARAM lfo2.rate=6.5
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.6
+PARAM pitchEnv.amount=-12
+PARAM pitchEnv.time=0.18
+PARAM filter.type=0
+PARAM filter.cutoff=1500
+PARAM filter.resonance=0.4
+PARAM env.sustain=0.9
+PARAM voice.mode=2
+
+[CHAIN]
+SLOT Ensemble voices=4 mode=2 rate=0.8 depth=0.8

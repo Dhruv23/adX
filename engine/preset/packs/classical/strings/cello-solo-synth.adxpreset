@@ -1,0 +1,24 @@
+# phase_16.md: Cello Solo (Synth). No solo cello in VSCO or VCSL: the bow model (P12-2's cello, retuned). Known weak until a CC0 recording appears.
+[PRESET]
+NAME="Cello Solo (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, synthesized, known weak
+ROOT_HINT=A#3
+
+[PARAMS]
+level=-20.75
+model=1
+bow.pressure=0.55
+bow.speed=0.6
+body.type=3
+body.mix=0.5
+env.attack=0.08
+env.sustain=1
+env.release=0.4
+lfo1.rate=5.5
+lfo1.delay=0.35
+mod.1.source=3
+mod.1.dest=1
+mod.1.amount=0.0025

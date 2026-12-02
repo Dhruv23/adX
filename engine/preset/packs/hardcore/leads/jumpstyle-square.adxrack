@@ -1,0 +1,25 @@
+# phase_15.md: Jumpstyle Square.
+[RACK]
+NAME="Jumpstyle Square"
+PACK=hardcore
+CATEGORY=Lead
+TAGS=jumpstyle, square
+TEMPO_HINT=145
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=2
+PARAM osc2.wave=2
+PARAM osc2.level=1
+PARAM osc2.fine=8
+PARAM unison.voices=2
+PARAM filter.type=1
+PARAM filter.cutoff=3000
+PARAM env.sustain=0.8
+
+[CHAIN]
+SLOT Overdrive drive=8 tone=5000 level=-12
+SLOT ParametricEq output=2.10

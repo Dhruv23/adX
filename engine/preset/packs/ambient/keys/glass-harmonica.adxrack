@@ -1,0 +1,24 @@
+# phase_17.md: Glass Harmonica.
+[RACK]
+NAME="Glass Harmonica"
+PACK=ambient
+CATEGORY=Keys/Mallet
+TAGS=glass harmonica, bowed glass
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER glass]
+TYPE=physical
+KEYS=0..127
+GAIN=19.19
+PARAM model=2
+PARAM modes.table=15
+PARAM exciter.hardness=0.25
+PARAM modes.decay=4
+PARAM env.attack=0.4
+PARAM env.sustain=1
+PARAM env.release=1.5
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.8 decay=3

@@ -1,0 +1,17 @@
+# phase_16.md: Bell Lyre (Synth). The fallback.
+[PRESET]
+NAME="Bell Lyre (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=band, synthesized
+ROOT_HINT=A#6
+
+[PARAMS]
+level=-2.46
+model=2
+modes.table=5
+exciter.hardness=0.85
+modes.decay=1.5
+modes.decayTilt=1
+env.release=1.5

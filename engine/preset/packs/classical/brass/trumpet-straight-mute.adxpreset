@@ -1,0 +1,32 @@
+# phase_16.md: Trumpet Straight Mute. Straight Mute.
+[PRESET]
+NAME="Trumpet Straight Mute"
+TYPE=sampler
+PACK=classical
+CATEGORY=Brass
+TAGS=brass, straight mute, sampled
+ROOT_HINT=G#4
+FALLBACK="classical/Trumpet (Synth)"
+
+[PARAMS]
+gain=-5.94
+env.attack=0.001
+env.release=0.6
+
+[ZONES]
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_A#2_v1_rr1.wav" key=58 root=58 vel=0..62 gain=26 tune=5.5
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_A#3_v1_rr1.wav" key=69..71 root=70 vel=0..62 gain=26 tune=-7.0
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_A4_v1_rr1.wav" key=79..84 root=81 vel=0..62 gain=26
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_C3_v1_rr1.wav" key=59..60 root=60 vel=0..62 gain=26 tune=-10.5
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_D3_v1_rr1.wav" key=61..64 root=62 vel=0..62 gain=26
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_D4_v1_rr1.wav" key=72..75 root=74 vel=0..62 gain=26
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_F4_v1_rr1.wav" key=76..78 root=77 vel=0..62 gain=26
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_G3_v1_rr1.wav" key=65..68 root=67 vel=0..62 gain=26 tune=-15.0
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_A#2_v3_rr1.wav" key=58 root=58 vel=63..127 gain=8 tune=-3.5
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_A#3_v3_rr1.wav" key=69..71 root=70 vel=63..127 gain=8
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_A4_v3_rr1.wav" key=79..84 root=81 vel=63..127 gain=8
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_C3_v3_rr1.wav" key=59..60 root=60 vel=63..127 gain=8
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_D3_v3_rr1.wav" key=61..64 root=62 vel=63..127 gain=8 tune=4.0
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_D4_v3_rr1.wav" key=72..75 root=74 vel=63..127 gain=8
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_F4_v3_rr1.wav" key=76..78 root=77 vel=63..127 gain=8
+ZONE "lib://vsco2ce/Brass/Trumpet/straightM-sus/Sum_SHTrumpet_straightM-sus_G3_v3_rr1.wav" key=65..68 root=67 vel=63..127 gain=8

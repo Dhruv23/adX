@@ -9,12 +9,12 @@ VERSION=1
 [LAYER snare]
 PRESET="core/909 Snare"
 KEYS=0..127
-GAIN=-3.41
+GAIN=0.58
 
 [LAYER clap]
 PRESET="core/808 Clap"
 KEYS=0..127
-GAIN=-7.41
+GAIN=-3.42
 
 [CHAIN]
 SLOT Clipper mode=0 drive=4

@@ -1,0 +1,80 @@
+# phase_16.md: Harpsichord Italian. Sustain.
+[PRESET]
+NAME="Harpsichord Italian"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, sustain, sampled
+ROOT_HINT=G#3
+FALLBACK="classical/Harpsichord Italian (Synth)"
+
+[PARAMS]
+gain=6.69
+env.attack=0.004
+env.release=0.4
+velocity=0
+
+[ZONES]
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_F#0_1.wav" key=29..31 root=30 vel=0..127 gain=-2.183331
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_G#0_1.wav" key=32..33 root=32 vel=0..127 gain=-0.765383
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_A#0_1.wav" key=34 root=34 vel=0..127 gain=2.364178
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_B0_1.wav" key=35..36 root=35 vel=0..127 gain=-0.235304
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_C#1_1.wav" key=37..38 root=37 vel=0..127 gain=0.080562
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_D#1_1.wav" key=39 root=39 vel=0..127 gain=1.442325
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_E1_1.wav" key=40..41 root=40 vel=0..127 gain=1.680567
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_F#1_1.wav" key=42..43 root=42 vel=0..127 gain=-1.290875
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_G#1_1.wav" key=44..45 root=44 vel=0..127 gain=0.485404
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_A#1_1.wav" key=46 root=46 vel=0..127 gain=4.273035
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_B1_1.wav" key=47..48 root=47 vel=0..127 gain=1.449992
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_C#2_1.wav" key=49..50 root=49 vel=0..127 gain=1.297853
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_D#2_1.wav" key=51 root=51 vel=0..127 gain=-2.465111
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_E2_1.wav" key=52..53 root=52 vel=0..127 gain=0.776047
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_F#2_1.wav" key=54..55 root=54 vel=0..127 gain=-0.638076
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_G#2_1.wav" key=56..57 root=56 vel=0..127 gain=0.211363
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_A#2_1.wav" key=58 root=58 vel=0..127 gain=0.710134
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_B2_1.wav" key=59..60 root=59 vel=0..127 gain=-0.141863
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_C#3_1.wav" key=61..62 root=61 vel=0..127
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_D#3_1.wav" key=63 root=63 vel=0..127 gain=6.414295
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_E3_1.wav" key=64..65 root=64 vel=0..127 gain=1.220549
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_F#3_1.wav" key=66..67 root=66 vel=0..127 gain=-1
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_G#3_1.wav" key=68..69 root=68 vel=0..127 gain=-1.555624
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_A#3_1.wav" key=70 root=70 vel=0..127 gain=0.625871
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_B3_1.wav" key=71..72 root=71 vel=0..127 gain=1.47501
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_C#4_1.wav" key=73..74 root=73 vel=0..127 gain=2.706051
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_D#4_1.wav" key=75 root=75 vel=0..127 gain=-1.083115
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_E4_1.wav" key=76..77 root=76 vel=0..127 gain=1.717492
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_F#4_1.wav" key=78..79 root=78 vel=0..127 gain=-3.509136
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_G#4_1.wav" key=80..81 root=80 vel=0..127 gain=-2.177641 tune=6.5
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_A#4_1.wav" key=82 root=82 vel=0..127 gain=6.354469
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Sustains/stop1/Harpsichord_stop1_B4_1.wav" key=83..84 root=83 vel=0..127 gain=1.133087
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_F#0_1.wav" key=29..31 root=30 vel=0..127 gain=-15.987394 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_G#0_1.wav" key=32..33 root=32 vel=0..127 gain=-17.101633 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_A#0_1.wav" key=34 root=34 vel=0..127 gain=-14.744804 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_B0_1.wav" key=35..36 root=35 vel=0..127 gain=-15.509279 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_C#1_1.wav" key=37..38 root=37 vel=0..127 gain=-16.713406 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_D#1_1.wav" key=39 root=39 vel=0..127 gain=-12.984442 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_E1_1.wav" key=40..41 root=40 vel=0..127 gain=-12.171984 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_F#1_1.wav" key=42..43 root=42 vel=0..127 gain=-15.316579 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_G#1_1.wav" key=44..45 root=44 vel=0..127 gain=-12.451839 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_A#1_1.wav" key=46 root=46 vel=0..127 gain=-9.736258 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_B1_1.wav" key=47..48 root=47 vel=0..127 gain=-10.900217 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_C#2_1.wav" key=49..50 root=49 vel=0..127 gain=-14.527324 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_D#2_1.wav" key=51 root=51 vel=0..127 gain=-12.565103 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_E2_1.wav" key=52..53 root=52 vel=0..127 gain=-12.329521 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_F#2_1.wav" key=54..55 root=54 vel=0..127 gain=-14.897629 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_G#2_1.wav" key=56..57 root=56 vel=0..127 gain=-13.553631 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_A#2_1.wav" key=58 root=58 vel=0..127 gain=-15.935221 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_B2_1.wav" key=59..60 root=59 vel=0..127 gain=-16.081085 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_C#3_1.wav" key=61..62 root=61 vel=0..127 gain=-15.175191 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_D#3_1.wav" key=63 root=63 vel=0..127 gain=-16.052546 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_E3_1.wav" key=64..65 root=64 vel=0..127 gain=-15.323781 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_F#3_1.wav" key=66..67 root=66 vel=0..127 gain=-15.683834 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_G#3_1.wav" key=68..69 root=68 vel=0..127 gain=-12.070363 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_A#3_1.wav" key=70 root=70 vel=0..127 gain=-12.786508 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_B3_1.wav" key=71..72 root=71 vel=0..127 gain=-10.930998 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_C#4_1.wav" key=73..74 root=73 vel=0..127 gain=-12.17273 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_D#4_1.wav" key=75 root=75 vel=0..127 gain=-18.184828 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_E4_1.wav" key=76..77 root=76 vel=0..127 gain=-7.182688 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_F#4_1.wav" key=78..79 root=78 vel=0..127 gain=-13.202249 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_G#4_1.wav" key=80..81 root=80 vel=0..127 gain=-12.892707 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Italian/Releases/stop1/Harpsichord_stop1-rel_B4_1.wav" key=82..84 root=83 vel=0..127 gain=-10.927591 trigger=release

@@ -1,0 +1,40 @@
+# phase_17.md: Rhodes Soft.
+[RACK]
+NAME="Rhodes Soft"
+PACK=ambient
+CATEGORY=Keys/EP
+TAGS=rhodes, soft, tremolo
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER tine]
+TYPE=fm
+KEYS=0..127
+GAIN=-5.93
+PARAM algorithm=5
+PARAM op1.decay=2.5
+PARAM op1.sustain=0.15
+PARAM op2.ratio=14
+PARAM op2.level=0.08
+PARAM op2.decay=0.08
+PARAM op2.sustain=0
+PARAM op3.ratio=1
+PARAM op3.level=0.6
+PARAM op3.decay=2
+PARAM op3.sustain=0.1
+
+[LAYER bar]
+TYPE=physical
+KEYS=0..127
+GAIN=-17.93
+PARAM model=2
+PARAM modes.table=11
+PARAM exciter.hardness=0.4
+PARAM modes.decay=2.5
+
+[CHAIN]
+SLOT Tremolo rate=4 depth=0.3 stereo=0.5
+
+[SEND room]
+LEVEL=-14
+SLOT Hall size=0.35 decay=0.8 predelay=8

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | In progress (2026-11-13) |
+| **Status** | Done 2026-11-21 (human gate closed by the user; retunes below, correction 10) |
 | **Governs** | `engine/preset/packs/core/` — drum machines, acoustic kits, 808 basses, transitions FX, bus chains, drum pattern templates |
 | **FINAL_PLAN refs** | §5.9, §5.12, §7 Phase 13 |
 | **Entry criteria** | [phase_12.md](phase_12.md) §8 handoff items done (racks, macros, DrumSynth models, Clipper, Filter, VolumeShaper, Tape, audition, VCSL fetched) |
@@ -205,13 +205,14 @@ like any `.adx` clipboard fragment (Phase 6's clipboard is `.adx` text).
 
 ## 6. Definition of done
 
-- [ ] All §5 tests pass (library-tagged ones locally and in the full check).
-- [ ] `docs/examples/core_demo.adx` exists, built only from `core`.
-- [ ] **Human gate:** the user auditions every category in the browser, A/Bs the
+- [x] All §5 tests pass (library-tagged ones locally and in the full check).
+- [x] `docs/examples/core_demo.adx` exists, built only from `core`.
+- [x] **Human gate:** the user auditions every category in the browser, A/Bs the
       808/909 kits against references of their choice, and approves. Rejected
       presets are retuned or cut. The verdict is recorded in their words, per category.
-      (judgement)
-- [ ] FINAL_PLAN §10, STATE.md, launcher check.
+      (judgement) Closed 2026-11-21, the user: "done, gate is closed. see the notes for
+      each." Verdicts in §10.
+- [x] FINAL_PLAN §10, STATE.md, launcher check.
 
 ---
 
@@ -279,3 +280,58 @@ Where the build differs from the plan above, and why. Recorded as the work lands
 9. **Racks have golden hashes too.** `golden_pack_racks` renders every rack with layers
    in an empty project, with the library store pointed at an empty folder so a sampled
    layer plays its fallback on every machine; `tests/golden/racks.txt`.
+10. **The gate's retunes (2026-11-21).** None rejected; five asked for changes, three of
+    them "fix when building next phase, refer to references", done before Phase 14:
+    - *808 Clean* ("almost good, should be a bit deeper"), *808 Long Glide* ("too high, not
+      enough body"), *808 Distorted* ("too high pitched, can be distorted more. needs more
+      body"): the references sit at 49-54 Hz and the 808s were auditioned at C2 (65 Hz).
+      They are now at G1 (`ROOT_HINT`, fitted there by fit_core.py), carry a triangle an
+      octave up for the 120-250 Hz body, and 808 Distorted is a saturation -> 30 dB tube
+      overdrive -> clip chain over 808 Long Glide.
+    - *909 Kick* ("good, make it harder tho"): more click, drive and a tighter body
+      (`GATE_RETUNE` in build_core.py, over the fit). *909 Kick Hard* ("sounds same as
+      regulkar 909 kick ... see the reference for this, its really good"): its own voice
+      (`909 Kick Hard Body`) through EQ -> tube overdrive -> EQ -> hard clip, mid-heavy like
+      its hardkick reference.
+    - *808 Cowbell* ("match reference closer"): it was fitted at C2, two octaves under its
+      key-tracked 540/800 Hz pair. Now auditioned and fitted at C4, and DrumSynth's cowbell
+      band-pass sweeps 600 Hz-3.2 kHz with `tone` (it sat at 2-3.2 kHz): distance to the
+      real 808's hit 1.82 -> 1.14 (correction 11).
+    - *Sub Sine* ("doesnt sound like reference sine"): the ladder filter put a second
+      harmonic 25 dB down on it; it uses the state-variable low-pass now.
+    - *Techno Rumble Kick* ("need more reverb ish"): the return is 8 dB louder, 3.5 s, darker.
+    Found on the way: `VolumeShaper length` is an index, so the Kick Pump chains were an
+    eighth and a sixteenth; now a quarter and an eighth. fit_core.py fits each voice at
+    its own root.
+11. **DrumSynth's cowbell band-pass (engine).** 600 Hz x 5.33^tone (was 2000 + 1200 x tone
+    Hz). It moves only `drumsynth` model 6, which no Phase 11 baseline hash covers.
+
+---
+
+12. **The audition played every phrase four times too fast** (`tools/packs/audition.py`,
+    found 2026-11-21 while building Phases 14-19). It wrote positions at 960 ticks a beat;
+    the format's PPQ is 3840, so an eight-beat phrase sounded in its first half bar and an
+    808's 0.9-beat note lasted ~110 ms. The calibration and the Phase 13 listening renders
+    used it. Fixed (`TPB = 3840`) and every pack recalibrated on the real phrases: core's
+    levels moved, its sounds did not. Two kits whose chain ends on a -1 dB-ceilinged
+    clipper, Hyper Kit and Lo-Fi Kit, now sit at -14.8 LUFS against Drums/Kit's -10: more
+    gain only drives the clipper (17-24 dB of it reached -12.4), so they stay at the level
+    the gate heard and `pack_loudness_window` marks them xfail (STATE.md P13-1). 909 Hat's
+    decay 0.06 -> 0.08 s (its level was at +12 dB and 0.2 LU short); 808 Distorted gets an
+    output trim of -3.5 dB after its clipper; a sampler past +12 dB of gain spills the rest
+    into its zones' gain (Agogo).
+
+## 10. Human gate (2026-11-21, the user's words)
+
+| Category | Verdict |
+|---|---|
+| Bass/808 | Kick Long "good"; Punchy "fine"; Clean "almost good, should be a bit deeper"; Long Glide "too high, nbot enough body"; Distorted "too high pitched, can be distorted more. needs more body" (all three "fix when building next phase, refer to references") - retuned, correction 10 |
+| Bass/Sub | Sub Sine "doesnt sound like reference sine" - retuned |
+| Drums/Clap | all four "good" |
+| Drums/Cymbal | 808 Cymbal "fine", Crash "good" |
+| Drums/Hat | "good" (Closed, Open, Acoustic), Hat Pair "fine" |
+| Drums/Kick | 808 Short, House "good"; Acoustic, Trap "fine"; 909 "good, make it harder tho"; 909 Hard "sounds same as regulkar 909 kick ... see the reference for this, its really good"; Techno Rumble "need more reverb ish" - retuned |
+| Drums/Kit | all "fine"; 808 "same as 707 thioo"; 909 "fine but harder"; Trap "fine, best" |
+| Drums/Perc | "good"/"fine" throughout; 808 Cowbell "match reference closer" - retuned |
+| Drums/Snare | all six "good" |
+| FX | all "good", Downlifter "fine" |

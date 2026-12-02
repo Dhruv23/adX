@@ -11,77 +11,77 @@ VERSION=1
 [LAYER kick]
 PRESET="core/Trap Kick"
 KEYS=35..36
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER snare]
 PRESET="core/909 Snare"
 KEYS=37..38
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER clap]
 PRESET="core/808 Clap"
 KEYS=39..39
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER hat]
 PRESET="core/Trap Hat"
 KEYS=42..46
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER tomfloor]
 PRESET="core/808 Tom Low"
 KEYS=41..41
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER tomfloorhigh]
 PRESET="core/808 Tom Low"
 KEYS=43..43
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER tomlow]
 PRESET="core/808 Tom Mid"
 KEYS=45..45
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER tommid]
 PRESET="core/808 Tom Mid"
 KEYS=47..48
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER tomhigh]
 PRESET="core/808 Tom High"
 KEYS=50..50
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER cymbal]
 PRESET="core/808 Cymbal"
 KEYS=49..49
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER ride]
 PRESET="core/808 Cymbal"
 KEYS=51..51
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER cowbell]
 PRESET="core/808 Cowbell"
 KEYS=56..56
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER conga]
 PRESET="core/808 Conga Mid"
 KEYS=60..64
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER clave]
 PRESET="core/808 Clave"
 KEYS=75..77
-GAIN=-1.36
+GAIN=9.33
 
 [LAYER snareclap]
 PRESET="core/808 Clap"
 KEYS=37..38
-GAIN=-1.36
+GAIN=9.33
 
 [CHAIN]
 SLOT Compressor threshold=-12 ratio=4 attack=10 release=80

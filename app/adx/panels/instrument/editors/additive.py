@@ -15,7 +15,7 @@ from adx.panels.instrument.editors.common import tabbed
 from adx.panels.instrument.generic_editor import channel_target, descriptors_of
 from adx.panels.params import ParamTarget
 from adx.session import Session
-from adx.theme.tokens import DARK
+from adx.theme.tokens import active
 
 
 class HarmonicBars(QWidget):
@@ -53,19 +53,19 @@ class HarmonicBars(QWidget):
 
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
-        painter.fillRect(self.rect(), QColor(DARK.raised))
+        painter.fillRect(self.rect(), QColor(active().raised))
         width = self.width() / max(1, self.count)
         # Each bar's slot, faintly, so the empty ones read as bars waiting to be drawn.
-        painter.setPen(QColor(DARK.border))
+        painter.setPen(QColor(active().border))
         for index in range(self.count):
             painter.drawRect(QRectF(index * width + 1, 0, width - 2, self.height() - 1))
         for index, value in enumerate(self.values):
             height = value * self.height()
             painter.fillRect(
                 QRectF(index * width + 1, self.height() - height, width - 2, height),
-                QColor(DARK.accent),
+                QColor(active().accent),
             )
-        painter.setPen(QColor(DARK.text_dim))
+        painter.setPen(QColor(active().text_dim))
         painter.drawText(
             QRectF(8, 4, self.width() - 16, 18),
             Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignVCenter,

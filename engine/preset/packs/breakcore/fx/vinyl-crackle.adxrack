@@ -1,0 +1,17 @@
+# phase_18.md: Vinyl Crackle.
+[RACK]
+NAME="Vinyl Crackle"
+PACK=breakcore
+CATEGORY=FX/Texture
+TAGS=vinyl, crackle, bed
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER crackle]
+PRESET="breakcore/Vinyl Crackle Source"
+KEYS=0..127
+
+[CHAIN]
+SLOT Gate threshold=-14 hold=2 release=3 range=-60
+SLOT Tape age=0.6 hiss=0.05
+SLOT ParametricEq output=-4.72

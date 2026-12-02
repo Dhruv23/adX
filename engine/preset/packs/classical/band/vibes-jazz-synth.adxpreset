@@ -1,0 +1,17 @@
+# phase_16.md: Vibes Jazz (Synth). The fallback.
+[PRESET]
+NAME="Vibes Jazz (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=band, synthesized
+ROOT_HINT=B4
+
+[PARAMS]
+level=-7.01
+model=2
+modes.table=4
+exciter.hardness=0.5
+modes.decay=4
+modes.decayTilt=1
+env.release=2

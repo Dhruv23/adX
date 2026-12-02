@@ -1,0 +1,106 @@
+# phase_15.md: Euphoric Chords.
+[RACK]
+NAME="Euphoric Chords"
+PACK=hardcore
+CATEGORY=Lead
+TAGS=euphoric, chords
+TEMPO_HINT=150
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.fine=0
+PARAM osc2.level=1
+PARAM unison.voices=6
+PARAM unison.detune=34
+PARAM unison.spread=0.9
+PARAM lfo1.sync=6
+PARAM mod.1.source=3
+PARAM mod.1.dest=10
+PARAM mod.1.amount=0.0875
+PARAM pitchEnv.amount=2
+PARAM pitchEnv.time=0.025
+PARAM filter.type=1
+PARAM filter.cutoff=12000
+PARAM env.attack=0.003
+PARAM env.decay=0.5
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=0
+PARAM glide=0.02
+SLOT Compressor threshold=-16 ratio=4 attack=3 release=60
+SLOT Clipper mode=0 drive=4
+
+[LAYER air]
+TYPE=va
+KEYS=0..127
+GAIN=-9
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.fine=0
+PARAM osc2.level=1
+PARAM unison.voices=6
+PARAM unison.detune=34
+PARAM unison.spread=0.9
+PARAM lfo1.sync=6
+PARAM mod.1.source=3
+PARAM mod.1.dest=10
+PARAM mod.1.amount=0.0875
+PARAM pitchEnv.amount=2
+PARAM pitchEnv.time=0.025
+PARAM filter.type=1
+PARAM filter.cutoff=12000
+PARAM env.attack=0.003
+PARAM env.decay=0.5
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=0
+PARAM glide=0.02
+PARAM osc1.octave=1
+PARAM osc2.octave=1
+SLOT Compressor threshold=-16 ratio=4 attack=3 release=60
+SLOT Clipper mode=0 drive=4
+
+[LAYER noise]
+TYPE=va
+KEYS=0..127
+GAIN=-18
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM filter.type=3
+PARAM filter.cutoff=3000
+PARAM filter.envAmount=2
+PARAM filterEnv.decay=0.2
+PARAM env.sustain=0.9
+PARAM env.decay=0.5
+PARAM env.release=0.3
+
+[CHAIN]
+SLOT ParametricEq band1.type=4 band1.freq=120
+SLOT OTT depth=0.3
+SLOT ParametricEq output=2.35
+
+[SEND reverb]
+LEVEL=-10
+SLOT Hall size=0.8 decay=3
+SLOT VolumeShaper length=2 shape=0 depth=0.9
+
+[SEND delay]
+LEVEL=-14
+SLOT Delay sync=7 feedback=0.35
+SLOT VolumeShaper length=2 shape=0 depth=0.9
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET layer.saw.filter.cutoff range=2000..16000 curve=exponential(0.4)
+TARGET layer.air.filter.cutoff range=2000..16000 curve=exponential(0.4)
+
+[MACRO Detune]
+VALUE=0.5
+TARGET layer.saw.unison.detune range=15..60
+TARGET layer.air.unison.detune range=15..60

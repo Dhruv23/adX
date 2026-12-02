@@ -1,0 +1,33 @@
+# phase_16.md: French Horn Mute. Mute.
+[PRESET]
+NAME="French Horn Mute"
+TYPE=sampler
+PACK=classical
+CATEGORY=Brass
+TAGS=brass, mute, sampled
+ROOT_HINT=C#4
+FALLBACK="classical/French Horn (Synth)"
+
+[PARAMS]
+gain=-2.88
+env.attack=0.001
+env.release=0.7
+
+[ZONES]
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_A#1_v1_1.wav" key=46..48 root=46 vel=0..62 gain=17
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_A#3_v1_1.wav" key=69..71 root=70 vel=0..62 gain=17
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_C3_v1_1.wav" key=57..61 root=60 vel=0..41 gain=18
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_D#2_v1_1.wav" key=49..51 root=51 vel=0..62 gain=17
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_D#3_v1_1.wav" key=62..65 root=63 vel=0..62 gain=17
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_D4_v1_1.wav" key=72..75 root=74 vel=0..127 gain=11
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_F2_v1_1.wav" key=52..56 root=53 vel=0..62 gain=17
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_F4_v1_1.wav" key=76..77 root=77 vel=0..127 gain=11
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_G#3_v1_1.wav" key=66..68 root=68 vel=0..62 gain=17
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_A#1_v2_1.wav" key=46..48 root=46 vel=63..127 gain=6
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_A#3_v2_1.wav" key=69..71 root=70 vel=63..127 gain=6
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_C3_v2_1.wav" key=57..61 root=60 vel=42..83 gain=11
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_D#2_v2_1.wav" key=49..51 root=51 vel=63..127 gain=6
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_D#3_v2_1.wav" key=62..65 root=63 vel=63..127 gain=6
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_F2_v2_1.wav" key=52..56 root=53 vel=63..127 gain=6
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_G#3_v2_1.wav" key=66..68 root=68 vel=63..127 gain=6
+ZONE "lib://vsco2ce/Brass/F Horn/mute/MOHorn_mute_C3_v3_1.wav" key=57..61 root=60 vel=84..127 gain=4

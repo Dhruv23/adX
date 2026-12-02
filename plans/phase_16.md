@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Not started |
+| **Status** | Built 2026-11-21: code, tests and the listening session ready; the section-by-section gate and §10's winners are the user's |
 | **Governs** | `engine/preset/packs/classical/` — every instrument of the symphony orchestra, the concert/marching band, and the rock/jazz band; articulations, sections, seating, orchestral templates |
 | **FINAL_PLAN refs** | §5.3 (sampler, `physical`), §5.12, §7 Phase 16 |
 | **Entry criteria** | [phase_15.md](phase_15.md) §7 complete; Phase 12's sampler extensions, SFZ import and library store working with VSCO 2 CE, VCSL, Salamander and Iowa MIS fetched |
@@ -278,7 +278,93 @@ purchasing commercial libraries.
 
 ## 10. Verdicts
 
-*(instrument · candidates A/B'd · winner · notes · user's words)*
+One row per §4 instrument (`classical_matrix_complete` checks every row is here). The
+winner and the user's words are filled in at the gate, section by section.
+
+| Instrument | Candidates A/B'd | Winner | Notes | User's words |
+|---|---|---|---|---|
+| Violin Section | vsco2ce vs (Synth) | pending the gate | 4 articulation(s) | - |
+| Violin Solo | vsco2ce vs (Synth) | pending the gate | 4 articulation(s) | - |
+| Viola Section | vsco2ce vs (Synth) | pending the gate | 4 articulation(s) | - |
+| Cello Section | vsco2ce vs (Synth) | pending the gate | 4 articulation(s) | - |
+| Cello Solo | (Synth) only | pending the gate | known weak (gap) | - |
+| Contrabass Solo | vsco2ce vs (Synth) | pending the gate | 5 articulation(s) | - |
+| Concert Harp | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Folk Harp | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Piccolo | vsco2ce vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Flute | vsco2ce vs (Synth) | pending the gate | 4 articulation(s) | - |
+| Alto Flute | (Synth) only | pending the gate | known weak (gap) | - |
+| Oboe | vsco2ce vs (Synth) | pending the gate | 3 articulation(s) | - |
+| English Horn | (Synth) only | pending the gate | known weak (gap) | - |
+| Clarinet | vsco2ce vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Clarinet Eb | (Synth) only | pending the gate | known weak (gap) | - |
+| Bass Clarinet | (Synth) only | pending the gate | known weak (gap) | - |
+| Bassoon | vsco2ce vs (Synth) | pending the gate | 3 articulation(s) | - |
+| Contrabassoon | (Synth) only | pending the gate | known weak (gap) | - |
+| Soprano Recorder | vcsl vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Alto Recorder | vcsl vs (Synth) | pending the gate | 3 articulation(s) | - |
+| Tenor Recorder | vcsl vs (Synth) | pending the gate | 3 articulation(s) | - |
+| Bass Recorder | vcsl vs (Synth) | pending the gate | 3 articulation(s) | - |
+| Ocarina | vcsl vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Trumpet | vsco2ce vs (Synth) | pending the gate | 5 articulation(s) | - |
+| Cornet | (Synth) only | pending the gate | known weak (gap) | - |
+| Flugelhorn | (Synth) only | pending the gate | known weak (gap) | - |
+| French Horn | vsco2ce vs (Synth) | pending the gate | 3 articulation(s) | - |
+| Tenor Trombone | vsco2ce vs (Synth) | pending the gate | 3 articulation(s) | - |
+| Bass Trombone | (Synth) only | pending the gate | known weak (gap) | - |
+| Euphonium | (Synth) only | pending the gate | known weak (gap) | - |
+| Tuba | vsco2ce vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Mellophone | (Synth) only | pending the gate | known weak (gap) | - |
+| Timpani | vsco2ce vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Timpani (VCSL) | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Orchestral Bass Drum | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Concert Snare | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Clash Cymbals | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Suspended Cymbal | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Tam-tam | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Orchestral Triangle | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Orchestral Tambourine | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Glockenspiel | vsco2ce vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Xylophone | vsco2ce vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Marimba | vsco2ce vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Vibraphone | vcsl vs (Synth) | pending the gate | 3 articulation(s) | - |
+| Tubular Bells | vsco2ce vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Crotales | (Synth) only | pending the gate | known weak (gap) | - |
+| Celesta | (Synth) only | pending the gate | known weak (gap) | - |
+| Temple Blocks | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Orchestral FX Perc | vcsl vs (Synth) | pending the gate | 8 articulation(s) | - |
+| Concert Grand | salamander vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Steinway B | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Kawai Grand | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Upright Knight | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Upright Yamaha | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Upright | vsco2ce vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Harpsichord English | vcsl vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Harpsichord Flemish | vcsl vs (Synth) | pending the gate | 3 articulation(s) | - |
+| Harpsichord French | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Harpsichord Italian | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Pipe Organ | vcsl vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Renaissance Organ | vcsl vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Chamber Organ | vsco2ce vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Rank Organ | (Synth) only | pending the gate |  | - |
+| Harmonium | (Synth) only | pending the gate | known weak (gap) | - |
+| Synth Choir | (Synth) only | pending the gate |  | - |
+| Soprano Sax | (Synth) only | pending the gate | known weak (gap) | - |
+| Alto Sax | (Synth) only | pending the gate | known weak (gap) | - |
+| Tenor Sax | vcsl vs (Synth) | pending the gate | 3 articulation(s) | - |
+| Baritone Sax | (Synth) only | pending the gate | known weak (gap) | - |
+| Saxello | vcsl vs (Synth) | pending the gate | 3 articulation(s) | - |
+| Sousaphone | vsco2ce vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Marching Snare | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Marching Tenors | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Marching Bass Drum | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Bell Lyre | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Harmonica | vcsl vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Chromatic Harmonica | vcsl vs (Synth) | pending the gate | 2 articulation(s) | - |
+| Upright Jazz Bass | vsco2ce vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Clavinet | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| TX81Z FM Piano | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
+| Vibes Jazz | vcsl vs (Synth) | pending the gate | 1 articulation(s) | - |
 
 ---
 
@@ -295,3 +381,44 @@ purchasing commercial libraries.
 [Tubular bells (Hibberts)](https://www.hibberts.co.uk/tubular-bells/) ·
 [Commuted synthesis, strings (CCRMA)](https://ccrma.stanford.edu/~jos/pmupd/Strings.html) ·
 [DX7 brass algorithm 22 (Making Music, 1987)](https://www.muzines.co.uk/articles/technically-speaking/13195?theme=1)
+
+---
+
+## 12. Corrections
+
+1. **Generated** by `tools/packs/build_classical.py` from one table, `MATRIX` (§4): each row
+   gets `<Instrument> (Synth)` always, one sampler preset per recorded articulation, and the
+   keyswitched `<Instrument>` when there are several. Articulations are imported one SFZ
+   each and combined with `sw=12..23:<key>` on every zone, so the switch keys are the same
+   everywhere (Sustain 12 ... Roll 23; README).
+2. **Iowa MIS is not fetched (STATE.md P16-1).** Its rows (alto flute, E-flat and bass
+   clarinet, soprano and alto sax, bass trombone, crotales) are synthesized and tagged
+   known weak until it is added to fetch_libraries.py and verified.
+3. **Zone tuning is measured, then corrected** (`tools/packs/measure_tuning.py`,
+   `classical_tuning.json`): 3,617 samples; a zone 3-60 cents off gets the opposite tune,
+   a reading at the search's edge (no pitch near the root) is reported, never corrected.
+4. **Sustains crossfade on `dynamics`**: their velocity layers become xfin/xfout ranges 16
+   steps wide around the old boundaries (`xfade.source=1`); shorts keep velocity.
+5. **The fallbacks are transposed by the player**, not the preset: `physical` and `fm`
+   have no tune parameter, so a bass instrument's (Synth) plays where it is played.
+6. **Marching percussion is VCSL's** (Legacy Snares' marching snare, Tom 1, Bass Drum 2):
+   VSCO's SFZ branch maps none (phase_13.md correction 7).
+7. **Seating is in the templates** (the channels' PAN, §3); the Stage Front/Mid/Back chains
+   are early-reflection IRs into the hall, for the user's own routing.
+8. **Choir (sung)** is Phase 19's Voice and needs the user's bank; `Synth Choir` is here.
+9. **Keyboards keep velocity layers.** Correction 4's CC1 crossfades are for the bowed and
+    blown sustains; a `Keys/` row's velocity picks its layer as played.
+10. **Memory budget by thinning** (`Row.layers`): Concert Grand keeps 4 of Salamander's 16
+    velocity layers (5.1 GB decoded to about 1.3), Steinway B 2 of 3 (1.79 GB to 1.2); each
+    kept layer widens over the ones dropped beneath it.
+11. **The measurement wins over the SFZ's tune**: a sample measured within 3 cents of its
+    root keeps no tune at all (VCSL's tenor sax staccato carried +8..+10 cents that the
+    recordings do not have).
+12. **Contrabassoon (Synth) is the clarinet tube** (cylindrical bore): the sax tube at the
+    bottom of its range stayed under -19 LUFS at +12 dB, the clarinet speaks there.
+13. **`dynamics_crossfade_smooth` is relative**: the sweep may step no more than 0.5 dB
+    beyond the recordings' own movement, each layer held where the sweep passes it (the
+    loudest contrabass layer has a 2.6 dB swell of its own at 5.2 s).
+14. **Demo bit-identity waits for samples**: `Engine.wait_samples()` (new binding) blocks
+    until every zone's sample is decoded, as the offline render does; before it the live
+    engine played classical's first seconds while its 1,100-zone pianos were loading.

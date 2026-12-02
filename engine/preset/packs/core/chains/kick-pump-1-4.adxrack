@@ -7,4 +7,4 @@ TAGS=chain
 VERSION=1
 
 [CHAIN]
-SLOT VolumeShaper length=1 shape=0 depth=0.8
+SLOT VolumeShaper length=2 shape=0 depth=0.8

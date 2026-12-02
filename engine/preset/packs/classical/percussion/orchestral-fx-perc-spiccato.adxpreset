@@ -1,0 +1,24 @@
+# phase_16.md: Orchestral FX Perc Spiccato. Spiccato. One kit of the one-shots; castanets are the short clap fallback (gap).
+[PRESET]
+NAME="Orchestral FX Perc Spiccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, spiccato, sampled
+ROOT_HINT=E4
+FALLBACK="classical/Orchestral FX Perc (Synth)"
+
+[PARAMS]
+gain=12.00
+env.attack=0.004
+env.release=1
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Flexatone/flexatone_extralong.wav" key=60 root=60 vel=0..127 start=2470 gain=22.81
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Flexatone/flexatone_fast.wav" key=61 root=61 vel=0..127 gain=22.81
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Flexatone/flexatone_long.wav" key=62 root=62 vel=0..127 start=606 gain=22.81
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Flexatone/flexatone_long2.wav" key=63 root=63 vel=0..127 start=3893 gain=22.81
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Flexatone/flexatone_slap1.wav" key=64 root=64 vel=0..127 start=1060 gain=22.81
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Flexatone/flexatone_slap2.wav" key=65 root=65 vel=0..127 start=1372 gain=22.81
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Flexatone/flexatone1.wav" key=66 root=66 vel=0..127 start=1437 gain=22.81
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Flexatone/flexatone2.wav" key=67 root=67 vel=0..127 start=1544 gain=22.81

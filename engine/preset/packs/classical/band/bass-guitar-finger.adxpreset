@@ -1,0 +1,15 @@
+# phase_16.md: Bass Guitar Finger.
+[PRESET]
+NAME="Bass Guitar Finger"
+TYPE=physical
+PACK=classical
+CATEGORY=Bass/Acoustic
+TAGS=bass guitar, finger
+ROOT_HINT=E1
+
+[PARAMS]
+level=0.97
+model=0
+string.decay=2.5
+string.damping=0.6
+string.brightness=0.5

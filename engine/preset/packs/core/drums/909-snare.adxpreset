@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 909 Snare.
+# phase_13.md 4.1: 909 Snare. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="909 Snare"
 TYPE=drumsynth
@@ -7,9 +7,12 @@ CATEGORY=Drums/Snare
 TAGS=909, snare
 
 [PARAMS]
-level=4.20
+level=10.62
 model=1
 character=1
-tone=0.6
-noise=0.75
-decay=0.22
+tone=0.3221
+noise=0.0361
+decay=0.1272
+drive=2
+click=0
+tune=-7.6271

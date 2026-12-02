@@ -1,0 +1,42 @@
+# phase_18.md: Reese Wide.
+[RACK]
+NAME="Reese Wide"
+PACK=breakcore
+CATEGORY=Bass/Reese
+TAGS=reese, wide
+TEMPO_HINT=174
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER reese]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc1.fine=-25
+PARAM osc2.wave=1
+PARAM osc2.fine=25
+PARAM osc2.level=1
+PARAM sub.level=0.6
+PARAM filter.type=0
+PARAM filter.cutoff=900
+PARAM filter.resonance=0.3
+PARAM env.sustain=1
+PARAM env.release=0.15
+PARAM voice.mode=2
+PARAM glide=0.08
+PARAM unison.voices=2
+PARAM unison.spread=0.8
+
+[CHAIN]
+SLOT Overdrive drive=8 tone=3000 level=-12
+SLOT Phaser rate=0.15 depth=0.5
+SLOT StereoImager width=1.2 lowWidth=0 crossover=150
+SLOT ParametricEq output=12.28
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET layer.reese.filter.cutoff range=200..3000 curve=exponential(0.4)
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=0..24

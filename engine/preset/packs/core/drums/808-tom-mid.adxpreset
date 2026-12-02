@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Tom Mid.
+# phase_13.md 4.1: 808 Tom Mid. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Tom Mid"
 TYPE=drumsynth
@@ -7,7 +7,11 @@ CATEGORY=Drums/Perc
 TAGS=808, tom
 
 [PARAMS]
-level=-5.48
+level=0.34
 model=4
 tune=0
-decay=0.5
+decay=0.3951
+click=0
+pitchDrop=47.1209
+pitchTime=0.087
+tone=1

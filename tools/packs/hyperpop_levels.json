@@ -1,0 +1,174 @@
+{
+  "bass/aggressive-y2k-bass.adxrack": {
+    "@trim": 7.14
+  },
+  "bass/bass-guitar-finger.adxrack": {
+    "@trim": 3.06
+  },
+  "bass/bass-guitar-pick.adxrack": {
+    "@trim": 10.92
+  },
+  "bass/blown-808.adxrack": {
+    "@trim": 0.0,
+    "body": -12.0
+  },
+  "bass/complextro-grind.adxrack": {
+    "@trim": 8.84
+  },
+  "bass/diva-mono-bass.adxpreset": {
+    "level": 5.72
+  },
+  "bass/gliding-808.adxrack": {
+    "@trim": 4.2,
+    "body": -12.0
+  },
+  "bass/hyper-808.adxrack": {
+    "@trim": 3.23,
+    "body": -12.0
+  },
+  "bass/sytrus-fm-bass.adxpreset": {
+    "level": -5.44
+  },
+  "drums/crushed-snare.adxrack": {
+    "@trim": -3.57,
+    "clap": -4.0
+  },
+  "drums/latex-perc.adxpreset": {
+    "level": -9.12
+  },
+  "fx/computer-startup.adxrack": {
+    "sweep": -1.84
+  },
+  "fx/download-sweep.adxrack": {
+    "sweep": -8.74
+  },
+  "fx/error-blip.adxpreset": {
+    "level": -1.32
+  },
+  "fx/gear-grind.adxrack": {
+    "@trim": -4.53
+  },
+  "fx/reverse-vocal-swell.adxrack": {
+    "grains": -1.71
+  },
+  "gm/gm-bank.adxrack": {
+    "@trim": -1.87
+  },
+  "gm/gm-calliope.adxrack": {
+    "@trim": 21.52
+  },
+  "gm/gm-celesta.adxrack": {
+    "@trim": 2.02
+  },
+  "gm/gm-choir-aahs.adxrack": {
+    "@trim": -11.45
+  },
+  "gm/gm-music-box.adxrack": {
+    "@trim": -7.06
+  },
+  "gm/gm-pan-flute.adxrack": {
+    "@trim": 23.94
+  },
+  "gm/gm-square-lead.adxrack": {
+    "@trim": -2.06
+  },
+  "gm/gm-strings.adxrack": {
+    "@trim": -10.24
+  },
+  "gm/gm-synth-brass.adxrack": {
+    "@trim": -5.29
+  },
+  "guitars/acoustic-strum.adxrack": {
+    "gtr": -10.71
+  },
+  "guitars/emo-clean-arp.adxrack": {
+    "gtr": 8.0
+  },
+  "guitars/lo-fi-guitar.adxrack": {
+    "@trim": 0.0
+  },
+  "guitars/palm-mute-chug.adxrack": {
+    "@trim": -10.31
+  },
+  "guitars/power-chord-dist.adxrack": {
+    "@trim": -11.18
+  },
+  "guitars/shoegaze-wash.adxrack": {
+    "@trim": -12.46
+  },
+  "keys/bit-keys-crushed.adxrack": {
+    "@trim": 0.0
+  },
+  "keys/bit-keys.adxpreset": {
+    "level": -10.28
+  },
+  "keys/celesta-chime.adxpreset": {
+    "level": -8.15
+  },
+  "keys/ep-shimmer.adxrack": {
+    "ep": -4.62
+  },
+  "keys/music-box.adxpreset": {
+    "level": -10.62
+  },
+  "keys/toy-bell.adxpreset": {
+    "level": -12.27
+  },
+  "kits/hyper-kit-crushed.adxrack": {
+    "@trim": 3.89
+  },
+  "leads/3xosc-square-lead.adxrack": {
+    "saw": 2.23
+  },
+  "leads/chopped-saw-lead.adxrack": {
+    "@trim": 7.27
+  },
+  "leads/detuned-pitch-lead.adxrack": {
+    "saw": 3.02
+  },
+  "leads/digital-bell-lead.adxrack": {
+    "bell": -2.16
+  },
+  "leads/gecs-saw.adxrack": {
+    "@trim": 3.86
+  },
+  "leads/hyper-saw.adxrack": {
+    "@trim": 3.66
+  },
+  "leads/laser-lead.adxrack": {
+    "saw": 0.73
+  },
+  "leads/sad-machine-lead.adxrack": {
+    "saw": 1.01
+  },
+  "leads/squeak-lead.adxrack": {
+    "@trim": 0.0
+  },
+  "leads/talkbox-lead.adxrack": {
+    "@trim": 19.14
+  },
+  "leads/worlds-saw-chords.adxrack": {
+    "saw": -2.33
+  },
+  "leads/y2k-trance-lead.adxrack": {
+    "saw": 2.88
+  },
+  "pads/choir-chop-pad.adxrack": {
+    "choir": -14.15
+  },
+  "pads/halo-pad.adxrack": {
+    "pad": -2.01
+  },
+  "pads/nurture-air-pad.adxrack": {
+    "@trim": -13.67
+  },
+  "plucks/bubble.adxpreset": {
+    "level": 0.26
+  },
+  "plucks/digicore-pluck.adxpreset": {
+    "level": 0.73
+  },
+  "plucks/plucked-synth-harp.adxrack": {
+    "harp": 6.8
+  }
+}

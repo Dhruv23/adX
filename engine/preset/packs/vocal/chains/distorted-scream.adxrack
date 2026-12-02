@@ -1,0 +1,12 @@
+# phase_19.md: Distorted Scream. An effect-only rack.
+[RACK]
+NAME="Distorted Scream"
+PACK=vocal
+CATEGORY=Chain/Vocal
+TAGS=vocal, scream, distorted
+VERSION=1
+
+[CHAIN]
+SLOT Clipper mode=1 drive=12
+SLOT Overdrive drive=20 tone=4000 level=-16
+SLOT Filter type=2 cutoff=1500 resonance=0.3

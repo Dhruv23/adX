@@ -1,0 +1,20 @@
+# phase_13.md 4.1: 909 Kick Hard Body.
+[PRESET]
+NAME="909 Kick Hard Body"
+TYPE=drumsynth
+PACK=core
+CATEGORY=Drums/Kick
+TAGS=909, kick, hard, layer
+
+[PARAMS]
+level=-1.81
+model=0
+character=1
+tune=1
+pitchDrop=30
+pitchTime=0.03
+click=0.9
+decay=0.42
+tone=0.55
+drive=14
+sub=0.2

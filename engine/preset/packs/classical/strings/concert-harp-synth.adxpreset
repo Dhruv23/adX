@@ -1,0 +1,17 @@
+# phase_16.md: Concert Harp (Synth). Pluck: the keyswitch is its sustain key. The fallback.
+[PRESET]
+NAME="Concert Harp (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, synthesized
+ROOT_HINT=D#4
+
+[PARAMS]
+level=1.68
+model=0
+string.brightness=0.7
+string.decay=4
+exciter.hardness=0.4
+body.type=0
+body.mix=0

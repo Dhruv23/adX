@@ -1,0 +1,15 @@
+# phase_14.md: Pitched Down Duet. An effect-only rack.
+[RACK]
+NAME="Pitched Down Duet"
+PACK=hyperpop
+CATEGORY=Chain/Vocal
+TAGS=vocal, pitched down, duet
+VERSION=1
+
+[CHAIN]
+SLOT PitchShifter semitones=-12
+SLOT FormantFilter shift=4 set=1
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.6 decay=2

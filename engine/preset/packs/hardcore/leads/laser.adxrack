@@ -1,0 +1,25 @@
+# phase_15.md: Laser.
+[RACK]
+NAME="Laser"
+PACK=hardcore
+CATEGORY=Lead
+TAGS=laser, pitch
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+GAIN=5.82
+PARAM osc1.wave=1
+PARAM osc2.level=0
+PARAM pitchEnv.amount=36
+PARAM pitchEnv.time=0.1
+PARAM env.sustain=0.6
+
+[CHAIN]
+SLOT Delay sync=2 feedback=0.35 mix=0.3
+
+[SEND space]
+LEVEL=-12
+SLOT Hall size=0.6 decay=2

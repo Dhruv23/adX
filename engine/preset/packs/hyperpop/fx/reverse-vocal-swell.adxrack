@@ -1,0 +1,29 @@
+# phase_14.md: Reverse Vocal Swell.
+[RACK]
+NAME="Reverse Vocal Swell"
+PACK=hyperpop
+CATEGORY=FX/Riser
+TAGS=reverse, swell, granular
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER grains]
+TYPE=granular
+KEYS=0..127
+GAIN=-1.71
+PARAM source=1
+PARAM scan=-0.6
+PARAM size=200
+PARAM density=40
+PARAM spray=0.2
+PARAM env.attack=1.5
+PARAM env.sustain=1
+PARAM env.release=0.2
+PARAM level=6
+
+[CHAIN]
+SLOT FormantFilter vowelA=0 vowelB=2 morph=0.4 set=1 gain=12
+
+[SEND space]
+LEVEL=-4
+SLOT Hall size=1 decay=5

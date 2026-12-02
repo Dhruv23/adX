@@ -1,0 +1,34 @@
+# phase_16.md: Bell Lyre. Sustain.
+[PRESET]
+NAME="Bell Lyre"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=band, sustain, sampled
+ROOT_HINT=A5
+FALLBACK="classical/Bell Lyre (Synth)"
+
+[PARAMS]
+gain=4.70
+env.attack=0.004
+env.release=10
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_soft_G4_01.wav" key=67..69 root=67 vel=0..127 gain=28.354654 xfout=0..83 tune=-8.5
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G4_01.wav" key=67..69 root=67 vel=0..127 gain=19.036282 xfin=0..83 xfout=84..127 tune=-8.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_loud_G4_01.wav" key=67..69 root=67 vel=0..127 gain=18.19155 xfin=84..127 tune=-8.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C5_02.wav" key=70..75 root=72 vel=0..127 gain=23.508524 xfout=0..83 tune=-12.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C5_01.wav" key=70..75 root=72 vel=0..127 start=104 gain=18.174778 xfin=0..83 xfout=84..127 tune=-12.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_loud_C5_01.wav" key=70..75 root=72 vel=0..127 gain=15.700447 xfin=84..127 tune=-11.5
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_soft_G5_01.wav" key=76..81 root=79 vel=0..127 gain=25.302065 xfout=0..83 tune=-12.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G5_01.wav" key=76..81 root=79 vel=0..127 start=103 gain=19.879612 xfin=0..83 xfout=84..127 tune=-12.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_loud_G5_01.wav" key=76..81 root=79 vel=0..127 gain=16.1756 xfin=84..127 tune=-12.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C6_01.wav" key=82..87 root=84 vel=0..127 gain=30.736267 xfout=0..83 tune=-15.5
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C6_01.wav" key=82..87 root=84 vel=0..127 start=101 gain=26.071762 xfin=0..83 xfout=84..127 tune=-15.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_loud_C6_01.wav" key=82..87 root=84 vel=0..127 gain=20.338055 xfin=84..127 tune=-15.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_soft_G6_01.wav" key=88..91 root=91 vel=0..127 gain=27.684317 xfout=0..127 tune=-16.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G6_01.wav" key=88..91 root=91 vel=0..127 start=102 gain=20.652157 xfin=0..127 tune=-15.5
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_loud_G#6_01.wav" key=92..94 root=92 vel=0..127 start=932 gain=15.643213 tune=-15.5
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C7_03.wav" key=95..97 root=96 vel=0..127 gain=29.601357 xfout=0..83 tune=-24.5
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C7_01.wav" key=95..97 root=96 vel=0..127 start=101 gain=26.288723 xfin=0..83 xfout=84..127 tune=-24.5
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Glockenspiel/glock_loud_C7_01.wav" key=95..97 root=96 vel=0..127 gain=19.208162 xfin=84..127 tune=-24.5

@@ -1,0 +1,15 @@
+# phase_19.md: Vocaloid Duet. The robot-girl-and-human-boy duet idea: put it on the Voice part.
+[RACK]
+NAME="Vocaloid Duet"
+PACK=vocal
+CATEGORY=Chain/Vocal
+TAGS=vocal, duet, vocaloid
+VERSION=1
+
+[CHAIN]
+SLOT FormantFilter shift=-2 set=1 mix=0.6
+SLOT Delay sync=4 feedback=0.2 mix=0.2
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.7 decay=2.5

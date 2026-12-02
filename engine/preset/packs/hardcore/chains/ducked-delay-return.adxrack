@@ -1,0 +1,11 @@
+# phase_15.md: Ducked Delay Return. An effect-only rack.
+[RACK]
+NAME="Ducked Delay Return"
+PACK=hardcore
+CATEGORY=Chain/Space
+TAGS=delay, ducked, return
+VERSION=1
+
+[CHAIN]
+SLOT Delay sync=7 feedback=0.35
+SLOT VolumeShaper length=2 shape=0 depth=0.9

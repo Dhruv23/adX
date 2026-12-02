@@ -6,6 +6,7 @@
 #pragma once
 
 #include <cstdlib>
+#include <filesystem>
 #include <optional>
 #include <string>
 
@@ -26,6 +27,37 @@ namespace adx::tests {
     // NOLINTNEXTLINE(concurrency-mt-unsafe)
     const char* value = std::getenv(name);
     return value == nullptr ? std::nullopt : std::optional<std::string>{value};
+#endif
+}
+
+/// A path-valued variable, read wide on Windows: `environment()` goes through the ANSI
+/// code page, which turns a non-Latin folder name (Teto's own is 重音テト音声ライブラリー)
+/// into question marks. Empty when unset.
+[[nodiscard]] inline std::filesystem::path environmentPath(const wchar_t* name) {
+#if defined(_MSC_VER)
+    wchar_t* value = nullptr;
+    std::size_t size = 0;
+    if (_wdupenv_s(&value, &size, name) != 0 || value == nullptr) {
+        return {};
+    }
+    std::filesystem::path out{value};
+    // NOLINTNEXTLINE(cppcoreguidelines-no-malloc,cppcoreguidelines-owning-memory)
+    std::free(value);
+    return out;
+#else
+    std::string narrow;
+    for (const wchar_t* c = name; *c != 0; ++c) {
+        narrow.push_back(static_cast<char>(*c));
+    }
+    const std::optional<std::string> value = environment(narrow.c_str());
+    if (!value) {
+        return {};
+    }
+    std::u8string u8;
+    for (const char c : *value) {
+        u8.push_back(static_cast<char8_t>(c));
+    }
+    return std::filesystem::path{u8};
 #endif
 }
 

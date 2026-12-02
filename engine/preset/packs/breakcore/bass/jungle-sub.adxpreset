@@ -1,0 +1,19 @@
+# phase_18.md: Jungle Sub.
+[PRESET]
+NAME="Jungle Sub"
+TYPE=va
+PACK=breakcore
+CATEGORY=Bass/Sub
+TAGS=sub, jungle, rolling
+ROOT_HINT=C2
+
+[PARAMS]
+level=-2.79
+osc1.wave=0
+osc2.level=0
+pitchEnv.amount=5
+pitchEnv.time=0.04
+env.sustain=1
+env.release=0.1
+voice.mode=2
+glide=0.12

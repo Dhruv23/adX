@@ -1,20 +1,26 @@
-# phase_13.md 4.3/4.4: 808 Clean.
+# phase_13.md 4.3/4.4: 808 Clean. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Clean"
 TYPE=va
 PACK=core
 CATEGORY=Bass/808
 TAGS=808, bass, glide
+ROOT_HINT=G1
 
 [PARAMS]
+level=-0.49
 osc1.wave=0
-osc2.level=0
+osc2.wave=3
+osc2.octave=1
+osc2.fine=0
+osc2.level=0.08
 env.attack=0.002
-env.decay=1.8
+env.decay=1.0087
 env.sustain=0
 env.release=0.2
-pitchEnv.amount=7
-pitchEnv.time=0.05
+pitchEnv.amount=9.564
+pitchEnv.time=0.2414
 voice.mode=2
 glide=0.06
 filter.cutoff=20000
+filter.drive=0.0211

@@ -1,0 +1,28 @@
+# phase_15.md: Reese Rumble.
+[RACK]
+NAME="Reese Rumble"
+PACK=hardcore
+CATEGORY=Bass/Reese
+TAGS=reese, rumble, raw intro
+TEMPO_HINT=157
+ROOT_HINT=F1
+VERSION=1
+
+[LAYER reese]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc1.fine=-25
+PARAM osc2.wave=1
+PARAM osc2.fine=25
+PARAM osc2.level=1
+PARAM sub.level=0.5
+PARAM filter.type=0
+PARAM filter.cutoff=600
+PARAM filter.resonance=0.3
+PARAM env.sustain=1
+PARAM voice.mode=2
+
+[CHAIN]
+SLOT Saturation model=0 drive=10
+SLOT ParametricEq output=-0.76

@@ -1,0 +1,28 @@
+# phase_14.md: Halo Pad.
+[RACK]
+NAME="Halo Pad"
+PACK=hyperpop
+CATEGORY=Pad
+TAGS=halo, formant, airy
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER pad]
+TYPE=wavetable
+KEYS=0..127
+GAIN=-2.01
+PARAM table=3
+PARAM lfo.rate=0.1
+PARAM lfo.depth=0.35
+PARAM unison.voices=3
+PARAM unison.detune=10
+PARAM env.attack=1
+PARAM env.sustain=1
+PARAM env.release=2
+
+[CHAIN]
+SLOT Ensemble voices=4 mode=2 rate=0.3 depth=0.6
+
+[SEND space]
+LEVEL=-6
+SLOT Hall size=1 decay=6 predelay=30

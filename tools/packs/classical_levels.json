@@ -1,0 +1,928 @@
+{
+  "band/acoustic-guitar-nylon.adxpreset": {
+    "level": 1.7
+  },
+  "band/acoustic-guitar-steel.adxpreset": {
+    "level": -1.09
+  },
+  "band/alto-sax-synth.adxpreset": {
+    "level": -2.36
+  },
+  "band/baritone-sax-synth.adxpreset": {
+    "level": -1.08
+  },
+  "band/bass-guitar-finger.adxpreset": {
+    "level": 0.97
+  },
+  "band/bass-guitar-pick.adxpreset": {
+    "level": -4.24
+  },
+  "band/bass-guitar-slap.adxpreset": {
+    "level": -4.22
+  },
+  "band/bell-lyre-synth.adxpreset": {
+    "level": -2.46
+  },
+  "band/bell-lyre.adxpreset": {
+    "gain": 4.7
+  },
+  "band/chromatic-harmonica-sustain.adxpreset": {
+    "gain": -5.77
+  },
+  "band/chromatic-harmonica-synth.adxpreset": {
+    "level": -3.39
+  },
+  "band/chromatic-harmonica-vibrato.adxpreset": {
+    "gain": -3.0
+  },
+  "band/chromatic-harmonica.adxpreset": {
+    "gain": -5.77
+  },
+  "band/clavinet-synth.adxpreset": {
+    "level": -1.95
+  },
+  "band/clavinet.adxpreset": {
+    "gain": 3.27
+  },
+  "band/electric-guitar-clean.adxpreset": {
+    "level": -0.74
+  },
+  "band/hammond-838.adxpreset": {
+    "level": -13.46
+  },
+  "band/hammond-886.adxpreset": {
+    "level": -14.63
+  },
+  "band/hammond-888.adxpreset": {
+    "level": -15.27
+  },
+  "band/harmonica-sustain.adxpreset": {
+    "gain": -1.08
+  },
+  "band/harmonica-synth.adxpreset": {
+    "level": -3.03
+  },
+  "band/harmonica-vibrato.adxpreset": {
+    "gain": -3.61
+  },
+  "band/harmonica.adxpreset": {
+    "gain": -1.08
+  },
+  "band/marching-bass-drum-synth.adxpreset": {
+    "level": 5.41
+  },
+  "band/marching-bass-drum.adxpreset": {
+    "gain": 4.94
+  },
+  "band/marching-snare-synth.adxpreset": {
+    "level": 8.7
+  },
+  "band/marching-snare.adxpreset": {
+    "@zones": [
+      26.99,
+      28.05,
+      37.35,
+      27.51,
+      31.02,
+      24.52,
+      26.08,
+      25.8,
+      25.83,
+      17.36,
+      9.04,
+      12.52,
+      6.63,
+      21.38,
+      16.12,
+      21.96,
+      15.82
+    ],
+    "gain": 12.0
+  },
+  "band/marching-tenors-synth.adxpreset": {
+    "level": 0.56
+  },
+  "band/marching-tenors.adxpreset": {
+    "gain": 6.49
+  },
+  "band/saxello-non-vibrato.adxpreset": {
+    "gain": -6.93
+  },
+  "band/saxello-staccato.adxpreset": {
+    "gain": -1.92
+  },
+  "band/saxello-synth.adxpreset": {
+    "level": -2.36
+  },
+  "band/saxello-vibrato.adxpreset": {
+    "gain": -8.38
+  },
+  "band/saxello.adxpreset": {
+    "gain": -8.45
+  },
+  "band/soprano-sax-synth.adxpreset": {
+    "level": -2.36
+  },
+  "band/sousaphone-staccato.adxpreset": {
+    "gain": 9.18
+  },
+  "band/sousaphone-sustain.adxpreset": {
+    "gain": 0.57
+  },
+  "band/sousaphone-synth.adxpreset": {
+    "level": -14.04
+  },
+  "band/sousaphone.adxpreset": {
+    "gain": 0.57
+  },
+  "band/tenor-sax-non-vibrato.adxpreset": {
+    "gain": -5.97
+  },
+  "band/tenor-sax-staccato.adxpreset": {
+    "gain": -2.7
+  },
+  "band/tenor-sax-synth.adxpreset": {
+    "level": -2.15
+  },
+  "band/tenor-sax-vibrato.adxpreset": {
+    "gain": -6.76
+  },
+  "band/tenor-sax.adxpreset": {
+    "gain": -5.91
+  },
+  "band/tx81z-fm-piano-synth.adxpreset": {
+    "level": 0.87
+  },
+  "band/tx81z-fm-piano.adxpreset": {
+    "gain": 0.87
+  },
+  "band/upright-jazz-bass-synth.adxpreset": {
+    "level": 2.87
+  },
+  "band/upright-jazz-bass.adxpreset": {
+    "gain": 9.42
+  },
+  "band/vibes-jazz-synth.adxpreset": {
+    "level": -7.01
+  },
+  "band/vibes-jazz.adxpreset": {
+    "gain": -1.34
+  },
+  "brass/bass-trombone-synth.adxpreset": {
+    "level": -15.02
+  },
+  "brass/cornet-synth.adxpreset": {
+    "level": -15.8
+  },
+  "brass/euphonium-synth.adxpreset": {
+    "level": -13.39
+  },
+  "brass/flugelhorn-synth.adxpreset": {
+    "level": -15.42
+  },
+  "brass/french-horn-mute.adxpreset": {
+    "gain": -2.88
+  },
+  "brass/french-horn-staccato.adxpreset": {
+    "gain": -0.96
+  },
+  "brass/french-horn-sustain.adxpreset": {
+    "gain": -2.33
+  },
+  "brass/french-horn-synth.adxpreset": {
+    "level": -13.92
+  },
+  "brass/french-horn.adxpreset": {
+    "gain": -2.33
+  },
+  "brass/horn-section-a4.adxrack": {
+    "h0": -4.0,
+    "h1": -4.0,
+    "h2": -4.0,
+    "h3": -4.0
+  },
+  "brass/mellophone-synth.adxpreset": {
+    "level": -16.68
+  },
+  "brass/tenor-trombone-staccato.adxpreset": {
+    "gain": 5.19
+  },
+  "brass/tenor-trombone-sustain.adxpreset": {
+    "gain": 4.85
+  },
+  "brass/tenor-trombone-synth.adxpreset": {
+    "level": -15.69
+  },
+  "brass/tenor-trombone-vibrato.adxpreset": {
+    "gain": 6.22
+  },
+  "brass/tenor-trombone.adxpreset": {
+    "gain": 4.85
+  },
+  "brass/trumpet-harmon-mute.adxpreset": {
+    "gain": -2.71
+  },
+  "brass/trumpet-staccato.adxpreset": {
+    "gain": 1.29
+  },
+  "brass/trumpet-straight-mute.adxpreset": {
+    "gain": -5.94
+  },
+  "brass/trumpet-sustain.adxpreset": {
+    "gain": -9.91
+  },
+  "brass/trumpet-synth.adxpreset": {
+    "level": -16.6
+  },
+  "brass/trumpet-vibrato.adxpreset": {
+    "gain": 1.73
+  },
+  "brass/trumpet.adxpreset": {
+    "gain": -9.91
+  },
+  "brass/tuba-staccato.adxpreset": {
+    "gain": 9.18
+  },
+  "brass/tuba-sustain.adxpreset": {
+    "gain": 0.57
+  },
+  "brass/tuba-synth.adxpreset": {
+    "level": -13.53
+  },
+  "brass/tuba.adxpreset": {
+    "gain": 0.57
+  },
+  "guitars/electric-guitar-crunch.adxrack": {
+    "@trim": -12.55
+  },
+  "guitars/electric-guitar-lead.adxrack": {
+    "@trim": -12.23
+  },
+  "keys/celesta-synth.adxpreset": {
+    "level": 12.0
+  },
+  "keys/chamber-organ-mute.adxpreset": {
+    "gain": 3.14
+  },
+  "keys/chamber-organ-sustain.adxpreset": {
+    "gain": 3.09
+  },
+  "keys/chamber-organ-synth.adxpreset": {
+    "level": -14.43
+  },
+  "keys/chamber-organ.adxpreset": {
+    "gain": 3.09
+  },
+  "keys/concert-grand-synth.adxpreset": {
+    "level": 1.79
+  },
+  "keys/concert-grand.adxpreset": {
+    "gain": -1.35
+  },
+  "keys/hammond.adxrack": {
+    "click": -25.2,
+    "organ": -1.2
+  },
+  "keys/harmonium-synth.adxpreset": {
+    "level": -14.88
+  },
+  "keys/harpsichord-english-mute.adxpreset": {
+    "gain": 9.29
+  },
+  "keys/harpsichord-english-sustain.adxpreset": {
+    "gain": 7.84
+  },
+  "keys/harpsichord-english-synth.adxpreset": {
+    "level": -1.16
+  },
+  "keys/harpsichord-english.adxpreset": {
+    "gain": 7.84
+  },
+  "keys/harpsichord-flemish-mute.adxpreset": {
+    "gain": 8.25
+  },
+  "keys/harpsichord-flemish-staccato.adxpreset": {
+    "gain": 10.08
+  },
+  "keys/harpsichord-flemish-sustain.adxpreset": {
+    "gain": 8.25
+  },
+  "keys/harpsichord-flemish-synth.adxpreset": {
+    "level": -1.16
+  },
+  "keys/harpsichord-flemish.adxpreset": {
+    "gain": 8.25
+  },
+  "keys/harpsichord-french-synth.adxpreset": {
+    "level": -1.16
+  },
+  "keys/harpsichord-french.adxpreset": {
+    "gain": 8.94
+  },
+  "keys/harpsichord-italian-synth.adxpreset": {
+    "level": -0.73
+  },
+  "keys/harpsichord-italian.adxpreset": {
+    "gain": 6.69
+  },
+  "keys/kawai-grand-synth.adxpreset": {
+    "level": 2.03
+  },
+  "keys/kawai-grand.adxpreset": {
+    "gain": 5.16
+  },
+  "keys/pipe-organ-mute.adxpreset": {
+    "gain": -8.23
+  },
+  "keys/pipe-organ-sustain.adxpreset": {
+    "gain": -3.74
+  },
+  "keys/pipe-organ-synth.adxpreset": {
+    "level": -15.29
+  },
+  "keys/pipe-organ.adxpreset": {
+    "gain": -3.74
+  },
+  "keys/rank-organ-synth.adxpreset": {
+    "level": -17.8
+  },
+  "keys/renaissance-organ-mute.adxpreset": {
+    "gain": -4.51
+  },
+  "keys/renaissance-organ-sustain.adxpreset": {
+    "gain": -6.47
+  },
+  "keys/renaissance-organ-synth.adxpreset": {
+    "level": -14.43
+  },
+  "keys/renaissance-organ.adxpreset": {
+    "gain": -6.47
+  },
+  "keys/rhodes.adxrack": {
+    "bar": -15.41,
+    "tine": -5.41
+  },
+  "keys/steinway-b-synth.adxpreset": {
+    "level": 1.79
+  },
+  "keys/steinway-b.adxpreset": {
+    "gain": 2.93
+  },
+  "keys/synth-choir-synth.adxpreset": {
+    "level": -22.97
+  },
+  "keys/upright-knight-synth.adxpreset": {
+    "level": 2.36
+  },
+  "keys/upright-synth.adxpreset": {
+    "level": 2.36
+  },
+  "keys/upright-yamaha-synth.adxpreset": {
+    "level": 2.36
+  },
+  "keys/upright-yamaha.adxpreset": {
+    "gain": 3.27
+  },
+  "keys/upright.adxpreset": {
+    "gain": 8.48
+  },
+  "keys/wurlitzer.adxrack": {
+    "@trim": 5.47
+  },
+  "percussion/clash-cymbals-synth.adxpreset": {
+    "level": 1.22
+  },
+  "percussion/clash-cymbals.adxpreset": {
+    "gain": 8.48
+  },
+  "percussion/concert-snare-synth.adxpreset": {
+    "level": 4.98
+  },
+  "percussion/concert-snare.adxpreset": {
+    "gain": 2.62
+  },
+  "percussion/crotales-synth.adxpreset": {
+    "level": -4.77
+  },
+  "percussion/glockenspiel-synth.adxpreset": {
+    "level": -0.18
+  },
+  "percussion/glockenspiel.adxpreset": {
+    "@zones": [
+      15.6,
+      15.6,
+      15.6,
+      15.6,
+      15.6,
+      15.6
+    ],
+    "gain": 12.0
+  },
+  "percussion/marimba-synth.adxpreset": {
+    "level": -8.23
+  },
+  "percussion/marimba.adxpreset": {
+    "gain": 10.31
+  },
+  "percussion/orchestral-bass-drum-synth.adxpreset": {
+    "level": 0.18
+  },
+  "percussion/orchestral-bass-drum.adxpreset": {
+    "gain": -3.58
+  },
+  "percussion/orchestral-fx-perc-mute.adxpreset": {
+    "@zones": [
+      23.54,
+      23.54,
+      23.54,
+      23.54,
+      23.54,
+      23.54
+    ],
+    "gain": 12.0
+  },
+  "percussion/orchestral-fx-perc-non-vibrato.adxpreset": {
+    "gain": 1.69
+  },
+  "percussion/orchestral-fx-perc-pizzicato.adxpreset": {
+    "gain": 4.68
+  },
+  "percussion/orchestral-fx-perc-spiccato.adxpreset": {
+    "@zones": [
+      22.81,
+      22.81,
+      22.81,
+      22.81,
+      22.81,
+      22.81,
+      22.81,
+      22.81
+    ],
+    "gain": 12.0
+  },
+  "percussion/orchestral-fx-perc-staccato.adxpreset": {
+    "gain": 10.69
+  },
+  "percussion/orchestral-fx-perc-sustain.adxpreset": {
+    "gain": 8.96
+  },
+  "percussion/orchestral-fx-perc-synth.adxpreset": {
+    "level": 5.48
+  },
+  "percussion/orchestral-fx-perc-tremolo.adxpreset": {
+    "gain": 7.41
+  },
+  "percussion/orchestral-fx-perc-vibrato.adxpreset": {
+    "gain": 3.51
+  },
+  "percussion/orchestral-fx-perc.adxpreset": {
+    "gain": 8.96
+  },
+  "percussion/orchestral-tambourine-synth.adxpreset": {
+    "level": -2.36
+  },
+  "percussion/orchestral-tambourine.adxpreset": {
+    "gain": -2.55
+  },
+  "percussion/orchestral-triangle-synth.adxpreset": {
+    "level": -16.14
+  },
+  "percussion/orchestral-triangle.adxpreset": {
+    "@zones": [
+      32.54,
+      30.08,
+      16.0,
+      15.5,
+      20.43,
+      20.4,
+      18.35,
+      23.14,
+      20.42,
+      20.23,
+      20.61,
+      26.13,
+      25.4,
+      16.17,
+      18.22,
+      20.95,
+      23.75,
+      18.31,
+      19.56,
+      25.82,
+      31.26,
+      16.07,
+      16.74,
+      20.42,
+      30.29,
+      24.78,
+      16.55,
+      16.82,
+      19.71,
+      23.81,
+      18.98,
+      19.93,
+      21.75,
+      23.13,
+      17.29,
+      20.62,
+      20.42
+    ],
+    "gain": 12.0
+  },
+  "percussion/suspended-cymbal-synth.adxpreset": {
+    "level": 0.66
+  },
+  "percussion/suspended-cymbal.adxpreset": {
+    "@zones": [
+      20.68,
+      20.68,
+      20.68,
+      15.68,
+      15.68,
+      15.68,
+      41.96,
+      27.83,
+      22.56,
+      15.69,
+      5.44,
+      24.64,
+      11.37,
+      29.7,
+      18.17,
+      9.45,
+      32.88,
+      17.2,
+      9.57,
+      33.08,
+      18.31,
+      9.13,
+      15.68
+    ],
+    "gain": 12.0
+  },
+  "percussion/tam-tam-synth.adxpreset": {
+    "level": -22.15
+  },
+  "percussion/tam-tam.adxpreset": {
+    "gain": 2.99
+  },
+  "percussion/temple-blocks-synth.adxpreset": {
+    "level": 6.19
+  },
+  "percussion/temple-blocks.adxpreset": {
+    "@zones": [
+      21.18,
+      17.05,
+      22.21,
+      16.72,
+      9.15,
+      10.03,
+      4.0,
+      12.06,
+      13.33,
+      10.95
+    ],
+    "gain": 12.0
+  },
+  "percussion/timpani-roll.adxpreset": {
+    "gain": 7.11
+  },
+  "percussion/timpani-sustain.adxpreset": {
+    "gain": 8.13
+  },
+  "percussion/timpani-synth.adxpreset": {
+    "level": -16.46
+  },
+  "percussion/timpani-vcsl-synth.adxpreset": {
+    "level": -16.46
+  },
+  "percussion/timpani-vcsl.adxpreset": {
+    "gain": -1.87
+  },
+  "percussion/timpani.adxpreset": {
+    "gain": 8.13
+  },
+  "percussion/tubular-bells-synth.adxpreset": {
+    "level": -3.38
+  },
+  "percussion/tubular-bells.adxpreset": {
+    "gain": -0.66
+  },
+  "percussion/vibes-motor.adxrack": {
+    "vibes": 4.17
+  },
+  "percussion/vibraphone-expressive.adxpreset": {
+    "gain": -4.2
+  },
+  "percussion/vibraphone-staccato.adxpreset": {
+    "gain": -3.09
+  },
+  "percussion/vibraphone-sustain.adxpreset": {
+    "gain": -1.34
+  },
+  "percussion/vibraphone-synth.adxpreset": {
+    "level": -10.13
+  },
+  "percussion/vibraphone.adxpreset": {
+    "gain": -1.27
+  },
+  "percussion/xylophone-synth.adxpreset": {
+    "level": -5.48
+  },
+  "percussion/xylophone.adxpreset": {
+    "gain": -3.49
+  },
+  "strings/cello-section-pizzicato.adxpreset": {
+    "gain": 4.94
+  },
+  "strings/cello-section-spiccato.adxpreset": {
+    "gain": 4.26
+  },
+  "strings/cello-section-sustain.adxpreset": {
+    "gain": -5.97
+  },
+  "strings/cello-section-synth.adxpreset": {
+    "level": -15.24
+  },
+  "strings/cello-section-tremolo.adxpreset": {
+    "gain": -4.76
+  },
+  "strings/cello-section.adxpreset": {
+    "gain": -5.97
+  },
+  "strings/cello-solo-synth.adxpreset": {
+    "level": -20.75
+  },
+  "strings/concert-harp-synth.adxpreset": {
+    "level": 1.68
+  },
+  "strings/contrabass-section.adxrack": {
+    "a": -1.5,
+    "b": -1.5,
+    "c": -4.5
+  },
+  "strings/contrabass-solo-non-vibrato.adxpreset": {
+    "gain": -3.41
+  },
+  "strings/contrabass-solo-pizzicato.adxpreset": {
+    "@zones": [
+      24.38,
+      15.38,
+      15.38,
+      15.38,
+      24.38,
+      15.38,
+      24.38,
+      24.38,
+      15.38,
+      24.38,
+      15.38,
+      15.38,
+      15.38,
+      24.38,
+      5.38,
+      5.38,
+      5.38,
+      5.38,
+      5.38,
+      5.38,
+      24.38,
+      15.38,
+      15.38,
+      15.38,
+      24.38,
+      15.38,
+      24.38,
+      24.38,
+      15.38,
+      24.38,
+      15.38,
+      15.38,
+      15.38,
+      24.38,
+      5.38,
+      5.38,
+      5.38,
+      5.38,
+      5.38,
+      5.38
+    ],
+    "gain": 12.0
+  },
+  "strings/contrabass-solo-spiccato.adxpreset": {
+    "gain": 6.44
+  },
+  "strings/contrabass-solo-synth.adxpreset": {
+    "level": -12.77
+  },
+  "strings/contrabass-solo-vibrato.adxpreset": {
+    "gain": -3.06
+  },
+  "strings/contrabass-solo.adxpreset": {
+    "gain": -3.06
+  },
+  "strings/folk-harp-synth.adxpreset": {
+    "level": 1.04
+  },
+  "strings/viola-section-pizzicato.adxpreset": {
+    "gain": 1.15
+  },
+  "strings/viola-section-spiccato.adxpreset": {
+    "gain": -1.89
+  },
+  "strings/viola-section-sustain.adxpreset": {
+    "gain": -9.92
+  },
+  "strings/viola-section-synth.adxpreset": {
+    "level": -16.21
+  },
+  "strings/viola-section-tremolo.adxpreset": {
+    "gain": -5.21
+  },
+  "strings/viola-section.adxpreset": {
+    "gain": -9.92
+  },
+  "strings/violin-section-spiccato.adxpreset": {
+    "gain": -0.83
+  },
+  "strings/violin-section-sustain.adxpreset": {
+    "gain": -1.86
+  },
+  "strings/violin-section-synth.adxpreset": {
+    "level": -16.9
+  },
+  "strings/violin-section-tremolo.adxpreset": {
+    "gain": -1.84
+  },
+  "strings/violin-section.adxpreset": {
+    "gain": -1.86
+  },
+  "strings/violin-solo-pizzicato.adxpreset": {
+    "gain": 0.62
+  },
+  "strings/violin-solo-spiccato.adxpreset": {
+    "gain": 5.64
+  },
+  "strings/violin-solo-synth.adxpreset": {
+    "level": -21.49
+  },
+  "strings/violin-solo-tremolo.adxpreset": {
+    "gain": -9.32
+  },
+  "strings/violin-solo-vibrato.adxpreset": {
+    "gain": -4.57
+  },
+  "strings/violin-solo.adxpreset": {
+    "gain": -4.57
+  },
+  "woodwinds/alto-flute-synth.adxpreset": {
+    "level": -7.15
+  },
+  "woodwinds/alto-recorder-staccato.adxpreset": {
+    "gain": -2.47
+  },
+  "woodwinds/alto-recorder-sustain.adxpreset": {
+    "gain": -2.36
+  },
+  "woodwinds/alto-recorder-synth.adxpreset": {
+    "level": -7.25
+  },
+  "woodwinds/alto-recorder-vibrato.adxpreset": {
+    "gain": -7.01
+  },
+  "woodwinds/alto-recorder.adxpreset": {
+    "gain": -2.36
+  },
+  "woodwinds/bass-clarinet-synth.adxpreset": {
+    "level": -2.38
+  },
+  "woodwinds/bass-recorder-staccato.adxpreset": {
+    "gain": 5.1
+  },
+  "woodwinds/bass-recorder-sustain.adxpreset": {
+    "gain": 0.98
+  },
+  "woodwinds/bass-recorder-synth.adxpreset": {
+    "level": -7.12
+  },
+  "woodwinds/bass-recorder.adxpreset": {
+    "gain": 0.77
+  },
+  "woodwinds/bassoon-staccato.adxpreset": {
+    "gain": 3.03
+  },
+  "woodwinds/bassoon-sustain.adxpreset": {
+    "gain": -1.94
+  },
+  "woodwinds/bassoon-synth.adxpreset": {
+    "level": -1.7
+  },
+  "woodwinds/bassoon-vibrato.adxpreset": {
+    "gain": -5.8
+  },
+  "woodwinds/bassoon.adxpreset": {
+    "gain": -1.94
+  },
+  "woodwinds/clarinet-eb-synth.adxpreset": {
+    "level": -0.93
+  },
+  "woodwinds/clarinet-staccato.adxpreset": {
+    "gain": 2.63
+  },
+  "woodwinds/clarinet-sustain.adxpreset": {
+    "gain": -5.15
+  },
+  "woodwinds/clarinet-synth.adxpreset": {
+    "level": -1.43
+  },
+  "woodwinds/clarinet.adxpreset": {
+    "gain": -5.15
+  },
+  "woodwinds/contrabassoon-synth.adxpreset": {
+    "level": -1.72
+  },
+  "woodwinds/english-horn-synth.adxpreset": {
+    "level": -2.13
+  },
+  "woodwinds/flute-expressive.adxpreset": {
+    "gain": 2.01
+  },
+  "woodwinds/flute-non-vibrato.adxpreset": {
+    "gain": -2.58
+  },
+  "woodwinds/flute-staccato.adxpreset": {
+    "gain": 2.85
+  },
+  "woodwinds/flute-synth.adxpreset": {
+    "level": -6.85
+  },
+  "woodwinds/flute-vibrato.adxpreset": {
+    "gain": -3.07
+  },
+  "woodwinds/flute.adxpreset": {
+    "gain": -3.07
+  },
+  "woodwinds/oboe-non-vibrato.adxpreset": {
+    "gain": 4.95
+  },
+  "woodwinds/oboe-staccato.adxpreset": {
+    "gain": 3.92
+  },
+  "woodwinds/oboe-synth.adxpreset": {
+    "level": -1.29
+  },
+  "woodwinds/oboe-vibrato.adxpreset": {
+    "gain": 4.43
+  },
+  "woodwinds/oboe.adxpreset": {
+    "gain": 4.43
+  },
+  "woodwinds/ocarina-sustain.adxpreset": {
+    "gain": 1.67
+  },
+  "woodwinds/ocarina-synth.adxpreset": {
+    "level": -7.36
+  },
+  "woodwinds/ocarina-vibrato.adxpreset": {
+    "gain": 0.62
+  },
+  "woodwinds/ocarina.adxpreset": {
+    "gain": 1.67
+  },
+  "woodwinds/piccolo-staccato.adxpreset": {
+    "gain": -7.67
+  },
+  "woodwinds/piccolo-sustain.adxpreset": {
+    "gain": -5.55
+  },
+  "woodwinds/piccolo-synth.adxpreset": {
+    "level": -3.94
+  },
+  "woodwinds/piccolo.adxpreset": {
+    "gain": -6.49
+  },
+  "woodwinds/soprano-recorder-staccato.adxpreset": {
+    "gain": -1.62
+  },
+  "woodwinds/soprano-recorder-sustain.adxpreset": {
+    "gain": -5.26
+  },
+  "woodwinds/soprano-recorder-synth.adxpreset": {
+    "level": -6.85
+  },
+  "woodwinds/soprano-recorder.adxpreset": {
+    "gain": -5.26
+  },
+  "woodwinds/tenor-recorder-sustain.adxpreset": {
+    "gain": -0.9
+  },
+  "woodwinds/tenor-recorder-synth.adxpreset": {
+    "level": -7.31
+  },
+  "woodwinds/tenor-recorder-vibrato.adxpreset": {
+    "gain": -0.94
+  },
+  "woodwinds/tenor-recorder.adxpreset": {
+    "gain": -0.9
+  }
+}

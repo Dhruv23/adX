@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Snare.
+# phase_13.md 4.1: 808 Snare. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Snare"
 TYPE=drumsynth
@@ -7,10 +7,11 @@ CATEGORY=Drums/Snare
 TAGS=808, snare
 
 [PARAMS]
-level=6.92
+level=10.69
 model=1
 character=0
-tune=0
-tone=0.45
-noise=0.6
-decay=0.18
+tune=-3.2971
+tone=0.5516
+noise=0.2202
+decay=0.3589
+click=0

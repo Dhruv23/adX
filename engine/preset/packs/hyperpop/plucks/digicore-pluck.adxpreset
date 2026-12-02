@@ -1,0 +1,24 @@
+# phase_14.md: Digicore Pluck.
+[PRESET]
+NAME="Digicore Pluck"
+TYPE=va
+PACK=hyperpop
+CATEGORY=Pluck
+TAGS=digicore, pluck, layered
+ROOT_HINT=C5
+
+[PARAMS]
+level=0.73
+osc1.wave=1
+osc2.wave=2
+osc2.level=0.6
+osc2.fine=5
+env.attack=0.001
+env.decay=0.18
+env.sustain=0
+env.release=0.15
+filter.type=0
+filter.cutoff=900
+filter.envAmount=4
+filterEnv.decay=0.15
+filterEnv.sustain=0

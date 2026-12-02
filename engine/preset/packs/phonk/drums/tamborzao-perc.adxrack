@@ -1,0 +1,25 @@
+# phase_19.md: Tamborzao Perc.
+[RACK]
+NAME="Tamborzao Perc"
+PACK=phonk
+CATEGORY=Drums/Perc
+TAGS=tamborzao, brazilian, perc
+TEMPO_HINT=130
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER conga]
+PRESET="core/808 Conga Mid"
+KEYS=60..64
+
+[LAYER clave]
+PRESET="core/808 Clave"
+KEYS=75..77
+
+[LAYER shaker]
+PRESET="core/Shaker"
+KEYS=70..70
+
+[CHAIN]
+SLOT Compressor threshold=-16 ratio=4
+SLOT ParametricEq output=3.87

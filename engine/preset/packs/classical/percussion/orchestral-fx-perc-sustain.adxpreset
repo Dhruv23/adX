@@ -1,0 +1,25 @@
+# phase_16.md: Orchestral FX Perc Sustain. Sustain. One kit of the one-shots; castanets are the short clap fallback (gap).
+[PRESET]
+NAME="Orchestral FX Perc Sustain"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, sustain, sampled
+ROOT_HINT=C4
+FALLBACK="classical/Orchestral FX Perc (Synth)"
+
+[PARAMS]
+gain=8.96
+env.attack=0.004
+env.release=1
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Crank_rr1_Mid.wav" key=60 root=60 vel=0..127 start=222 gain=14.781365 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Crank_rr3_Mid.wav" key=60 root=60 vel=0..127 start=179 gain=15.22428 rr=1:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Fast_rr1_Mid.wav" key=61 root=61 vel=0..127 start=179 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Slow_rr1_Mid.wav" key=62 root=62 vel=0..127 start=181 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Ratchet/Ratchet2_Crank_v1_rr1_Mid.wav" key=63 root=63 vel=0..127 start=180 gain=18.576494 rr=2:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Ratchet/Ratchet2_Crank_v1_rr2_Mid.wav" key=63 root=63 vel=0..127 start=188 gain=12.474019 rr=2:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Ratchet/Ratchet2_Fast_rr1_Mid.wav" key=64 root=64 vel=0..127 start=207 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Ratchet/Ratchet2_Slow_rr1_Mid.wav" key=65 root=65 vel=0..127 start=186 gain=15

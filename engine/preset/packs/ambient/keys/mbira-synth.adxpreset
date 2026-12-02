@@ -1,0 +1,15 @@
+# phase_17.md: Mbira (Synth). The fallback.
+[PRESET]
+NAME="Mbira (Synth)"
+TYPE=physical
+PACK=ambient
+CATEGORY=Keys/Mallet
+TAGS=mbira, synthesized
+ROOT_HINT=C4
+
+[PARAMS]
+level=-12.48
+model=2
+modes.table=14
+exciter.hardness=0.7
+modes.decay=1.8

@@ -1,0 +1,142 @@
+{
+  "bass/808-roller.adxrack": {
+    "@trim": 1.24
+  },
+  "bass/hoover-dnb.adxrack": {
+    "hoover": 5.04
+  },
+  "bass/jungle-sub.adxpreset": {
+    "level": -2.79
+  },
+  "bass/neuro-bass.adxrack": {
+    "@trim": 0.0,
+    "reese": -6.0,
+    "sub": -3.0
+  },
+  "bass/neuro-stab.adxrack": {
+    "@trim": 8.17
+  },
+  "bass/ragga-sub-slide.adxpreset": {
+    "level": -2.79
+  },
+  "bass/reese-classic.adxrack": {
+    "@trim": 11.27
+  },
+  "bass/reese-dark.adxrack": {
+    "@trim": -3.16
+  },
+  "bass/reese-wide.adxrack": {
+    "@trim": 12.28
+  },
+  "bass/wobble-reese.adxrack": {
+    "@trim": 12.37
+  },
+  "breaks/brush-shuffle-slices.adxpreset": {
+    "gain": 2.77
+  },
+  "breaks/brush-shuffle.adxrack": {
+    "@trim": -2.01
+  },
+  "breaks/gospel-crash.adxrack": {
+    "@trim": -3.51
+  },
+  "breaks/hot-pants-style-slices.adxpreset": {
+    "gain": 1.29
+  },
+  "breaks/hot-pants-style.adxrack": {
+    "@trim": -2.46
+  },
+  "breaks/lo-fi-vinyl-break-slices.adxpreset": {
+    "gain": -2.08
+  },
+  "breaks/lo-fi-vinyl-break.adxrack": {
+    "@trim": -2.01
+  },
+  "breaks/machine-break.adxrack": {
+    "@trim": -2.94
+  },
+  "breaks/ride-shuffle.adxrack": {
+    "@trim": -4.2
+  },
+  "breaks/rock-room-slices.adxpreset": {
+    "gain": 1.9
+  },
+  "breaks/rock-room.adxrack": {
+    "@trim": -2.2
+  },
+  "breaks/rope-snare-break-slices.adxpreset": {
+    "gain": 1.43
+  },
+  "breaks/rope-snare-break.adxrack": {
+    "@trim": -2.49
+  },
+  "breaks/think-funky-slices.adxpreset": {
+    "gain": 1.55
+  },
+  "breaks/think-funky.adxrack": {
+    "@trim": -2.26
+  },
+  "breaks/tight-funk-slices.adxpreset": {
+    "gain": 1.54
+  },
+  "breaks/tight-funk.adxrack": {
+    "@trim": -2.26
+  },
+  "choir/choir-shard.adxrack": {
+    "choir": 13.53
+  },
+  "drums/amen-free-crash.adxrack": {},
+  "drums/dnb-kick.adxpreset": {
+    "level": 2.52
+  },
+  "drums/ghost-hat.adxrack": {
+    "hat": -1.92
+  },
+  "drums/jungle-snare.adxrack": {
+    "@trim": 12.29
+  },
+  "drums/ride-bell.adxpreset": {
+    "level": 2.39
+  },
+  "drums/rimshot-snap.adxpreset": {
+    "level": 11.86
+  },
+  "fx/dub-siren.adxrack": {
+    "siren": -3.2
+  },
+  "fx/glass-shatter.adxrack": {
+    "@trim": -14.87
+  },
+  "fx/orchestral-hit.adxrack": {
+    "brass": 0.93,
+    "low": 0.93,
+    "strings": 0.93
+  },
+  "fx/reverse-break-swell.adxrack": {
+    "break": 6.12
+  },
+  "fx/tape-stop-break.adxrack": {
+    "@trim": 5.22
+  },
+  "fx/time-stretch-smear.adxrack": {
+    "@trim": -2.5
+  },
+  "fx/vinyl-crackle-source.adxpreset": {
+    "level": 2.15
+  },
+  "fx/vinyl-crackle.adxrack": {
+    "@trim": -4.72
+  },
+  "keys/rave-stab.adxrack": {
+    "organ": -9.26
+  },
+  "kits/break-fallback.adxpreset": {
+    "level": 5.31
+  },
+  "pads/atmospheric-breakcore-pad.adxrack": {
+    "@trim": -13.73
+  },
+  "pads/jungle-pad.adxrack": {
+    "strings": -0.84
+  }
+}

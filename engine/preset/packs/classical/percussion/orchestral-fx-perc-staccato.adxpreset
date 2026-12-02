@@ -1,0 +1,21 @@
+# phase_16.md: Orchestral FX Perc Staccato. Staccato. One kit of the one-shots; castanets are the short clap fallback (gap).
+[PRESET]
+NAME="Orchestral FX Perc Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, staccato, sampled
+ROOT_HINT=C4
+FALLBACK="classical/Orchestral FX Perc (Synth)"
+
+[PARAMS]
+gain=10.69
+env.attack=0.004
+env.release=0.3
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Slapstick/slapstick_rr3.wav" key=60 root=60 vel=0..127 start=642 gain=-2.143026 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Slapstick/slapstick_rr2.wav" key=60 root=60 vel=0..127 start=488 gain=0.30247 rr=1:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Slapstick/slapstick_rr1.wav" key=60 root=60 vel=0..127 gain=2.448004 rr=1:2
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Slapstick/slapstick_quiet_rr1.wav" key=61 root=61 vel=0..127 start=114 gain=0.565856 rr=2:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Slapstick/slapstick_quiet_rr2.wav" key=61 root=61 vel=0..127 start=361 gain=-0.531236 rr=2:1

@@ -11,72 +11,58 @@ VERSION=1
 [LAYER kick]
 PRESET="core/909 Kick"
 KEYS=35..36
-GAIN=-0.55
 
 [LAYER snare]
 PRESET="core/909 Snare"
 KEYS=37..38
-GAIN=-0.55
 
 [LAYER clap]
 PRESET="core/808 Clap"
 KEYS=39..39
-GAIN=-0.55
 
 [LAYER hat]
 PRESET="core/909 Hat"
 KEYS=42..46
-GAIN=-0.55
 
 [LAYER tomfloor]
 PRESET="core/808 Tom Low"
 KEYS=41..41
-GAIN=-0.55
 
 [LAYER tomfloorhigh]
 PRESET="core/808 Tom Low"
 KEYS=43..43
-GAIN=-0.55
 
 [LAYER tomlow]
 PRESET="core/808 Tom Mid"
 KEYS=45..45
-GAIN=-0.55
 
 [LAYER tommid]
 PRESET="core/808 Tom Mid"
 KEYS=47..48
-GAIN=-0.55
 
 [LAYER tomhigh]
 PRESET="core/808 Tom High"
 KEYS=50..50
-GAIN=-0.55
 
 [LAYER cymbal]
 PRESET="core/808 Cymbal"
 KEYS=49..49
-GAIN=-0.55
 
 [LAYER ride]
 PRESET="core/808 Cymbal"
 KEYS=51..51
-GAIN=-0.55
 
 [LAYER cowbell]
 PRESET="core/808 Cowbell"
 KEYS=56..56
-GAIN=-0.55
 
 [LAYER conga]
 PRESET="core/808 Conga Mid"
 KEYS=60..64
-GAIN=-0.55
 
 [LAYER clave]
 PRESET="core/808 Clave"
 KEYS=75..77
-GAIN=-0.55
 
 [CHAIN]
 SLOT Clipper mode=1 drive=10

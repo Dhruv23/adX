@@ -1,0 +1,22 @@
+# phase_16.md: Glockenspiel. Sustain.
+[PRESET]
+NAME="Glockenspiel"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, sustain, sampled
+ROOT_HINT=G#5
+FALLBACK="classical/Glockenspiel (Synth)"
+
+[PARAMS]
+gain=12.00
+env.attack=0.005
+env.release=7
+
+[ZONES]
+ZONE "lib://vsco2ce/Percussion/Glock/glock_medium_C5.wav" key=70..75 root=72 vel=0..127 gain=15.60 tune=-12.0
+ZONE "lib://vsco2ce/Percussion/Glock/glock_medium_C6.wav" key=82..87 root=84 vel=0..127 gain=15.60 tune=-15.0
+ZONE "lib://vsco2ce/Percussion/Glock/glock_medium_C7.wav" key=94..96 root=96 vel=0..127 gain=15.60 tune=-24.5
+ZONE "lib://vsco2ce/Percussion/Glock/glock_medium_G4.wav" key=67..69 root=67 vel=0..127 gain=15.60 tune=-8.0
+ZONE "lib://vsco2ce/Percussion/Glock/glock_medium_G5.wav" key=76..81 root=79 vel=0..127 gain=15.60 tune=-12.0
+ZONE "lib://vsco2ce/Percussion/Glock/glock_medium_G6.wav" key=88..93 root=91 vel=0..127 gain=15.60 tune=-15.5

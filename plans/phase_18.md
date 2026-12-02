@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Not started |
+| **Status** | Built 2026-11-21: code, tests, break renders and the listening session ready; the gate and the listening log are the user's |
 | **Governs** | `engine/preset/packs/breakcore/` — original breakbeats and their slicer kits, the break-import workflow, reese/neuro/sub basses, jungle textures, breakcore bus chains, odd-meter templates |
 | **FINAL_PLAN refs** | §5.3 (slicer), §5.5 (stretch, onsets), §5.12, §7 Phase 18 |
 | **Entry criteria** | [phase_17.md](phase_17.md) §7 complete |
@@ -186,3 +186,29 @@ side), `Pitched Vocal Chop` (sampler chop rack + PitchShifter ±12, user vocals)
 [Venetian Snares (Exclaim)](https://www.pressreader.com/canada/exclaim/20160401/281625304413023) ·
 [PopMatters — Cavalcade of Glee](https://www.popmatters.com/venetian-snares-cavalcade-of-glee-and-dadaist-happy-hardcore-pom-poms-2495700412.html) ·
 [Reese: SoundBridge](https://www.soundbridge.io/design-a-reese-bass-from-scratch), [Future Proof](https://futureproofmusicschool.com/blog/reese-bass-sound-design-everything-you-need-to-know), [Avid](https://www.avid.com/resource-center/how-to-make-a-reese-bass), [RouteNote](https://create.routenote.com/blog/how-to-make-a-reese-bass/), [dnbforum](https://dnbforum.com/threads/how-is-the-reese-effect-done.185969/)
+
+---
+
+## 11. Corrections
+
+1. **Generated** by `tools/packs/build_breakcore.py` (packlib). The breaks are `.adx`
+   performances in `breaks/src/` (swing, ghost notes, a seeded humanize); `--render`
+   renders them into the library store and slices them with `tools/packs/import_break.py`
+   into `breaks/<break>-slices.adxpreset`, falling back to `Break Fallback` (a GM kit)
+   where the renders are missing. The break racks put the slices through the break chain.
+2. **breaks_render_deterministic holds the library-less render** (`breaks/src/hashes.txt`):
+   the acoustic kit samples VCSL, so a render with the library differs by machine; the one
+   without it is the same everywhere. The library render's digests are `renders.sha256`.
+3. **The Slicer is BPM-aware by its notes**, not by stretching: a slice plays at its
+   recorded speed and lands on its beat at any tempo (`slicer_tempo_follow`).
+4. **Time-Stretch Smear grains a tone**, not a break render, for the same reason as
+   ambient's cloud.
+5. **import_break.py writes to `%LOCALAPPDATA%/adX/presets/<pack>`** by default; add that
+   folder under Preferences > Paths > Presets. The browser drop target is still to do
+   (STATE.md P18-1).
+6. **Calibration measures the real slices**: the Slices presets are restored before
+    levels are measured (`packlib.main`'s `prepare` hook); measured as their placeholders
+    they read silent and were pushed +24 dB.
+7. **`slicer_tempo_follow` finds each slice by its own first 20 ms** (normalized correlation
+    against the source render), not by the onset detector, which loses soft hits in a dense
+    break; positions are at PPQ 3840.

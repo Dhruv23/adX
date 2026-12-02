@@ -1,0 +1,25 @@
+# phase_17.md: Toy Piano.
+[RACK]
+NAME="Toy Piano"
+PACK=ambient
+CATEGORY=Keys/Piano
+TAGS=toy piano, tape
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER toy]
+TYPE=physical
+KEYS=0..127
+PARAM model=2
+PARAM modes.table=1
+PARAM exciter.hardness=0.85
+PARAM modes.decay=0.6
+PARAM env.release=0.4
+
+[CHAIN]
+SLOT Tape age=0.4 wow.depth=0.2
+SLOT ParametricEq output=-6.88
+
+[SEND room]
+LEVEL=-14
+SLOT Hall size=0.35 decay=0.8 predelay=8

@@ -1,0 +1,37 @@
+# phase_17.md: Juno Pad.
+[RACK]
+NAME="Juno Pad"
+PACK=ambient
+CATEGORY=Pad
+TAGS=juno, pad, warm
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER pad]
+TYPE=va
+KEYS=0..127
+GAIN=-6.52
+PARAM osc1.wave=1
+PARAM osc2.level=0
+PARAM sub.level=0.5
+PARAM unison.voices=2
+PARAM unison.detune=6
+PARAM filter.type=0
+PARAM filter.cutoff=1600
+PARAM lfo2.rate=0.15
+PARAM lfo2.target=2
+PARAM lfo2.depth=0.2
+PARAM env.attack=1.5
+PARAM env.sustain=1
+PARAM env.release=3
+
+[CHAIN]
+SLOT Ensemble voices=3 mode=0 rate=0.5 depth=0.5
+
+[SEND space]
+LEVEL=-7
+SLOT Hall size=0.9 decay=5
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET layer.pad.filter.cutoff range=600..5000 curve=exponential(0.4)

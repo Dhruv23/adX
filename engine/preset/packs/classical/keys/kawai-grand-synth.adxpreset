@@ -1,0 +1,17 @@
+# phase_16.md: Kawai Grand (Synth). The fallback.
+[PRESET]
+NAME="Kawai Grand (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, synthesized
+ROOT_HINT=E4
+
+[PARAMS]
+level=2.03
+model=0
+string.brightness=0.6
+string.decay=6
+exciter.hardness=0.75
+body.type=0
+body.mix=0

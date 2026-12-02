@@ -1,0 +1,243 @@
+# phase_16.md 5: chamber_strings. A 80 BPM template from the classical pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 80
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Violins I]
+INSTRUMENT=sampler
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=-1.86
+PARAM env.attack=0.001
+PARAM env.release=0.8
+PARAM xfade.source=1
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav" key=56..57 root=57 vel=0..127 tune=7.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav" key=68..70 root=69 vel=0..127 tune=3.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav" key=58..60 root=59 vel=0..127 tune=3.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav" key=81..84 root=83 vel=0..127 tune=-5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav" key=71..73 root=72 vel=0..127 tune=-3.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav" key=61..63 root=62 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav" key=85..86 root=86 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav" key=74..77 root=76 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav" key=64..67 root=66 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav" key=55 root=55 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav" key=78..80 root=79 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A2_v2.wav" key=56..57 root=57 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav" key=68..70 root=69 vel=0..127 tune=-4.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B2_v2.wav" key=58..60 root=59 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav" key=81..84 root=83 vel=0..127 tune=-5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav" key=71..73 root=72 vel=0..127 tune=5.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav" key=61..63 root=62 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav" key=85..86 root=86 vel=0..127 tune=-10.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav" key=74..77 root=76 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav" key=64..67 root=66 vel=0..127 tune=10 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav" key=55 root=55 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav" key=78..80 root=79 vel=0..127 tune=-6.5 gain=7 xfin=55..71
+
+[CHANNEL Violins II]
+INSTRUMENT=sampler
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=-1.86
+PARAM env.attack=0.001
+PARAM env.release=0.8
+PARAM xfade.source=1
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav" key=56..57 root=57 vel=0..127 tune=7.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav" key=68..70 root=69 vel=0..127 tune=3.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav" key=58..60 root=59 vel=0..127 tune=3.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav" key=81..84 root=83 vel=0..127 tune=-5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav" key=71..73 root=72 vel=0..127 tune=-3.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav" key=61..63 root=62 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav" key=85..86 root=86 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav" key=74..77 root=76 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav" key=64..67 root=66 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav" key=55 root=55 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav" key=78..80 root=79 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A2_v2.wav" key=56..57 root=57 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav" key=68..70 root=69 vel=0..127 tune=-4.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B2_v2.wav" key=58..60 root=59 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav" key=81..84 root=83 vel=0..127 tune=-5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav" key=71..73 root=72 vel=0..127 tune=5.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav" key=61..63 root=62 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav" key=85..86 root=86 vel=0..127 tune=-10.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav" key=74..77 root=76 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav" key=64..67 root=66 vel=0..127 tune=10 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav" key=55 root=55 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav" key=78..80 root=79 vel=0..127 tune=-6.5 gain=7 xfin=55..71
+
+[CHANNEL Violas]
+INSTRUMENT=sampler
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=-9.92
+PARAM env.attack=0.001
+PARAM env.release=1
+PARAM xfade.source=1
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav" key=67..70 root=69 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav" key=57..60 root=59 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_B4_v1_1.wav" key=81..84 root=83 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_C2_v1_1.wav" key=48 root=48 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_C4_v1_1.wav" key=71..73 root=72 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D2_v1_1.wav" key=49..50 root=50 vel=0..127 tune=4 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav" key=61..63 root=62 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D5_v1_1.wav" key=85..86 root=86 vel=0..127 tune=-13 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_E2_v1_1.wav" key=51..53 root=52 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_E4_v1_1.wav" key=74..77 root=76 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav" key=64..66 root=65 vel=0..127 tune=-6 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav" key=54..56 root=55 vel=0..127 tune=8.5 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_G4_v1_1.wav" key=78..80 root=79 vel=0..127 tune=-8 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_A3_v2_1.wav" key=67..70 root=69 vel=0..127 tune=-7.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_B2_v2_1.wav" key=57..60 root=59 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_B4_v2_1.wav" key=81..84 root=83 vel=0..127 tune=6.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_C2_v2_1.wav" key=48 root=48 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_C4_v2_1.wav" key=71..73 root=72 vel=0..127 tune=-5.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D2_v2_1.wav" key=49..50 root=50 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D3_v2_1.wav" key=61..63 root=62 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D5_v2_1.wav" key=85..86 root=86 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_E2_v2_1.wav" key=51..53 root=52 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_E4_v2_1.wav" key=74..77 root=76 vel=0..127 tune=-11 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_F3_v2_1.wav" key=64..66 root=65 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_G2_v2_1.wav" key=54..56 root=55 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_G4_v2_1.wav" key=78..80 root=79 vel=0..127 tune=-4.5 gain=7 xfin=55..71
+
+[CHANNEL Cellos]
+INSTRUMENT=sampler
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=-5.97
+PARAM env.attack=0.001
+PARAM env.release=0.8
+PARAM xfade.source=1
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_A2_v1_1.wav" key=55..58 root=57 vel=0..127 tune=-3.5 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_B1_v1_1.wav" key=45..48 root=47 vel=0..127 tune=-4 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_B3_v1_1.wav" key=69..72 root=71 vel=0..127 tune=-7 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_C1_v1_1.wav" key=36..37 root=36 vel=0..127 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_C3_v1_1.wav" key=59..61 root=60 vel=0..127 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_D2_v1_1.wav" key=49..51 root=50 vel=0..127 tune=-9 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_D4_v1_1.wav" key=73..75 root=74 vel=0..127 tune=9.5 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_E1_v1_1.wav" key=38..41 root=40 vel=0..127 tune=5.5 gain=16 xfout=33..49
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_E1_v1_2.wav" key=38..41 root=40 vel=0..127 tune=-7 gain=16 xfin=34..50 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_E3_v1_1.wav" key=62..65 root=64 vel=0..127 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_F2_v1_1.wav" key=52..54 root=53 vel=0..127 tune=-6.5 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_F4_v1_1.wav" key=76..77 root=77 vel=0..127 tune=-3.5 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_G1_v1_1.wav" key=42..44 root=43 vel=0..127 tune=8 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_G3_v1_1.wav" key=66..68 root=67 vel=0..127 tune=-4 gain=16 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_A2_v3_1.wav" key=55..58 root=57 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_B1_v3_1.wav" key=45..48 root=47 vel=0..127 tune=-4 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_B3_v3_1.wav" key=69..72 root=71 vel=0..127 tune=-3.5 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_C1_v3_1.wav" key=36..37 root=36 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_C3_v3_1.wav" key=59..61 root=60 vel=0..127 tune=-8.5 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_D2_v3_1.wav" key=49..51 root=50 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_D4_v3_1.wav" key=73..75 root=74 vel=0..127 tune=-7.5 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_E1_v3_1.wav" key=38..41 root=40 vel=0..127 tune=12.5 gain=3 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_E3_v3_1.wav" key=62..65 root=64 vel=0..127 tune=-17 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_F2_v3_1.wav" key=52..54 root=53 vel=0..127 tune=6 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_F4_v3_1.wav" key=76..77 root=77 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_G1_v3_1.wav" key=42..44 root=43 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_G3_v3_1.wav" key=66..68 root=67 vel=0..127 gain=4 xfin=55..71
+
+[CHANNEL Basses]
+INSTRUMENT=sampler
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=-3.06
+PARAM env.attack=0.001
+PARAM env.release=0.8
+PARAM xfade.source=1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A#0_v1_rr1.wav" key=33..34 root=34 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A1_v1_rr1.wav" key=45..46 root=45 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_B2_v1_rr1.wav" key=58..60 root=59 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C#2_v1_rr1.wav" key=47..50 root=49 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C1_v1_rr1.wav" key=35..36 root=36 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_D1_v1_rr1.wav" key=37..38 root=38 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E1_v1_rr1.wav" key=39..40 root=40 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E2_v1_rr1.wav" key=51..53 root=52 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#0_v1_rr1.wav" key=24..30 root=30 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#1_v1_rr1.wav" key=41..42 root=42 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#1_v1_rr1.wav" key=43..44 root=44 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#2_v1_rr1.wav" key=54..57 root=56 vel=0..127 tune=-3.5 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G0_v1_rr1.wav" key=31..32 root=31 vel=0..127 tune=4.5 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A#0_v3_rr1.wav" key=33..34 root=34 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A1_v3_rr1.wav" key=45..46 root=45 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_B2_v3_rr1.wav" key=58..60 root=59 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C#2_v3_rr1.wav" key=47..50 root=49 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C1_v3_rr1.wav" key=35..36 root=36 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_D1_v3_rr1.wav" key=37..38 root=38 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E1_v3_rr1.wav" key=39..40 root=40 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E2_v3_rr1.wav" key=51..53 root=52 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#0_v3_rr1.wav" key=24..30 root=30 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#1_v3_rr1.wav" key=41..42 root=42 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#1_v3_rr1.wav" key=43..44 root=44 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#2_v3_rr1.wav" key=54..57 root=56 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G0_v3_rr1.wav" key=31..32 root=31 vel=0..127 gain=6 xfin=55..71
+
+[PATTERN Violins I 1a]
+LENGTH=8:0:0
+NOTES "Violins I"
+  A4 0:0:0 1:3:3720 104
+  D5 2:0:0 1:3:3720 104
+  E5 4:0:0 1:3:3720 104
+  A4 6:0:0 1:3:3720 104
+
+[PATTERN Violins II 2a]
+LENGTH=8:0:0
+NOTES "Violins II"
+  F#4 0:0:0 1:3:3720 104
+  B4 2:0:0 1:3:3720 104
+  C#5 4:0:0 1:3:3720 104
+  F#4 6:0:0 1:3:3720 104
+
+[PATTERN Violas 3a]
+LENGTH=8:0:0
+NOTES Violas
+  D4 0:0:0 1:3:3720 104
+  G4 2:0:0 1:3:3720 104
+  A4 4:0:0 1:3:3720 104
+  D4 6:0:0 1:3:3720 104
+
+[PATTERN Cellos 4a]
+LENGTH=8:0:0
+NOTES Cellos
+  D3 0:0:0 1:3:3720 104
+  G3 2:0:0 1:3:3720 104
+  A3 4:0:0 1:3:3720 104
+  D3 6:0:0 1:3:3720 104
+
+[PATTERN Basses 5a]
+LENGTH=8:0:0
+NOTES Basses
+  D2 0:0:0 1:3:3720 104
+  G2 2:0:0 1:3:3720 104
+  A2 4:0:0 1:3:3720 104
+  D2 6:0:0 1:3:3720 104
+
+[PLAYLIST]
+TRACK 1 name="Violins I 1a"
+  PATTERN "Violins I 1a" 0:0:0
+TRACK 2 name="Violins II 2a"
+  PATTERN "Violins II 2a" 0:0:0
+TRACK 3 name="Violas 3a"
+  PATTERN "Violas 3a" 0:0:0
+TRACK 4 name="Cellos 4a"
+  PATTERN "Cellos 4a" 0:0:0
+TRACK 5 name="Basses 5a"
+  PATTERN "Basses 5a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"

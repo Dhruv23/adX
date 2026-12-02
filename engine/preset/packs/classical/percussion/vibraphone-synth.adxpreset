@@ -1,0 +1,17 @@
+# phase_16.md: Vibraphone (Synth). The fallback.
+[PRESET]
+NAME="Vibraphone (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, synthesized
+ROOT_HINT=B4
+
+[PARAMS]
+level=-10.13
+model=2
+modes.table=4
+exciter.hardness=0.6
+modes.decay=4
+modes.decayTilt=1
+env.release=2

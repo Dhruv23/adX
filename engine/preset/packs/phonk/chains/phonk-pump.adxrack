@@ -1,0 +1,10 @@
+# phase_19.md: Phonk Pump. An effect-only rack.
+[RACK]
+NAME="Phonk Pump"
+PACK=phonk
+CATEGORY=Chain/Kick
+TAGS=pump, sidechain
+VERSION=1
+
+[CHAIN]
+SLOT VolumeShaper length=2 shape=0 depth=0.9

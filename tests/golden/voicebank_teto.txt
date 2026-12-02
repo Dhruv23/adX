@@ -1,0 +1,13 @@
+# Vocal pack renders through Teto (test_pack_vocal_teto.py); local only.
+vocal/stacks/choir-of-one.adxrack 023a4a8d8a238485f3b986e99c13c429
+vocal/stacks/double-track.adxrack b0cc5b70ada7931e6effb8c44398b08d
+vocal/stacks/harmony-third.adxrack eee3af90e06f17d60e3a4b57e43fc4a9
+vocal/stacks/octave-stack.adxrack ac2271ffba82f4886407ac8c563a45a1
+vocal/voices/ballad.adxpreset 3d7ba9fcd103cb83038a8f75daf61101
+vocal/voices/belt.adxpreset 1b407cadd8f36d17dc0731b030c8f2b5
+vocal/voices/bright-pop.adxpreset ec0f8b03d95ae87ed30864b24082be19
+vocal/voices/child-like.adxpreset 4d2fc5e05d357b75d4d3840bef95d2e9
+vocal/voices/deep.adxpreset 727a177a56eadbf919f39fc37ab92b71
+vocal/voices/natural.adxpreset 31369a1bad90e2c465a49bf007f88ab5
+vocal/voices/robotic.adxpreset 91684c2af3af90458dab67312fb03d8d
+vocal/voices/soft-whisper.adxpreset f9872e3caa3c8e14fa6acf1416d506e9

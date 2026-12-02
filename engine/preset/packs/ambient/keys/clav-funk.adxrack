@@ -1,0 +1,17 @@
+# phase_17.md: Clav Funk.
+[RACK]
+NAME="Clav Funk"
+PACK=ambient
+CATEGORY=Keys/EP
+TAGS=clavinet, funk, auto-wah
+ROOT_HINT=C4
+FALLBACK="classical/Clavinet (Synth)"
+VERSION=1
+
+[LAYER clav]
+PRESET="classical/Clavinet"
+KEYS=0..127
+GAIN=24.00
+
+[CHAIN]
+SLOT Filter type=2 cutoff=600 resonance=0.5 follow.amount=2.5 follow.attack=2 follow.release=120

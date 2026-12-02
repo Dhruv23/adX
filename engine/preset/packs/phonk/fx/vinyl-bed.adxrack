@@ -1,0 +1,17 @@
+# phase_19.md: Vinyl Bed.
+[RACK]
+NAME="Vinyl Bed"
+PACK=phonk
+CATEGORY=FX/Texture
+TAGS=vinyl, crackle, tape
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER crackle]
+PRESET="breakcore/Vinyl Crackle Source"
+KEYS=0..127
+
+[CHAIN]
+SLOT Gate threshold=-14 hold=2 release=3 range=-60
+SLOT Tape wow.depth=0.3 flutter.depth=0.15 hiss=0.06 age=0.6 saturation=0.4
+SLOT ParametricEq output=-5.93

@@ -1,0 +1,154 @@
+# phase_16.md: Upright Yamaha. Sustain.
+[PRESET]
+NAME="Upright Yamaha"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, sustain, sampled
+ROOT_HINT=C#4
+FALLBACK="classical/Upright Yamaha (Synth)"
+
+[PARAMS]
+gain=3.27
+env.attack=0.004
+env.release=0.5
+
+[ZONES]
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C0_vl1_rr1.wav" key=21..27 root=24 vel=0..65 gain=29.651838 rr=1:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C0_vl1_rr2.wav" key=21..27 root=24 vel=0..65 gain=23.30364 rr=1:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C0_vl2_rr1.wav" key=21..27 root=24 vel=66..99 gain=8.641084
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C0_vl3_rr1.wav" key=21..27 root=24 vel=100..127 gain=6.807817
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G0_vl1_rr1.wav" key=28..33 root=31 vel=0..65 tune=12.5 gain=30.440483
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G0_vl2_rr1.wav" key=28..33 root=31 vel=66..99 tune=18.5 gain=9.228881
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G0_vl3_rr1.wav" key=28..33 root=31 vel=100..127 tune=13.0 gain=0.44741
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C1_vl1_rr1.wav" key=34..39 root=36 vel=0..65 tune=4.5 gain=27.527336
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C1_vl2_rr1.wav" key=34..39 root=36 vel=66..99 tune=8.5 gain=13.829127 rr=2:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C1_vl2_rr2.wav" key=34..39 root=36 vel=66..99 tune=9.5 gain=4.654397 rr=2:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C1_vl3_rr1.wav" key=34..39 root=36 vel=100..127 tune=9.0 gain=-0.323115 rr=3:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C1_vl3_rr2.wav" key=34..39 root=36 vel=100..127 tune=9.5 gain=-1.378471 rr=3:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G1_vl1_rr1.wav" key=40..45 root=43 vel=0..65 gain=21.925919
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G1_vl2_rr1.wav" key=40..45 root=43 vel=66..99 tune=5.0 gain=12.989024 rr=4:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G1_vl2_rr2.wav" key=40..45 root=43 vel=66..99 tune=6.5 gain=6.741346 rr=4:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G1_vl3_rr1.wav" key=40..45 root=43 vel=100..127 tune=6.0 gain=-1.607382 rr=5:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G1_vl3_rr2.wav" key=40..45 root=43 vel=100..127 tune=6.0 gain=-3.01966 rr=5:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C2_vl1_rr1.wav" key=46..51 root=48 vel=0..65 gain=39.02824 rr=6:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C2_vl1_rr2.wav" key=46..51 root=48 vel=0..65 gain=30.033653 rr=6:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C2_vl2_rr1.wav" key=46..51 root=48 vel=66..99 gain=9.888998 rr=7:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C2_vl2_rr2.wav" key=46..51 root=48 vel=66..99 gain=5.097862 rr=7:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C2_vl3_rr1.wav" key=46..51 root=48 vel=100..127 gain=-0.108011 rr=8:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C2_vl3_rr2.wav" key=46..51 root=48 vel=100..127 tune=3.5 gain=0.033486 rr=8:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G2_vl1_rr1.wav" key=52..57 root=55 vel=0..65 gain=20.013206 rr=9:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G2_vl1_rr2.wav" key=52..57 root=55 vel=0..65 gain=14.920328 rr=9:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G2_vl2_rr1.wav" key=52..57 root=55 vel=66..99 gain=5.476154 rr=10:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G2_vl2_rr2.wav" key=52..57 root=55 vel=66..99 gain=5.332269 rr=10:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G2_vl3_rr1.wav" key=52..57 root=55 vel=100..127 gain=-4.224868 rr=11:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G2_vl3_rr2.wav" key=52..57 root=55 vel=100..127 gain=-2.251521 rr=11:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C3_vl1_rr1.wav" key=58..63 root=60 vel=0..65 gain=20.9556 rr=12:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C3_vl1_rr2.wav" key=58..63 root=60 vel=0..65 gain=37.61842 rr=12:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C3_vl2_rr1.wav" key=58..63 root=60 vel=66..99 gain=9.158663 rr=13:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C3_vl2_rr2.wav" key=58..63 root=60 vel=66..99 gain=5.926395 rr=13:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C3_vl3_rr1.wav" key=58..63 root=60 vel=100..127 gain=-1.940383 rr=14:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C3_vl3_rr2.wav" key=58..63 root=60 vel=100..127 gain=-1.136041 rr=14:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G3_vl1_rr1.wav" key=64..69 root=67 vel=0..65 tune=-3.5 gain=22.189058 rr=15:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G3_vl1_rr2.wav" key=64..69 root=67 vel=0..65 tune=-3.5 gain=26.144333 rr=15:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G3_vl2_rr1.wav" key=64..69 root=67 vel=66..99 tune=-4.0 gain=13.52652 rr=16:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G3_vl2_rr2.wav" key=64..69 root=67 vel=66..99 tune=-3.5 gain=6.343567 rr=16:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G3_vl3_rr1.wav" key=64..69 root=67 vel=100..127 tune=-10.5 gain=0.118514 rr=17:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G3_vl3_rr2.wav" key=64..69 root=67 vel=100..127 tune=-10.5 gain=-0.323157 rr=17:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C4_vl1_rr1.wav" key=70..75 root=72 vel=0..65 gain=17.450003 rr=18:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C4_vl1_rr2.wav" key=70..75 root=72 vel=0..65 gain=17.283262 rr=18:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C4_vl2_rr1.wav" key=70..75 root=72 vel=66..99 gain=6.95215 rr=19:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C4_vl2_rr2.wav" key=70..75 root=72 vel=66..99 gain=3.559239 rr=19:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C4_vl3_rr1.wav" key=70..75 root=72 vel=100..127 gain=-3.856524 rr=20:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C4_vl3_rr2.wav" key=70..75 root=72 vel=100..127 gain=-3.24634 rr=20:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G4_vl1_rr1.wav" key=76..81 root=79 vel=0..65 tune=5.0 gain=19.718828 rr=21:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G4_vl1_rr2.wav" key=76..81 root=79 vel=0..65 tune=4.5 gain=21.397055 rr=21:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G4_vl2_rr1.wav" key=76..81 root=79 vel=66..99 gain=4.01673 rr=22:0 tune=5.0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G4_vl2_rr2.wav" key=76..81 root=79 vel=66..99 gain=4.155063 rr=22:1 tune=5.0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G4_vl3_rr1.wav" key=76..81 root=79 vel=100..127 gain=-2.290823 rr=23:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G4_vl3_rr2.wav" key=76..81 root=79 vel=100..127 tune=4.5 gain=-1.398889 rr=23:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C5_vl1_rr1.wav" key=82..87 root=84 vel=0..65 gain=40.339233 rr=24:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C5_vl1_rr2.wav" key=82..87 root=84 vel=0..65 gain=26.711033 rr=24:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C5_vl2_rr1.wav" key=82..87 root=84 vel=66..99 gain=10.431828 rr=25:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C5_vl2_rr2.wav" key=82..87 root=84 vel=66..99 gain=10.187154 rr=25:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C5_vl3_rr1.wav" key=82..87 root=84 vel=100..127 gain=3.23982 rr=26:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C5_vl3_rr2.wav" key=82..87 root=84 vel=100..127 gain=3.971374 rr=26:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G5_vl1_rr1.wav" key=88..93 root=91 vel=0..65 gain=32
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G5_vl2_rr1.wav" key=88..93 root=91 vel=66..99 tune=-6.0 gain=12.090187 rr=27:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G5_vl2_rr2.wav" key=88..93 root=91 vel=66..99 gain=10.771573 rr=27:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G5_vl3_rr1.wav" key=88..93 root=91 vel=100..127 gain=2.494364 rr=28:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G5_vl3_rr2.wav" key=88..93 root=91 vel=100..127 gain=3.096803 rr=28:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C6_vl2_rr1.wav" key=94..100 root=96 vel=0..83 gain=7.532214 rr=29:0 tune=-3.5
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C6_vl2_rr2.wav" key=94..100 root=96 vel=0..83 gain=13.610472 rr=29:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C6_vl3_rr1.wav" key=94..100 root=96 vel=84..127 gain=1.788612 rr=30:0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_C6_vl3_rr2.wav" key=94..100 root=96 vel=84..127 gain=2.004837 rr=30:1
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G6_vl1_rr1.wav" key=101..108 root=103 vel=0..63 gain=26
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Sustains/Upright1_Sus_G6_vl3_rr2.wav" key=101..108 root=103 vel=64..127 gain=3 tune=-4.0
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C0_vl1_rr1.wav" key=21..27 root=24 vel=0..65 start=64 gain=30.129974 rr=31:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C0_vl1_rr2.wav" key=21..27 root=24 vel=0..65 start=2564 tune=35 gain=31.652288 rr=31:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C0_vl2_rr1.wav" key=21..27 root=24 vel=66..99 gain=40.335808 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C0_vl3_rr1.wav" key=21..27 root=24 vel=100..127 start=1800 tune=5 gain=32.52584 rr=32:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C0_vl3_rr2.wav" key=21..27 root=24 vel=100..127 start=4976 tune=-64 gain=28.321445 rr=32:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G0_vl1_rr1.wav" key=28..33 root=31 vel=0..65 start=980 tune=39 gain=32.452866 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G0_vl2_rr1.wav" key=28..33 root=31 vel=66..99 gain=26.880243 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G0_vl3_rr1.wav" key=28..33 root=31 vel=100..127 gain=23.609854 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C1_vl1_rr1.wav" key=34..39 root=36 vel=0..65 gain=42.492455 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C1_vl2_rr1.wav" key=34..39 root=36 vel=66..99 tune=-41 gain=24.000414 rr=33:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C1_vl2_rr2.wav" key=34..39 root=36 vel=66..99 start=3712 gain=31.464727 rr=33:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C1_vl3_rr1.wav" key=34..39 root=36 vel=100..127 gain=29.260086 rr=34:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C1_vl3_rr2.wav" key=34..39 root=36 vel=100..127 gain=26.878096 rr=34:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G1_vl1_rr1.wav" key=40..45 root=43 vel=0..65 start=1429 gain=38.21713 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G1_vl2_rr1.wav" key=40..45 root=43 vel=66..99 start=2225 gain=39.462017 rr=35:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G1_vl2_rr2.wav" key=40..45 root=43 vel=66..99 start=9973 gain=43.679035 rr=35:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G1_vl3_rr1.wav" key=40..45 root=43 vel=100..127 gain=37.413986 rr=36:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G1_vl3_rr2.wav" key=40..45 root=43 vel=100..127 start=3034 gain=28.525816 rr=36:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C2_vl1_rr1.wav" key=46..51 root=48 vel=0..65 gain=37.275562 rr=37:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C2_vl1_rr2.wav" key=46..51 root=48 vel=0..65 start=2953 gain=45.142784 rr=37:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C2_vl2_rr1.wav" key=46..51 root=48 vel=66..99 gain=20.842813 rr=38:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C2_vl2_rr2.wav" key=46..51 root=48 vel=66..99 start=4956 gain=30.38313 rr=38:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C2_vl3_rr1.wav" key=46..51 root=48 vel=100..127 tune=-5 gain=19.956928 rr=39:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C2_vl3_rr2.wav" key=46..51 root=48 vel=100..127 gain=21.085833 rr=39:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G2_vl1_rr2.wav" key=52..57 root=55 vel=0..65 start=227 gain=30.957745 rr=40:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G2_vl2_rr1.wav" key=52..57 root=55 vel=66..99 gain=26.598839 rr=41:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G2_vl2_rr2.wav" key=52..57 root=55 vel=66..99 start=411 gain=30.798754 rr=41:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G2_vl3_rr1.wav" key=52..57 root=55 vel=100..127 gain=44.88774 rr=42:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G2_vl3_rr2.wav" key=52..57 root=55 vel=100..127 gain=34.556725 rr=42:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C3_vl1_rr1.wav" key=58..63 root=60 vel=0..65 start=1246 gain=22.75883 rr=43:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C3_vl1_rr2.wav" key=58..63 root=60 vel=0..65 gain=47.279125 rr=43:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C3_vl2_rr1.wav" key=58..63 root=60 vel=66..99 gain=22.16398 rr=44:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C3_vl2_rr2.wav" key=58..63 root=60 vel=66..99 start=699 gain=30.16301 rr=44:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C3_vl3_rr1.wav" key=58..63 root=60 vel=100..127 tune=7 gain=36.179955 rr=45:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C3_vl3_rr2.wav" key=58..63 root=60 vel=100..127 gain=29.905958 rr=45:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G3_vl1_rr1.wav" key=64..69 root=67 vel=0..65 start=121 gain=51.00344 rr=46:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G3_vl1_rr2.wav" key=64..69 root=67 vel=0..65 start=838 gain=42.239475 rr=46:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G3_vl2_rr1.wav" key=64..69 root=67 vel=66..99 gain=22.488712 rr=47:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G3_vl2_rr2.wav" key=64..69 root=67 vel=66..99 gain=28.100445 rr=47:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G3_vl3_rr1.wav" key=64..69 root=67 vel=100..127 start=53 gain=21.638577 rr=48:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G3_vl3_rr2.wav" key=64..69 root=67 vel=100..127 start=121 gain=22.267458 rr=48:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C4_vl1_rr1.wav" key=70..75 root=72 vel=0..65 gain=42.90888 rr=49:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C4_vl1_rr2.wav" key=70..75 root=72 vel=0..65 gain=37.35273 rr=49:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C4_vl2_rr1.wav" key=70..75 root=72 vel=66..99 start=1045 gain=23.011425 rr=50:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C4_vl2_rr2.wav" key=70..75 root=72 vel=66..99 start=216 gain=33.536453 rr=50:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C4_vl3_rr1.wav" key=70..75 root=72 vel=100..127 start=1800 gain=30.002745 rr=51:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C4_vl3_rr2.wav" key=70..75 root=72 vel=100..127 gain=21.80438 rr=51:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G4_vl1_rr1.wav" key=76..81 root=79 vel=0..65 start=1996 gain=32.965775 rr=52:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G4_vl1_rr2.wav" key=76..81 root=79 vel=0..65 gain=31.027939 rr=52:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G4_vl2_rr1.wav" key=76..81 root=79 vel=66..99 gain=32.987854 rr=53:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G4_vl2_rr2.wav" key=76..81 root=79 vel=66..99 gain=30.951342 rr=53:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G4_vl3_rr2.wav" key=76..81 root=79 vel=100..127 start=365 gain=27.484516 rr=54:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C5_vl1_rr1.wav" key=82..87 root=84 vel=0..65 start=223 gain=47.803505 rr=55:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C5_vl1_rr2.wav" key=82..87 root=84 vel=0..65 gain=45.32468 rr=55:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C5_vl2_rr1.wav" key=82..87 root=84 vel=66..99 gain=20.030474 rr=56:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C5_vl2_rr2.wav" key=82..87 root=84 vel=66..99 start=5523 gain=25 rr=56:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C5_vl3_rr2.wav" key=82..87 root=84 vel=100..127 start=3257 gain=26 rr=57:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G5_vl1_rr1.wav" key=88..93 root=91 vel=0..65 start=980 gain=31.173395 rr=58:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G5_vl1_rr2.wav" key=88..93 root=91 vel=0..65 start=225 gain=23.71896 rr=58:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G5_vl2_rr1.wav" key=88..93 root=91 vel=66..99 gain=17.657412 rr=59:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G5_vl2_rr2.wav" key=88..93 root=91 vel=66..99 start=5260 gain=33.684036 rr=59:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G5_vl3_rr1.wav" key=88..93 root=91 vel=100..127 gain=31.111982 rr=60:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G5_vl3_rr2.wav" key=88..93 root=91 vel=100..127 start=840 gain=28.337557 rr=60:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_G5_vl3_rr3.wav" key=88..93 root=91 vel=100..127 start=2231 gain=29.704199 rr=60:2 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C6_vl2_rr1.wav" key=94..100 root=96 vel=0..83 start=292 gain=16.263832 rr=61:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C6_vl2_rr2.wav" key=94..100 root=96 vel=0..83 start=2337 gain=27.723652 rr=61:1 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C6_vl3_rr1.wav" key=94..100 root=96 vel=84..127 start=165 gain=28.634584 rr=62:0 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Yamaha/Releases/Upright1_Rel_C6_vl3_rr2.wav" key=94..100 root=96 vel=84..127 start=912 gain=21.254301 rr=62:1 trigger=release

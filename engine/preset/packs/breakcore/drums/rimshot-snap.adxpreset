@@ -1,0 +1,14 @@
+# phase_18.md: Rimshot Snap.
+[PRESET]
+NAME="Rimshot Snap"
+TYPE=drumsynth
+PACK=breakcore
+CATEGORY=Drums/Perc
+TAGS=rim, snap
+ROOT_HINT=C2
+
+[PARAMS]
+level=11.86
+model=8
+tone=0.8
+decay=0.06

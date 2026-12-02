@@ -27,6 +27,7 @@
 #include "bindings/ProjectHandle.h"
 #include "engine/audio/NullBackend.h"
 #include "engine/audio/RtAudioBackend.h"
+#include "engine/format/audio/SamplePool.h"
 #include "engine/project/ParamRegistry.h"
 
 namespace py = pybind11;
@@ -109,6 +110,16 @@ void defineEngineOffline(py::class_<EngineHandle>& engine) {
             py::arg("frames"),
             "An offline engine only: render `frames` now, on this thread, as a device clock "
             "would have over that long.")
+        // GIL: released - blocks on the decoder threads
+        .def(
+            "wait_samples",
+            [](EngineHandle&) {
+                const py::gil_scoped_release released;
+                adx::format::SamplePool::global().waitAll();
+            },
+            "Blocks until every sample a zone has asked for is decoded. A zone whose sample "
+            "is still loading plays silence; an offline render waits for them, and a test "
+            "that compares against one waits here first.")
         // GIL: trivial - reads a vector's size
         .def_property_readonly(
             "audio_pending", [](const EngineHandle& self) { return self.engine->audioPending(); },

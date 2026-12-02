@@ -1,0 +1,11 @@
+# phase_16.md: Orchestral Master. No clipping.
+[RACK]
+NAME="Orchestral Master"
+PACK=classical
+CATEGORY=Chain/Master
+TAGS=master, orchestral, gentle
+VERSION=1
+
+[CHAIN]
+SLOT Compressor threshold=-12 ratio=1.5 attack=30 release=300
+SLOT Limiter ceiling=-1

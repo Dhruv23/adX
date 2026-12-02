@@ -1,0 +1,22 @@
+# phase_19.md: Phonk Snare.
+[RACK]
+NAME="Phonk Snare"
+PACK=phonk
+CATEGORY=Drums/Snare
+TAGS=snare, phonk
+ROOT_HINT=D2
+VERSION=1
+
+[LAYER snare]
+PRESET="core/909 Snare"
+KEYS=0..127
+
+[LAYER clap]
+PRESET="core/808 Clap"
+KEYS=0..127
+GAIN=-4
+
+[CHAIN]
+SLOT Bitcrush bits=12 mix=0.3
+SLOT Tape wow.depth=0.3 flutter.depth=0.15 hiss=0.06 age=0.6 saturation=0.4
+SLOT ParametricEq output=-1.31

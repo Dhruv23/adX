@@ -1,0 +1,24 @@
+# phase_19.md: Memphis Cowbell.
+[RACK]
+NAME="Memphis Cowbell"
+PACK=phonk
+CATEGORY=Drums/Perc
+TAGS=cowbell, memphis, tape
+TEMPO_HINT=70
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER bell]
+PRESET="core/808 Cowbell"
+KEYS=0..127
+PARAM keyTrack=1
+PARAM decay=0.35
+
+[CHAIN]
+SLOT Overdrive drive=8 tone=4500 level=-12
+SLOT Tape wow.depth=0.3 flutter.depth=0.15 hiss=0.06 age=0.6 saturation=0.4
+SLOT ParametricEq output=0.79
+
+[SEND room]
+LEVEL=-16
+SLOT Hall size=0.35 decay=0.7 predelay=6

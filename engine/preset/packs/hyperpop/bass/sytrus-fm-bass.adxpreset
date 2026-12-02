@@ -1,0 +1,24 @@
+# phase_14.md: Sytrus FM Bass.
+[PRESET]
+NAME="Sytrus FM Bass"
+TYPE=fm
+PACK=hyperpop
+CATEGORY=Bass/Synth
+TAGS=fm, bass, punchy
+ROOT_HINT=C2
+
+[PARAMS]
+level=-5.44
+algorithm=1
+feedback=0.3
+op1.ratio=1
+op1.sustain=0.8
+op2.ratio=1
+op2.level=0.6
+op2.decay=0.3
+op2.sustain=0.2
+mod.1.source=1
+mod.1.dest=14
+mod.1.amount=0.4
+modEnv1.decay=0.2
+voice.mode=1

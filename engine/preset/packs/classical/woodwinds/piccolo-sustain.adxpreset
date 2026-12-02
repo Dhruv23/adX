@@ -1,0 +1,22 @@
+# phase_16.md: Piccolo Sustain. Sustain.
+[PRESET]
+NAME="Piccolo Sustain"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, sustain, sampled
+ROOT_HINT=F5
+FALLBACK="classical/Piccolo (Synth)"
+
+[PARAMS]
+gain=-5.55
+env.attack=0.005
+env.release=0.5
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Woodwinds/Piccolo/Sus/piccolo_C5_sustain1.wav" key=70..75 root=72 vel=0..127 gain=10 tune=5.0
+ZONE "lib://vsco2ce/Woodwinds/Piccolo/Sus/piccolo_C6_sustain1.wav" key=82..87 root=84 vel=0..127 gain=10 tune=-7.0
+ZONE "lib://vsco2ce/Woodwinds/Piccolo/Sus/piccolo_G4_sustain1.wav" key=67..69 root=67 vel=0..127 gain=10 tune=-4.0
+ZONE "lib://vsco2ce/Woodwinds/Piccolo/Sus/piccolo_G5_sustain1.wav" key=76..81 root=79 vel=0..127 gain=10 tune=-8.5
+ZONE "lib://vsco2ce/Woodwinds/Piccolo/Sus/piccolo_G6_sustain1.wav" key=88..91 root=91 vel=0..127 gain=10

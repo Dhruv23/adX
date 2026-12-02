@@ -1,0 +1,17 @@
+# phase_19.md: Bright Pop. Tuned for Kasane Teto; other banks may want gender or breathiness moved.
+[PRESET]
+NAME="Bright Pop"
+TYPE=voice
+PACK=vocal
+CATEGORY=Choir/Vocal
+TAGS=voice, utau, pop, bright
+ROOT_HINT=C4
+
+[PARAMS]
+level=-8.28
+gender=-15
+breathiness=35
+peakCompression=90
+vibrato.depth=15
+vibrato.rate=5.5
+vibrato.delay=0.3

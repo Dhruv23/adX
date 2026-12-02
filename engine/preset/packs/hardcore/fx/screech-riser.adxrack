@@ -1,0 +1,42 @@
+# phase_15.md: Screech Riser. A screech rising two octaves onto its note: hold it over a 4-bar build.
+[RACK]
+NAME="Screech Riser"
+PACK=hardcore
+CATEGORY=FX/Riser
+TAGS=screech, riser
+TEMPO_HINT=157
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.level=1
+PARAM osc2.fine=0
+PARAM unison.voices=6
+PARAM unison.detune=25
+PARAM lfo1.rate=20
+PARAM lfo1.sync=0
+PARAM mod.1.source=3
+PARAM mod.1.dest=1
+PARAM mod.1.amount=0.0375
+PARAM filter.type=1
+PARAM filter.cutoff=6000
+PARAM env.attack=0.003
+PARAM env.sustain=1
+PARAM env.release=0.15
+PARAM voice.mode=2
+PARAM glide=0.03
+PARAM pitchEnv.amount=-24
+PARAM pitchEnv.time=2
+PARAM pitchEnv.curve=1
+
+[CHAIN]
+SLOT Filter type=7 cutoff=1200 resonance=0.5 lfo.rate=3 lfo.depth=1.5
+SLOT Resonator voices=2 note1=0 note2=12 feedback=0.7 mix=0.3
+SLOT Clipper mode=1 drive=16
+SLOT Shaper drive=8 knot2=-0.9 knot6=0.9
+SLOT OTT depth=0.5
+SLOT ParametricEq output=0

@@ -1,0 +1,13 @@
+# phase_16.md: Marching Tenors (Synth). The fallback.
+[PRESET]
+NAME="Marching Tenors (Synth)"
+TYPE=drumsynth
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=band, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=0.56
+model=4
+decay=0.4

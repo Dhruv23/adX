@@ -1,0 +1,17 @@
+# phase_16.md: TX81Z FM Piano (Synth). The fallback.
+[PRESET]
+NAME="TX81Z FM Piano (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/EP
+TAGS=band, synthesized
+ROOT_HINT=E4
+
+[PARAMS]
+level=0.87
+model=0
+string.brightness=0.7
+string.decay=3
+exciter.hardness=0.8
+body.type=0
+body.mix=0

@@ -1,0 +1,18 @@
+# phase_16.md: Bass Guitar Slap. The exciter hammered near the bridge: the slap; pop it with velocity.
+[PRESET]
+NAME="Bass Guitar Slap"
+TYPE=physical
+PACK=classical
+CATEGORY=Bass/Acoustic
+TAGS=bass guitar, slap
+ROOT_HINT=E1
+
+[PARAMS]
+level=-4.22
+model=0
+string.decay=1.8
+string.brightness=0.9
+exciter.hardness=1
+exciter.position=0.05
+pitchEnv.amount=0.3
+pitchEnv.time=0.01

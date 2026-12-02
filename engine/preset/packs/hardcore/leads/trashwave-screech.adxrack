@@ -1,0 +1,18 @@
+# phase_15.md: Trashwave Screech. stakillaz's Screech Lead through this pack's chain (docs/STAKILLAZ.md).
+[RACK]
+NAME="Trashwave Screech"
+PACK=hardcore
+CATEGORY=Lead
+TAGS=trashwave, screech, crossover
+TEMPO_HINT=150
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER lead]
+PRESET="stakillaz/Screech Lead"
+KEYS=0..127
+
+[CHAIN]
+SLOT Clipper mode=1 drive=10
+SLOT OTT depth=0.4
+SLOT ParametricEq output=-3.74

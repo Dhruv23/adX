@@ -1,0 +1,84 @@
+# phase_18.md 4.1: Lo-Fi Vinyl Break, rendered from breaks/src/lo-fi-vinyl-break.adx and sliced at its onsets.
+[PRESET]
+NAME="Lo-Fi Vinyl Break Slices"
+TYPE=slicer
+PACK=breakcore
+CATEGORY=Drums/Break
+TAGS=break, sliced
+ROOT_HINT=C3
+TEMPO_HINT=112
+FALLBACK="breakcore/Break Fallback"
+
+[PARAMS]
+gain=-2.08
+choke=1
+oneShot=1
+env.release=0.01
+
+[ZONES]
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=48 root=48 start=0 end=1024
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=49 root=49 start=1024 end=7680
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=50 root=50 start=7680 end=13824
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=51 root=51 start=13824 end=18944
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=52 root=52 start=18944 end=26368
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=53 root=53 start=26368 end=39424
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=54 root=54 start=39424 end=47616
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=55 root=55 start=47616 end=52480
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=56 root=56 start=52480 end=60160
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=57 root=57 start=60160 end=65024
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=58 root=58 start=65024 end=67840
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=59 root=59 start=67840 end=71936
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=60 root=60 start=71936 end=77824
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=61 root=61 start=77824 end=85504
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=62 root=62 start=85504 end=90880
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=63 root=63 start=90880 end=99072
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=64 root=64 start=99072 end=103680
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=65 root=65 start=103680 end=110592
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=66 root=66 start=110592 end=113920
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=67 root=67 start=113920 end=116480
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=68 root=68 start=116480 end=121088
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=69 root=69 start=121088 end=129280
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=70 root=70 start=129280 end=135168
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=71 root=71 start=135168 end=142336
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=72 root=72 start=142336 end=150528
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=73 root=73 start=150528 end=155136
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=74 root=74 start=155136 end=163584
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=75 root=75 start=163584 end=169472
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=76 root=76 start=169472 end=176128
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=77 root=77 start=176128 end=180992
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=78 root=78 start=180992 end=186624
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=79 root=79 start=186624 end=193792
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=80 root=80 start=193792 end=207872
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=81 root=81 start=207872 end=213248
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=82 root=82 start=213248 end=216576
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=83 root=83 start=216576 end=219392
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=84 root=84 start=219392 end=226048
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=85 root=85 start=226048 end=229376
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=86 root=86 start=229376 end=232448
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=87 root=87 start=232448 end=241408
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=88 root=88 start=241408 end=245248
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=89 root=89 start=245248 end=253440
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=90 root=90 start=253440 end=258048
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=91 root=91 start=258048 end=266496
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=92 root=92 start=266496 end=270848
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=93 root=93 start=270848 end=277504
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=94 root=94 start=277504 end=283648
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=95 root=95 start=283648 end=292096
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=96 root=96 start=292096 end=296704
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=97 root=97 start=296704 end=304640
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=98 root=98 start=304640 end=309504
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=99 root=99 start=309504 end=316160
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=100 root=100 start=316160 end=322304
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=101 root=101 start=322304 end=329728
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=102 root=102 start=329728 end=335104
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=103 root=103 start=335104 end=343296
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=104 root=104 start=343296 end=347904
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=105 root=105 start=347904 end=356352
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=106 root=106 start=356352 end=360960
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=107 root=107 start=360960 end=369152
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=108 root=108 start=369152 end=373760
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=109 root=109 start=373760 end=386304
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=110 root=110 start=386304 end=396544
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=111 root=111 start=396544 end=399360
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=112 root=112 start=399360 end=406272
+ZONE "lib://rendered/breakcore/lo-fi-vinyl-break.wav" key=113 root=113 start=406272 end=411429

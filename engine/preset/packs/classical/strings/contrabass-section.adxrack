@@ -1,0 +1,28 @@
+# phase_16.md: Contrabass Section. The solo bass three times, detuned +-5 cents.
+[RACK]
+NAME="Contrabass Section"
+PACK=classical
+CATEGORY=Strings
+TAGS=contrabass, section
+ROOT_HINT=E2
+FALLBACK="classical/Contrabass Solo (Synth)"
+VERSION=1
+
+[LAYER a]
+PRESET="classical/Contrabass Solo Vibrato"
+KEYS=0..127
+GAIN=-1.50
+PAN=-0.2
+PITCH=-5
+
+[LAYER b]
+PRESET="classical/Contrabass Solo Vibrato"
+KEYS=0..127
+GAIN=-1.50
+PAN=0.2
+PITCH=5
+
+[LAYER c]
+PRESET="classical/Contrabass Solo Non-Vibrato"
+KEYS=0..127
+GAIN=-4.50

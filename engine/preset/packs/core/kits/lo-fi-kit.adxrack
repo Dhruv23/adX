@@ -65,8 +65,9 @@ PRESET="core/808 Clave"
 KEYS=75..77
 
 [CHAIN]
-SLOT Tape age=0.6 hiss=0.1 wow.depth=0.2
-SLOT Bitcrush bits=12
+SLOT Tape age=0.85 hiss=0.25 saturation=0.5 wow.depth=0.3 flutter.depth=0.2
+SLOT Filter type=0 cutoff=5500
+SLOT Bitcrush bits=9
 SLOT Compressor threshold=-12 ratio=4 attack=10 release=80
 SLOT Saturation model=0 drive=4
 SLOT Clipper mode=0 drive=0 ceiling=-1
@@ -88,7 +89,7 @@ TARGET layer.snare.decay range=0.05..1.2 curve=exponential(0.3)
 
 [MACRO Drive]
 VALUE=0.5
-TARGET chain.4.drive range=0..12
+TARGET chain.5.drive range=0..12
 
 [MACRO Tone]
 VALUE=0.5

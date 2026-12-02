@@ -171,11 +171,30 @@ def register_actions(window: MainWindow, registry: ActionRegistry) -> None:
             )
         )
     specs += _piano_roll_specs(w)
+    specs += _theme_specs(w)
     for spec in specs:
         registry.register(spec)
     for action in registry.scoped("playlist"):
         w.playlist.addAction(action)
     _attach_piano_roll(w, registry)
+
+
+def _theme_specs(w: MainWindow) -> list[ActionSpec]:
+    """View > one entry per designed theme (the classic two have their own)."""
+    from adx.theme.tokens import THEMES
+
+    designed = [theme for theme in THEMES.values() if not theme.style.classic]
+    return [
+        ActionSpec(
+            f"view.theme.{theme.name}",
+            f"{theme.label} theme",
+            partial(w.set_theme_name, theme.name),
+            "&View",
+            separator=index == 0,
+            tooltip=f"Switch the whole window to the {theme.label} look",
+        )
+        for index, theme in enumerate(designed)
+    ]
 
 
 def _midi_specs(w: MainWindow, has_project: Callable[[], bool]) -> list[ActionSpec]:

@@ -92,11 +92,16 @@ bool SamplerInstrument::switched(const project::SampleZone& zone) const noexcept
     if (!zone.hasSwitch()) {
         return true;
     }
-    // Before any switch is pressed, or after one of another group, the group's lowest
-    // key is the articulation: a preset always plays something.
-    const std::uint8_t current =
-        (m_switch >= zone.switchLow && m_switch <= zone.switchHigh) ? m_switch : zone.switchLow;
-    return zone.switchKey == current;
+    // Before any switch is pressed, or after one of another group, the lowest switch key
+    // any zone answers to is the articulation (phase_16.md 12): a preset whose switch
+    // range starts on an articulation it does not record still plays something.
+    if (m_switch >= zone.switchLow && m_switch <= zone.switchHigh) {
+        return zone.switchKey == m_switch;
+    }
+    const std::uint8_t fallback =
+        (m_lowestSwitch >= zone.switchLow && m_lowestSwitch <= zone.switchHigh) ? m_lowestSwitch
+                                                                                : zone.switchLow;
+    return zone.switchKey == fallback;
 }
 
 bool SamplerInstrument::plays(const project::SampleZone& zone, std::uint8_t key,
@@ -245,14 +250,21 @@ void SamplerInstrument::startVoice(graph::Voice& voice, const graph::BlockEvent&
     state.env.trigger(state.shape, sampleRate());
     voice.level = 0.0F;
 
-    // A keyswitch selects an articulation and makes no sound.
+    // A keyswitch selects an articulation and makes no sound. The same pass finds the
+    // lowest switch key in use, the articulation before any is pressed.
+    std::uint8_t lowest = 255;
     for (const SamplerZone& candidate : zones()) {
         const project::SampleZone& zone = candidate.zone;
-        if (zone.hasSwitch() && voice.pitch >= zone.switchLow && voice.pitch <= zone.switchHigh) {
+        if (!zone.hasSwitch()) {
+            continue;
+        }
+        if (voice.pitch >= zone.switchLow && voice.pitch <= zone.switchHigh) {
             m_switch = voice.pitch;
             return;
         }
+        lowest = std::min(lowest, zone.switchKey);
     }
+    m_lowestSwitch = lowest;
 
     const bool byDynamics = render.param(idx(P::XfadeSource)) >= 0.5F;
     const float dynamics = std::clamp(render.param(idx(P::Dynamics)), 0.0F, 1.0F) * 127.0F;

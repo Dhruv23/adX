@@ -1,0 +1,80 @@
+# phase_16.md: Clarinet Staccato. Staccato.
+[PRESET]
+NAME="Clarinet Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, staccato, sampled
+ROOT_HINT=A4
+FALLBACK="classical/Clarinet (Synth)"
+
+[PARAMS]
+gain=2.63
+env.attack=0.001
+env.release=3
+
+[ZONES]
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#2_v1_rr1_sum.wav" key=56..59 root=58 vel=0..41 gain=16 rr=1:0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#3_v1_rr1_sum.wav" key=68..71 root=70 vel=0..41 gain=16 rr=2:0 tune=-12.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#4_v1_rr1_sum.wav" key=80..83 root=82 vel=0..41 gain=16 rr=3:0 tune=5.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D2_v1_rr1_sum.wav" key=50..51 root=50 vel=0..41 gain=16 rr=4:0 tune=25.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D3_v1_rr1_sum.wav" key=60..63 root=62 vel=0..41 gain=16 rr=5:0 tune=35.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D4_v1_rr1_sum.wav" key=72..75 root=74 vel=0..41 gain=16 rr=6:0 tune=9.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F2_v1_rr1_sum.wav" key=52..55 root=53 vel=0..41 gain=16 rr=7:0 tune=-25.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr1_sum.wav" key=64..67 root=65 vel=0..41 gain=16 rr=8:0 tune=29.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F4_v1_rr1_sum.wav" key=76..79 root=77 vel=0..41 gain=16 rr=9:0 tune=17.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F5_v1_rr1_sum.wav" key=88..89 root=89 vel=0..41 gain=16 rr=10:0 tune=10.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#2_v2_rr1_sum.wav" key=56..59 root=58 vel=42..83 gain=8 rr=11:0 tune=12.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#3_v2_rr1_sum.wav" key=68..71 root=70 vel=42..83 gain=8 rr=12:0 tune=25.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#4_v2_rr1_sum.wav" key=80..83 root=82 vel=42..83 gain=8 rr=13:0 tune=6.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D2_v2_rr1_sum.wav" key=50..51 root=50 vel=42..83 gain=8 rr=14:0 tune=23.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D3_v2_rr1_sum.wav" key=60..63 root=62 vel=42..83 gain=8 rr=15:0 tune=36.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D4_v2_rr1_sum.wav" key=72..75 root=74 vel=42..83 gain=8 rr=16:0 tune=11.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D5_v2_rr1_sum.wav" key=84..87 root=86 vel=0..62 gain=12 rr=17:0 tune=4.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F2_v2_rr1_sum.wav" key=52..55 root=53 vel=42..83 gain=8 rr=18:0 tune=33.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F3_v2_rr1_sum.wav" key=64..67 root=65 vel=42..83 gain=8 rr=19:0 tune=16.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F4_v2_rr1_sum.wav" key=76..79 root=77 vel=42..83 gain=8 rr=20:0 tune=23.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F5_v2_rr1_sum.wav" key=88..89 root=89 vel=42..83 gain=8 rr=21:0 tune=-8.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#2_v3_rr1_sum.wav" key=56..59 root=58 vel=84..127 gain=2 rr=22:0 tune=-13.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#3_v3_rr1_sum.wav" key=68..71 root=70 vel=84..127 gain=2 rr=23:0 tune=14.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#4_v3_rr1_sum.wav" key=80..83 root=82 vel=84..127 gain=2 rr=24:0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D2_v3_rr1_sum.wav" key=50..51 root=50 vel=84..127 gain=2 rr=25:0 tune=18.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D3_v3_rr1_sum.wav" key=60..63 root=62 vel=84..127 gain=2 rr=26:0 tune=41.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D4_v3_rr1_sum.wav" key=72..75 root=74 vel=84..127 gain=2 rr=27:0 tune=20.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D5_v3_rr1_sum.wav" key=84..87 root=86 vel=63..127 gain=4 rr=28:0 tune=4.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F2_v3_rr1_sum.wav" key=52..55 root=53 vel=84..127 gain=2 rr=29:0 tune=18.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F3_v3_rr1_sum.wav" key=64..67 root=65 vel=84..127 gain=2 rr=30:0 tune=20.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F4_v3_rr1_sum.wav" key=76..79 root=77 vel=84..127 gain=2 rr=31:0 tune=12.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F5_v3_rr1_sum.wav" key=88..89 root=89 vel=84..127 gain=2 rr=32:0 tune=-4.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#2_v1_rr2_sum.wav" key=56..59 root=58 vel=0..41 gain=16 rr=1:1 tune=3.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#3_v1_rr2_sum.wav" key=68..71 root=70 vel=0..41 gain=16 rr=2:1 tune=-8.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#4_v1_rr2_sum.wav" key=80..83 root=82 vel=0..41 gain=16 rr=3:1 tune=16.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D2_v1_rr2_sum.wav" key=50..51 root=50 vel=0..41 gain=16 rr=4:1 tune=28.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D3_v1_rr2_sum.wav" key=60..63 root=62 vel=0..41 gain=16 rr=5:1 tune=42.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D4_v1_rr2_sum.wav" key=72..75 root=74 vel=0..41 gain=16 rr=6:1 tune=14.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F2_v1_rr2_sum.wav" key=52..55 root=53 vel=0..41 gain=16 rr=7:1
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr2_sum.wav" key=64..67 root=65 vel=0..41 gain=16 rr=8:1 tune=36.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F4_v1_rr2_sum.wav" key=76..79 root=77 vel=0..41 gain=16 rr=9:1 tune=17.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F5_v1_rr2_sum.wav" key=88..89 root=89 vel=0..41 gain=16 rr=10:1 tune=15.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#2_v2_rr2_sum.wav" key=56..59 root=58 vel=42..83 gain=8 rr=11:1 tune=19.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#3_v2_rr2_sum.wav" key=68..71 root=70 vel=42..83 gain=8 rr=12:1 tune=27.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#4_v2_rr2_sum.wav" key=80..83 root=82 vel=42..83 gain=8 rr=13:1 tune=9.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D2_v2_rr2_sum.wav" key=50..51 root=50 vel=42..83 gain=8 rr=14:1 tune=20.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D3_v2_rr2_sum.wav" key=60..63 root=62 vel=42..83 gain=8 rr=15:1 tune=35.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D4_v2_rr2_sum.wav" key=72..75 root=74 vel=42..83 gain=8 rr=16:1 tune=7.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D5_v2_rr2_sum.wav" key=84..87 root=86 vel=0..62 gain=12 rr=17:1
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F2_v2_rr2_sum.wav" key=52..55 root=53 vel=42..83 gain=8 rr=18:1 tune=26.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F3_v2_rr2_sum.wav" key=64..67 root=65 vel=42..83 gain=8 rr=19:1 tune=21.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F4_v2_rr2_sum.wav" key=76..79 root=77 vel=42..83 gain=8 rr=20:1 tune=17.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F5_v2_rr2_sum.wav" key=88..89 root=89 vel=42..83 gain=8 rr=21:1 tune=6.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#2_v3_rr2_sum.wav" key=56..59 root=58 vel=84..127 gain=2 rr=22:1 tune=-4.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#3_v3_rr2_sum.wav" key=68..71 root=70 vel=84..127 gain=2 rr=23:1 tune=20.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_A#4_v3_rr2_sum.wav" key=80..83 root=82 vel=84..127 gain=2 rr=24:1 tune=-4.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D2_v3_rr2_sum.wav" key=50..51 root=50 vel=84..127 gain=2 rr=25:1 tune=19.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D3_v3_rr2_sum.wav" key=60..63 root=62 vel=84..127 gain=2 rr=26:1 tune=-6.0
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D4_v3_rr2_sum.wav" key=72..75 root=74 vel=84..127 gain=2 rr=27:1
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_D5_v3_rr2_sum.wav" key=84..87 root=86 vel=63..127 gain=4 rr=28:1 tune=-8.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F2_v3_rr2_sum.wav" key=52..55 root=53 vel=84..127 gain=2 rr=29:1 tune=21.5
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F3_v3_rr2_sum.wav" key=64..67 root=65 vel=84..127 gain=2 rr=30:1
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F4_v3_rr2_sum.wav" key=76..79 root=77 vel=84..127 gain=2 rr=31:1
+ZONE "lib://vsco2ce/Woodwinds/Clarinet/stac/DCClar_stac_F5_v3_rr2_sum.wav" key=88..89 root=89 vel=84..127 gain=2 rr=32:1

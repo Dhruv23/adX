@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Cymbal.
+# phase_13.md 4.1: 808 Cymbal. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Cymbal"
 TYPE=drumsynth
@@ -7,6 +7,9 @@ CATEGORY=Drums/Cymbal
 TAGS=808, cymbal
 
 [PARAMS]
-level=1.51
+level=1.10
 model=7
-decay=2.5
+decay=2.7855
+tone=0.7019
+noise=1
+tune=16.7157

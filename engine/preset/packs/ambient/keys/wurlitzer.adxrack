@@ -1,0 +1,33 @@
+# phase_17.md: Wurlitzer. Velocity drives the reed harder, so the bark rises with it.
+[RACK]
+NAME="Wurlitzer"
+PACK=ambient
+CATEGORY=Keys/EP
+TAGS=wurlitzer, ep, reed, joined ends
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER reed]
+TYPE=physical
+KEYS=0..127
+PARAM model=2
+PARAM modes.table=12
+PARAM exciter.hardness=0.5
+PARAM modes.decay=2.5
+PARAM env.release=0.4
+PARAM mod.1.source=5
+PARAM mod.1.dest=20
+PARAM mod.1.amount=0.45
+
+[CHAIN]
+SLOT Overdrive drive=8 tone=6000 tightness=80 mode=1 level=-12
+SLOT Tremolo rate=5 depth=0.35 stereo=0.2
+SLOT ParametricEq output=4.36
+
+[SEND room]
+LEVEL=-14
+SLOT Hall size=0.35 decay=0.8 predelay=8
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=4..14

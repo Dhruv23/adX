@@ -1,0 +1,30 @@
+# phase_17.md: Granular Cloud. Grains of a saw tone (a Juno-like source) rather than a render, so it plays anywhere.
+[RACK]
+NAME="Granular Cloud"
+PACK=ambient
+CATEGORY=FX/Texture
+TAGS=granular, cloud, drone
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER grains]
+TYPE=granular
+KEYS=0..127
+GAIN=-2.32
+PARAM source=2
+PARAM size=220
+PARAM density=25
+PARAM spray=0.3
+PARAM pitchJitter=20
+PARAM env.attack=1.5
+PARAM env.sustain=1
+PARAM env.release=3
+PARAM level=0
+
+[CHAIN]
+SLOT Filter type=1 cutoff=2500 resonance=0.1
+SLOT Ensemble voices=3 mode=0
+
+[SEND space]
+LEVEL=-6
+SLOT Hall size=1 decay=6

@@ -1,0 +1,1551 @@
+# phase_16.md 5: big_band. A 132 BPM template from the classical pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 132
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Saxes]
+INSTRUMENT=sampler
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=-6.76
+PARAM env.attack=0.004
+PARAM env.release=0.5
+PARAM xfade.source=1
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_A#1_var2.wav" key=44..47 root=46 vel=0..127 tune=9.5 gain=13.918139
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_C2_var4.wav" key=48..49 root=48 vel=0..127 start=15 tune=-3.5 gain=17.629778
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_D2_var2.wav" key=50..51 root=50 vel=0..127 start=45 tune=-6.5 gain=17.60241
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_E2_var2.wav" key=52..53 root=52 vel=0..127 start=3903 tune=-6.5 gain=12.647922
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_F#2_var3.wav" key=54..56 root=54 vel=0..127 gain=14.183489
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_A#2_var4.wav" key=57..59 root=58 vel=0..127 start=1901 tune=9 gain=22.455734
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_C3_var1.wav" key=60..61 root=60 vel=0..127 gain=22.718748
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_D3_var1.wav" key=62..63 root=62 vel=0..127 tune=-6 gain=21.156322
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_E3_var3.wav" key=64..65 root=64 vel=0..127 tune=-9 gain=18.068064
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_F#3_var2.wav" key=66..68 root=66 vel=0..127 start=819 tune=10.5 gain=17.089535
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_A#3_var3.wav" key=69..71 root=70 vel=0..127 start=1055 tune=5.5 gain=14.97823
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_C4_var2.wav" key=72..73 root=72 vel=0..127 gain=15.509365
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_D4_var1.wav" key=74..75 root=74 vel=0..127 start=284 tune=-7 gain=20.29982
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_E4_var4.wav" key=76..77 root=76 vel=0..127 tune=5 gain=14.68648
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_G4_var3.wav" key=78..79 root=79 vel=0..127 start=114 gain=13.361822
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_G#4_var3.wav" key=80..81 root=80 vel=0..127 tune=8 gain=19.007298
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_A#4_var2.wav" key=82..83 root=82 vel=0..127 tune=4.5 gain=16.746317
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_C5_var2.wav" key=84..85 root=84 vel=0..127 tune=-12 gain=18.647163
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_D5_var3.wav" key=86..89 root=86 vel=0..127 tune=-25 gain=12.443134
+
+[CHANNEL Trumpets]
+INSTRUMENT=sampler
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=-9.91
+PARAM env.attack=0.001
+PARAM env.release=0.5
+PARAM xfade.source=1
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_A#3_v1_rr1.wav" key=69..71 root=70 vel=0..127 tune=-8 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_A2_v1_rr1.wav" key=55..58 root=57 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_A4_v1_rr1.wav" key=79..82 root=81 vel=0..127 tune=4.5 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_C3_v1_rr1.wav" key=59..61 root=60 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_C5_v1_rr1.wav" key=83..84 root=84 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_D#3_v1_rr1.wav" key=62..64 root=63 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_D4_v1_rr1.wav" key=72..75 root=74 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_F2_v1_rr1.wav" key=52..54 root=53 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_F4_v1_rr1.wav" key=76..78 root=77 vel=0..127 tune=-7 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_G3_v1_rr1.wav" key=65..68 root=67 vel=0..127 tune=-8 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_A#3_v3_rr1.wav" key=69..71 root=70 vel=0..127 tune=-4 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_A2_v3_rr1.wav" key=55..58 root=57 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_A4_v3_rr1.wav" key=79..82 root=81 vel=0..127 tune=-6 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_C3_v3_rr1.wav" key=59..61 root=60 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_C5_v3_rr1.wav" key=83..84 root=84 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_D#3_v3_rr1.wav" key=62..64 root=63 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_D4_v3_rr1.wav" key=72..75 root=74 vel=0..127 tune=-6.5 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_F2_v3_rr1.wav" key=52..54 root=53 vel=0..127 tune=4.5 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_F4_v3_rr1.wav" key=76..78 root=77 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/sus/Sum_SHTrumpet_sus_G3_v3_rr1.wav" key=65..68 root=67 vel=0..127 tune=-5.5 gain=6 xfin=55..71
+
+[CHANNEL Trombones]
+INSTRUMENT=sampler
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=4.85
+PARAM env.attack=0.001
+PARAM env.release=0.6
+PARAM xfade.source=1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_A#0_v1_1.wav" key=34..35 root=34 vel=0..127 gain=23 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_A#1_v1_1.wav" key=44..47 root=46 vel=0..127 gain=25 xfout=33..49
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_C#1_v1_1.wav" key=36..37 root=37 vel=0..127 gain=23 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_C#3_v1_1.wav" key=61 root=61 vel=0..127 gain=25 xfout=33..49
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_C3_v1_1.wav" key=57..60 root=60 vel=0..127 gain=25 xfout=33..49
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_D#1_v1_1.wav" key=38..39 root=39 vel=0..127 gain=25 xfout=33..49
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_D#3_v1_1.wav" key=62..63 root=63 vel=0..127 gain=25 xfout=33..49
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_D2_v1_1.wav" key=48..51 root=50 vel=0..127 gain=25 xfout=33..49
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_F1_v1_1.wav" key=40..43 root=41 vel=0..127 gain=25 xfout=33..49
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_F2_v1_1.wav" key=52..56 root=53 vel=0..127 gain=25 xfout=33..49
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_F3_v1_1.wav" key=64..65 root=65 vel=0..127 gain=25 xfout=33..49
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_A#0_v2_1.wav" key=34..35 root=34 vel=0..127 gain=8 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_A#1_v2_1.wav" key=44..47 root=46 vel=0..127 gain=15 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_C#1_v2_1.wav" key=36..37 root=37 vel=0..127 gain=8 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_C#3_v2_1.wav" key=61 root=61 vel=0..127 gain=15 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_C3_v2_1.wav" key=57..60 root=60 vel=0..127 gain=15 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_D#1_v2_1.wav" key=38..39 root=39 vel=0..127 gain=15 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_D#3_v2_1.wav" key=62..63 root=63 vel=0..127 gain=15 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_D2_v2_1.wav" key=48..51 root=50 vel=0..127 gain=15 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_F1_v2_1.wav" key=40..43 root=41 vel=0..127 gain=15 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_F2_v2_1.wav" key=52..56 root=53 vel=0..127 gain=15 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_F3_v2_1.wav" key=64..65 root=65 vel=0..127 gain=15 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_A#1_v3_1.wav" key=44..47 root=46 vel=0..127 gain=10 xfin=76..92
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_C#3_v3_1.wav" key=61 root=61 vel=0..127 gain=10 xfin=76..92
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_C3_v3_1.wav" key=57..60 root=60 vel=0..127 gain=10 xfin=76..92
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_D#1_v3_1.wav" key=38..39 root=39 vel=0..127 gain=10 xfin=76..92
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_D#3_v3_1.wav" key=62..63 root=63 vel=0..127 gain=10 xfin=76..92
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_D2_v3_1.wav" key=48..51 root=50 vel=0..127 gain=10 xfin=76..92
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_F1_v3_1.wav" key=40..43 root=41 vel=0..127 gain=10 xfin=76..92
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_F2_v3_1.wav" key=52..56 root=53 vel=0..127 gain=10 xfin=76..92
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/sus/tenortbn_sus_F3_v3_1.wav" key=64..65 root=65 vel=0..127 gain=10 xfin=76..92
+
+[CHANNEL Bass]
+INSTRUMENT=sampler
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=9.42
+PARAM env.attack=0.001
+PARAM env.release=3
+PARAM xfade.source=1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v1_rr1.wav" key=33..34 root=34 vel=0..62 tune=-4 gain=24 rr=1:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav" key=45..46 root=45 vel=0..127 tune=-17 gain=15 rr=2:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr1.wav" key=58..60 root=59 vel=0..127 tune=11.5 gain=15 rr=3:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr1.wav" key=47..50 root=49 vel=0..127 tune=-4 gain=15 rr=4:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav" key=35..36 root=36 vel=0..62 tune=-8.5 gain=24 rr=5:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr1.wav" key=37..38 root=38 vel=0..127 tune=-8.5 gain=15 rr=6:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr1.wav" key=24..28 root=28 vel=0..62 gain=24 rr=7:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav" key=39..40 root=40 vel=0..62 tune=10.5 gain=24 rr=8:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr1.wav" key=51..53 root=52 vel=0..127 gain=15 rr=9:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v1_rr1.wav" key=29..30 root=30 vel=0..62 tune=8 gain=24 rr=10:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr1.wav" key=41..42 root=42 vel=0..127 gain=15 rr=11:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#1_v1_rr1.wav" key=43..44 root=44 vel=0..127 tune=-3.5 gain=15 rr=12:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#2_v1_rr1.wav" key=54..57 root=56 vel=0..127 tune=8 gain=15 rr=13:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr1.wav" key=31..32 root=31 vel=0..62 tune=7.5 gain=24 rr=14:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v3_rr1.wav" key=33..34 root=34 vel=63..127 tune=-6 gain=5 rr=15:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav" key=35..36 root=36 vel=63..127 gain=5 rr=16:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr1.wav" key=24..28 root=28 vel=63..127 gain=5 rr=17:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr1.wav" key=39..40 root=40 vel=63..127 gain=5 rr=18:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v3_rr1.wav" key=29..30 root=30 vel=63..127 gain=5 rr=19:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav" key=31..32 root=31 vel=63..127 gain=5 rr=20:0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v1_rr2.wav" key=33..34 root=34 vel=0..62 tune=-5.5 gain=24 rr=1:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr2.wav" key=45..46 root=45 vel=0..127 tune=-29 gain=15 rr=2:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr2.wav" key=58..60 root=59 vel=0..127 gain=15 rr=3:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr2.wav" key=47..50 root=49 vel=0..127 tune=-9.5 gain=15 rr=4:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr2.wav" key=35..36 root=36 vel=0..62 tune=-10 gain=24 rr=5:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr2.wav" key=37..38 root=38 vel=0..127 gain=15 rr=6:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr2.wav" key=24..28 root=28 vel=0..62 tune=5.5 gain=24 rr=7:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr2.wav" key=39..40 root=40 vel=0..62 tune=-8.5 gain=24 rr=8:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr2.wav" key=51..53 root=52 vel=0..127 gain=15 rr=9:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v1_rr2.wav" key=29..30 root=30 vel=0..62 gain=24 rr=10:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr2.wav" key=41..42 root=42 vel=0..127 gain=15 rr=11:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#1_v1_rr2.wav" key=43..44 root=44 vel=0..127 tune=-4 gain=15 rr=12:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#2_v1_rr2.wav" key=54..57 root=56 vel=0..127 tune=21 gain=15 rr=13:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr2.wav" key=31..32 root=31 vel=0..62 tune=7.5 gain=24 rr=14:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v3_rr2.wav" key=33..34 root=34 vel=63..127 tune=-9.5 gain=5 rr=15:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr2.wav" key=35..36 root=36 vel=63..127 tune=-4 gain=5 rr=16:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr2.wav" key=24..28 root=28 vel=63..127 gain=5 rr=17:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr2.wav" key=39..40 root=40 vel=63..127 gain=5 rr=18:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v3_rr2.wav" key=29..30 root=30 vel=63..127 gain=5 rr=19:1
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr2.wav" key=31..32 root=31 vel=63..127 gain=5 rr=20:1
+
+[CHANNEL Acoustic Studio Kit/kick]
+INSTRUMENT=sampler
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM gain=4.77
+PARAM env.attack=0.004
+PARAM env.release=2
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_cresc_med.wav" key=34 root=34 vel=0..127 start=37876 gain=9
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_cresc_short.wav" key=35 root=35 vel=0..127 start=45785 gain=10
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_pp1.wav" key=36 root=36 vel=0..47 start=2477 gain=20.701792 rr=1:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_pp2.wav" key=36 root=36 vel=0..47 start=1825 gain=20.922249 rr=1:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_mp1.wav" key=36 root=36 vel=48..72 start=1930 gain=17.628073 rr=2:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_mp2.wav" key=36 root=36 vel=48..72 start=3653 gain=17.880009 rr=2:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_mf1.wav" key=36 root=36 vel=73..93 start=2180 gain=13.218842 rr=3:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_mf2.wav" key=36 root=36 vel=73..93 start=2060 gain=14.496991 rr=3:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_f.wav" key=36 root=36 vel=94..110 start=1011 gain=11.533501
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_ff.wav" key=36 root=36 vel=111..127 gain=10.183017
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_pp.wav" key=37 root=37 vel=0..54 start=1563 gain=30.144798
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_mp.wav" key=37 root=37 vel=55..83 gain=18.674417
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_mf.wav" key=37 root=37 vel=84..106 gain=12.196516
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_ff.wav" key=37 root=37 vel=107..127 gain=9.947226
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_fast_pp.wav" key=38 root=38 vel=0..54 gain=17.599352
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_fast_mp.wav" key=38 root=38 vel=55..83 gain=17.357367
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_fast_mf.wav" key=38 root=38 vel=84..106 gain=15.925822
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_fast_f.wav" key=38 root=38 vel=107..127 gain=10.931566
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_fast_pp_rel.wav" key=39 root=39 vel=0..54 gain=24.15014
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_fast_mp_rel.wav" key=39 root=39 vel=55..83 gain=23.189661
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_fast_mf_rel.wav" key=39 root=39 vel=84..106 gain=19.421612
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_fast_f_rel.wav" key=39 root=39 vel=107..127 gain=16.284472
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_pp_rel.wav" key=40 root=40 vel=0..54 gain=32.312748
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_mp_rel.wav" key=40 root=40 vel=55..83 gain=23.181843
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_mf_rel.wav" key=40 root=40 vel=84..106 gain=18.68591
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_roll_ff_rel.wav" key=40 root=40 vel=107..127 gain=14.419984
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_rub10.wav" key=41 root=41 vel=0..127 start=2659 gain=19
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_rub12.wav" key=42 root=42 vel=0..127 start=1187 gain=15
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_rub2.wav" key=43 root=43 vel=0..127 start=19 gain=30
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_rub7.wav" key=44 root=44 vel=0..127 start=28 gain=25
+KEYS=35..36
+
+[CHANNEL Acoustic Studio Kit/snare]
+INSTRUMENT=sampler
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM gain=8.64
+PARAM env.attack=0.004
+PARAM env.release=10
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v2_rr1_Mid.wav" key=37 root=37 vel=0..54 start=196 gain=24.166159 rr=1:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v2_rr2_Mid.wav" key=37 root=37 vel=0..54 start=201 gain=21.452387 rr=1:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v4_rr1_Mid.wav" key=37 root=37 vel=55..83 start=207 gain=13.478221 rr=2:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v4_rr2_Mid.wav" key=37 root=37 vel=55..83 start=209 gain=12.173549 rr=2:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v5_rr1_Mid.wav" key=37 root=37 vel=84..106 start=210 gain=7.876824 rr=3:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v5_rr2_Mid.wav" key=37 root=37 vel=84..106 start=208 gain=6.301873 rr=3:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v6_rr1_Mid.wav" key=37 root=37 vel=107..127 start=198 gain=6.175084 rr=4:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v6_rr2_Mid.wav" key=37 root=37 vel=107..127 start=203 gain=5.253379 rr=4:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v3_rr1_Mid.wav" key=38 root=38 vel=0..47 start=202 gain=28.202091 rr=5:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v3_rr2_Mid.wav" key=38 root=38 vel=0..47 gain=26.955214 rr=5:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v5_rr1_Mid.wav" key=38 root=38 vel=48..72 start=190 gain=18.522293 rr=6:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v5_rr2_Mid.wav" key=38 root=38 vel=48..72 start=210 gain=19.581848 rr=6:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v6_rr1_Mid.wav" key=38 root=38 vel=73..93 start=206 gain=12.992527 rr=7:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v6_rr2_Mid.wav" key=38 root=38 vel=73..93 start=207 gain=12.958442 rr=7:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v7_rr1_Mid.wav" key=38 root=38 vel=94..110 start=217 gain=6.269661 rr=8:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v7_rr2_Mid.wav" key=38 root=38 vel=94..110 start=213 gain=7.697267 rr=8:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v9_rr1_Mid.wav" key=38 root=38 vel=111..127 start=221 gain=1.844433 rr=9:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v9_rr2_Mid.wav" key=38 root=38 vel=111..127 start=221 gain=3.107743 rr=9:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_rollNS_v2_rr1_Mid.wav" key=39 root=39 vel=0..54 start=197 gain=22.322607
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_rollNS_v3_rr1_Mid.wav" key=39 root=39 vel=55..83 start=192 gain=15.474368
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_rollNS_v4_rr1_Mid.wav" key=39 root=39 vel=84..106 start=195 gain=8.79995
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_rollNS_v5_rr1_Mid.wav" key=39 root=39 vel=107..127 start=193 gain=3.649781
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_rollSN_v2_rr1_Mid.wav" key=40 root=40 vel=0..65 start=43 gain=20.214066
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_rollSN_v4_rr1_Mid.wav" key=40 root=40 vel=66..99 start=189 gain=8.790098
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_rollSN_v5_rr2_Mid.wav" key=40 root=40 vel=100..127 start=190 gain=6.238272
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_stick_v1_rr1_Mid.wav" key=41 root=41 vel=0..127 start=189 gain=9.26806 rr=10:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_stick_v1_rr2_Mid.wav" key=41 root=41 vel=0..127 start=191 gain=10.799342 rr=10:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_taps_v4_rr1_Mid.wav" key=42 root=42 vel=0..127 start=178 gain=9.862215 rr=11:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_taps_v4_rr2_Mid.wav" key=42 root=42 vel=0..127 start=177 gain=10.140006 rr=11:1
+KEYS=37..38
+
+[CHANNEL Acoustic Studio Kit/clap]
+INSTRUMENT=sampler
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM gain=10.71
+PARAM env.attack=0.004
+PARAM env.release=2
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Claps/Clap_rr5.wav" key=39 root=39 vel=0..127 gain=0.841848 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Claps/Clap_rr4.wav" key=39 root=39 vel=0..127 gain=3.052644 rr=1:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Claps/Clap_rr6.wav" key=39 root=39 vel=0..127 gain=-5.02455 rr=1:2
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Claps/Clap_rr3.wav" key=39 root=39 vel=0..127 gain=0.856101 rr=1:3
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Claps/Clap_rr2.wav" key=39 root=39 vel=0..127 gain=1.17845 rr=1:4
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Claps/Clap_rr1.wav" key=39 root=39 vel=0..127 gain=1.659081 rr=1:5
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Claps/SoloClap_vl1.wav" key=40 root=40 vel=0..54 start=1126 gain=4.810288
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Claps/SoloClap_vl2.wav" key=40 root=40 vel=55..83 start=2099 gain=-1.165774
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Claps/SoloClap_vl3.wav" key=40 root=40 vel=84..106 start=1483 gain=6.331266
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Claps/SoloClap_vl4.wav" key=40 root=40 vel=107..127 start=1770 gain=-5.101445
+KEYS=39..39
+
+[CHANNEL Acoustic Studio Kit/hat]
+INSTRUMENT=sampler
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM gain=3.89
+PARAM env.attack=0.004
+PARAM env.release=10
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_Close_rr1_Mid.wav" key=44 root=44 vel=0..127 start=327 gain=8.918635 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_Close_rr2_Mid.wav" key=44 root=44 vel=0..127 start=985 gain=11.235394 rr=1:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v1_rr1_Mid.wav" key=42 root=42 vel=0..54 start=144 gain=36.40029 rr=2:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v1_rr2_Mid.wav" key=42 root=42 vel=0..54 start=124 gain=35.805443 rr=2:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v2_rr1_Mid.wav" key=42 root=42 vel=55..83 start=150 gain=28.626432 rr=3:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v2_rr2_Mid.wav" key=42 root=42 vel=55..83 start=169 gain=28.02477 rr=3:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v3_rr1_Mid.wav" key=42 root=42 vel=84..106 start=166 gain=10.05556 rr=4:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v3_rr2_Mid.wav" key=42 root=42 vel=84..106 start=165 gain=15.57605 rr=4:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v4_rr1_Mid.wav" key=42 root=42 vel=107..127 start=185 gain=5 rr=5:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v4_rr2_Mid.wav" key=42 root=42 vel=107..127 start=179 gain=9 rr=5:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitLoose_rr1_Mid.wav" key=43 root=43 vel=0..127 start=185 gain=9.953157 rr=6:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitLoose_rr2_Mid.wav" key=43 root=43 vel=0..127 start=179 gain=10.047097 rr=6:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitO_rr1_Mid.wav" key=46 root=46 vel=0..127 start=194 gain=10.895746 rr=7:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitO_rr2_Mid.wav" key=46 root=46 vel=0..127 start=198 gain=9.188054 rr=7:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitOC_rr5_Mid.wav" key=45 root=45 vel=0..127 start=190 gain=10
+KEYS=42..46
+
+[CHANNEL Acoustic Studio Kit/tomfloor]
+INSTRUMENT=drumsynth
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM level=-1.06
+PARAM model=4
+PARAM tune=-6.9236
+PARAM decay=0.6099
+PARAM click=0.328
+PARAM pitchDrop=48
+PARAM pitchTime=0.1035
+PARAM tone=0.674
+KEYS=41..41
+
+[CHANNEL Acoustic Studio Kit/tomfloorhigh]
+INSTRUMENT=drumsynth
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM level=-1.06
+PARAM model=4
+PARAM tune=-6.9236
+PARAM decay=0.6099
+PARAM click=0.328
+PARAM pitchDrop=48
+PARAM pitchTime=0.1035
+PARAM tone=0.674
+KEYS=43..43
+
+[CHANNEL Acoustic Studio Kit/tomlow]
+INSTRUMENT=drumsynth
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM level=0.34
+PARAM model=4
+PARAM tune=0
+PARAM decay=0.3951
+PARAM click=0
+PARAM pitchDrop=47.1209
+PARAM pitchTime=0.087
+PARAM tone=1
+KEYS=45..45
+
+[CHANNEL Acoustic Studio Kit/tommid]
+INSTRUMENT=drumsynth
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM level=0.34
+PARAM model=4
+PARAM tune=0
+PARAM decay=0.3951
+PARAM click=0
+PARAM pitchDrop=47.1209
+PARAM pitchTime=0.087
+PARAM tone=1
+KEYS=47..48
+
+[CHANNEL Acoustic Studio Kit/tomhigh]
+INSTRUMENT=drumsynth
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM level=1.47
+PARAM model=4
+PARAM tune=7.7634
+PARAM decay=0.2914
+PARAM click=0
+PARAM pitchDrop=48
+PARAM pitchTime=0.0295
+PARAM tone=0.1002
+KEYS=50..50
+
+[CHANNEL Acoustic Studio Kit/cymbal]
+INSTRUMENT=sampler
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM gain=12
+PARAM env.attack=0.004
+PARAM env.release=10
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_pp1.wav" key=49 root=49 vel=0..54 gain=12.25 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_pp2.wav" key=49 root=49 vel=0..54 gain=15.3 rr=1:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_mp1.wav" key=49 root=49 vel=55..83 gain=7.04 rr=2:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_mp2.wav" key=49 root=49 vel=55..83 gain=6.33 rr=2:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_mf1.wav" key=49 root=49 vel=84..106 gain=2.86 rr=3:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_mf2.wav" key=49 root=49 vel=84..106 gain=1.08 rr=3:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_ff2.wav" key=49 root=49 vel=107..127 gain=-7.04 rr=4:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_ff3.wav" key=49 root=49 vel=107..127 gain=-7.5 rr=4:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_short1.wav" key=50 root=50 vel=0..127 start=25 gain=0.48
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_short2.wav" key=51 root=51 vel=0..127 gain=0.48
+KEYS=49..49
+
+[CHANNEL Acoustic Studio Kit/ride]
+INSTRUMENT=sampler
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM gain=-3.09
+PARAM env.attack=0.004
+PARAM env.release=2
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_bow_13.wav" key=43 root=43 vel=0..127 start=5998 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_bow_17.wav" key=44 root=44 vel=0..127 start=22047 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_bow_20.wav" key=45 root=45 vel=0..127 start=17468 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_bow_7.wav" key=46 root=46 vel=0..127 start=2142 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_1.5s.wav" key=47 root=47 vel=0..127 start=3896 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_2s.wav" key=48 root=48 vel=0..127 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_4s.wav" key=49 root=49 vel=0..127 start=7169 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_7.5s.wav" key=50 root=50 vel=0..127 start=1020 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_pp1.wav" key=51 root=51 vel=0..54 gain=33.583717
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_mp1.wav" key=51 root=51 vel=55..83 gain=21.924355
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_f1.wav" key=51 root=51 vel=84..106 start=107 gain=14.217464
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_fff1.wav" key=51 root=51 vel=107..127 gain=7.625253
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_bell_pp1.wav" key=52 root=52 vel=0..65 gain=22.69988
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_bell_mf1.wav" key=52 root=52 vel=66..99 gain=18.547773
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_bell_fff1.wav" key=52 root=52 vel=100..127 gain=9.319426
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_stick_pp1.wav" key=53 root=53 vel=0..65 gain=21.976082
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_stick_mp1.wav" key=53 root=53 vel=66..99 gain=15.240628
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_stick_f1.wav" key=53 root=53 vel=100..127 gain=11.030114
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_roll_mp1_nloop.wav" key=54 root=54 vel=0..65 gain=22.527332
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_roll_f1_nloop.wav" key=54 root=54 vel=66..99 start=143 gain=13.679318
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_roll_ff2_nloop.wav" key=54 root=54 vel=100..127 gain=11.982349
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_scrape_1.wav" key=55 root=55 vel=0..127 gain=15
+KEYS=51..51
+
+[CHANNEL Acoustic Studio Kit/tambourine]
+INSTRUMENT=sampler
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1.8471408
+PAN=0
+PARAM gain=-3.17
+PARAM env.attack=0.004
+PARAM env.release=10
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Hit_v1_rr1_Mid.wav" key=53 root=53 vel=0..83 start=261 gain=25.98536
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Hit_v2_rr1_Mid.wav" key=53 root=53 vel=84..127 start=274 gain=16.489954
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Roll_v1_rr1_Mid.wav" key=54 root=54 vel=0..65 start=74 gain=41.1333
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Roll_v2_rr1_Mid.wav" key=54 root=54 vel=66..99 start=326 gain=21.643381
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Roll_v3_rr1_Mid.wav" key=54 root=54 vel=100..127 start=232 gain=13.619494
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Shake_rr1_Mid.wav" key=55 root=55 vel=0..127 start=3300 gain=21.293713 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Shake_rr2_Mid.wav" key=55 root=55 vel=0..127 start=335 gain=18.874233 rr=1:1
+KEYS=54..54
+
+[PATTERN Saxes 1a]
+LENGTH=8:0:0
+NOTES Saxes
+  D4 0:0:0 0:0:1800 104
+  F4 0:0:1920 0:0:1800 104
+  G4 0:1:0 0:0:1800 104
+  A4 0:1:1920 0:1:1800 104
+  D4 1:0:0 0:0:1800 104
+  F4 1:0:1920 0:0:1800 104
+  G4 1:1:0 0:0:1800 104
+  A4 1:1:1920 0:1:1800 104
+  D4 2:0:0 0:0:1800 104
+  F4 2:0:1920 0:0:1800 104
+  G4 2:1:0 0:0:1800 104
+  A4 2:1:1920 0:1:1800 104
+  D4 3:0:0 0:0:1800 104
+  F4 3:0:1920 0:0:1800 104
+  G4 3:1:0 0:0:1800 104
+  A4 3:1:1920 0:1:1800 104
+  D4 4:0:0 0:0:1800 104
+  F4 4:0:1920 0:0:1800 104
+  G4 4:1:0 0:0:1800 104
+  A4 4:1:1920 0:1:1800 104
+  D4 5:0:0 0:0:1800 104
+  F4 5:0:1920 0:0:1800 104
+  G4 5:1:0 0:0:1800 104
+  A4 5:1:1920 0:1:1800 104
+  D4 6:0:0 0:0:1800 104
+  F4 6:0:1920 0:0:1800 104
+  G4 6:1:0 0:0:1800 104
+  A4 6:1:1920 0:1:1800 104
+  D4 7:0:0 0:0:1800 104
+  F4 7:0:1920 0:0:1800 104
+  G4 7:1:0 0:0:1800 104
+  A4 7:1:1920 0:1:1800 104
+
+[PATTERN Trumpets 2a]
+LENGTH=8:0:0
+NOTES Trumpets
+  A4 0:2:0 0:0:1800 104
+  C5 0:2:1920 0:0:1800 104
+  D5 0:3:0 0:0:3720 104
+  A4 1:2:0 0:0:1800 104
+  C5 1:2:1920 0:0:1800 104
+  D5 1:3:0 0:0:3720 104
+  A4 2:2:0 0:0:1800 104
+  C5 2:2:1920 0:0:1800 104
+  D5 2:3:0 0:0:3720 104
+  A4 3:2:0 0:0:1800 104
+  C5 3:2:1920 0:0:1800 104
+  D5 3:3:0 0:0:3720 104
+  A4 4:2:0 0:0:1800 104
+  C5 4:2:1920 0:0:1800 104
+  D5 4:3:0 0:0:3720 104
+  A4 5:2:0 0:0:1800 104
+  C5 5:2:1920 0:0:1800 104
+  D5 5:3:0 0:0:3720 104
+  A4 6:2:0 0:0:1800 104
+  C5 6:2:1920 0:0:1800 104
+  D5 6:3:0 0:0:3720 104
+  A4 7:2:0 0:0:1800 104
+  C5 7:2:1920 0:0:1800 104
+  D5 7:3:0 0:0:3720 104
+
+[PATTERN Trombones 3a]
+LENGTH=8:0:0
+NOTES Trombones
+  D3 0:0:0 1:3:3720 104
+  G3 2:0:0 1:3:3720 104
+  A3 4:0:0 1:3:3720 104
+  D3 6:0:0 1:3:3720 104
+
+[PATTERN Bass 4a]
+LENGTH=8:0:0
+NOTES Bass
+  D2 0:0:0 0:0:3720 104
+  F#2 0:1:0 0:0:3720 104
+  A2 0:2:0 0:0:3720 104
+  B2 0:3:0 0:0:3720 104
+  D2 1:0:0 0:0:3720 104
+  F#2 1:1:0 0:0:3720 104
+  A2 1:2:0 0:0:3720 104
+  B2 1:3:0 0:0:3720 104
+  D2 2:0:0 0:0:3720 104
+  F#2 2:1:0 0:0:3720 104
+  A2 2:2:0 0:0:3720 104
+  B2 2:3:0 0:0:3720 104
+  D2 3:0:0 0:0:3720 104
+  F#2 3:1:0 0:0:3720 104
+  A2 3:2:0 0:0:3720 104
+  B2 3:3:0 0:0:3720 104
+  D2 4:0:0 0:0:3720 104
+  F#2 4:1:0 0:0:3720 104
+  A2 4:2:0 0:0:3720 104
+  B2 4:3:0 0:0:3720 104
+  D2 5:0:0 0:0:3720 104
+  F#2 5:1:0 0:0:3720 104
+  A2 5:2:0 0:0:3720 104
+  B2 5:3:0 0:0:3720 104
+  D2 6:0:0 0:0:3720 104
+  F#2 6:1:0 0:0:3720 104
+  A2 6:2:0 0:0:3720 104
+  B2 6:3:0 0:0:3720 104
+  D2 7:0:0 0:0:3720 104
+  F#2 7:1:0 0:0:3720 104
+  A2 7:2:0 0:0:3720 104
+  B2 7:3:0 0:0:3720 104
+
+[PATTERN Drums 5a]
+LENGTH=8:0:0
+NOTES "Acoustic Studio Kit/kick"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/snare"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/clap"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/hat"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/tomfloor"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/tomfloorhigh"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/tomlow"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/tommid"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/tomhigh"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/cymbal"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/ride"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+NOTES "Acoustic Studio Kit/tambourine"
+  C2 0:0:0 0:0:720 100
+  D#3 0:0:0 0:0:720 100
+  D#3 0:0:2880 0:0:720 100
+  D2 0:1:0 0:0:720 100
+  D#3 0:1:960 0:0:720 100
+  C2 0:2:0 0:0:720 100
+  D#3 0:2:0 0:0:720 100
+  D#3 0:2:2880 0:0:720 100
+  D2 0:3:0 0:0:720 100
+  D#3 0:3:960 0:0:720 100
+  C2 1:0:0 0:0:720 100
+  D#3 1:0:0 0:0:720 100
+  D#3 1:0:2880 0:0:720 100
+  D2 1:1:0 0:0:720 100
+  D#3 1:1:960 0:0:720 100
+  C2 1:2:0 0:0:720 100
+  D#3 1:2:0 0:0:720 100
+  D#3 1:2:2880 0:0:720 100
+  D2 1:3:0 0:0:720 100
+  D#3 1:3:960 0:0:720 100
+  C2 2:0:0 0:0:720 100
+  D#3 2:0:0 0:0:720 100
+  D#3 2:0:2880 0:0:720 100
+  D2 2:1:0 0:0:720 100
+  D#3 2:1:960 0:0:720 100
+  C2 2:2:0 0:0:720 100
+  D#3 2:2:0 0:0:720 100
+  D#3 2:2:2880 0:0:720 100
+  D2 2:3:0 0:0:720 100
+  D#3 2:3:960 0:0:720 100
+  C2 3:0:0 0:0:720 100
+  D#3 3:0:0 0:0:720 100
+  D#3 3:0:2880 0:0:720 100
+  D2 3:1:0 0:0:720 100
+  D#3 3:1:960 0:0:720 100
+  C2 3:2:0 0:0:720 100
+  D#3 3:2:0 0:0:720 100
+  D#3 3:2:2880 0:0:720 100
+  D2 3:3:0 0:0:720 100
+  D#3 3:3:960 0:0:720 100
+  C2 4:0:0 0:0:720 100
+  D#3 4:0:0 0:0:720 100
+  D#3 4:0:2880 0:0:720 100
+  D2 4:1:0 0:0:720 100
+  D#3 4:1:960 0:0:720 100
+  C2 4:2:0 0:0:720 100
+  D#3 4:2:0 0:0:720 100
+  D#3 4:2:2880 0:0:720 100
+  D2 4:3:0 0:0:720 100
+  D#3 4:3:960 0:0:720 100
+  C2 5:0:0 0:0:720 100
+  D#3 5:0:0 0:0:720 100
+  D#3 5:0:2880 0:0:720 100
+  D2 5:1:0 0:0:720 100
+  D#3 5:1:960 0:0:720 100
+  C2 5:2:0 0:0:720 100
+  D#3 5:2:0 0:0:720 100
+  D#3 5:2:2880 0:0:720 100
+  D2 5:3:0 0:0:720 100
+  D#3 5:3:960 0:0:720 100
+  C2 6:0:0 0:0:720 100
+  D#3 6:0:0 0:0:720 100
+  D#3 6:0:2880 0:0:720 100
+  D2 6:1:0 0:0:720 100
+  D#3 6:1:960 0:0:720 100
+  C2 6:2:0 0:0:720 100
+  D#3 6:2:0 0:0:720 100
+  D#3 6:2:2880 0:0:720 100
+  D2 6:3:0 0:0:720 100
+  D#3 6:3:960 0:0:720 100
+  C2 7:0:0 0:0:720 100
+  D#3 7:0:0 0:0:720 100
+  D#3 7:0:2880 0:0:720 100
+  D2 7:1:0 0:0:720 100
+  D#3 7:1:960 0:0:720 100
+  C2 7:2:0 0:0:720 100
+  D#3 7:2:0 0:0:720 100
+  D#3 7:2:2880 0:0:720 100
+  D2 7:3:0 0:0:720 100
+  D#3 7:3:960 0:0:720 100
+
+[PLAYLIST]
+TRACK 1 name="Saxes 1a"
+  PATTERN "Saxes 1a" 0:0:0
+TRACK 2 name="Trumpets 2a"
+  PATTERN "Trumpets 2a" 0:0:0
+TRACK 3 name="Trombones 3a"
+  PATTERN "Trombones 3a" 0:0:0
+TRACK 4 name="Bass 4a"
+  PATTERN "Bass 4a" 0:0:0
+TRACK 5 name="Drums 5a"
+  PATTERN "Drums 5a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Acoustic Studio Kit"
+  SLOT 1 Compressor threshold=-12 ratio=4 attack=10 release=80
+  SLOT 2 Saturation model=0 drive=4
+  SLOT 3 Clipper mode=0 drive=0 ceiling=-1
+ROUTE insert.2 -> insert.1
+
+[MACRO Acoustic Studio Kit/Drive]
+VALUE=0.5
+TARGET insert.2.slot.2.drive range=0..12

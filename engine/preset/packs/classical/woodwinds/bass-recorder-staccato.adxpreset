@@ -1,0 +1,31 @@
+# phase_16.md: Bass Recorder Staccato. Staccato.
+[PRESET]
+NAME="Bass Recorder Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, staccato, sampled
+ROOT_HINT=F4
+FALLBACK="classical/Bass Recorder (Synth)"
+
+[PARAMS]
+gain=5.10
+env.attack=0.004
+env.release=10
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_F2_rr1_Main.wav" key=53..54 root=53 vel=0..127 start=1 gain=15.310139 tune=-5.5
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_G2_rr1_Main.wav" key=55..56 root=55 vel=0..127 start=197 tune=-21.0 gain=10.234135
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_A2_rr1_Main.wav" key=57 root=57 vel=0..127 start=5 gain=25.67874
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_A#2_rr1_Main.wav" key=58..59 root=58 vel=0..127 start=498 tune=-11.0 gain=21.092133
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_C3_rr1_Main.wav" key=60..61 root=60 vel=0..127 start=230 tune=-10.0 gain=11.389151
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_D3_rr1_Main.wav" key=62..63 root=62 vel=0..127 start=541 tune=-12.0 gain=14.860783
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_E3_rr1_Main.wav" key=64 root=64 vel=0..127 start=214 tune=-10.5 gain=16.981894
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_F3_rr1_Main.wav" key=65..66 root=65 vel=0..127 start=162 gain=19.761887 tune=-15.5
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_G3_rr1_Main.wav" key=67..68 root=67 vel=0..127 start=329 tune=9.0 gain=12.883942
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_A3_rr1_Main.wav" key=69..70 root=69 vel=0..127 start=379 tune=5.0 gain=12.607284
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_B3_rr1_Main.wav" key=71 root=71 vel=0..127 start=320 tune=4.0 gain=16.557257
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_C4_rr1_Main.wav" key=72..73 root=72 vel=0..127 gain=11.774958
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_D4_rr1_Main.wav" key=74..75 root=74 vel=0..127 start=260 gain=21.27912 tune=-3.5
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_E4_rr1_Main.wav" key=76 root=76 vel=0..127 start=303 tune=-11.0 gain=15.986536
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_F4_rr1_Main.wav" key=77..79 root=77 vel=0..127 start=361 gain=12.234773

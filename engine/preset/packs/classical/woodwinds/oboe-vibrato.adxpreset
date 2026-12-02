@@ -1,0 +1,35 @@
+# phase_16.md: Oboe Vibrato. Vibrato.
+[PRESET]
+NAME="Oboe Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, vibrato, sampled
+ROOT_HINT=C#5
+FALLBACK="classical/Oboe (Synth)"
+
+[PARAMS]
+gain=4.43
+env.attack=0.001
+env.release=0.7
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_A#2_v1_Main.wav" key=58..59 root=58 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav" key=68..71 root=70 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_A#4_v1_Main.wav" key=80..83 root=82 vel=0..127 gain=12 xfout=54..70 tune=-4.0
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_D3_v1_Main.wav" key=60..63 root=62 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_D4_v1_Main.wav" key=72..75 root=74 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_D5_v1_Main.wav" key=84..87 root=86 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_F3_v1_Main.wav" key=64..67 root=65 vel=0..127 gain=12 xfout=54..70 tune=3.5
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_F4_v1_Main.wav" key=76..79 root=77 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_F5_v1_Main.wav" key=88..89 root=89 vel=0..127 gain=12 xfout=54..70 tune=7.0
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_A#2_v3_Main.wav" key=58..59 root=58 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v3_Main.wav" key=68..71 root=70 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_A#4_v3_Main.wav" key=80..83 root=82 vel=0..127 gain=4 xfin=55..71 tune=-6.5
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_D3_v3_Main.wav" key=60..63 root=62 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_D4_v3_Main.wav" key=72..75 root=74 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_D5_v3_Main.wav" key=84..87 root=86 vel=0..127 gain=4 xfin=55..71 tune=4.0
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_F3_v3_Main.wav" key=64..67 root=65 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_F4_v3_Main.wav" key=76..79 root=77 vel=0..127 gain=4 xfin=55..71 tune=-3.5
+ZONE "lib://vsco2ce/Woodwinds/Oboe/Vib/Oboe_Vib_F5_v3_Main.wav" key=88..89 root=89 vel=0..127 gain=4 xfin=55..71 tune=11.0

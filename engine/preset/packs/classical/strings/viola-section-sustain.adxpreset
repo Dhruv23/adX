@@ -1,0 +1,43 @@
+# phase_16.md: Viola Section Sustain. Sustain.
+[PRESET]
+NAME="Viola Section Sustain"
+TYPE=sampler
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, sustain, sampled
+ROOT_HINT=F#4
+FALLBACK="classical/Viola Section (Synth)"
+
+[PARAMS]
+gain=-9.92
+env.attack=0.001
+env.release=1
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav" key=67..70 root=69 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav" key=57..60 root=59 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_B4_v1_1.wav" key=81..84 root=83 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_C2_v1_1.wav" key=48 root=48 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_C4_v1_1.wav" key=71..73 root=72 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D2_v1_1.wav" key=49..50 root=50 vel=0..127 gain=28 xfout=54..70 tune=4.0
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav" key=61..63 root=62 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D5_v1_1.wav" key=85..86 root=86 vel=0..127 gain=28 xfout=54..70 tune=-13.0
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_E2_v1_1.wav" key=51..53 root=52 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_E4_v1_1.wav" key=74..77 root=76 vel=0..127 gain=28 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav" key=64..66 root=65 vel=0..127 gain=28 xfout=54..70 tune=-6.0
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav" key=54..56 root=55 vel=0..127 gain=28 xfout=54..70 tune=8.5
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_G4_v1_1.wav" key=78..80 root=79 vel=0..127 gain=28 xfout=54..70 tune=-8.0
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_A3_v2_1.wav" key=67..70 root=69 vel=0..127 gain=7 xfin=55..71 tune=-7.5
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_B2_v2_1.wav" key=57..60 root=59 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_B4_v2_1.wav" key=81..84 root=83 vel=0..127 gain=7 xfin=55..71 tune=6.5
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_C2_v2_1.wav" key=48 root=48 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_C4_v2_1.wav" key=71..73 root=72 vel=0..127 gain=7 xfin=55..71 tune=-5.5
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D2_v2_1.wav" key=49..50 root=50 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D3_v2_1.wav" key=61..63 root=62 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_D5_v2_1.wav" key=85..86 root=86 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_E2_v2_1.wav" key=51..53 root=52 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_E4_v2_1.wav" key=74..77 root=76 vel=0..127 gain=7 xfin=55..71 tune=-11.0
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_F3_v2_1.wav" key=64..66 root=65 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_G2_v2_1.wav" key=54..56 root=55 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Viola Section/susvib/ViolaEns_susvib_G4_v2_1.wav" key=78..80 root=79 vel=0..127 gain=7 xfin=55..71 tune=-4.5

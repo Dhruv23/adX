@@ -1,0 +1,40 @@
+# phase_16.md: Suspended Cymbal. Sustain.
+[PRESET]
+NAME="Suspended Cymbal"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Cymbal
+TAGS=percussion, sustain, sampled
+ROOT_HINT=A4
+FALLBACK="classical/Suspended Cymbal (Synth)"
+
+[PARAMS]
+gain=12.00
+env.attack=0.004
+env.release=2
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_bowed_2.wav" key=60 root=60 vel=0..127 gain=20.68
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_bowed_4.wav" key=61 root=61 vel=0..127 gain=20.68
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_bowed_6.wav" key=62 root=62 vel=0..127 gain=20.68
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_cresc_2.5s2.wav" key=63 root=63 vel=0..127 start=12247 gain=15.68
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_cresc_4s.wav" key=64 root=64 vel=0..127 start=33407 gain=15.68
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_cresc_7s.wav" key=65 root=65 vel=0..127 start=19202 gain=15.68
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_hit_pp1.wav" key=66 root=66 vel=0..127 gain=41.96 xfout=39..55
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_hit_mp1.wav" key=66 root=66 vel=0..127 gain=27.83 xfin=40..56 xfout=64..80
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_hit_mf1.wav" key=66 root=66 vel=0..127 gain=22.56 xfin=65..81 xfout=85..101
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_hit_f1.wav" key=66 root=66 vel=0..127 gain=15.69 xfin=86..102 xfout=102..118
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_hit_fff1.wav" key=66 root=66 vel=0..127 gain=5.44 xfin=103..119
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_hit_bell_p1.wav" key=67 root=67 vel=0..127 gain=24.64 xfout=75..91
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_hit_bell_f1.wav" key=67 root=67 vel=0..127 gain=11.37 xfin=76..92
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_hit_stick_pp1.wav" key=68 root=68 vel=0..127 gain=29.70 xfout=57..73
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_hit_stick_mp1.wav" key=68 root=68 vel=0..127 gain=18.17 xfin=58..74 xfout=91..107
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_hit_stick_mf1.wav" key=68 root=68 vel=0..127 gain=9.45 xfin=92..108
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_roll_pp1_nloop.wav" key=69 root=69 vel=0..127 start=341 gain=32.88 xfout=57..73
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_roll_f1_nloop.wav" key=69 root=69 vel=0..127 start=2057 gain=17.20 xfin=58..74 xfout=91..107
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_roll_fff1_nloop.wav" key=69 root=69 vel=0..127 start=651 gain=9.57 xfin=92..108 xfout=119..127
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_roll_pp1_rel.wav" key=69 root=69 vel=0..127 gain=33.08 trigger=release xfin=0..8 xfout=57..73
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_roll_f1_rel.wav" key=69 root=69 vel=0..127 gain=18.31 trigger=release xfin=58..74 xfout=91..107
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_roll_fff1_rel.wav" key=69 root=69 vel=0..127 gain=9.13 trigger=release xfin=92..108
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_scrape_2.wav" key=70 root=70 vel=0..127 gain=15.68

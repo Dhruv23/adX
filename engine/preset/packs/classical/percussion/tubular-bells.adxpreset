@@ -1,0 +1,20 @@
+# phase_16.md: Tubular Bells. Sustain.
+[PRESET]
+NAME="Tubular Bells"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, sustain, sampled
+ROOT_HINT=G4
+FALLBACK="classical/Tubular Bells (Synth)"
+
+[PARAMS]
+gain=-0.66
+env.attack=0.001
+env.release=10
+
+[ZONES]
+ZONE "lib://vsco2ce/Percussion/TB_hit_F5_v3_rr1.wav" key=75..79 root=77 vel=0..127 gain=16 tune=-6.0
+ZONE "lib://vsco2ce/Percussion/TB_hit_C4_v4_rr1.wav" key=60..63 root=60 vel=0..127 gain=6 tune=20.5
+ZONE "lib://vsco2ce/Percussion/TB_hit_C5_v4_rr1.wav" key=70..74 root=72 vel=0..127 gain=6 tune=-7.5
+ZONE "lib://vsco2ce/Percussion/TB_hit_G4_v4_rr1.wav" key=64..69 root=67 vel=0..127 gain=6 tune=-17.0

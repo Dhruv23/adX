@@ -1,0 +1,11 @@
+# phase_19.md: Blown Bus. stakillaz's Blown Master, then a soft clip.
+[RACK]
+NAME="Blown Bus"
+PACK=phonk
+CATEGORY=Chain/Bus
+TAGS=blown, bus
+VERSION=1
+
+[CHAIN]
+SLOT Distortion drive=4
+SLOT Clipper mode=0 drive=4

@@ -1,0 +1,12 @@
+# phase_15.md: kicks for every hard-dance style (live and Kick Lab), leads, screeches, hoovers, pianos, basslines, FX, bus and master chains.
+[PACK]
+ID=hardcore
+NAME="Hardcore"
+VERSION=1
+REQUIRES=adx>=0.1, core, stakillaz
+LIBRARIES=salamander
+LICENCE=CC0-1.0
+
+[ASSETS]
+ASSET "lib://salamander/" licence=CC-BY-3.0 redistributable=yes credit="Alexander Holm"
+ASSET "lib://rendered/hardcore/" licence=CC0-1.0 redistributable=yes credit="adX (rendered)"

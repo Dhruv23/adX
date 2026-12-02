@@ -1,0 +1,18 @@
+# phase_17.md: Glass Harmonica (Synth). The fallback.
+[PRESET]
+NAME="Glass Harmonica (Synth)"
+TYPE=physical
+PACK=ambient
+CATEGORY=Keys/Mallet
+TAGS=glass, synthesized
+ROOT_HINT=C5
+
+[PARAMS]
+level=12.00
+model=2
+modes.table=15
+exciter.hardness=0.25
+modes.decay=4
+env.attack=0.4
+env.sustain=1
+env.release=1.5

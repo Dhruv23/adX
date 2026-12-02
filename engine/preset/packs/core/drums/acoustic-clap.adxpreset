@@ -9,7 +9,7 @@ FALLBACK="core/808 Clap"
 PACK=core
 
 [PARAMS]
-gain=9.20
+gain=10.71
 env.attack=0.004
 env.release=2
 

@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Clap.
+# phase_13.md 4.1: 808 Clap. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Clap"
 TYPE=drumsynth
@@ -7,7 +7,9 @@ CATEGORY=Drums/Clap
 TAGS=808, clap
 
 [PARAMS]
-level=7.69
+level=11.22
 model=3
 character=0
-decay=0.3
+decay=0.6869
+noise=0.0773
+tone=0.1556

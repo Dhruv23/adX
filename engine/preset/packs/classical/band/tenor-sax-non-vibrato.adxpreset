@@ -1,0 +1,63 @@
+# phase_16.md: Tenor Sax Non-Vibrato. Non-Vibrato.
+[PRESET]
+NAME="Tenor Sax Non-Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=band, non-vibrato, sampled
+ROOT_HINT=F#4
+FALLBACK="classical/Tenor Sax (Synth)"
+
+[PARAMS]
+gain=-5.97
+env.attack=0.004
+env.release=0.5
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#1_vl2_rr1.wav" key=44..45 root=44 vel=0..127 start=209 gain=15.269631 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#1_vl3_rr1.wav" key=44..45 root=44 vel=0..127 gain=11.778965 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#1_vl2_rr1.wav" key=46..47 root=46 vel=0..127 gain=18.889603 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#1_vl3_rr1.wav" key=46..47 root=46 vel=0..127 gain=14.377502 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C2_vl2_rr1.wav" key=48..49 root=48 vel=0..127 gain=20.279898 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C2_vl3_rr1.wav" key=48..49 root=48 vel=0..127 gain=15.859574 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D2_vl2_rr1.wav" key=50..51 root=50 vel=0..127 start=8 gain=20.156828 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D2_vl3_rr1.wav" key=50..51 root=50 vel=0..127 gain=14.317251 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E2_vl2_rr1.wav" key=52..53 root=52 vel=0..127 start=3973 gain=16.93419 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E2_vl3_rr1.wav" key=52..53 root=52 vel=0..127 gain=13.516671 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#2_vl2_rr1.wav" key=54..55 root=54 vel=0..127 gain=16.72874 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#2_vl3_rr1.wav" key=54..55 root=54 vel=0..127 gain=12.917373 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#2_vl2_rr1.wav" key=56..57 root=56 vel=0..127 start=75 gain=17.850437 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#2_vl3_rr1.wav" key=56..57 root=56 vel=0..127 gain=12.560748 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#2_vl2_rr1.wav" key=58..59 root=58 vel=0..127 gain=22.285936 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#2_vl3_rr1.wav" key=58..59 root=58 vel=0..127 gain=11.056091 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C3_vl2_rr1.wav" key=60..61 root=60 vel=0..127 gain=26.522308 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C3_vl3_rr1.wav" key=60..61 root=60 vel=0..127 gain=13.353727 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D3_vl2_rr1.wav" key=62..63 root=62 vel=0..127 gain=20.592075 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D3_vl3_rr1.wav" key=62..63 root=62 vel=0..127 gain=11.485603 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E3_vl2_rr1.wav" key=64..65 root=64 vel=0..127 gain=20.465359 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E3_vl3_rr1.wav" key=64..65 root=64 vel=0..127 gain=10.349553 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#3_vl2_rr1.wav" key=66..67 root=66 vel=0..127 gain=19.020687 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#3_vl3_rr1.wav" key=66..67 root=66 vel=0..127 gain=14.90505 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#3_vl2_rr1.wav" key=68..69 root=68 vel=0..127 gain=17.640455 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#3_vl3_rr1.wav" key=68..69 root=68 vel=0..127 gain=14.40004 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#3_vl2_rr1.wav" key=70..71 root=70 vel=0..127 start=531 gain=18.394527 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#3_vl3_rr1.wav" key=70..71 root=70 vel=0..127 gain=14.924914 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C4_vl2_rr1.wav" key=72..73 root=72 vel=0..127 start=185 gain=20.642239 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C4_vl3_rr1.wav" key=72..73 root=72 vel=0..127 gain=16.900023 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D4_vl2_rr1.wav" key=74..75 root=74 vel=0..127 gain=21.78731 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D4_vl3_rr1.wav" key=74..75 root=74 vel=0..127 gain=14.588001 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E4_vl2_rr1.wav" key=76..77 root=76 vel=0..127 gain=14.930283 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E4_vl3_rr1.wav" key=76..77 root=76 vel=0..127 gain=14.441164 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#4_vl2_rr1.wav" key=78..79 root=78 vel=0..127 gain=18.577911 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_F#4_vl3_rr1.wav" key=78..79 root=78 vel=0..127 gain=16.177483 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#4_vl2_rr1.wav" key=80..81 root=80 vel=0..127 start=132 gain=13.435248 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_G#4_vl3_rr1.wav" key=80..81 root=80 vel=0..127 gain=15.438978 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#4_vl2_rr1.wav" key=82..83 root=82 vel=0..127 start=203 gain=18.390762 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_A#4_vl3_rr1.wav" key=82..83 root=82 vel=0..127 gain=14.721455 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C5_vl2_rr1.wav" key=84..85 root=84 vel=0..127 start=55 gain=17.140017 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_C5_vl3_rr1.wav" key=84..85 root=84 vel=0..127 gain=15.008689 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D5_vl2_rr1.wav" key=86..87 root=86 vel=0..127 start=194 gain=14.486302 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_D5_vl3_rr1.wav" key=86..87 root=86 vel=0..127 gain=14.45671 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E5_vl2_rr1.wav" key=88..89 root=88 vel=0..127 gain=18.457504 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Non-Vibrato/BrettTenor_NV_Main_E5_vl3_rr1.wav" key=88..89 root=88 vel=0..127 gain=11.546265 xfin=76..92

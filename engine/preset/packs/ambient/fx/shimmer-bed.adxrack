@@ -1,0 +1,26 @@
+# phase_17.md: Shimmer Bed.
+[RACK]
+NAME="Shimmer Bed"
+PACK=ambient
+CATEGORY=FX/Texture
+TAGS=shimmer, bed, noise
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER noise]
+TYPE=va
+KEYS=0..127
+GAIN=13.55
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM env.attack=2
+PARAM env.sustain=1
+PARAM env.release=3
+
+[CHAIN]
+SLOT Filter type=2 cutoff=900 resonance=0.3
+
+[SEND space]
+LEVEL=-2
+SLOT Hall size=1 decay=20 shimmer=0.6 shimmerInterval=1

@@ -1,0 +1,27 @@
+# phase_18.md: Dub Siren.
+[RACK]
+NAME="Dub Siren"
+PACK=breakcore
+CATEGORY=FX/Riser
+TAGS=dub, siren
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER siren]
+TYPE=va
+KEYS=0..127
+GAIN=-3.20
+PARAM osc1.wave=2
+PARAM osc2.level=0
+PARAM lfo1.shape=4
+PARAM lfo1.rate=6
+PARAM lfo1.target=1
+PARAM lfo1.depth=0.3
+PARAM env.sustain=1
+
+[CHAIN]
+SLOT Delay sync=5 feedback=0.8 mix=0.4
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.8 decay=3

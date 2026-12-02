@@ -1,0 +1,20 @@
+# phase_18.md: Tape Stop Break.
+[RACK]
+NAME="Tape Stop Break"
+PACK=breakcore
+CATEGORY=FX/Impact
+TAGS=tape stop, break
+TEMPO_HINT=112
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER break]
+PRESET="breakcore/Think Funky Slices"
+KEYS=0..127
+
+[CHAIN]
+SLOT GrossBeat pattern=4 length=3 depth=1
+SLOT Compressor threshold=-18 ratio=6 attack=2 release=60
+SLOT Saturation model=1 drive=6
+SLOT Clipper mode=0 drive=3 ceiling=-1
+SLOT ParametricEq output=5.22

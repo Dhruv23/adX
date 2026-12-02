@@ -1,0 +1,17 @@
+# phase_15.md: Hardstyle Sub.
+[RACK]
+NAME="Hardstyle Sub"
+PACK=hardcore
+CATEGORY=Bass/Sub
+TAGS=sub, hardstyle
+TEMPO_HINT=150
+ROOT_HINT=F1
+VERSION=1
+
+[LAYER sub]
+PRESET="core/Sub Sine"
+KEYS=0..127
+GAIN=2.63
+
+[CHAIN]
+SLOT ParametricEq band1.type=4 band1.freq=35

@@ -1,0 +1,11 @@
+# phase_19.md: Memphis Tape Bus. Tape, then stakillaz's Memphis Tape (10 bits, 14 kHz) at its own mix.
+[RACK]
+NAME="Memphis Tape Bus"
+PACK=phonk
+CATEGORY=Chain/Bus
+TAGS=tape, memphis, bus
+VERSION=1
+
+[CHAIN]
+SLOT Tape wow.depth=0.3 flutter.depth=0.15 hiss=0.06 age=0.6 saturation=0.4
+SLOT Bitcrush bits=10 rate=14000 mix=0.35

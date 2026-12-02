@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Kick Short.
+# phase_13.md 4.1: 808 Kick Short. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Kick Short"
 TYPE=drumsynth
@@ -7,11 +7,14 @@ CATEGORY=Drums/Kick
 TAGS=808, kick
 
 [PARAMS]
-level=5.54
+level=7.30
 model=0
 character=0
-tune=-5
-decay=0.35
-pitchDrop=5
-pitchTime=0.06
-click=0.2
+tune=-2.6979
+decay=0.3115
+pitchDrop=4.3693
+pitchTime=0.2682
+click=0.7473
+drive=0.0962
+sub=0.4289
+tone=0.1678

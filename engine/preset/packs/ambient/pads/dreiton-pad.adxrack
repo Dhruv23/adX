@@ -1,0 +1,36 @@
+# phase_17.md: Dreiton Pad. c418's Warm Pad, voiced on the VA and put to tape.
+[RACK]
+NAME="Dreiton Pad"
+PACK=ambient
+CATEGORY=Pad
+TAGS=warm, pad, tape
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER pad]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.level=0.6
+PARAM sub.level=0.5
+PARAM unison.voices=2
+PARAM unison.detune=6
+PARAM filter.type=0
+PARAM filter.cutoff=1300
+PARAM lfo2.rate=0.15
+PARAM lfo2.target=2
+PARAM lfo2.depth=0.2
+PARAM env.attack=1.5
+PARAM env.sustain=1
+PARAM env.release=3
+PARAM osc1.fine=-5
+PARAM osc2.wave=3
+PARAM osc2.fine=5
+
+[CHAIN]
+SLOT Tape age=0.4 wow.depth=0.25 saturation=0.4
+SLOT ParametricEq output=-13.28
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.9 decay=5

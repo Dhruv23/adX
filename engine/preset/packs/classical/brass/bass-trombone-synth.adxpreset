@@ -1,0 +1,31 @@
+# phase_16.md: Bass Trombone (Synth). Known weak until a CC0 recording appears.
+[PRESET]
+NAME="Bass Trombone (Synth)"
+TYPE=fm
+PACK=classical
+CATEGORY=Brass
+TAGS=brass, synthesized, known weak
+ROOT_HINT=E3
+
+[PARAMS]
+level=-15.02
+algorithm=1
+feedback=0.15
+op1.ratio=1
+op1.attack=0.03
+op1.sustain=0.85
+op1.release=0.15
+op2.ratio=1
+op2.level=0.6
+op2.attack=0.05
+op2.sustain=0.6
+op2.release=0.1
+mod.1.source=1
+mod.1.dest=14
+mod.1.amount=0.25
+modEnv1.attack=0.04
+modEnv1.decay=0.3
+modEnv1.sustain=0.4
+mod.2.source=5
+mod.2.dest=14
+mod.2.amount=0.35

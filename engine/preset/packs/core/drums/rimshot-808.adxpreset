@@ -1,11 +1,14 @@
-# phase_13.md 4.1: Rimshot 808.
+# phase_13.md 4.1: Rimshot 808. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="Rimshot 808"
 TYPE=drumsynth
 PACK=core
-CATEGORY=Drums/Snare
+CATEGORY=Drums/Perc
 TAGS=808, rim
 
 [PARAMS]
-level=8.41
+level=12.00
 model=8
+decay=0.1171
+tone=0
+tune=-22.5156

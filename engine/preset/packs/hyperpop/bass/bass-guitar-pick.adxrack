@@ -1,0 +1,20 @@
+# phase_14.md: Bass Guitar Pick.
+[RACK]
+NAME="Bass Guitar Pick"
+PACK=hyperpop
+CATEGORY=Bass/Acoustic
+TAGS=bass guitar, pick
+ROOT_HINT=E1
+VERSION=1
+
+[LAYER bass]
+TYPE=physical
+KEYS=0..127
+PARAM model=0
+PARAM string.brightness=0.8
+PARAM exciter.hardness=0.9
+PARAM string.decay=2
+
+[CHAIN]
+SLOT Overdrive drive=6 tone=5000 level=-12
+SLOT ParametricEq output=10.92

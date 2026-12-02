@@ -1,0 +1,31 @@
+# phase_16.md: Saxello Staccato. Staccato.
+[PRESET]
+NAME="Saxello Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=band, staccato, sampled
+ROOT_HINT=B4
+FALLBACK="classical/Saxello (Synth)"
+
+[PARAMS]
+gain=-1.92
+env.attack=0.004
+env.release=2.5
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_A#2_vl1_rr2.wav" key=58..60 root=58 vel=0..83 gain=10.47309
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_A#2_vl2_rr3.wav" key=58..60 root=58 vel=84..127 start=10 gain=8.311843
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_D3_vl1_rr5.wav" key=61..64 root=62 vel=0..83 gain=11.314422
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_D3_vl2_rr4.wav" key=61..64 root=62 vel=84..127 start=101 gain=8.585427
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_F#3_vl1_rr6.wav" key=65..68 root=66 vel=0..83 gain=10.000982
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_F#3_vl2_rr4.wav" key=65..68 root=66 vel=84..127 gain=8.066306 tune=12.5
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_A#3_vl1_rr1.wav" key=69..72 root=70 vel=0..83 tune=7.5 gain=14.37395
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_A#3_vl2_rr2.wav" key=69..72 root=70 vel=84..127 tune=6.5 gain=7.241029
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_D4_vl1_rr3.wav" key=73..76 root=74 vel=0..83 tune=-7.0 gain=12.828063
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_D4_vl2_rr5.wav" key=73..76 root=74 vel=84..127 gain=6.776469 tune=-9.5
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_F#4_vl1_rr5.wav" key=77..80 root=78 vel=0..83 gain=20.820444
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_F#4_vl2_rr4.wav" key=77..80 root=78 vel=84..127 gain=7.215493
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_A#4_vl1_rr3.wav" key=81..84 root=82 vel=0..83 tune=8.5 gain=13.766055
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_A#4_vl2_rr5.wav" key=81..84 root=82 vel=84..127 tune=-4.5 gain=7.893575
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Staccato/BrettSaxello_Stcts_MainSpirit_D5_vl1_rr6.wav" key=85..89 root=86 vel=0..127 tune=3.5 gain=11.441933

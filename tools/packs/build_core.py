@@ -53,7 +53,9 @@ DRUMS: dict[str, tuple[str, str, dict[str, float]]] = {
         {
             "model": 0,
             "character": 0,
-            "tune": -5,
+            # keyTrack counts from C4; +19 puts C2 on the voice's -5 semitones (the bass
+            # phrase plays C1..C2, which had it at 5-13 Hz).
+            "tune": 19,
             "decay": 1.6,
             "pitchDrop": 5,
             "pitchTime": 0.06,
@@ -75,15 +77,54 @@ DRUMS: dict[str, tuple[str, str, dict[str, float]]] = {
             "drive": 2,
         },
     ),
+    # The hard 909's own voice (phase_13.md 9, correction 10): the gate heard the old
+    # rack as the plain 909; its reference (Dirt-Samples hardkick) is a distorted kick
+    # with a higher start and a body that holds for 200 ms.
+    "909 Kick Hard Body": (
+        "Drums/Kick",
+        "909, kick, hard, layer",
+        {
+            "model": 0,
+            "character": 1,
+            "tune": 1,
+            "pitchDrop": 30,
+            "pitchTime": 0.03,
+            "click": 0.9,
+            "decay": 0.42,
+            "tone": 0.55,
+            "drive": 14,
+            "sub": 0.2,
+        },
+    ),
     "House Kick": (
         "Drums/Kick",
         "house, kick",
-        {"model": 0, "character": 1, "decay": 0.3, "tone": 0.6, "sub": 0.3},
+        {
+            "model": 0,
+            "character": 1,
+            "tune": -2,
+            "decay": 0.38,
+            "tone": 0.55,
+            "click": 0.45,
+            "pitchDrop": 18,
+            "pitchTime": 0.03,
+            "drive": 1.5,
+            "sub": 0.4,
+        },
     ),
     "Trap Kick": (
         "Drums/Kick",
         "trap, kick",
-        {"model": 0, "character": 0, "decay": 0.5, "click": 0.6, "drive": 3},
+        {
+            "model": 0,
+            "character": 1,
+            "tune": 2,
+            "decay": 0.22,
+            "click": 0.85,
+            "pitchDrop": 30,
+            "pitchTime": 0.015,
+            "drive": 4,
+        },
     ),
     "808 Snare": (
         "Drums/Snare",
@@ -93,17 +134,17 @@ DRUMS: dict[str, tuple[str, str, dict[str, float]]] = {
     "909 Snare": (
         "Drums/Snare",
         "909, snare",
-        {"model": 1, "character": 1, "tone": 0.6, "noise": 0.75, "decay": 0.22},
+        {"model": 1, "character": 1, "tone": 0.6, "noise": 0.75, "decay": 0.22, "drive": 2},
     ),
-    "Rimshot 808": ("Drums/Snare", "808, rim", {"model": 8}),
+    "Rimshot 808": ("Drums/Perc", "808, rim", {"model": 8}),
     "808 Clap": ("Drums/Clap", "808, clap", {"model": 3, "character": 0, "decay": 0.3}),
     "Snap": ("Drums/Clap", "snap", {"model": 3, "decay": 0.05, "tone": 0.9}),
-    "808 Closed Hat": ("Drums/Hat", "808, hat, closed", {"model": 2, "decay": 0.05, "tone": 0.7}),
+    "808 Closed Hat": ("Drums/Hat", "808, hat, closed", {"model": 2, "decay": 0.03, "tone": 0.85}),
     "808 Open Hat": ("Drums/Hat", "808, hat, open", {"model": 2, "decay": 0.45, "tone": 0.7}),
     "808 Hat Pair": (
         "Drums/Hat",
         "808, hat, choke",
-        {"model": 2, "decay": 0.05, "tone": 0.7, "hat.openDecay": 0.45, "hat.choke": 1},
+        {"model": 2, "decay": 0.03, "tone": 0.85, "hat.openDecay": 0.45, "hat.choke": 1},
     ),
     "909 Hat": (
         "Drums/Hat",
@@ -111,7 +152,7 @@ DRUMS: dict[str, tuple[str, str, dict[str, float]]] = {
         {
             "model": 2,
             "character": 1,
-            "decay": 0.06,
+            "decay": 0.08,
             "tone": 0.9,
             "hat.openDecay": 0.35,
             "hat.choke": 1,
@@ -122,11 +163,15 @@ DRUMS: dict[str, tuple[str, str, dict[str, float]]] = {
         "trap, hat, rolls, choke",
         {"model": 2, "decay": 0.035, "tone": 0.85, "hat.openDecay": 0.3, "hat.choke": 1},
     ),
-    "808 Cymbal": ("Drums/Cymbal", "808, cymbal", {"model": 7, "decay": 2.5}),
+    "808 Cymbal": (
+        "Drums/Cymbal",
+        "808, cymbal",
+        {"model": 7, "decay": 3.2, "tone": 0.8, "noise": 0.35},
+    ),
     "808 Cowbell": (
         "Drums/Perc",
         "808, cowbell, phonk, melodic",
-        {"model": 6, "character": 0, "decay": 0.25, "keyTrack": 1},
+        {"model": 6, "character": 0, "decay": 0.25, "tone": 0.3, "keyTrack": 1},
     ),
     "808 Clave": ("Drums/Perc", "808, clave", {"model": 9}),
     "Shaker": ("Drums/Perc", "shaker", {"model": 10, "tone": 0.75}),
@@ -230,21 +275,27 @@ SAMPLED: dict[str, tuple[str, str, str, str, dict[str, float]]] = {
 
 #: VA presets: name -> (category, tags, params). Waves: 0 sine, 1 saw, 2 square.
 SYNTHS: dict[str, tuple[str, str, dict[str, float]]] = {
+    # The 808 basses are auditioned at G1 (49 Hz), where their references sit (the gate:
+    # "too high"), and carry a triangle an octave up for body (correction 10).
     "808 Clean": (
         "Bass/808",
         "808, bass, glide",
         {
             "osc1.wave": 0,
-            "osc2.level": 0,
+            "osc2.wave": 3,
+            "osc2.octave": 1,
+            "osc2.fine": 0,
+            "osc2.level": 0.12,
             "env.attack": 0.002,
             "env.decay": 1.8,
             "env.sustain": 0,
             "env.release": 0.2,
-            "pitchEnv.amount": 7,
-            "pitchEnv.time": 0.05,
+            "pitchEnv.amount": 12,
+            "pitchEnv.time": 0.03,
             "voice.mode": 2,
             "glide": 0.06,
             "filter.cutoff": 20000,
+            "filter.drive": 1.5,
         },
     ),
     "808 Long Glide": (
@@ -252,17 +303,21 @@ SYNTHS: dict[str, tuple[str, str, dict[str, float]]] = {
         "808, bass, glide, long",
         {
             "osc1.wave": 0,
-            "osc2.level": 0,
+            "osc2.wave": 3,
+            "osc2.octave": 1,
+            "osc2.fine": 0,
+            "osc2.level": 0.2,
             "env.attack": 0.002,
             "env.decay": 1.8,
-            "env.sustain": 0.7,
+            "env.sustain": 0.8,
             "env.release": 0.2,
-            "pitchEnv.amount": 7,
-            "pitchEnv.time": 0.05,
+            "pitchEnv.amount": 12,
+            "pitchEnv.time": 0.03,
             "voice.mode": 2,
             "glide": 0.12,
             "glide.mode": 0,
             "filter.cutoff": 20000,
+            "filter.drive": 1.5,
         },
     ),
     "Sub Sine": (
@@ -275,6 +330,10 @@ SYNTHS: dict[str, tuple[str, str, dict[str, float]]] = {
             "env.decay": 0.3,
             "env.sustain": 1,
             "env.release": 0.08,
+            # The state-variable low-pass, not the ladder: the ladder's saturation put a
+            # second harmonic 25 dB down on what should be a pure sine (the gate:
+            # "doesnt sound like reference sine").
+            "filter.type": 1,
             "filter.cutoff": 20000,
         },
     ),
@@ -467,13 +526,25 @@ KIT_TRAP = {
 }
 
 RACKS: list[Rack] = [
+    # The hardkick reference: mid-heavy (250 Hz-1 kHz), distorted, its body held. EQ ->
+    # drive -> EQ -> clip, as the hard styles stage it.
     Rack(
         "909 Kick Hard",
         "Drums/Kick",
         "909, kick, hard",
-        [Layer("kick", "core/909 Kick")],
-        ["Clipper mode=0 drive=9", "ParametricEq band1.type=1 band1.freq=60 band1.gain=3"],
+        [Layer("kick", "core/909 Kick Hard Body")],
+        [
+            "ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 "
+            "band2.gain=6 band2.q=0.9",
+            "Overdrive drive=16 tone=7000 tightness=60 mode=1 level=-14",
+            "ParametricEq band1.type=1 band1.freq=60 band1.gain=3 band2.type=6 "
+            "band2.freq=2600 band2.q=4",
+            "Clipper mode=1 drive=8 ceiling=-1",
+        ],
+        macros={"Drive": ["chain.2.drive range=6..30"], "Punch": ["layer.kick.click range=0.3..1"]},
     ),
+    # More of the room (the gate: "need more reverb ish"): the return louder and longer,
+    # ducked a quarter note by the kick; the reference is Dirt-Samples' reverbkick.
     Rack(
         "Techno Rumble Kick",
         "Drums/Kick",
@@ -481,11 +552,12 @@ RACKS: list[Rack] = [
         [Layer("kick", "core/909 Kick")],
         sends={
             "rumble": (
-                -6.0,
+                -3.0,
                 [
-                    "Hall size=0.6 decay=2.5",
-                    "Filter type=0 cutoff=180",
-                    "VolumeShaper length=1 shape=0 depth=0.9",
+                    "Hall size=0.8 decay=3.5 predelay=8 damping=0.5",
+                    "Filter type=0 cutoff=260",
+                    "Saturation model=0 drive=6",
+                    "VolumeShaper length=2 shape=0 depth=0.7",
                 ],
             )
         },
@@ -517,7 +589,11 @@ RACKS: list[Rack] = [
     kit(
         "Lo-Fi Kit",
         KIT_808,
-        ["Tape age=0.6 hiss=0.1 wow.depth=0.2", "Bitcrush bits=12"],
+        [
+            "Tape age=0.85 hiss=0.25 saturation=0.5 wow.depth=0.3 flutter.depth=0.2",
+            "Filter type=0 cutoff=5500",
+            "Bitcrush bits=9",
+        ],
         "lofi, kit, tape",
     ),
     kit(
@@ -541,14 +617,16 @@ RACKS: list[Rack] = [
         "808 Distorted",
         "Bass/808",
         "808, bass, distorted",
-        [Layer("808", "core/808 Clean")],
+        [Layer("808", "core/808 Long Glide")],
         [
-            "Overdrive drive=20 tone=3500",
-            "Clipper mode=0 drive=6",
-            "ParametricEq band1.type=3 band1.freq=25",
+            "Saturation model=0 drive=10",
+            "Overdrive drive=30 tone=4500 tightness=40 mode=1 level=-16",
+            "Clipper mode=0 drive=9",
+            "ParametricEq band1.type=4 band1.freq=25 band2.type=1 band2.freq=180 band2.gain=3"
+            " output=-3.5",
         ],
-        macros={"Drive": ["chain.1.drive range=6..30"]},
-        root="C1",
+        macros={"Drive": ["chain.2.drive range=12..42"]},
+        root="G1",
     ),
     Rack(
         "808 Punchy",
@@ -556,7 +634,7 @@ RACKS: list[Rack] = [
         "808, bass, punchy",
         [Layer("808", "core/808 Kick Long", params={"decay": 1.2, "click": 0.5})],
         ["Saturation model=1 drive=6"],
-        root="C1",
+        root="C2",
     ),
     Rack(
         "808 Reese",
@@ -578,7 +656,7 @@ RACKS: list[Rack] = [
                 },
             ),
         ],
-        root="C1",
+        root="C2",
     ),
     Rack(
         "Noise Riser 8",
@@ -709,8 +787,9 @@ CHAINS: dict[str, tuple[str, list[str]]] = {
             "ParametricEq band1.type=3 band1.freq=100",
         ],
     ),
-    "Kick Pump 1-4": ("Chain/Kick", ["VolumeShaper length=1 shape=0 depth=0.8"]),
-    "Kick Pump 1-8": ("Chain/Kick", ["VolumeShaper length=0.5 shape=0 depth=0.8"]),
+    # VolumeShaper's length is an index (1/16, 1/8, 1/4, 1/2, 1 bar): correction 10.
+    "Kick Pump 1-4": ("Chain/Kick", ["VolumeShaper length=2 shape=0 depth=0.8"]),
+    "Kick Pump 1-8": ("Chain/Kick", ["VolumeShaper length=1 shape=0 depth=0.8"]),
     "Lo-Fi Bus": ("Chain/Bus", ["Tape age=0.6 hiss=0.1", "Bitcrush bits=12"]),
     "Room 0.6 s": ("Chain/Space", ["Hall size=0.3 decay=0.6"]),
     "Glue Master": (
@@ -819,6 +898,7 @@ def write_preset(
     params: dict[str, float],
     comment: str,
     fallback: str = "",
+    root: str = "",
 ) -> Path:
     path = PACK / folder / (slug(name) + ".adxpreset")
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -831,6 +911,8 @@ def write_preset(
         f"CATEGORY={category}",
         f"TAGS={tags}",
     ]
+    if root:
+        lines.append(f"ROOT_HINT={root}")
     if fallback:
         lines.append(f'FALLBACK="core/{fallback}"')
     lines += ["", "[PARAMS]"] + [f"{k}={fmt(v)}" for k, v in params.items()]
@@ -1056,20 +1138,62 @@ def write_manifest() -> None:
     )
 
 
+FITTED_NOTE = " Fitted to reference hits by tools/packs/fit_core.py."
+
+#: Where a preset is auditioned (and fitted): the 808 basses at G1, beside their
+#: references; the key-tracked cowbell at C4, where its 540/800 Hz pair is the 808's.
+ROOTS = {
+    "808 Clean": "G1",
+    "808 Long Glide": "G1",
+    "808 Cowbell": "C4",
+}
+
+#: The Phase 13 gate's retunes, laid over the fitted values (phase_13.md 9, correction
+#: 10). "good, make it harder tho": more click, drive and a shorter, tighter body.
+GATE_RETUNE: dict[str, dict[str, float]] = {
+    "909 Kick": {"click": 0.85, "drive": 11, "decay": 0.26, "tone": 0.5, "pitchDrop": 34},
+    # "should be a bit deeper" (G1 does that) / "too high, not enough body": the fit to
+    # pure-sub references thins the triangle and drive out, so the gate's body goes back.
+    "808 Clean": {"osc2.level": 0.08},
+    "808 Long Glide": {"osc2.level": 0.18, "filter.drive": 1.0},
+}
+
+
+def fitted_params() -> dict[str, dict[str, float]]:
+    """tools/packs/core_fit.json: each fitted voice's parameters, over its recipe."""
+    path = Path(__file__).resolve().with_name("core_fit.json")
+    return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+
+
 def build() -> list[Path]:
     written: list[Path] = []
     write_manifest()
+    fitted = fitted_params()
     for name, (category, tags, params) in DRUMS.items():
         written.append(
             write_preset(
-                "drums", name, "drumsynth", category, tags, params, f"phase_13.md 4.1: {name}."
+                "drums",
+                name,
+                "drumsynth",
+                category,
+                tags,
+                {**params, **fitted.get(name, {}), **GATE_RETUNE.get(name, {})},
+                f"phase_13.md 4.1: {name}." + FITTED_NOTE * (name in fitted),
+                root=ROOTS.get(name, ""),
             )
         )
     for name, (category, tags, params) in SYNTHS.items():
         folder = "bass" if category.startswith("Bass") else "fx"
         written.append(
             write_preset(
-                folder, name, "va", category, tags, params, f"phase_13.md 4.3/4.4: {name}."
+                folder,
+                name,
+                "va",
+                category,
+                tags,
+                {**params, **fitted.get(name, {}), **GATE_RETUNE.get(name, {})},
+                f"phase_13.md 4.3/4.4: {name}." + FITTED_NOTE * (name in fitted),
+                root=ROOTS.get(name, ""),
             )
         )
     for name, spec in SAMPLED.items():
@@ -1090,7 +1214,19 @@ def build() -> list[Path]:
 
 # --- loudness calibration -------------------------------------------------------------------
 
-LEVEL_PARAM = {"drumsynth": "level", "va": "level", "sampler": "gain"}
+LEVEL_PARAM = {
+    "drumsynth": "level",
+    "va": "level",
+    "sampler": "gain",
+    "slicer": "gain",
+    "pool": "gain",
+    "gm": "gain",
+}
+
+
+#: Kits whose chain ends on a ceilinged clipper: past the gate's level, more gain only
+#: drives the clipper (STATE.md P13-1). Left at the level they were approved at.
+CEILING_BOUND = {"hyper-kit.adxrack", "lo-fi-kit.adxrack"}
 
 
 def calibrate(paths: list[Path], passes: int = 5) -> dict[str, float]:
@@ -1103,6 +1239,8 @@ def calibrate(paths: list[Path], passes: int = 5) -> dict[str, float]:
     out: dict[str, float] = {}
     for path in paths:
         if path.suffix not in (".adxpreset", ".adxrack") or path.parent.name == "chains":
+            continue
+        if path.name in CEILING_BOUND:
             continue
         for _ in range(passes):
             result = audition.audition(path, out=REPO / "build" / "core-audition")
@@ -1124,8 +1262,22 @@ def adjust(path: Path, db: float) -> None:
         default = -6.0 if param == "level" else 0.0
         m = re.search(rf"^{re.escape(param)}=(\S+)$", text, re.M)
         now = float(m.group(1)) if m else default
+        if param == "gain" and now + db > 12.0:
+            spill = now + db - 12.0
+
+            def bump_zone(z: re.Match[str]) -> str:
+                line = z.group(0)
+                g = re.search(r" gain=(\S+)", line)
+                value = (float(g.group(1)) if g else 0.0) + spill
+                if g:
+                    return line[: g.start()] + f" gain={value:.2f}" + line[g.end() :]
+                return line + f" gain={value:.2f}"
+
+            text = re.sub(r"^ZONE .*$", bump_zone, text, flags=re.M)
         new = max(-48.0, min(12.0, now + db))
         line = f"{param}={new:.2f}"
+        if "[PARAMS]\n" not in text:  # an imported sampler can have none
+            text = text.replace("[ZONES]\n", "[PARAMS]\n\n[ZONES]\n", 1)
         text = (
             re.sub(rf"^{re.escape(param)}=\S+$", line, text, flags=re.M)
             if m

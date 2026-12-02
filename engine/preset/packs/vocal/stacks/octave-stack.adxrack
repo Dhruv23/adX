@@ -1,0 +1,20 @@
+# phase_19.md: Octave Stack.
+[RACK]
+NAME="Octave Stack"
+PACK=vocal
+CATEGORY=Choir/Vocal
+TAGS=voice, octave
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER lead]
+PRESET="vocal/Natural"
+KEYS=0..127
+GAIN=-1.46
+
+[LAYER high]
+PRESET="vocal/Natural"
+KEYS=0..127
+GAIN=-11.46
+PITCH=1200
+PARAM gender=-30

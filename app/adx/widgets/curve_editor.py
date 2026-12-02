@@ -19,7 +19,7 @@ from PySide6.QtWidgets import QWidget
 
 from adx import engine_bridge
 from adx.engine_bridge import PPQ, AutomationGeometry
-from adx.theme.tokens import DARK, Theme
+from adx.theme.tokens import Theme, active
 
 #: Curve kinds (engine/core/Curve.h).
 LINEAR, EXPONENTIAL, LOGARITHMIC, STEP, SMOOTH, BEZIER, HOLD = range(7)
@@ -58,7 +58,7 @@ class CurveEditor(QWidget):
         super().__init__(parent)
         self.shape = shape or Shape()
         self.x_max = 1.0
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self._geometry = AutomationGeometry()
         self._polyline: list[QPointF] = []
         self._grab: tuple[str, int] | None = None

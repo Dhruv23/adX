@@ -1,0 +1,21 @@
+# phase_18.md: Reverse Break Swell.
+[RACK]
+NAME="Reverse Break Swell"
+PACK=breakcore
+CATEGORY=FX/Riser
+TAGS=reverse, break, swell
+TEMPO_HINT=112
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER break]
+PRESET="breakcore/Think Funky Slices"
+KEYS=0..127
+GAIN=6.12
+
+[CHAIN]
+SLOT GrossBeat pattern=2 length=2 depth=1
+
+[SEND space]
+LEVEL=-4
+SLOT Hall size=0.9 decay=4

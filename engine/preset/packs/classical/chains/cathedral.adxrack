@@ -1,0 +1,10 @@
+# phase_16.md: Cathedral. An effect-only rack.
+[RACK]
+NAME="Cathedral"
+PACK=classical
+CATEGORY=Chain/Space
+TAGS=cathedral, long
+VERSION=1
+
+[CHAIN]
+SLOT Hall size=1 decay=6 predelay=40 damping=0.25

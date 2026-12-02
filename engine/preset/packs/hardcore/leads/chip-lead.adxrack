@@ -1,0 +1,24 @@
+# phase_15.md: Chip Lead.
+[RACK]
+NAME="Chip Lead"
+PACK=hardcore
+CATEGORY=Lead
+TAGS=chip, happy hardcore, pulse
+TEMPO_HINT=175
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=4
+PARAM osc1.pulseWidth=0.25
+PARAM osc2.level=0
+PARAM lfo1.target=1
+PARAM lfo1.sync=4
+PARAM lfo1.delay=0.25
+PARAM lfo1.depth=0.02
+PARAM env.sustain=0.8
+
+[CHAIN]
+SLOT Delay sync=4 feedback=0.3 mix=0.25

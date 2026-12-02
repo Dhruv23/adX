@@ -1,0 +1,37 @@
+# phase_16.md: Ocarina Vibrato. Vibrato.
+[PRESET]
+NAME="Ocarina Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, vibrato, sampled
+ROOT_HINT=E5
+FALLBACK="classical/Ocarina (Synth)"
+
+[PARAMS]
+gain=0.62
+env.attack=0.004
+env.release=0.2
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_A3.wav" key=69..70 root=69 vel=0..127 tune=10.0 gain=2.421947 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_C4.wav" key=71..72 root=72 vel=0..127 tune=-16.0 gain=-1.137416 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_C#4.wav" key=73..74 root=73 vel=0..127 tune=-10.0 gain=-1.872448 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_D#4.wav" key=75 root=75 vel=0..127 gain=2.520636 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_E4.wav" key=76..77 root=76 vel=0..127 gain=4.915036 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_F#4.wav" key=78..79 root=78 vel=0..127 tune=-15.5 gain=-1.163715 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_G#4.wav" key=80 root=80 vel=0..127 tune=-3.5 gain=-3.957509 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_A4.wav" key=81 root=81 vel=0..127 tune=-23.0 gain=1.959666 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_A#4.wav" key=82..83 root=82 vel=0..127 tune=-20.0 gain=-0.147342 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/SusVib/StdOcarina_SusVib_C5.wav" key=84..86 root=84 vel=0..127 tune=-10.5 gain=1.380054 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/SusVib/StdOcarina_SusVib_A3_rel.wav" key=69..70 root=69 vel=0..127 tune=58 gain=3.779786 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/SusVib/StdOcarina_SusVib_C4_rel.wav" key=71..72 root=72 vel=0..127 tune=43 gain=0.996894 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/SusVib/StdOcarina_SusVib_C#4_rel.wav" key=73..74 root=73 vel=0..127 tune=55 gain=6.833511 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/SusVib/StdOcarina_SusVib_D#4_rel.wav" key=75 root=75 vel=0..127 tune=18 gain=-4.756748 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/SusVib/StdOcarina_SusVib_E4_rel.wav" key=76..77 root=76 vel=0..127 tune=17 gain=0.777329 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/SusVib/StdOcarina_SusVib_F#4_rel.wav" key=78..79 root=78 vel=0..127 tune=35 gain=0.842797 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/SusVib/StdOcarina_SusVib_G#4_rel.wav" key=80 root=80 vel=0..127 tune=15 gain=2.026878 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/SusVib/StdOcarina_SusVib_A4_rel.wav" key=81 root=81 vel=0..127 tune=29 gain=5.331087 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/SusVib/StdOcarina_SusVib_A#4_rel.wav" key=82..83 root=82 vel=0..127 tune=26 gain=-7.02872 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/SusVib/StdOcarina_SusVib_C5_rel.wav" key=84..86 root=84 vel=0..127 tune=40 gain=6.231957 trigger=release xfin=0..8

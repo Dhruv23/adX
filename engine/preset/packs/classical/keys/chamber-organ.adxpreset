@@ -1,0 +1,59 @@
+# phase_16.md: Chamber Organ. Keyswitches (C0 = 12): Sustain 12, Mute 16.
+[PRESET]
+NAME="Chamber Organ"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Organ
+TAGS=keys, keyswitch, sampled
+ROOT_HINT=F4
+FALLBACK="classical/Chamber Organ (Synth)"
+
+[PARAMS]
+gain=3.09
+env.attack=0.001
+env.release=0.7
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_01.wav" key=36..37 root=36 vel=0..127 gain=12 tune=-8.5 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_04.wav" key=38..40 root=39 vel=0..127 gain=12 tune=-5.0 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_07.wav" key=41..43 root=42 vel=0..127 gain=12 tune=-4.5 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_10.wav" key=44..46 root=45 vel=0..127 gain=12 tune=4.5 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_13.wav" key=47..49 root=48 vel=0..127 gain=12 tune=-3.5 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_16.wav" key=50..52 root=51 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_19.wav" key=53..55 root=54 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_22.wav" key=56..58 root=57 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_25.wav" key=59..61 root=60 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_28.wav" key=62..64 root=63 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_31.wav" key=65..67 root=66 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_34.wav" key=68..70 root=69 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_37.wav" key=71..73 root=72 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_40.wav" key=74..76 root=75 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_43.wav" key=77..79 root=78 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_46.wav" key=80..82 root=81 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_49.wav" key=83..85 root=84 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_52.wav" key=86..88 root=87 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_55.wav" key=89..91 root=90 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_58.wav" key=92..94 root=93 vel=0..127 gain=12 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Loud/Rode_Man3Open_61.wav" key=95..96 root=96 vel=0..127 gain=12 tune=4.0 sw=12..23:12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_122_rr1.wav" key=36..37 root=36 vel=0..127 gain=12 tune=8.0 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_125_rr1.wav" key=38..40 root=39 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_128_rr1.wav" key=41..43 root=42 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_131_rr1.wav" key=44..46 root=45 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_134_rr1.wav" key=47..49 root=48 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_137_rr1.wav" key=50..52 root=51 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_140_rr1.wav" key=53..55 root=54 vel=0..127 gain=12 tune=-4.5 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_143_rr1.wav" key=56..58 root=57 vel=0..127 gain=12 tune=-4.0 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_146_rr1.wav" key=59..61 root=60 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_149_rr1.wav" key=62..64 root=63 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_152_rr1.wav" key=65..67 root=66 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_155_rr1.wav" key=68..70 root=69 vel=0..127 gain=12 tune=3.5 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_158_rr1.wav" key=71..73 root=72 vel=0..127 gain=12 tune=3.5 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_161_rr1.wav" key=74..76 root=75 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_164_rr1.wav" key=77..79 root=78 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_167_rr1.wav" key=80..82 root=81 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_170_rr1.wav" key=83..85 root=84 vel=0..127 gain=12 tune=3.5 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_173_rr1.wav" key=86..88 root=87 vel=0..127 gain=12 tune=8.0 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_176_rr1.wav" key=89..91 root=90 vel=0..127 gain=12 tune=4.0 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_179_rr1.wav" key=92..94 root=93 vel=0..127 gain=12 sw=12..23:16
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_182_rr1.wav" key=95..96 root=96 vel=0..127 gain=12 sw=12..23:16

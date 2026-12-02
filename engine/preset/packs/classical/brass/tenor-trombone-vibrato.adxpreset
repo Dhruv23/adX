@@ -1,0 +1,29 @@
+# phase_16.md: Tenor Trombone Vibrato. Vibrato.
+[PRESET]
+NAME="Tenor Trombone Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Brass
+TAGS=brass, vibrato, sampled
+ROOT_HINT=E3
+FALLBACK="classical/Tenor Trombone (Synth)"
+
+[PARAMS]
+gain=6.22
+env.attack=0.001
+env.release=0.6
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_A#1_v1_1.wav" key=45..46 root=46 vel=0..127 gain=9 tune=-5.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_A#2_v1_1.wav" key=57..58 root=58 vel=0..127 gain=9 tune=6.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_C2_v1_1.wav" key=47..49 root=48 vel=0..127 gain=9
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_C3_v1_1.wav" key=59..60 root=60 vel=0..127 gain=9
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_D#2_v1_1.wav" key=50..51 root=51 vel=0..127 gain=9
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_D#3_v1_1.wav" key=63..67 root=63 vel=0..127 gain=9 tune=-6.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_D3_v1_1.wav" key=61..62 root=62 vel=0..127 gain=9 tune=6.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_F1_v1_1.wav" key=41..42 root=41 vel=0..127 gain=9 tune=-6.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_F2_v1_1.wav" key=52..54 root=53 vel=0..127 gain=9
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_G#1_v1_1.wav" key=43..44 root=44 vel=0..127 gain=9 tune=-7.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_G#2_v1_1.wav" key=55..56 root=56 vel=0..127 gain=14 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/vib/tenortbn_vib_G#2_v1_2.wav" key=55..56 root=56 vel=0..127 gain=5 xfin=55..71

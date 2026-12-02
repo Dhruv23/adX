@@ -1,0 +1,221 @@
+# phase_16.md: Timpani (VCSL). Sustain. VCSL's 204-sample set.
+[PRESET]
+NAME="Timpani (VCSL)"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, sustain, sampled
+ROOT_HINT=E5
+FALLBACK="classical/Timpani (VCSL) (Synth)"
+
+[PARAMS]
+gain=-1.87
+env.attack=0.004
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1A_hit_v2_rr1_main.wav" key=60 root=60 vel=0..65 gain=19.307095 rr=1:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1A_hit_v2_rr2_main.wav" key=60 root=60 vel=0..65 start=340 gain=18.713108 rr=1:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1A_hit_v3_rr1_main.wav" key=60 root=60 vel=66..99 start=319 gain=10.86142 rr=2:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1A_hit_v3_rr2_main.wav" key=60 root=60 vel=66..99 gain=12.591366 rr=2:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1A_hit_v5_rr1_main.wav" key=60 root=60 vel=100..127 start=381 gain=10.53754 rr=3:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1A_hit_v5_rr2_main.wav" key=60 root=60 vel=100..127 start=376 gain=6.658786 rr=3:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1B_hit_v2_rr1_main.wav" key=61 root=61 vel=0..65 gain=27.295855 rr=4:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1B_hit_v2_rr2_main.wav" key=61 root=61 vel=0..65 gain=27.378525 rr=4:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1B_hit_v3_rr1_main.wav" key=61 root=61 vel=66..99 start=231 gain=14.34994 rr=5:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1B_hit_v3_rr2_main.wav" key=61 root=61 vel=66..99 start=274 gain=14.407529 rr=5:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1B_hit_v5_rr1_main.wav" key=61 root=61 vel=100..127 start=393 gain=5.227707 rr=6:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1B_hit_v5_rr2_main.wav" key=61 root=61 vel=100..127 start=392 gain=6.171709 rr=6:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1C_hit_v2_rr1_main.wav" key=62 root=62 vel=0..65 gain=19.91894 rr=7:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1C_hit_v2_rr2_main.wav" key=62 root=62 vel=0..65 gain=18.614174 rr=7:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1C_hit_v3_rr1_main.wav" key=62 root=62 vel=66..99 gain=10.119812 rr=8:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1C_hit_v3_rr2_main.wav" key=62 root=62 vel=66..99 start=391 gain=12.863984 rr=8:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1C_hit_v5_rr1_main.wav" key=62 root=62 vel=100..127 start=392 gain=8.711922 rr=9:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1C_hit_v5_rr2_main.wav" key=62 root=62 vel=100..127 start=391 gain=8.340189 rr=9:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1D_hit_v2_rr1_main.wav" key=63 root=63 vel=0..65 gain=23.54098 rr=10:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1D_hit_v2_rr2_main.wav" key=63 root=63 vel=0..65 gain=22.7412 rr=10:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1D_hit_v3_rr1_main.wav" key=63 root=63 vel=66..99 start=234 gain=14.545387 rr=11:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1D_hit_v3_rr2_main.wav" key=63 root=63 vel=66..99 gain=14.144781 rr=11:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1D_hit_v5_rr1_main.wav" key=63 root=63 vel=100..127 start=382 gain=6.759499 rr=12:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani1D_hit_v5_rr2_main.wav" key=63 root=63 vel=100..127 start=388 gain=5.59945 rr=12:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2A_hit_v2_rr1_main.wav" key=64 root=64 vel=0..65 gain=21.252066 rr=13:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2A_hit_v2_rr2_main.wav" key=64 root=64 vel=0..65 gain=19.830791 rr=13:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2A_hit_v3_rr1_main.wav" key=64 root=64 vel=66..99 gain=11.517734 rr=14:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2A_hit_v3_rr2_main.wav" key=64 root=64 vel=66..99 gain=11.281848 rr=14:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2A_hit_v5_rr1_main.wav" key=64 root=64 vel=100..127 gain=6.941812 rr=15:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2A_hit_v5_rr2_main.wav" key=64 root=64 vel=100..127 gain=9.615697 rr=15:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2B_hit_v2_rr1_main.wav" key=65 root=65 vel=0..65 gain=26.572044 rr=16:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2B_hit_v2_rr2_main.wav" key=65 root=65 vel=0..65 gain=26.369223 rr=16:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2B_hit_v3_rr1_main.wav" key=65 root=65 vel=66..99 gain=13.7345 rr=17:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2B_hit_v3_rr2_main.wav" key=65 root=65 vel=66..99 gain=16.440884 rr=17:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2B_hit_v5_rr1_main.wav" key=65 root=65 vel=100..127 gain=4.902772 rr=18:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani2B_hit_v5_rr2_main.wav" key=65 root=65 vel=100..127 gain=6.24695 rr=18:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3A_hit_v2_rr1_main.wav" key=66 root=66 vel=0..65 gain=25.697462 rr=19:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3A_hit_v2_rr2_main.wav" key=66 root=66 vel=0..65 gain=26.200983 rr=19:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3A_hit_v3_rr1_main.wav" key=66 root=66 vel=66..99 gain=16.842901 rr=20:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3A_hit_v3_rr2_main.wav" key=66 root=66 vel=66..99 gain=19.816128 rr=20:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3A_hit_v5_rr1_main.wav" key=66 root=66 vel=100..127 gain=3.784412 rr=21:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3A_hit_v5_rr2_main.wav" key=66 root=66 vel=100..127 gain=5.789544 rr=21:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3B_hit_v2_rr1_main.wav" key=67 root=67 vel=0..65 gain=25.790167 rr=22:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3B_hit_v2_rr2_main.wav" key=67 root=67 vel=0..65 gain=26.272224 rr=22:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3B_hit_v3_rr1_main.wav" key=67 root=67 vel=66..99 gain=10.552339 rr=23:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3B_hit_v3_rr2_main.wav" key=67 root=67 vel=66..99 start=162 gain=14.197195 rr=23:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3B_hit_v5_rr1_main.wav" key=67 root=67 vel=100..127 start=154 gain=7.673549 rr=24:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3B_hit_v5_rr2_main.wav" key=67 root=67 vel=100..127 start=150 gain=5.984737 rr=24:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3C_hit_v2_rr1_main.wav" key=68 root=68 vel=0..65 start=130 gain=21.551495 rr=25:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3C_hit_v2_rr2_main.wav" key=68 root=68 vel=0..65 start=132 gain=23.067413 rr=25:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3C_hit_v3_rr1_main.wav" key=68 root=68 vel=66..99 start=156 gain=12.456341 rr=26:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3C_hit_v3_rr2_main.wav" key=68 root=68 vel=66..99 start=155 gain=14.09714 rr=26:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3C_hit_v5_rr1_main.wav" key=68 root=68 vel=100..127 start=151 gain=6.690771 rr=27:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani3C_hit_v5_rr2_main.wav" key=68 root=68 vel=100..127 start=160 gain=6.844922 rr=27:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani4A_hit_v2_rr1_main.wav" key=69 root=69 vel=0..65 start=384 gain=23.172115 rr=28:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani4A_hit_v2_rr2_main.wav" key=69 root=69 vel=0..65 start=380 gain=21.383436 rr=28:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani4A_hit_v3_rr1_main.wav" key=69 root=69 vel=66..99 start=398 gain=14.92372 rr=29:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani4A_hit_v3_rr2_main.wav" key=69 root=69 vel=66..99 start=389 gain=16.111923 rr=29:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani4A_hit_v5_rr1_main.wav" key=69 root=69 vel=100..127 start=386 gain=5.458819 rr=30:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani4A_hit_v5_rr2_main.wav" key=69 root=69 vel=100..127 start=384 gain=6.317714 rr=30:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5A_hit_v2_rr1_main.wav" key=70 root=70 vel=0..65 start=32 gain=19.956781 rr=31:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5A_hit_v2_rr2_main.wav" key=70 root=70 vel=0..65 start=379 gain=23.03906 rr=31:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5A_hit_v3_rr1_main.wav" key=70 root=70 vel=66..99 start=379 gain=9.998427 rr=32:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5A_hit_v3_rr2_main.wav" key=70 root=70 vel=66..99 start=392 gain=13.136951 rr=32:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5A_hit_v5_rr1_main.wav" key=70 root=70 vel=100..127 start=248 gain=6.143592 rr=33:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5A_hit_v5_rr2_main.wav" key=70 root=70 vel=100..127 start=391 gain=10.270507 rr=33:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5B_hit_v2_rr1_main.wav" key=71 root=71 vel=0..65 start=44 gain=30.471899 rr=34:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5B_hit_v2_rr2_main.wav" key=71 root=71 vel=0..65 start=377 gain=30.147099 rr=34:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5B_hit_v3_rr1_main.wav" key=71 root=71 vel=66..99 start=265 gain=15.999295 rr=35:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5B_hit_v3_rr2_main.wav" key=71 root=71 vel=66..99 start=381 gain=13.464399 rr=35:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5B_hit_v5_rr1_main.wav" key=71 root=71 vel=100..127 start=283 gain=3.967313 rr=36:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani5B_hit_v5_rr2_main.wav" key=71 root=71 vel=100..127 start=382 gain=7.090883 rr=36:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7G_hit_v2_rr1_main.wav" key=72 root=72 vel=0..65 start=308 gain=25.288166 rr=37:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7G_hit_v2_rr2_main.wav" key=72 root=72 vel=0..65 start=266 gain=26.817835 rr=37:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7G_hit_v3_rr1_main.wav" key=72 root=72 vel=66..99 start=406 gain=18.999422 rr=38:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7G_hit_v3_rr2_main.wav" key=72 root=72 vel=66..99 start=276 gain=16.93277 rr=38:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7G_hit_v5_rr1_main.wav" key=72 root=72 vel=100..127 start=335 gain=3.277056 rr=39:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7G_hit_v5_rr2_main.wav" key=72 root=72 vel=100..127 start=305 gain=6.616705 rr=39:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7F_hit_v2_rr1_main.wav" key=73 root=73 vel=0..65 start=287 gain=22.024017 rr=40:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7F_hit_v2_rr2_main.wav" key=73 root=73 vel=0..65 start=269 gain=24.804008 rr=40:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7F_hit_v3_rr1_main.wav" key=73 root=73 vel=66..99 start=247 gain=18.90749 rr=41:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7F_hit_v3_rr2_main.wav" key=73 root=73 vel=66..99 start=346 gain=18.598618 rr=41:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7F_hit_v5_rr1_main.wav" key=73 root=73 vel=100..127 start=324 gain=5.903855 rr=42:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7F_hit_v5_rr2_main.wav" key=73 root=73 vel=100..127 start=386 gain=3.975721 rr=42:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7E_hit_v2_rr1_main.wav" key=74 root=74 vel=0..65 start=321 gain=16.737646 rr=43:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7E_hit_v2_rr2_main.wav" key=74 root=74 vel=0..65 start=290 gain=18.476786 rr=43:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7E_hit_v3_rr1_main.wav" key=74 root=74 vel=66..99 start=335 gain=10.706645 rr=44:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7E_hit_v3_rr2_main.wav" key=74 root=74 vel=66..99 start=343 gain=14.509814 rr=44:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7E_hit_v5_rr1_main.wav" key=74 root=74 vel=100..127 start=291 gain=9.582114 rr=45:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7E_hit_v5_rr2_main.wav" key=74 root=74 vel=100..127 start=421 gain=7.312617 rr=45:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7D_hit_v2_rr1_main.wav" key=75 root=75 vel=0..65 start=257 gain=18.91929 rr=46:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7D_hit_v2_rr2_main.wav" key=75 root=75 vel=0..65 start=302 gain=17.748028 rr=46:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7D_hit_v3_rr1_main.wav" key=75 root=75 vel=66..99 start=277 gain=13.182561 rr=47:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7D_hit_v3_rr2_main.wav" key=75 root=75 vel=66..99 start=301 gain=14.746974 rr=47:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7D_hit_v5_rr1_main.wav" key=75 root=75 vel=100..127 start=307 gain=7.298781 rr=48:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7D_hit_v5_rr2_main.wav" key=75 root=75 vel=100..127 start=262 gain=7.322461 rr=48:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7C_hit_v2_rr1_main.wav" key=76 root=76 vel=0..65 start=364 gain=17.100105 rr=49:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7C_hit_v2_rr2_main.wav" key=76 root=76 vel=0..65 start=412 gain=9.676458 rr=49:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7C_hit_v3_rr1_main.wav" key=76 root=76 vel=66..99 start=360 gain=11.956376 rr=50:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7C_hit_v3_rr2_main.wav" key=76 root=76 vel=66..99 start=304 gain=15.102861 rr=50:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7C_hit_v5_rr1_main.wav" key=76 root=76 vel=100..127 start=295 gain=10.53222 rr=51:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7C_hit_v5_rr2_main.wav" key=76 root=76 vel=100..127 start=308 gain=10.071181 rr=51:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7B_hit_v2_rr1_main.wav" key=77 root=77 vel=0..65 start=209 gain=26.231281 rr=52:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7B_hit_v2_rr2_main.wav" key=77 root=77 vel=0..65 start=291 gain=29.788296 rr=52:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7B_hit_v3_rr1_main.wav" key=77 root=77 vel=66..99 start=235 gain=20.565725 rr=53:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7B_hit_v3_rr2_main.wav" key=77 root=77 vel=66..99 start=270 gain=14.771489 rr=53:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7B_hit_v5_rr1_main.wav" key=77 root=77 vel=100..127 start=299 gain=5.626338 rr=54:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7B_hit_v5_rr2_main.wav" key=77 root=77 vel=100..127 start=287 gain=4.06233 rr=54:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7A_hit_v2_rr1_main.wav" key=78 root=78 vel=0..65 start=337 gain=30.306368 rr=55:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7A_hit_v2_rr2_main.wav" key=78 root=78 vel=0..65 start=235 gain=25.905605 rr=55:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7A_hit_v3_rr1_main.wav" key=78 root=78 vel=66..99 start=282 gain=13.925373 rr=56:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7A_hit_v3_rr2_main.wav" key=78 root=78 vel=66..99 start=280 gain=17.00076 rr=56:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7A_hit_v5_rr1_main.wav" key=78 root=78 vel=100..127 start=255 gain=4.869482 rr=57:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani7A_hit_v5_rr2_main.wav" key=78 root=78 vel=100..127 start=266 gain=5.804525 rr=57:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6J_hit_v2_rr1_main.wav" key=79 root=79 vel=0..65 start=202 gain=23.494476 rr=58:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6J_hit_v2_rr2_main.wav" key=79 root=79 vel=0..65 start=217 gain=23.10981 rr=58:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6J_hit_v3_rr1_main.wav" key=79 root=79 vel=66..99 start=293 gain=16.123903 rr=59:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6J_hit_v3_rr2_main.wav" key=79 root=79 vel=66..99 start=287 gain=13.942539 rr=59:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6J_hit_v5_rr1_main.wav" key=79 root=79 vel=100..127 start=321 gain=5.850752 rr=60:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6J_hit_v5_rr2_main.wav" key=79 root=79 vel=100..127 start=359 gain=5.96206 rr=60:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6I_hit_v2_rr1_main.wav" key=80 root=80 vel=0..65 start=279 gain=26.17066 rr=61:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6I_hit_v2_rr2_main.wav" key=80 root=80 vel=0..65 start=341 gain=25.986153 rr=61:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6I_hit_v3_rr1_main.wav" key=80 root=80 vel=66..99 start=283 gain=11.229702 rr=62:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6I_hit_v3_rr2_main.wav" key=80 root=80 vel=66..99 start=253 gain=15.389425 rr=62:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6I_hit_v5_rr1_main.wav" key=80 root=80 vel=100..127 start=395 gain=5.864939 rr=63:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6I_hit_v5_rr2_main.wav" key=80 root=80 vel=100..127 start=385 gain=6.854401 rr=63:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6H_hit_v2_rr1_main.wav" key=81 root=81 vel=0..65 start=430 gain=22.446539 rr=64:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6H_hit_v2_rr2_main.wav" key=81 root=81 vel=0..65 gain=24.65939 rr=64:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6H_hit_v3_rr1_main.wav" key=81 root=81 vel=66..99 start=341 gain=10.415475 rr=65:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6H_hit_v3_rr2_main.wav" key=81 root=81 vel=66..99 start=312 gain=11.924237 rr=65:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6H_hit_v5_rr1_main.wav" key=81 root=81 vel=100..127 start=296 gain=7.087102 rr=66:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6H_hit_v5_rr2_main.wav" key=81 root=81 vel=100..127 start=272 gain=8.493406 rr=66:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6G_hit_v2_rr1_main.wav" key=82 root=82 vel=0..65 start=307 gain=20.014532 rr=67:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6G_hit_v2_rr2_main.wav" key=82 root=82 vel=0..65 start=293 gain=25.422562 rr=67:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6G_hit_v3_rr1_main.wav" key=82 root=82 vel=66..99 start=266 gain=17.082558 rr=68:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6G_hit_v3_rr2_main.wav" key=82 root=82 vel=66..99 start=354 gain=18.088997 rr=68:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6G_hit_v5_rr1_main.wav" key=82 root=82 vel=100..127 start=427 gain=4.112682 rr=69:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6G_hit_v5_rr2_main.wav" key=82 root=82 vel=100..127 start=320 gain=6.625134 rr=69:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6F_hit_v2_rr1_main.wav" key=83 root=83 vel=0..65 start=257 gain=20.511236 rr=70:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6F_hit_v2_rr2_main.wav" key=83 root=83 vel=0..65 start=253 gain=20.869135 rr=70:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6F_hit_v3_rr1_main.wav" key=83 root=83 vel=66..99 start=328 gain=11.656381 rr=71:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6F_hit_v3_rr2_main.wav" key=83 root=83 vel=66..99 start=331 gain=12.97284 rr=71:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6F_hit_v5_rr1_main.wav" key=83 root=83 vel=100..127 start=291 gain=6.733278 rr=72:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6F_hit_v5_rr2_main.wav" key=83 root=83 vel=100..127 start=336 gain=8.49951 rr=72:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6E_hit_v2_rr1_main.wav" key=84 root=84 vel=0..65 start=298 gain=18.577042 rr=73:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6E_hit_v2_rr2_main.wav" key=84 root=84 vel=0..65 start=314 gain=18.75676 rr=73:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6E_hit_v3_rr1_main.wav" key=84 root=84 vel=66..99 start=329 gain=12.309936 rr=74:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6E_hit_v3_rr2_main.wav" key=84 root=84 vel=66..99 start=322 gain=20.68878 rr=74:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6E_hit_v5_rr1_main.wav" key=84 root=84 vel=100..127 start=297 gain=6.94946 rr=75:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6E_hit_v5_rr2_main.wav" key=84 root=84 vel=100..127 start=284 gain=6.197983 rr=75:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6D_hit_v2_rr1_main.wav" key=85 root=85 vel=0..65 start=333 gain=19.673807 rr=76:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6D_hit_v2_rr2_main.wav" key=85 root=85 vel=0..65 start=63 gain=20.295645 rr=76:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6D_hit_v3_rr1_main.wav" key=85 root=85 vel=66..99 gain=13.667766 rr=77:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6D_hit_v3_rr2_main.wav" key=85 root=85 vel=66..99 start=111 gain=16.076935 rr=77:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6D_hit_v5_rr1_main.wav" key=85 root=85 vel=100..127 start=184 gain=6.002593 rr=78:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6D_hit_v5_rr2_main.wav" key=85 root=85 vel=100..127 start=31 gain=7.10697 rr=78:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6C_hit_v2_rr1_main.wav" key=86 root=86 vel=0..65 start=293 gain=20.778528 rr=79:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6C_hit_v2_rr2_main.wav" key=86 root=86 vel=0..65 start=290 gain=21.264565 rr=79:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6C_hit_v3_rr1_main.wav" key=86 root=86 vel=66..99 start=262 gain=15.331914 rr=80:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6C_hit_v3_rr2_main.wav" key=86 root=86 vel=66..99 start=266 gain=13.900223 rr=80:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6C_hit_v5_rr1_main.wav" key=86 root=86 vel=100..127 start=301 gain=6.006739 rr=81:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6C_hit_v5_rr2_main.wav" key=86 root=86 vel=100..127 start=290 gain=6.83094 rr=81:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6B_hit_v2_rr1_main.wav" key=87 root=87 vel=0..65 start=268 gain=18.474161 rr=82:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6B_hit_v2_rr2_main.wav" key=87 root=87 vel=0..65 start=280 gain=20.397726 rr=82:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6B_hit_v3_rr1_main.wav" key=87 root=87 vel=66..99 start=301 gain=14.698308 rr=83:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6B_hit_v3_rr2_main.wav" key=87 root=87 vel=66..99 start=290 gain=14.713521 rr=83:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6B_hit_v5_rr1_main.wav" key=87 root=87 vel=100..127 start=335 gain=6.557713 rr=84:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6B_hit_v5_rr2_main.wav" key=87 root=87 vel=100..127 start=263 gain=6.849675 rr=84:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6A_hit_v2_rr1_main.wav" key=88 root=88 vel=0..65 start=368 gain=17.231789 rr=85:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6A_hit_v2_rr2_main.wav" key=88 root=88 vel=0..65 start=553 gain=20.037584 rr=85:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6A_hit_v3_rr1_main.wav" key=88 root=88 vel=66..99 start=338 gain=15.594644 rr=86:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6A_hit_v3_rr2_main.wav" key=88 root=88 vel=66..99 start=336 gain=12.042983 rr=86:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6A_hit_v5_rr1_main.wav" key=88 root=88 vel=100..127 start=257 gain=7.602554 rr=87:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani6A_hit_v5_rr2_main.wav" key=88 root=88 vel=100..127 start=371 gain=7.184949 rr=87:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8A_hit_v2_rr1_main.wav" key=89 root=89 vel=0..65 start=182 gain=20.90821 rr=88:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8A_hit_v2_rr2_main.wav" key=89 root=89 vel=0..65 start=308 gain=24.700382 rr=88:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8A_hit_v2_rr3_main.wav" key=89 root=89 vel=0..65 start=351 gain=25.32896 rr=88:2
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8A_hit_v3_rr1_main.wav" key=89 root=89 vel=66..99 start=323 gain=13.401741
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8A_hit_v5_rr1_main.wav" key=89 root=89 vel=100..127 start=239 gain=4.917724 rr=89:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8A_hit_v5_rr2_main.wav" key=89 root=89 vel=100..127 start=244 gain=5.625628 rr=89:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8E_hit_v2_rr1_main.wav" key=90 root=90 vel=0..65 start=74 gain=17.660122 rr=90:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8E_hit_v2_rr2_main.wav" key=90 root=90 vel=0..65 start=177 gain=18.801247 rr=90:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8E_hit_v3_rr1_main.wav" key=90 root=90 vel=66..99 start=222 gain=13.154307 rr=91:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8E_hit_v3_rr2_main.wav" key=90 root=90 vel=66..99 start=221 gain=12.853024 rr=91:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8E_hit_v5_rr1_main.wav" key=90 root=90 vel=100..127 start=262 gain=6.61535 rr=92:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8E_hit_v5_rr2_main.wav" key=90 root=90 vel=100..127 start=217 gain=9.196297 rr=92:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8B_hit_v2_rr1_main.wav" key=91 root=91 vel=0..65 start=305 gain=13.827859 rr=93:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8B_hit_v2_rr2_main.wav" key=91 root=91 vel=0..65 start=239 gain=19.011246 rr=93:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8B_hit_v3_rr1_main.wav" key=91 root=91 vel=66..99 start=327 gain=14.799454 rr=94:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8B_hit_v3_rr2_main.wav" key=91 root=91 vel=66..99 start=269 gain=10.603986 rr=94:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8B_hit_v5_rr1_main.wav" key=91 root=91 vel=100..127 start=267 gain=9.353651 rr=95:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8B_hit_v5_rr2_main.wav" key=91 root=91 vel=100..127 start=245 gain=8.54417 rr=95:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8C_hit_v2_rr1_main.wav" key=92 root=92 vel=0..65 start=294 gain=17.377977 rr=96:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8C_hit_v2_rr2_main.wav" key=92 root=92 vel=0..65 start=296 gain=17.580944 rr=96:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8C_hit_v3_rr1_main.wav" key=92 root=92 vel=66..99 start=288 gain=14.452196 rr=97:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8C_hit_v3_rr2_main.wav" key=92 root=92 vel=66..99 start=283 gain=15.5417 rr=97:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8C_hit_v5_rr1_main.wav" key=92 root=92 vel=100..127 start=288 gain=5.812786 rr=98:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8C_hit_v5_rr2_main.wav" key=92 root=92 vel=100..127 start=244 gain=8.608073 rr=98:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8D_hit_v2_rr1_main.wav" key=93 root=93 vel=0..65 start=301 gain=13.712211 rr=99:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8D_hit_v2_rr2_main.wav" key=93 root=93 vel=0..65 start=302 gain=22.20891 rr=99:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8D_hit_v3_rr1_main.wav" key=93 root=93 vel=66..99 start=479 gain=17.065664 rr=100:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8D_hit_v3_rr2_main.wav" key=93 root=93 vel=66..99 start=292 gain=11.061545 rr=100:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8D_hit_v5_rr1_main.wav" key=93 root=93 vel=100..127 start=323 gain=7.338389 rr=101:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Timpani 2/Hit/Timpani8D_hit_v5_rr2_main.wav" key=93 root=93 vel=100..127 start=286 gain=8.549898 rr=101:1

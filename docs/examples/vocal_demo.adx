@@ -1,0 +1,170 @@
+# phase_19.md: Needs a voicebank to sound: set Preferences > Paths > Default voicebank (docs/vocal.md).
+# (tools/packs/build_vocal.py)
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 100
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Voice]
+INSTRUMENT=voice
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM level=-8.12
+PARAM gender=0
+PARAM breathiness=50
+PARAM peakCompression=86
+PARAM vibrato.depth=25
+PARAM vibrato.rate=5.5
+PARAM vibrato.delay=0.3
+
+[CHANNEL Glass Pluck]
+INSTRUMENT=wavetable
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM table=2
+PARAM position=0.7
+PARAM env.attack=0.001
+PARAM env.decay=0.25
+PARAM env.sustain=0
+PARAM env.release=0.3
+PARAM filter.type=1
+PARAM filter.cutoff=1500
+PARAM filter.envAmount=4.8
+PARAM filterEnv.decay=0.2
+PARAM filterEnv.sustain=0
+
+[CHANNEL Harmony Third/lead]
+INSTRUMENT=voice
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=0.613762
+PAN=0
+PARAM level=-8.12
+PARAM gender=0
+PARAM breathiness=50
+PARAM peakCompression=86
+PARAM vibrato.depth=25
+PARAM vibrato.rate=5.5
+PARAM vibrato.delay=0.3
+
+[CHANNEL Harmony Third/third]
+INSTRUMENT=voice
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=0.38725764
+PAN=0
+PITCH=400
+PARAM level=-8.12
+PARAM gender=0
+PARAM breathiness=50
+PARAM peakCompression=86
+PARAM vibrato.depth=25
+PARAM vibrato.rate=5.5
+PARAM vibrato.delay=0.3
+
+[PATTERN Voice 1a]
+LENGTH=8:0:0
+NOTES Voice
+  C4 0:0:0 0:0:3720 104
+  D4 0:1:0 0:0:3720 104
+  E4 0:2:0 0:1:3720 104
+  G4 1:0:0 0:0:3720 104
+  E4 1:1:0 0:0:3720 104
+  D4 1:2:0 0:1:3720 104
+  C4 2:0:0 0:0:3720 104
+  D4 2:1:0 0:0:3720 104
+  E4 2:2:0 0:1:3720 104
+  G4 3:0:0 0:0:3720 104
+  E4 3:1:0 0:0:3720 104
+  D4 3:2:0 0:1:3720 104
+  C4 4:0:0 0:0:3720 104
+  D4 4:1:0 0:0:3720 104
+  E4 4:2:0 0:1:3720 104
+  G4 5:0:0 0:0:3720 104
+  E4 5:1:0 0:0:3720 104
+  D4 5:2:0 0:1:3720 104
+  C4 6:0:0 0:0:3720 104
+  D4 6:1:0 0:0:3720 104
+  E4 6:2:0 0:1:3720 104
+  G4 7:0:0 0:0:3720 104
+  E4 7:1:0 0:0:3720 104
+  D4 7:2:0 0:1:3720 104
+
+[PATTERN Harmony Third 2a]
+LENGTH=4:0:0
+NOTES "Harmony Third/lead"
+  C4 0:0:0 0:1:3720 104
+  E4 0:2:0 0:1:3720 104
+  C4 1:0:0 0:1:3720 104
+  E4 1:2:0 0:1:3720 104
+  C4 2:0:0 0:1:3720 104
+  E4 2:2:0 0:1:3720 104
+  C4 3:0:0 0:1:3720 104
+  E4 3:2:0 0:1:3720 104
+NOTES "Harmony Third/third"
+  C4 0:0:0 0:1:3720 104
+  E4 0:2:0 0:1:3720 104
+  C4 1:0:0 0:1:3720 104
+  E4 1:2:0 0:1:3720 104
+  C4 2:0:0 0:1:3720 104
+  E4 2:2:0 0:1:3720 104
+  C4 3:0:0 0:1:3720 104
+  E4 3:2:0 0:1:3720 104
+
+[PATTERN Glass Pluck 3a]
+LENGTH=8:0:0
+NOTES "Glass Pluck"
+  C4 0:0:0 0:0:840 104
+  G4 0:0:960 0:0:840 104
+  C5 0:0:1920 0:0:840 104
+  G4 0:0:2880 0:0:840 104
+  C4 1:0:0 0:0:840 104
+  G4 1:0:960 0:0:840 104
+  C5 1:0:1920 0:0:840 104
+  G4 1:0:2880 0:0:840 104
+  C4 2:0:0 0:0:840 104
+  G4 2:0:960 0:0:840 104
+  C5 2:0:1920 0:0:840 104
+  G4 2:0:2880 0:0:840 104
+  C4 3:0:0 0:0:840 104
+  G4 3:0:960 0:0:840 104
+  C5 3:0:1920 0:0:840 104
+  G4 3:0:2880 0:0:840 104
+  C4 4:0:0 0:0:840 104
+  G4 4:0:960 0:0:840 104
+  C5 4:0:1920 0:0:840 104
+  G4 4:0:2880 0:0:840 104
+  C4 5:0:0 0:0:840 104
+  G4 5:0:960 0:0:840 104
+  C5 5:0:1920 0:0:840 104
+  G4 5:0:2880 0:0:840 104
+  C4 6:0:0 0:0:840 104
+  G4 6:0:960 0:0:840 104
+  C5 6:0:1920 0:0:840 104
+  G4 6:0:2880 0:0:840 104
+  C4 7:0:0 0:0:840 104
+  G4 7:0:960 0:0:840 104
+  C5 7:0:1920 0:0:840 104
+  G4 7:0:2880 0:0:840 104
+
+[PLAYLIST]
+TRACK 1 name="Voice 1a"
+  PATTERN "Voice 1a" 0:0:0
+TRACK 2 name="Harmony Third 2a"
+  PATTERN "Harmony Third 2a" 4:0:0
+TRACK 3 name="Glass Pluck 3a"
+  PATTERN "Glass Pluck 3a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Harmony Third"
+ROUTE insert.2 -> insert.1

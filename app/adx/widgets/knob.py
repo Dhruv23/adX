@@ -11,7 +11,7 @@ from __future__ import annotations
 import math
 from collections.abc import Callable
 
-from PySide6.QtCore import QPoint, QPointF, QRectF, Qt, Signal
+from PySide6.QtCore import QPoint, QRectF, Qt, Signal
 from PySide6.QtGui import (
     QColor,
     QContextMenuEvent,
@@ -23,10 +23,8 @@ from PySide6.QtGui import (
 )
 from PySide6.QtWidgets import QToolTip, QWidget
 
-from adx.theme.tokens import DARK, Theme
-
-#: The knob's arc: 270 degrees, starting at the bottom left.
-_START, _SWEEP = 225.0, -270.0
+from adx.theme.tokens import Theme, active
+from adx.widgets.faces import paint_knob
 
 
 def plain(value: float) -> str:
@@ -64,7 +62,7 @@ class Knob(QWidget):
         self.automation_color: str | None = None
         self._value = max(minimum, min(maximum, value))
         self._drag_y: float | None = None
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self.setMinimumSize(36, 44)
         self._update_tooltip()
 
@@ -114,17 +112,7 @@ class Knob(QWidget):
         if self.automation_color:
             painter.setPen(QPen(QColor(self.automation_color), 2))
             painter.drawEllipse(rect.adjusted(-2, -2, 2, 2))
-        painter.setPen(QPen(QColor(theme.raised), 4))
-        painter.drawArc(rect, int(_START * 16), int(_SWEEP * 16))
-        painter.setPen(QPen(QColor(theme.accent), 4))
-        painter.drawArc(rect, int(_START * 16), int(_SWEEP * self.fraction() * 16))
-        angle = math.radians(_START + _SWEEP * self.fraction())
-        center = rect.center()
-        tip = QPointF(
-            center.x() + math.cos(angle) * size * 0.38, center.y() - math.sin(angle) * size * 0.38
-        )
-        painter.setPen(QPen(QColor(theme.text), 2))
-        painter.drawLine(center, tip)
+        paint_knob(painter, theme, rect, self.fraction())
         painter.setPen(QColor(theme.text_dim))
         painter.drawText(
             QRectF(0, self.height() - 12, self.width(), 12),

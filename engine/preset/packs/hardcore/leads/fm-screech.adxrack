@@ -1,0 +1,32 @@
+# phase_15.md: FM Screech.
+[RACK]
+NAME="FM Screech"
+PACK=hardcore
+CATEGORY=Lead
+TAGS=screech, fm
+TEMPO_HINT=157
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER fm]
+TYPE=fm
+KEYS=0..127
+PARAM algorithm=1
+PARAM feedback=0.6
+PARAM op1.sustain=1
+PARAM op2.ratio=1.5
+PARAM op2.level=0.7
+PARAM op2.sustain=0.8
+PARAM lfo1.rate=20
+PARAM mod.1.source=3
+PARAM mod.1.dest=1
+PARAM mod.1.amount=0.004
+PARAM mod.2.source=1
+PARAM mod.2.dest=14
+PARAM mod.2.amount=0.3
+PARAM voice.mode=2
+
+[CHAIN]
+SLOT Clipper mode=1 drive=12
+SLOT FormantFilter vowelA=0 vowelB=1 lfoRate=6 lfoDepth=1 set=1
+SLOT ParametricEq output=-0.60

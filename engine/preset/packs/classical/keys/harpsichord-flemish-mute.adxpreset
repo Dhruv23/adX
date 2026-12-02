@@ -1,0 +1,72 @@
+# phase_16.md: Harpsichord Flemish Mute. Mute.
+[PRESET]
+NAME="Harpsichord Flemish Mute"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, mute, sampled
+ROOT_HINT=G#3
+FALLBACK="classical/Harpsichord Flemish (Synth)"
+
+[PARAMS]
+gain=8.25
+env.release=0.3
+velocity=0
+
+[ZONES]
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#0_rr1.wav" key=29..31 root=30 vel=0..127
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_G#0_rr1.wav" key=32..33 root=32 vel=0..127 gain=-1
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_A#0_rr1.wav" key=34..35 root=34 vel=0..127 gain=-0.833716
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C1_rr1.wav" key=36..37 root=36 vel=0..127 gain=-1.678825
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_D1_rr1.wav" key=38..39 root=38 vel=0..127 gain=0.959243
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_E1_rr1.wav" key=40..41 root=40 vel=0..127 gain=-0.377911
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#1_rr1.wav" key=42..43 root=42 vel=0..127 gain=1.321421
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_G#1_rr1.wav" key=44..45 root=44 vel=0..127 gain=-1.260208
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_A#1_rr1.wav" key=46..47 root=46 vel=0..127 gain=1.192018
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C2_rr1.wav" key=48..49 root=48 vel=0..127 gain=-0.020009
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_D2_rr1.wav" key=50..51 root=50 vel=0..127 gain=-0.005354
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_E2_rr1.wav" key=52..53 root=52 vel=0..127 gain=-1.094769
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#2_rr1.wav" key=54..55 root=54 vel=0..127 gain=0.914362
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_G#2_rr1.wav" key=56..57 root=56 vel=0..127 gain=-3.44971
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_A#2_rr1.wav" key=58..59 root=58 vel=0..127 gain=0.746479
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C3_rr1.wav" key=60..61 root=60 vel=0..127 gain=0.249869
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_D3_rr1.wav" key=62..63 root=62 vel=0..127 gain=1.471717
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_E3_rr1.wav" key=64..65 root=64 vel=0..127 gain=0.36081
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#3_rr1.wav" key=66..67 root=66 vel=0..127 gain=-0.214264
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_G#3_rr1.wav" key=68..69 root=68 vel=0..127 gain=1.045983
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_A#3_rr1.wav" key=70..71 root=70 vel=0..127 gain=-3.525179
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C4_rr1.wav" key=72..73 root=72 vel=0..127 gain=-0.405517
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_D4_rr1.wav" key=74..75 root=74 vel=0..127 gain=1.50265
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_E4_rr1.wav" key=76..77 root=76 vel=0..127 gain=-2.214084
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#4_rr1.wav" key=78..79 root=78 vel=0..127 gain=1.008326
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_G#4_rr1.wav" key=80..81 root=80 vel=0..127 gain=-1.018973
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_A#4_rr1.wav" key=82..83 root=82 vel=0..127 gain=1.399631
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C5_rr1.wav" key=84 root=84 vel=0..127 gain=1.61504
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_F#0_rr1.wav" key=29..31 root=30 vel=0..127 gain=-10.495188 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_G#0_rr1.wav" key=32..33 root=32 vel=0..127 gain=-8.751329 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_A#0_rr1.wav" key=34..35 root=34 vel=0..127 gain=-0.372917 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_C1_rr1.wav" key=36..37 root=36 vel=0..127 gain=-9.463015 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_D1_rr1.wav" key=38..39 root=38 vel=0..127 gain=-12.130761 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_E1_rr1.wav" key=40..41 root=40 vel=0..127 gain=-7.178192 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_F#1_rr1.wav" key=42..43 root=42 vel=0..127 gain=2.15199 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_G#1_rr1.wav" key=44..45 root=44 vel=0..127 gain=-13.913081 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_A#1_rr1.wav" key=46..47 root=46 vel=0..127 gain=-7.248428 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_C2_rr1.wav" key=48..49 root=48 vel=0..127 gain=0.773957 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_D2_rr1.wav" key=50..51 root=50 vel=0..127 gain=-7.830748 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_E2_rr1.wav" key=52..53 root=52 vel=0..127 gain=-8.490645 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_F#2_rr1.wav" key=54..55 root=54 vel=0..127 start=160 gain=-10.831394 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_G#2_rr1.wav" key=56..57 root=56 vel=0..127 gain=-10.667571 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_A#2_rr1.wav" key=58..59 root=58 vel=0..127 gain=-2.283912 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_C3_rr1.wav" key=60..61 root=60 vel=0..127 gain=-8.60291 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_D3_rr1.wav" key=62..63 root=62 vel=0..127 gain=0.193175 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_E3_rr1.wav" key=64..65 root=64 vel=0..127 gain=-7.697378 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_F#3_rr1.wav" key=66..67 root=66 vel=0..127 start=223 gain=-12.084764 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_G#3_rr1.wav" key=68..69 root=68 vel=0..127 gain=-7.11067 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_A#3_rr1.wav" key=70..71 root=70 vel=0..127 gain=-5.503689 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_C4_rr1.wav" key=72..73 root=72 vel=0..127 start=284 gain=-10.518631 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_D4_rr1.wav" key=74..75 root=74 vel=0..127 gain=-7.505142 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_E4_rr1.wav" key=76..77 root=76 vel=0..127 start=383 gain=-8.270283 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_F#4_rr1.wav" key=78..79 root=78 vel=0..127 start=272 gain=-8.266328 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_G#4_rr1.wav" key=80..81 root=80 vel=0..127 gain=-3.59494 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_A#4_rr1.wav" key=82..83 root=82 vel=0..127 gain=-8.502373 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, Flemish/Releases/Low/HarpsiRH_LowRel_Far_C5_rr1.wav" key=84 root=84 vel=0..127 gain=-10.551577 trigger=release

@@ -1,0 +1,22 @@
+# phase_14.md: Acoustic Strum.
+[RACK]
+NAME="Acoustic Strum"
+PACK=hyperpop
+CATEGORY=Guitar
+TAGS=acoustic, strum
+ROOT_HINT=E3
+VERSION=1
+
+[LAYER gtr]
+TYPE=physical
+KEYS=0..127
+GAIN=-10.71
+PARAM model=0
+PARAM string.decay=3
+PARAM string.brightness=0.55
+PARAM exciter.position=0.2
+PARAM body.type=1
+PARAM body.mix=0.8
+
+[CHAIN]
+SLOT Convolution ir="../irs/body-acoustic-guitar.wav" gain=0 mix=0.5

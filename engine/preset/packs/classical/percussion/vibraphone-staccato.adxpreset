@@ -1,0 +1,38 @@
+# phase_16.md: Vibraphone Staccato. Staccato.
+[PRESET]
+NAME="Vibraphone Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, staccato, sampled
+ROOT_HINT=A#4
+FALLBACK="classical/Vibraphone (Synth)"
+
+[PARAMS]
+gain=-3.09
+env.attack=0.004
+env.release=10
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_F2_v2_rr1_Main.wav" key=53..55 root=53 vel=0..83 start=111 gain=15.276129 tune=-4.0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_F2_v3_rr1_Main.wav" key=53..55 root=53 vel=84..127 start=100 gain=6.83434
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_A2_v2_rr1_Main.wav" key=56..58 root=57 vel=0..83 start=111 gain=12.651582
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_A2_v3_rr1_Main.wav" key=56..58 root=57 vel=84..127 start=111 gain=4.208335
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_C3_v2_rr1_Main.wav" key=59..62 root=60 vel=0..83 start=114 gain=17.606842
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_C3_v3_rr1_Main.wav" key=59..62 root=60 vel=84..127 start=114 gain=6.850434
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_E3_v2_rr1_Main.wav" key=63..65 root=64 vel=0..83 start=115 gain=13.662226
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_E3_v3_rr1_Main.wav" key=63..65 root=64 vel=84..127 start=118 gain=9.723325
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_G3_v2_rr1_Main.wav" key=66..69 root=67 vel=0..83 start=115 gain=18.367151
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_G3_v3_rr1_Main.wav" key=66..69 root=67 vel=84..127 start=110 gain=10.651992
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_B3_v2_rr1_Main.wav" key=70..72 root=71 vel=0..83 start=115 gain=14.935447
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_B3_v3_rr1_Main.wav" key=70..72 root=71 vel=84..127 start=111 gain=7.867626
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_D4_v2_rr1_Main.wav" key=73..75 root=74 vel=0..83 start=115 gain=11.749742
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_D4_v3_rr1_Main.wav" key=73..75 root=74 vel=84..127 start=109 gain=4.157508
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_F4_v2_rr1_Main.wav" key=76..79 root=77 vel=0..83 start=105 gain=18.13146
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_F4_v3_rr1_Main.wav" key=76..79 root=77 vel=84..127 start=98 gain=6.181621
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_A4_v2_rr1_Main.wav" key=80..82 root=81 vel=0..83 start=96 gain=16.835732
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_A4_v3_rr1_Main.wav" key=80..82 root=81 vel=84..127 start=93 gain=9.80413
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_C5_v2_rr1_Main.wav" key=83..86 root=84 vel=0..83 start=91 gain=13.757376
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_C5_v3_rr1_Main.wav" key=83..86 root=84 vel=84..127 start=88 gain=6.30105
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_E5_v2_rr1_Main.wav" key=87..89 root=88 vel=0..83 start=80 gain=12.716727
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Hard Mallets/Vibes_hard_E5_v3_rr1_Main.wav" key=87..89 root=88 vel=84..127 start=82 gain=5.005945

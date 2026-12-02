@@ -1,0 +1,24 @@
+# phase_16.md: Violin Solo (Synth). The fallback.
+[PRESET]
+NAME="Violin Solo (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, synthesized
+ROOT_HINT=D#5
+
+[PARAMS]
+level=-21.49
+model=1
+bow.pressure=0.5
+bow.speed=0.6
+body.type=2
+body.mix=0.5
+env.attack=0.08
+env.sustain=1
+env.release=0.4
+lfo1.rate=5.5
+lfo1.delay=0.35
+mod.1.source=3
+mod.1.dest=1
+mod.1.amount=0.0025

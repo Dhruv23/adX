@@ -1,0 +1,23 @@
+# phase_18.md: Time-Stretch Smear. Grains of a saw tone, not a break render, so it plays anywhere; drop a break on the channel to smear it.
+[RACK]
+NAME="Time-Stretch Smear"
+PACK=breakcore
+CATEGORY=FX/Texture
+TAGS=granular, stretch, smear
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER grains]
+TYPE=granular
+KEYS=0..127
+PARAM source=2
+PARAM size=60
+PARAM scan=0.05
+PARAM density=60
+PARAM spray=0.1
+PARAM env.sustain=1
+PARAM level=0
+
+[CHAIN]
+SLOT Bitcrush bits=12 mix=0.4
+SLOT ParametricEq output=-2.50

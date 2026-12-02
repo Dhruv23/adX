@@ -1,0 +1,80 @@
+# phase_16.md: Sousaphone Staccato. Staccato. VSCO's tuba, brighter EQ in the band templates.
+[PRESET]
+NAME="Sousaphone Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Brass
+TAGS=band, staccato, sampled
+ROOT_HINT=G#2
+FALLBACK="classical/Sousaphone (Synth)"
+
+[PARAMS]
+gain=9.18
+env.attack=0.001
+env.release=3
+
+[ZONES]
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#0_v1_rr1_Sum.wav" key=29..36 root=34 vel=0..62 gain=18 rr=1:0 tune=-5.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#1_v1_rr1_Sum.wav" key=44..47 root=46 vel=0..62 gain=18 rr=2:0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#2_v1_rr1_Sum.wav" key=56..59 root=58 vel=0..62 gain=18 rr=3:0 tune=8.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D#1_v1_rr1_Sum.wav" key=37..39 root=39 vel=0..62 gain=18 rr=4:0 tune=14.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D2_v1_rr1_Sum.wav" key=48..51 root=50 vel=0..62 gain=18 rr=5:0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D3_v1_rr1_Sum.wav" key=60..62 root=62 vel=0..62 gain=18 rr=6:0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F1_v1_rr1_Sum.wav" key=40..43 root=41 vel=0..62 gain=18 rr=7:0 tune=47.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F2_v1_rr1_Sum.wav" key=52..55 root=53 vel=0..62 gain=18 rr=8:0 tune=7.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#0_v2_rr1_Sum.wav" key=29..36 root=34 vel=63..127 gain=6 rr=9:0 tune=18.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#1_v2_rr1_Sum.wav" key=44..47 root=46 vel=63..127 gain=6 rr=10:0 tune=9.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#2_v2_rr1_Sum.wav" key=56..59 root=58 vel=63..127 gain=6 rr=11:0 tune=-5.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D#1_v2_rr1_Sum.wav" key=37..39 root=39 vel=63..127 gain=6 rr=12:0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D2_v2_rr1_Sum.wav" key=48..51 root=50 vel=63..127 gain=6 rr=13:0 tune=11.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D3_v2_rr1_Sum.wav" key=60..62 root=62 vel=63..127 gain=6 rr=14:0 tune=-5.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F1_v2_rr1_Sum.wav" key=40..43 root=41 vel=63..127 gain=6 rr=15:0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F2_v2_rr1_Sum.wav" key=52..55 root=53 vel=63..127 gain=6 rr=16:0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#0_v1_rr2_Sum.wav" key=29..36 root=34 vel=0..62 gain=18 rr=1:1 tune=-4.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#1_v1_rr2_Sum.wav" key=44..47 root=46 vel=0..62 gain=18 rr=2:1 tune=33.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#2_v1_rr2_Sum.wav" key=56..59 root=58 vel=0..62 gain=18 rr=3:1 tune=10.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D#1_v1_rr2_Sum.wav" key=37..39 root=39 vel=0..62 gain=18 rr=4:1 tune=-13.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D2_v1_rr2_Sum.wav" key=48..51 root=50 vel=0..62 gain=18 rr=5:1
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D3_v1_rr2_Sum.wav" key=60..62 root=62 vel=0..62 gain=18 rr=6:1 tune=7.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F1_v1_rr2_Sum.wav" key=40..43 root=41 vel=0..62 gain=18 rr=7:1 tune=-8.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F2_v1_rr2_Sum.wav" key=52..55 root=53 vel=0..62 gain=18 rr=8:1 tune=12.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#0_v2_rr2_Sum.wav" key=29..36 root=34 vel=63..127 gain=6 rr=9:1 tune=27.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#1_v2_rr2_Sum.wav" key=44..47 root=46 vel=63..127 gain=6 rr=10:1 tune=-5.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#2_v2_rr2_Sum.wav" key=56..59 root=58 vel=63..127 gain=6 rr=11:1 tune=-5.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D#1_v2_rr2_Sum.wav" key=37..39 root=39 vel=63..127 gain=6 rr=12:1 tune=-6.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D2_v2_rr2_Sum.wav" key=48..51 root=50 vel=63..127 gain=6 rr=13:1
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D3_v2_rr2_Sum.wav" key=60..62 root=62 vel=63..127 gain=6 rr=14:1 tune=-33.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F1_v2_rr2_Sum.wav" key=40..43 root=41 vel=63..127 gain=6 rr=15:1 tune=-8.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F2_v2_rr2_Sum.wav" key=52..55 root=53 vel=63..127 gain=6 rr=16:1 tune=-12.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#0_v1_rr3_Sum.wav" key=29..36 root=34 vel=0..62 gain=18 rr=1:2 tune=13.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#1_v1_rr3_Sum.wav" key=44..47 root=46 vel=0..62 gain=18 rr=2:2 tune=24.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#2_v1_rr3_Sum.wav" key=56..59 root=58 vel=0..62 gain=18 rr=3:2
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D#1_v1_rr3_Sum.wav" key=37..39 root=39 vel=0..62 gain=18 rr=4:2 tune=24.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D2_v1_rr3_Sum.wav" key=48..51 root=50 vel=0..62 gain=18 rr=5:2 tune=15.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D3_v1_rr3_Sum.wav" key=60..62 root=62 vel=0..62 gain=18 rr=6:2
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F1_v1_rr3_Sum.wav" key=40..43 root=41 vel=0..62 gain=18 rr=7:2 tune=8.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F2_v1_rr3_Sum.wav" key=52..55 root=53 vel=0..62 gain=18 rr=8:2 tune=10.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#0_v2_rr3_Sum.wav" key=29..36 root=34 vel=63..127 gain=6 rr=9:2 tune=57.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#1_v2_rr3_Sum.wav" key=44..47 root=46 vel=63..127 gain=6 rr=10:2 tune=7.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#2_v2_rr3_Sum.wav" key=56..59 root=58 vel=63..127 gain=6 rr=11:2
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D#1_v2_rr3_Sum.wav" key=37..39 root=39 vel=63..127 gain=6 rr=12:2 tune=-17.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D2_v2_rr3_Sum.wav" key=48..51 root=50 vel=63..127 gain=6 rr=13:2 tune=16.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D3_v2_rr3_Sum.wav" key=60..62 root=62 vel=63..127 gain=6 rr=14:2 tune=7.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F1_v2_rr3_Sum.wav" key=40..43 root=41 vel=63..127 gain=6 rr=15:2 tune=-11.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F2_v2_rr3_Sum.wav" key=52..55 root=53 vel=63..127 gain=6 rr=16:2 tune=6.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#0_v1_rr4_Sum.wav" key=29..36 root=34 vel=0..62 gain=18 rr=1:3 tune=14.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#1_v1_rr4_Sum.wav" key=44..47 root=46 vel=0..62 gain=18 rr=2:3
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#2_v1_rr4_Sum.wav" key=56..59 root=58 vel=0..62 gain=18 rr=3:3 tune=22.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D#1_v1_rr4_Sum.wav" key=37..39 root=39 vel=0..62 gain=18 rr=4:3 tune=-6.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D2_v1_rr4_Sum.wav" key=48..51 root=50 vel=0..62 gain=18 rr=5:3 tune=6.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D3_v1_rr4_Sum.wav" key=60..62 root=62 vel=0..62 gain=18 rr=6:3 tune=6.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F1_v1_rr4_Sum.wav" key=40..43 root=41 vel=0..62 gain=18 rr=7:3
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F2_v1_rr4_Sum.wav" key=52..55 root=53 vel=0..62 gain=18 rr=8:3 tune=3.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#0_v2_rr4_Sum.wav" key=29..36 root=34 vel=63..127 gain=6 rr=9:3 tune=18.5
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#1_v2_rr4_Sum.wav" key=44..47 root=46 vel=63..127 gain=6 rr=10:3 tune=6.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_A#2_v2_rr4_Sum.wav" key=56..59 root=58 vel=63..127 gain=6 rr=11:3
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D#1_v2_rr4_Sum.wav" key=37..39 root=39 vel=63..127 gain=6 rr=12:3 tune=-4.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D2_v2_rr4_Sum.wav" key=48..51 root=50 vel=63..127 gain=6 rr=13:3
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_D3_v2_rr4_Sum.wav" key=60..62 root=62 vel=63..127 gain=6 rr=14:3 tune=-5.0
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F1_v2_rr4_Sum.wav" key=40..43 root=41 vel=63..127 gain=6 rr=15:3
+ZONE "lib://vsco2ce/Brass/Tuba/stac/Tuba3_stac_F2_v2_rr4_Sum.wav" key=52..55 root=53 vel=63..127 gain=6 rr=16:3

@@ -1,0 +1,27 @@
+# phase_16.md: Temple Blocks. Sustain.
+[PRESET]
+NAME="Temple Blocks"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, sustain, sampled
+ROOT_HINT=C4
+FALLBACK="classical/Temple Blocks (Synth)"
+
+[PARAMS]
+gain=12.00
+env.attack=0.004
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr1.wav" key=60 root=60 vel=0..54 start=145 gain=21.18 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr3.wav" key=60 root=60 vel=0..54 start=502 gain=17.05 rr=1:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr2.wav" key=60 root=60 vel=0..54 start=1345 gain=22.21 rr=1:2
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Woodblock/wood_click_mp.wav" key=60 root=60 vel=0..127 start=899 gain=16.72 xfout=75..91
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Woodblock/wood_click_f_rr1.wav" key=60 root=60 vel=84..106 start=51 gain=9.15 rr=2:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Woodblock/wood_click_f_rr2.wav" key=60 root=60 vel=84..106 start=512 gain=10.03 rr=2:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Woodblock/wood_click_ff.wav" key=60 root=60 vel=0..127 start=505 gain=4.00 xfin=99..115
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Woodblock/wood_click2_mp.wav" key=61 root=61 vel=0..127 start=176 gain=12.06
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Woodblock/wood_click3_vl1.wav" key=62 root=62 vel=0..127 start=710 gain=13.33 xfout=75..91
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Woodblock/wood_click3_vl2.wav" key=62 root=62 vel=0..127 start=435 gain=10.95 xfin=76..92

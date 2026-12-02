@@ -1,0 +1,33 @@
+# phase_15.md: Riser Hardstyle.
+[RACK]
+NAME="Riser Hardstyle"
+PACK=hardcore
+CATEGORY=FX/Riser
+TAGS=riser, build
+TEMPO_HINT=150
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER noise]
+TYPE=va
+KEYS=0..127
+GAIN=-2.95
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM filter.type=3
+PARAM filter.cutoff=200
+PARAM filter.envAmount=5.3
+PARAM filterEnv.attack=8
+PARAM filterEnv.sustain=1
+PARAM env.attack=2
+PARAM env.sustain=1
+
+[LAYER pitch]
+PRESET="core/Pitch Riser"
+KEYS=0..127
+GAIN=-8.95
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.8 decay=3

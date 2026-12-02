@@ -1,0 +1,20 @@
+# phase_18.md: Choir Shard.
+[RACK]
+NAME="Choir Shard"
+PACK=breakcore
+CATEGORY=Choir/Vocal
+TAGS=choir, stutter
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER choir]
+PRESET="classical/Synth Choir (Synth)"
+KEYS=0..127
+GAIN=13.53
+
+[CHAIN]
+SLOT GrossBeat pattern=3 length=1 depth=1
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.8 decay=3

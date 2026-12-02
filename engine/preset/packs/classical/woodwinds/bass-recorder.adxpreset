@@ -1,0 +1,58 @@
+# phase_16.md: Bass Recorder. Keyswitches (C0 = 12): Sustain 12, Vibrato 19, Staccato 13.
+[PRESET]
+NAME="Bass Recorder"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, keyswitch, sampled
+ROOT_HINT=F4
+FALLBACK="classical/Bass Recorder (Synth)"
+
+[PARAMS]
+gain=0.77
+env.attack=0.004
+env.release=0.3
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_F#2_rr1_Main.wav" key=53..55 root=54 vel=0..127 start=1001 gain=10.067593 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_G#2_rr1_Main.wav" key=56..57 root=56 vel=0..127 start=1169 tune=-10.5 gain=15.854692 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_A#2_rr1_Main.wav" key=58..59 root=58 vel=0..127 start=1058 tune=7.5 gain=22.5061 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_C3_rr1_Main.wav" key=60..61 root=60 vel=0..127 start=709 tune=-3.5 gain=20.370554 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_D3_rr1_Main.wav" key=62..63 root=62 vel=0..127 start=222 tune=-8.0 gain=12.224712 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_E3_rr1_Main.wav" key=64..65 root=64 vel=0..127 start=346 gain=15.943046 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_F#3_rr1_Main.wav" key=66..67 root=66 vel=0..127 start=360 gain=19.390318 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_G#3_rr1_Main.wav" key=68..69 root=68 vel=0..127 start=507 gain=14.098347 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_A#3_rr1_Main.wav" key=70..71 root=70 vel=0..127 start=235 gain=11.293359 tune=3.5 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_C4_rr1_Main.wav" key=72..73 root=72 vel=0..127 start=582 gain=13.584709 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_D4_rr1_Main.wav" key=74..75 root=74 vel=0..127 start=424 gain=21.373426 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Sustain/BassRecorder_Sus_E4_rr1_Main.wav" key=76..79 root=76 vel=0..127 start=515 gain=13.888477 sw=12..23:12
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_F2_rr1_Main.wav" key=53..54 root=53 vel=0..127 start=1673 gain=23.1565 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_G2_rr1_Main.wav" key=55..56 root=55 vel=0..127 start=689 gain=12.594758 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_A2_rr1_Main.wav" key=57..58 root=57 vel=0..127 start=1061 tune=5.5 gain=14.679549 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_B2_rr1_Main.wav" key=59 root=59 vel=0..127 start=6419 gain=19.773062 tune=-5.5 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_C3_rr1_Main.wav" key=60..61 root=60 vel=0..127 start=392 tune=6.0 gain=13.922285 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_D3_rr1_Main.wav" key=62..63 root=62 vel=0..127 start=1514 tune=-5.5 gain=13.157136 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_E3_rr1_Main.wav" key=64 root=64 vel=0..127 start=426 tune=7.0 gain=17.233974 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_F3_rr1_Main.wav" key=65..66 root=65 vel=0..127 start=827 tune=3.5 gain=19.27913 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_G3_rr1_Main.wav" key=67..68 root=67 vel=0..127 start=582 tune=3.5 gain=13.278873 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_A3_rr1_Main.wav" key=69..70 root=69 vel=0..127 start=749 tune=4.5 gain=12.339734 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_B3_rr1_Main.wav" key=71 root=71 vel=0..127 start=195 gain=17.48396 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_C4_rr1_Main.wav" key=72..73 root=72 vel=0..127 start=370 tune=4.0 gain=13.087805 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_D4_rr1_Main.wav" key=74..75 root=74 vel=0..127 start=502 tune=-6.0 gain=19.553959 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/SusVib/BassRecorder_SusVib_E4_rr1_Main.wav" key=76..79 root=76 vel=0..127 start=688 gain=12.864687 sw=12..23:19
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_F2_rr1_Main.wav" key=53..54 root=53 vel=0..127 start=1 gain=15.310139 tune=-5.5 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_G2_rr1_Main.wav" key=55..56 root=55 vel=0..127 start=197 tune=-21.0 gain=10.234135 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_A2_rr1_Main.wav" key=57 root=57 vel=0..127 start=5 gain=25.67874 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_A#2_rr1_Main.wav" key=58..59 root=58 vel=0..127 start=498 tune=-11.0 gain=21.092133 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_C3_rr1_Main.wav" key=60..61 root=60 vel=0..127 start=230 tune=-10.0 gain=11.389151 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_D3_rr1_Main.wav" key=62..63 root=62 vel=0..127 start=541 tune=-12.0 gain=14.860783 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_E3_rr1_Main.wav" key=64 root=64 vel=0..127 start=214 tune=-10.5 gain=16.981894 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_F3_rr1_Main.wav" key=65..66 root=65 vel=0..127 start=162 gain=19.761887 tune=-15.5 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_G3_rr1_Main.wav" key=67..68 root=67 vel=0..127 start=329 tune=9.0 gain=12.883942 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_A3_rr1_Main.wav" key=69..70 root=69 vel=0..127 start=379 tune=5.0 gain=12.607284 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_B3_rr1_Main.wav" key=71 root=71 vel=0..127 start=320 tune=4.0 gain=16.557257 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_C4_rr1_Main.wav" key=72..73 root=72 vel=0..127 gain=11.774958 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_D4_rr1_Main.wav" key=74..75 root=74 vel=0..127 start=260 gain=21.27912 tune=-3.5 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_E4_rr1_Main.wav" key=76 root=76 vel=0..127 start=303 tune=-11.0 gain=15.986536 sw=12..23:13
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Bass Recorder/Staccato/BassRecorder_Stac_F4_rr1_Main.wav" key=77..79 root=77 vel=0..127 start=361 gain=12.234773 sw=12..23:13

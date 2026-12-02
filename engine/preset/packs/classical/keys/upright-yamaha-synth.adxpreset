@@ -1,0 +1,17 @@
+# phase_16.md: Upright Yamaha (Synth). The fallback.
+[PRESET]
+NAME="Upright Yamaha (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, synthesized
+ROOT_HINT=E4
+
+[PARAMS]
+level=2.36
+model=0
+string.brightness=0.55
+string.decay=5
+exciter.hardness=0.7
+body.type=0
+body.mix=0

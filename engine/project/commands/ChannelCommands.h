@@ -129,6 +129,24 @@ private:
     std::string m_previous;
 };
 
+/// A Voice channel's voicebank folder (phase_19.md 6): what the default-voicebank
+/// preference puts on a Voice preset that names none. One step; "" clears it.
+class SetVoicebank final : public Command {
+public:
+    SetVoicebank(core::ChannelId id, std::string folder);
+
+    void apply(Project& project) override;
+    void revert(Project& project) override;
+    [[nodiscard]] std::string_view name() const noexcept override;
+    [[nodiscard]] CommandId kind() const noexcept override;
+    [[nodiscard]] DirtyMask dirty() const noexcept override;
+
+private:
+    core::ChannelId m_id;
+    std::string m_folder;
+    std::string m_previous;
+};
+
 class SetChannelColor final : public Command {
 public:
     SetChannelColor(core::ChannelId id, Color color);

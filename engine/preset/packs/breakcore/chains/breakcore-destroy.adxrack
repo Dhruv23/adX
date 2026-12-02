@@ -1,0 +1,13 @@
+# phase_18.md: Breakcore Destroy. An effect-only rack.
+[RACK]
+NAME="Breakcore Destroy"
+PACK=breakcore
+CATEGORY=Chain/Bus
+TAGS=breakcore, destroy
+VERSION=1
+
+[CHAIN]
+SLOT Clipper mode=1 drive=18
+SLOT Bitcrush bits=8 mix=0.4
+SLOT GrossBeat pattern=3 length=1 depth=0.8
+SLOT Limiter ceiling=-0.5

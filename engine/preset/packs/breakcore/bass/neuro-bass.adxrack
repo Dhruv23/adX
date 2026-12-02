@@ -1,0 +1,65 @@
+# phase_18.md: Neuro Bass.
+[RACK]
+NAME="Neuro Bass"
+PACK=breakcore
+CATEGORY=Bass/Synth
+TAGS=neuro, growl, dnb
+TEMPO_HINT=174
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER growl]
+TYPE=wavetable
+KEYS=0..127
+PARAM table=0
+PARAM position=0.6
+PARAM warp.mode=6
+PARAM warp.amount=0.3
+PARAM osc2.level=0.5
+PARAM osc2.semi=-12
+PARAM mod.1.source=1
+PARAM mod.1.dest=12
+PARAM mod.1.amount=0.5
+PARAM modEnv1.decay=0.4
+PARAM modEnv1.sustain=0.3
+PARAM env.sustain=1
+PARAM voice.mode=2
+
+[LAYER reese]
+TYPE=va
+KEYS=0..127
+GAIN=-6
+PARAM osc1.wave=1
+PARAM osc1.fine=-25
+PARAM osc2.wave=1
+PARAM osc2.fine=25
+PARAM osc2.level=1
+PARAM sub.level=0.6
+PARAM filter.type=0
+PARAM filter.cutoff=900
+PARAM filter.resonance=0.3
+PARAM env.sustain=1
+PARAM env.release=0.15
+PARAM voice.mode=2
+PARAM glide=0.08
+
+[LAYER sub]
+PRESET="core/Sub Sine"
+KEYS=0..127
+GAIN=-3
+
+[CHAIN]
+SLOT Filter type=5 cutoff=500 resonance=0.6 lfo.sync=2 lfo.depth=1.5
+SLOT Clipper mode=1 drive=12
+SLOT OTT depth=0.5
+SLOT ParametricEq band1.type=6 band1.freq=800 band1.q=4
+SLOT Clipper mode=0 drive=3
+SLOT ParametricEq output=0
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.2.drive range=4..24
+
+[MACRO Movement]
+VALUE=0.5
+TARGET chain.1.lfo.depth range=0..3

@@ -1,0 +1,38 @@
+# phase_16.md: Vibes Jazz. Sustain.
+[PRESET]
+NAME="Vibes Jazz"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=band, sustain, sampled
+ROOT_HINT=A#4
+FALLBACK="classical/Vibes Jazz (Synth)"
+
+[PARAMS]
+gain=-1.34
+env.attack=0.004
+env.release=10
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F2_v1_rr1_Main.wav" key=53..55 root=53 vel=0..83 start=90 gain=31.08191
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F2_v2_rr1_Main.wav" key=53..55 root=53 vel=84..127 start=113 gain=3.401338
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A2_v1_rr1_Main.wav" key=56..58 root=57 vel=0..83 gain=25.227232
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A2_v2_rr1_Main.wav" key=56..58 root=57 vel=84..127 start=113 gain=7.99551
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C3_v1_rr2_Main.wav" key=59..62 root=60 vel=0..83 start=135 gain=15.293248
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C3_v2_rr1_Main.wav" key=59..62 root=60 vel=84..127 start=127 gain=11.563195
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E3_v1_rr2_Main.wav" key=63..65 root=64 vel=0..83 start=152 gain=14.311331
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E3_v2_rr1_Main.wav" key=63..65 root=64 vel=84..127 start=119 gain=2.890651
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_G3_v1_rr1_Main.wav" key=66..69 root=67 vel=0..83 start=134 gain=20.88919
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_G3_v2_rr1_Main.wav" key=66..69 root=67 vel=84..127 start=123 gain=7.170789
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_B3_v1_rr1_Main.wav" key=70..72 root=71 vel=0..83 start=93 gain=24.0169
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_B3_v2_rr1_Main.wav" key=70..72 root=71 vel=84..127 start=114 gain=6.047827
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_D4_v1_rr1_Main.wav" key=73..75 root=74 vel=0..83 start=100 gain=20.815002
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_D4_v2_rr1_Main.wav" key=73..75 root=74 vel=84..127 start=117 gain=2.605836
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F4_v1_rr1_Main.wav" key=76..79 root=77 vel=0..83 start=55 gain=22.600574
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F4_v2_rr1_Main.wav" key=76..79 root=77 vel=84..127 start=120 gain=6.427426
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A4_v1_rr1_Main.wav" key=80..82 root=81 vel=0..83 gain=29.510803
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A4_v2_rr1_Main.wav" key=80..82 root=81 vel=84..127 start=106 gain=5.145228
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C5_v1_rr1_Main.wav" key=83..86 root=84 vel=0..83 start=115 gain=22.966545
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C5_v2_rr1_Main.wav" key=83..86 root=84 vel=84..127 start=103 gain=3.511844
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E5_v1_rr1_Main.wav" key=87..89 root=88 vel=0..83 start=90 gain=28.59292
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E5_v2_rr1_Main.wav" key=87..89 root=88 vel=84..127 start=90 gain=4.531124

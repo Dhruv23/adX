@@ -1,0 +1,17 @@
+# phase_16.md: Steinway B (Synth). The fallback.
+[PRESET]
+NAME="Steinway B (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, synthesized
+ROOT_HINT=E4
+
+[PARAMS]
+level=1.79
+model=0
+string.brightness=0.65
+string.decay=6
+exciter.hardness=0.8
+body.type=0
+body.mix=0

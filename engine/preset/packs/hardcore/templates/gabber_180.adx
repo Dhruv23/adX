@@ -1,0 +1,139 @@
+# phase_15.md 5: gabber_180. A 180 BPM template from the hardcore pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 180
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Gabber Kick/tail]
+INSTRUMENT=drumsynth
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM level=-0.67
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=34
+PARAM pitchTime=0.035
+PARAM click=0.85
+PARAM decay=0.35
+PARAM drive=11
+PARAM sub=0.2355
+PARAM tone=0.5
+PARAM tune=0
+
+[CHANNEL Gabber Alarm/saw]
+INSTRUMENT=va
+OUTPUT=insert.3
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=2
+PARAM osc2.wave=1
+PARAM osc2.level=0.8
+PARAM pitchEnv.amount=7
+PARAM pitchEnv.time=0.05
+PARAM env.sustain=0.9
+
+[PATTERN Gabber Kick 1a]
+LENGTH=8:0:0
+NOTES "Gabber Kick/tail"
+  C2 0:0:0 0:0:840 104
+  C2 0:1:0 0:0:840 104
+  C2 0:2:0 0:0:840 104
+  C2 0:3:0 0:0:840 104
+  C2 1:0:0 0:0:840 104
+  C2 1:1:0 0:0:840 104
+  C2 1:2:0 0:0:840 104
+  C2 1:3:0 0:0:840 104
+  C2 2:0:0 0:0:840 104
+  C2 2:1:0 0:0:840 104
+  C2 2:2:0 0:0:840 104
+  C2 2:3:0 0:0:840 104
+  C2 3:0:0 0:0:840 104
+  C2 3:1:0 0:0:840 104
+  C2 3:2:0 0:0:840 104
+  C2 3:3:0 0:0:840 104
+  C2 4:0:0 0:0:840 104
+  C2 4:1:0 0:0:840 104
+  C2 4:2:0 0:0:840 104
+  C2 4:3:0 0:0:840 104
+  C2 5:0:0 0:0:840 104
+  C2 5:1:0 0:0:840 104
+  C2 5:2:0 0:0:840 104
+  C2 5:3:0 0:0:840 104
+  C2 6:0:0 0:0:840 104
+  C2 6:1:0 0:0:840 104
+  C2 6:2:0 0:0:840 104
+  C2 6:3:0 0:0:840 104
+  C2 7:0:0 0:0:840 104
+  C2 7:1:0 0:0:840 104
+  C2 7:2:0 0:0:840 104
+  C2 7:3:0 0:0:840 104
+
+[PATTERN Gabber Alarm 2a]
+LENGTH=8:0:0
+NOTES "Gabber Alarm/saw"
+  F4 0:0:0 0:0:1800 104
+  F4 0:1:0 0:0:1800 104
+  C5 0:2:0 0:0:3720 104
+  F4 1:0:0 0:0:1800 104
+  F4 1:1:0 0:0:1800 104
+  C5 1:2:0 0:0:3720 104
+  F4 2:0:0 0:0:1800 104
+  F4 2:1:0 0:0:1800 104
+  C5 2:2:0 0:0:3720 104
+  F4 3:0:0 0:0:1800 104
+  F4 3:1:0 0:0:1800 104
+  C5 3:2:0 0:0:3720 104
+  F4 4:0:0 0:0:1800 104
+  F4 4:1:0 0:0:1800 104
+  C5 4:2:0 0:0:3720 104
+  F4 5:0:0 0:0:1800 104
+  F4 5:1:0 0:0:1800 104
+  C5 5:2:0 0:0:3720 104
+  F4 6:0:0 0:0:1800 104
+  F4 6:1:0 0:0:1800 104
+  C5 6:2:0 0:0:3720 104
+  F4 7:0:0 0:0:1800 104
+  F4 7:1:0 0:0:1800 104
+  C5 7:2:0 0:0:3720 104
+
+[PLAYLIST]
+TRACK 1 name="Gabber Kick 1a"
+  PATTERN "Gabber Kick 1a" 0:0:0
+TRACK 2 name="Gabber Alarm 2a"
+  PATTERN "Gabber Alarm 2a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Gabber Kick"
+  SLOT 1 Overdrive drive=36 tone=5000 tightness=40 mode=1 level=-20
+  SLOT 2 ParametricEq band1.type=1 band1.freq=200 band1.gain=10 band2.type=1 band2.freq=1500 band2.gain=-6
+  SLOT 3 Overdrive drive=24 tone=6000 tightness=60 mode=1 level=-18
+  SLOT 4 Limiter ceiling=-0.5
+  SLOT 5 ParametricEq output=13.19
+INSERT 3 name="Gabber Alarm"
+  SLOT 6 Distortion drive=24
+  SLOT 7 ParametricEq band1.type=4 band1.freq=200 band2.type=1 band2.freq=1500 band2.gain=4
+  SLOT 8 ParametricEq output=-15.42
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.1
+
+[MACRO Gabber Kick/Decay]
+VALUE=0.5
+TARGET channel."Gabber Kick/tail".decay range=0.15..0.6
+
+[MACRO Gabber Kick/Drive]
+VALUE=0.5
+TARGET insert.2.slot.1.drive range=18..44
+TARGET insert.2.slot.3.drive range=12..36
+
+[MACRO Gabber Kick/Tone]
+VALUE=0.5
+TARGET insert.2.slot.2.band1.freq range=120..400

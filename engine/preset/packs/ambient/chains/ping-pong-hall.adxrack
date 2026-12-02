@@ -1,0 +1,11 @@
+# phase_17.md: Ping-Pong Hall. An effect-only rack.
+[RACK]
+NAME="Ping-Pong Hall"
+PACK=ambient
+CATEGORY=Chain/Space
+TAGS=delay, ping pong, hall
+VERSION=1
+
+[CHAIN]
+SLOT Delay sync=5 feedback=0.45 pingPong=1 mix=0.35
+SLOT Hall size=0.9 decay=4.5 mix=0.4

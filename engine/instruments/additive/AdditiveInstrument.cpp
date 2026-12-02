@@ -261,6 +261,9 @@ bool AdditiveInstrument::renderVoice(graph::Voice& voice, std::span<float> left,
     const float dropTau = std::max(1.0F, render.param(idx(P::SubDropMs)) * 0.001F * rate);
     const float vibratoRate = render.param(idx(P::VibratoRate));
     const float vibratoDepth = render.param(idx(P::VibratoDepthCents));
+    // Exactly 1 at 0 dB, so a patch without `level` renders bit for bit as before.
+    const float levelDb = render.param(kAdditiveLevelParam);
+    const float levelGain = levelDb == 0.0F ? 1.0F : dsp::dbToGainF(levelDb);
     const auto vibratoDelay = static_cast<std::uint64_t>(
         std::max(0.0F, render.param(idx(P::VibratoDelayMs))) * 0.001F * rate);
     const float lfoIncrement = render.param(idx(P::FilterLfoRate)) * inverseRate;
@@ -400,8 +403,8 @@ bool AdditiveInstrument::renderVoice(graph::Voice& voice, std::span<float> left,
             sample = dsp::driveTanh(sample, state.driveGain, state.driveNorm);
         }
 
-        left[i] = (sample * 0.5F) - (widthSample * 0.5F);
-        right[i] = (sample * 0.5F) + (widthSample * 0.5F);
+        left[i] = ((sample * 0.5F) - (widthSample * 0.5F)) * levelGain;
+        right[i] = ((sample * 0.5F) + (widthSample * 0.5F)) * levelGain;
         if (&mod == &scratch) {
             left[i] *= mod.of(dsp::ModDest::Level);
             right[i] *= mod.of(dsp::ModDest::Level);

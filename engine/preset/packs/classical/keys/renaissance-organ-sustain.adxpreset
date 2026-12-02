@@ -1,0 +1,44 @@
+# phase_16.md: Renaissance Organ Sustain. Sustain.
+[PRESET]
+NAME="Renaissance Organ Sustain"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Organ
+TAGS=keys, sustain, sampled
+ROOT_HINT=D4
+FALLBACK="classical/Renaissance Organ (Synth)"
+
+[PARAMS]
+gain=-6.47
+env.attack=0.004
+env.release=0.3
+velocity=0
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_C1_rr1.wav" key=36..37 root=36 vel=0..127 gain=6.507564
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_D1_rr1.wav" key=38..39 root=38 vel=0..127 tune=16.5 gain=6.46937
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_E1_rr1.wav" key=40..41 root=40 vel=0..127 gain=5.269064
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_F#1_rr1.wav" key=42..43 root=42 vel=0..127 start=74 gain=7.876962
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_G#1_rr1.wav" key=44..45 root=44 vel=0..127 gain=6.253375
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_A#1_rr1.wav" key=46..47 root=46 vel=0..127 start=110 gain=2.176338
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_C2_rr1.wav" key=48..49 root=48 vel=0..127 gain=7.2086
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_D2_rr1.wav" key=50..51 root=50 vel=0..127 gain=8.393714
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_E2_rr1.wav" key=52..53 root=52 vel=0..127 start=113 gain=4.574863
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_F#2_rr1.wav" key=54..55 root=54 vel=0..127 start=31 gain=5.144534
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_G#2_rr1.wav" key=56..57 root=56 vel=0..127 gain=9.815986
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_A#2_rr1.wav" key=58..59 root=58 vel=0..127 start=7 gain=8.574263
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_C3_rr1.wav" key=60..61 root=60 vel=0..127 gain=2.153268
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_D3_rr1.wav" key=62..63 root=62 vel=0..127 gain=5.201705
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_E3_rr1.wav" key=64..65 root=64 vel=0..127 gain=7.601673
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_F#3_rr1.wav" key=66..67 root=66 vel=0..127 gain=5.788157
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_G#3_rr1.wav" key=68..69 root=68 vel=0..127 gain=7.749759
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_A#3_rr1.wav" key=70..71 root=70 vel=0..127 gain=8.233512
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_C4_rr1.wav" key=72..73 root=72 vel=0..127 gain=7.091627
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_D4_rr1.wav" key=74..75 root=74 vel=0..127 gain=1.83903
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_E4_rr1.wav" key=76..77 root=76 vel=0..127 gain=5.519128
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_F#4_rr1.wav" key=78..79 root=78 vel=0..127 gain=8.466648
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_G#4_rr1.wav" key=80..81 root=80 vel=0..127 gain=6.196929
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_A#4_rr1.wav" key=82..83 root=82 vel=0..127 tune=10.0 gain=5.259417
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_C5_rr1.wav" key=84..85 root=84 vel=0..127 gain=6.167979
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_D5_rr1.wav" key=86..87 root=86 vel=0..127 gain=10.184464
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_E5_rr1.wav" key=88..89 root=88 vel=0..127 tune=7.0 gain=4.317221

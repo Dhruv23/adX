@@ -18,7 +18,7 @@ from adx import engine_bridge
 from adx.engine_bridge import EqCurveGeometry
 from adx.panels.effect.generic_editor import params_in_order, slot_target
 from adx.session import Session
-from adx.theme.tokens import DARK
+from adx.theme.tokens import active
 
 RANGE_DB = 24.0
 #: The v1 three-band EQ's fixed bands.
@@ -108,12 +108,12 @@ class EqView(QWidget):
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
         painter.setRenderHint(QPainter.RenderHint.Antialiasing)
-        painter.fillRect(self.rect(), QColor(DARK.raised))
-        painter.setPen(QColor(DARK.border))
+        painter.fillRect(self.rect(), QColor(active().raised))
+        painter.setPen(QColor(active().border))
         painter.drawLine(0, self.height() // 2, self.width(), self.height() // 2)
         for points, color, pen in (
-            (self._spectrum, DARK.text_dim, 1),
-            (self._curve, DARK.roles["eq_curve"], 2),
+            (self._spectrum, active().text_dim, 1),
+            (self._curve, active().roles["eq_curve"], 2),
         ):
             if len(points) > 1:
                 path = QPainterPath(points[0])
@@ -122,7 +122,7 @@ class EqView(QWidget):
                 painter.setPen(QPen(QColor(color), pen))
                 painter.drawPath(path)
         painter.setPen(Qt.PenStyle.NoPen)
-        painter.setBrush(QColor(DARK.accent))
+        painter.setBrush(QColor(active().accent))
         for _name, hz, gain in self.bands():
             painter.drawEllipse(
                 QPointF(
@@ -131,7 +131,7 @@ class EqView(QWidget):
                 5,
                 5,
             )
-        painter.setPen(QColor(DARK.text_dim))
+        painter.setPen(QColor(active().text_dim))
         painter.drawText(QRectF(4, 2, 200, 14), Qt.AlignmentFlag.AlignLeft, f"±{RANGE_DB:.0f} dB")
         painter.end()
 

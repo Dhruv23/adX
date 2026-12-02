@@ -1,0 +1,12 @@
+# phase_15.md: Uptempo Master. An effect-only rack.
+[RACK]
+NAME="Uptempo Master"
+PACK=hardcore
+CATEGORY=Chain/Master
+TAGS=master, uptempo, hard
+VERSION=1
+
+[CHAIN]
+SLOT Compressor threshold=-6 ratio=3
+SLOT Clipper mode=1 drive=6 ceiling=-0.5
+SLOT Limiter ceiling=-0.1

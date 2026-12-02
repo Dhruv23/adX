@@ -1,0 +1,16 @@
+# phase_14.md: Bit Keys.
+[PRESET]
+NAME="Bit Keys"
+TYPE=va
+PACK=hyperpop
+CATEGORY=Keys/EP
+TAGS=chip, bitcrushed, keys
+ROOT_HINT=C4
+
+[PARAMS]
+level=-10.28
+osc1.wave=2
+osc2.level=0
+env.decay=0.5
+env.sustain=0.4
+env.release=0.2

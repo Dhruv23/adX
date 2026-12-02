@@ -7,7 +7,7 @@ CATEGORY=FX/Riser
 TAGS=downlifter, noise, sweep
 
 [PARAMS]
-level=2.18
+level=4.88
 osc1.level=0
 osc2.level=0
 noise.level=1

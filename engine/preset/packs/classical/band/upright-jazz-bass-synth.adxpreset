@@ -1,0 +1,17 @@
+# phase_16.md: Upright Jazz Bass (Synth). The fallback.
+[PRESET]
+NAME="Upright Jazz Bass (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Bass/Acoustic
+TAGS=band, synthesized
+ROOT_HINT=B2
+
+[PARAMS]
+level=2.87
+model=0
+string.brightness=0.4
+string.decay=2
+exciter.hardness=0.4
+body.type=0
+body.mix=0

@@ -46,7 +46,8 @@ class TrackHeader(QWidget):
         self.solo = StepButton("S", "Solo track", kind="solo")
         self.solo.toggled_by_user.connect(lambda on: self.changed.emit(self.track, {"soloed": on}))
         self.freeze = QToolButton()
-        self.freeze.setText("❄")
+        # U+2746 has no emoji form, so it takes the button's colour in every theme.
+        self.freeze.setText("❆")
         self.freeze.setEnabled(False)
         self.freeze.setToolTip("Freeze arrives in Phase 8 (plans/phase_8.md)")
         for widget in (self.collapse, self.swatch, self.name, self.mute, self.solo, self.freeze):

@@ -1,0 +1,39 @@
+# phase_18.md: Tight Funk. The slices through the break chain; Pitch, Decay, Drive (crush) and Space (room).
+[RACK]
+NAME="Tight Funk"
+PACK=breakcore
+CATEGORY=Drums/Break
+TAGS=break, one bar
+TEMPO_HINT=100
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER break]
+PRESET="breakcore/Tight Funk Slices"
+KEYS=0..127
+
+[CHAIN]
+SLOT Compressor threshold=-18 ratio=6 attack=2 release=60
+SLOT Saturation model=1 drive=6
+SLOT Clipper mode=0 drive=3 ceiling=-1
+SLOT ParametricEq output=-2.26
+
+[SEND room]
+LEVEL=-18
+SLOT Hall size=0.4 decay=0.8 predelay=6
+
+[MACRO Pitch]
+VALUE=0.5
+TARGET layer.break.tune range=-1200..1200
+
+[MACRO Decay]
+VALUE=0.5
+TARGET layer.break.env.release range=0.005..0.4 curve=exponential(0.4)
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.3.drive range=0..18
+
+[MACRO Space]
+VALUE=0.5
+TARGET send.room.level range=-40..-4

@@ -1,0 +1,173 @@
+# phase_16.md: Cello Section. Keyswitches (C0 = 12): Sustain 12, Spiccato 18, Pizzicato 14, Tremolo 15.
+[PRESET]
+NAME="Cello Section"
+TYPE=sampler
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, keyswitch, sampled
+ROOT_HINT=G#3
+FALLBACK="classical/Cello Section (Synth)"
+
+[PARAMS]
+gain=-5.97
+env.attack=0.001
+env.release=0.8
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_A2_v1_1.wav" key=55..58 root=57 vel=0..127 gain=16 xfout=54..70 tune=-3.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_B1_v1_1.wav" key=45..48 root=47 vel=0..127 gain=16 xfout=54..70 tune=-4.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_B3_v1_1.wav" key=69..72 root=71 vel=0..127 gain=16 xfout=54..70 tune=-7.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_C1_v1_1.wav" key=36..37 root=36 vel=0..127 gain=16 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_C3_v1_1.wav" key=59..61 root=60 vel=0..127 gain=16 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_D2_v1_1.wav" key=49..51 root=50 vel=0..127 gain=16 xfout=54..70 tune=-9.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_D4_v1_1.wav" key=73..75 root=74 vel=0..127 gain=16 xfout=54..70 tune=9.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_E1_v1_1.wav" key=38..41 root=40 vel=0..127 gain=16 xfout=33..49 tune=5.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_E1_v1_2.wav" key=38..41 root=40 vel=0..127 gain=16 xfin=34..50 xfout=54..70 tune=-7.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_E3_v1_1.wav" key=62..65 root=64 vel=0..127 gain=16 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_F2_v1_1.wav" key=52..54 root=53 vel=0..127 gain=16 xfout=54..70 tune=-6.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_F4_v1_1.wav" key=76..77 root=77 vel=0..127 gain=16 xfout=54..70 tune=-3.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_G1_v1_1.wav" key=42..44 root=43 vel=0..127 gain=16 xfout=54..70 tune=8.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_G3_v1_1.wav" key=66..68 root=67 vel=0..127 gain=16 xfout=54..70 tune=-4.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_A2_v3_1.wav" key=55..58 root=57 vel=0..127 gain=4 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_B1_v3_1.wav" key=45..48 root=47 vel=0..127 gain=4 xfin=55..71 tune=-4.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_B3_v3_1.wav" key=69..72 root=71 vel=0..127 gain=4 xfin=55..71 tune=-3.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_C1_v3_1.wav" key=36..37 root=36 vel=0..127 gain=4 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_C3_v3_1.wav" key=59..61 root=60 vel=0..127 gain=4 xfin=55..71 tune=-8.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_D2_v3_1.wav" key=49..51 root=50 vel=0..127 gain=4 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_D4_v3_1.wav" key=73..75 root=74 vel=0..127 gain=4 xfin=55..71 tune=-7.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_E1_v3_1.wav" key=38..41 root=40 vel=0..127 gain=3 xfin=55..71 tune=12.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_E3_v3_1.wav" key=62..65 root=64 vel=0..127 gain=4 xfin=55..71 tune=-17.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_F2_v3_1.wav" key=52..54 root=53 vel=0..127 gain=4 xfin=55..71 tune=6.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_F4_v3_1.wav" key=76..77 root=77 vel=0..127 gain=4 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_G1_v3_1.wav" key=42..44 root=43 vel=0..127 gain=4 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/susvib/susvib_G3_v3_1.wav" key=66..68 root=67 vel=0..127 gain=4 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_A2_v1_RR1.wav" key=55..58 root=57 vel=0..62 gain=15 rr=1:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_B1_v1_RR1.wav" key=45..48 root=47 vel=0..62 gain=15 rr=2:0 tune=7.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_B3_v1_RR1.wav" key=69..72 root=71 vel=0..62 gain=15 rr=3:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_C1_v1_RR1.wav" key=36..37 root=36 vel=0..62 gain=15 rr=4:0 tune=-9.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_C3_v1_RR1.wav" key=59..61 root=60 vel=0..62 gain=15 rr=5:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_D2_v1_RR1.wav" key=49..51 root=50 vel=0..62 gain=15 rr=6:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_D4_v1_RR1.wav" key=73..75 root=74 vel=0..62 gain=15 rr=7:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_E1_v1_RR1.wav" key=38..41 root=40 vel=0..62 gain=15 rr=8:0 tune=10.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_E3_v1_RR1.wav" key=62..65 root=64 vel=0..62 gain=15 rr=9:0 tune=-9.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_F2_v1_RR1.wav" key=52..54 root=53 vel=0..62 gain=15 rr=10:0 tune=-17.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_F4_v1_RR1.wav" key=76..77 root=77 vel=0..62 gain=15 rr=11:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_G1_v1_RR1.wav" key=42..44 root=43 vel=0..62 gain=15 rr=12:0 tune=7.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_G3_v1_RR1.wav" key=66..68 root=67 vel=0..62 gain=15 rr=13:0 tune=6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_A2_v2_RR1.wav" key=55..58 root=57 vel=63..127 rr=14:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_B1_v2_RR1.wav" key=45..48 root=47 vel=63..127 rr=15:0 tune=-8.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_B3_v2_RR1.wav" key=69..72 root=71 vel=63..127 rr=16:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_C1_v2_RR1.wav" key=36..37 root=36 vel=63..127 rr=17:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_C3_v2_RR1.wav" key=59..61 root=60 vel=63..127 rr=18:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_D2_v2_RR1.wav" key=49..51 root=50 vel=63..127 rr=19:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_D4_v2_RR1.wav" key=73..75 root=74 vel=63..127 rr=20:0 tune=6.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_E1_v2_RR1.wav" key=38..41 root=40 vel=63..127 rr=21:0 tune=-5.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_E3_v2_RR1.wav" key=62..65 root=64 vel=63..127 rr=22:0 tune=-5.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_F2_v2_RR1.wav" key=52..54 root=53 vel=63..127 rr=23:0 tune=-5.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_F4_v2_RR1.wav" key=76..77 root=77 vel=63..127 rr=24:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_G1_v2_RR1.wav" key=42..44 root=43 vel=63..127 rr=25:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_G3_v2_RR1.wav" key=66..68 root=67 vel=63..127 rr=26:0 tune=17.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_A2_v1_RR2.wav" key=55..58 root=57 vel=0..62 gain=15 rr=1:1 tune=-9.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_B1_v1_RR2.wav" key=45..48 root=47 vel=0..62 gain=15 rr=2:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_B3_v1_RR2.wav" key=69..72 root=71 vel=0..62 gain=15 rr=3:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_C1_v1_RR2.wav" key=36..37 root=36 vel=0..62 gain=15 rr=4:1 tune=-5.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_C3_v1_RR2.wav" key=59..61 root=60 vel=0..62 gain=15 rr=5:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_D2_v1_RR2.wav" key=49..51 root=50 vel=0..62 gain=15 rr=6:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_D4_v1_RR2.wav" key=73..75 root=74 vel=0..62 gain=15 rr=7:1 tune=-4.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_E1_v1_RR2.wav" key=38..41 root=40 vel=0..62 gain=15 rr=8:1 tune=-17.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_E3_v1_RR2.wav" key=62..65 root=64 vel=0..62 gain=15 rr=9:1 tune=-6.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_F2_v1_RR2.wav" key=52..54 root=53 vel=0..62 gain=15 rr=10:1 tune=-10.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_F4_v1_RR2.wav" key=76..77 root=77 vel=0..62 gain=15 rr=11:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_G1_v1_RR2.wav" key=42..44 root=43 vel=0..62 gain=15 rr=12:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_G3_v1_RR2.wav" key=66..68 root=67 vel=0..62 gain=15 rr=13:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_A2_v2_RR2.wav" key=55..58 root=57 vel=63..127 rr=14:1 tune=-6.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_B1_v2_RR2.wav" key=45..48 root=47 vel=63..127 rr=15:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_B3_v2_RR2.wav" key=69..72 root=71 vel=63..127 rr=16:1 tune=3.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_C1_v2_RR2.wav" key=36..37 root=36 vel=63..127 rr=17:1 tune=6.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_C3_v2_RR2.wav" key=59..61 root=60 vel=63..127 rr=18:1 tune=-3.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_D2_v2_RR2.wav" key=49..51 root=50 vel=63..127 rr=19:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_D4_v2_RR2.wav" key=73..75 root=74 vel=63..127 rr=20:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_E1_v2_RR2.wav" key=38..41 root=40 vel=63..127 rr=21:1 tune=5.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_E3_v2_RR2.wav" key=62..65 root=64 vel=63..127 rr=22:1 tune=4.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_F2_v2_RR2.wav" key=52..54 root=53 vel=63..127 rr=23:1 tune=-4.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_F4_v2_RR2.wav" key=76..77 root=77 vel=63..127 rr=24:1 tune=-7.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_G1_v2_RR2.wav" key=42..44 root=43 vel=63..127 rr=25:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/spic/spic_G3_v2_RR2.wav" key=66..68 root=67 vel=63..127 rr=26:1 tune=16.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav" key=55..58 root=57 vel=0..62 gain=15 rr=1:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav" key=45..48 root=47 vel=0..62 gain=15 rr=2:0 tune=4.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_B3_v1_RR1.wav" key=69..72 root=71 vel=0..62 gain=15 rr=3:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav" key=36..37 root=36 vel=0..62 gain=15 rr=4:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_C3_v1_RR1.wav" key=59..61 root=60 vel=0..62 gain=15 rr=5:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav" key=49..51 root=50 vel=0..62 gain=15 rr=6:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_D4_v1_RR1.wav" key=73..75 root=74 vel=0..62 gain=15 rr=7:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_E1_v1_RR1.wav" key=38..41 root=40 vel=0..62 gain=15 rr=8:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_E3_v1_RR1.wav" key=62..65 root=64 vel=0..62 gain=15 rr=9:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav" key=52..54 root=53 vel=0..62 gain=15 rr=10:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_F4_v1_RR1.wav" key=76..77 root=77 vel=0..62 gain=15 rr=11:0 tune=27.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav" key=42..44 root=43 vel=0..62 gain=15 rr=12:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_G3_v1_RR1.wav" key=66..68 root=67 vel=0..62 gain=15 rr=13:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_A2_v2_RR1.wav" key=55..58 root=57 vel=63..127 gain=4 rr=14:0 tune=-3.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_B1_v2_RR1.wav" key=45..48 root=47 vel=63..127 gain=4 rr=15:0 tune=-6.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_B3_v2_RR1.wav" key=69..72 root=71 vel=63..127 gain=4 rr=16:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_C1_v2_RR1.wav" key=36..37 root=36 vel=63..127 gain=4 rr=17:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_C3_v2_RR1.wav" key=59..61 root=60 vel=63..127 gain=4 rr=18:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_D2_v2_RR1.wav" key=49..51 root=50 vel=63..127 gain=4 rr=19:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_D4_v2_RR1.wav" key=73..75 root=74 vel=63..127 gain=4 rr=20:0 tune=-26.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_E1_v2_RR1.wav" key=38..41 root=40 vel=63..127 gain=4 rr=21:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_E3_v2_RR1.wav" key=62..65 root=64 vel=63..127 gain=4 rr=22:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_F2_v2_RR1.wav" key=52..54 root=53 vel=63..127 gain=4 rr=23:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_F4_v2_RR1.wav" key=76..77 root=77 vel=63..127 gain=4 rr=24:0 tune=-21.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_G1_v2_RR1.wav" key=42..44 root=43 vel=63..127 gain=4 rr=25:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_G3_v2_RR1.wav" key=66..68 root=67 vel=63..127 gain=4 rr=26:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_A2_v1_RR2.wav" key=55..58 root=57 vel=0..62 gain=15 rr=1:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_B1_v1_RR2.wav" key=45..48 root=47 vel=0..62 gain=15 rr=2:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_B3_v1_RR2.wav" key=69..72 root=71 vel=0..62 gain=15 rr=3:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_C1_v1_RR2.wav" key=36..37 root=36 vel=0..62 gain=15 rr=4:1 tune=-5.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_C3_v1_RR2.wav" key=59..61 root=60 vel=0..62 gain=15 rr=5:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_D2_v1_RR2.wav" key=49..51 root=50 vel=0..62 gain=15 rr=6:1 tune=-3.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_D4_v1_RR2.wav" key=73..75 root=74 vel=0..62 gain=15 rr=7:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_E1_v1_RR2.wav" key=38..41 root=40 vel=0..62 gain=15 rr=8:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_E3_v1_RR2.wav" key=62..65 root=64 vel=0..62 gain=15 rr=9:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_F2_v1_RR2.wav" key=52..54 root=53 vel=0..62 gain=15 rr=10:1 tune=-12.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_F4_v1_RR2.wav" key=76..77 root=77 vel=0..62 gain=15 rr=11:1 tune=-27.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_G1_v1_RR2.wav" key=42..44 root=43 vel=0..62 gain=15 rr=12:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_G3_v1_RR2.wav" key=66..68 root=67 vel=0..62 gain=15 rr=13:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_A2_v2_RR2.wav" key=55..58 root=57 vel=63..127 gain=4 rr=14:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_B1_v2_RR2.wav" key=45..48 root=47 vel=63..127 gain=4 rr=15:1 tune=-4.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_B3_v2_RR2.wav" key=69..72 root=71 vel=63..127 gain=4 rr=16:1 tune=-5.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_C1_v2_RR2.wav" key=36..37 root=36 vel=63..127 gain=4 rr=17:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_C3_v2_RR2.wav" key=59..61 root=60 vel=63..127 gain=4 rr=18:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_D2_v2_RR2.wav" key=49..51 root=50 vel=63..127 gain=4 rr=19:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_D4_v2_RR2.wav" key=73..75 root=74 vel=63..127 gain=4 rr=20:1 tune=-10.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_E1_v2_RR2.wav" key=38..41 root=40 vel=63..127 gain=4 rr=21:1 tune=-10.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_E3_v2_RR2.wav" key=62..65 root=64 vel=63..127 gain=4 rr=22:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_F2_v2_RR2.wav" key=52..54 root=53 vel=63..127 gain=4 rr=23:1 tune=-11.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_F4_v2_RR2.wav" key=76..77 root=77 vel=63..127 gain=4 rr=24:1 tune=-24.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_G1_v2_RR2.wav" key=42..44 root=43 vel=63..127 gain=4 rr=25:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/pizzT/pizzT_G3_v2_RR2.wav" key=66..68 root=67 vel=63..127 gain=4 rr=26:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_A2_v1_1.wav" key=55..57 root=57 vel=0..127 gain=26 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_B1_v1_1.wav" key=45..48 root=47 vel=0..127 gain=30 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_B3_v1_1.wav" key=69..72 root=71 vel=0..127 gain=26 xfout=54..70 tune=18.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_C3_v1_1.wav" key=60..61 root=60 vel=0..127 gain=26 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_D2_v1_1.wav" key=49..51 root=50 vel=0..127 gain=26 xfout=54..70 tune=12.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_D4_v1_1.wav" key=73..75 root=74 vel=0..127 gain=26 xfout=54..70 tune=-5.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_E1_v1_1.wav" key=38..41 root=40 vel=0..127 gain=26 xfout=54..70 tune=55.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_E3_v1_1.wav" key=62..65 root=64 vel=0..127 gain=26 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_F2_v1_1.wav" key=52..54 root=53 vel=0..127 gain=26 xfout=54..70 tune=18.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_F4_v1_1.wav" key=76..77 root=77 vel=0..127 gain=26 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_G1_v1_1.wav" key=42..44 root=43 vel=0..127 gain=26 xfout=54..70 tune=10.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_G3_v1_1.wav" key=66..68 root=67 vel=0..127 gain=26 xfout=54..70 tune=11.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_A2_v2_1.wav" key=55..57 root=57 vel=0..127 gain=4 xfin=55..71 tune=-15.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_B2_v2_1.wav" key=58..59 root=59 vel=0..127 gain=8 tune=-21.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_B3_v2_1.wav" key=69..72 root=71 vel=0..127 gain=4 xfin=55..71 tune=15.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_C1_v2_1.wav" key=36..37 root=36 vel=0..127 gain=4 tune=5.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_C3_v2_1.wav" key=60..61 root=60 vel=0..127 gain=4 xfin=55..71 tune=29.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_D2_v2_1.wav" key=49..51 root=50 vel=0..127 gain=4 xfin=55..71 tune=4.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_D4_v2_1.wav" key=73..75 root=74 vel=0..127 gain=4 xfin=55..71 tune=22.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_E1_v2_1.wav" key=38..41 root=40 vel=0..127 gain=4 xfin=55..71 tune=-16.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_E3_v2_1.wav" key=62..65 root=64 vel=0..127 gain=4 xfin=55..71 tune=-34.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_F2_v2_1.wav" key=52..54 root=53 vel=0..127 gain=4 xfin=55..71 tune=-24.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_F4_v2_1.wav" key=76..77 root=77 vel=0..127 gain=4 xfin=55..71 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_G1_v2_1.wav" key=42..44 root=43 vel=0..127 gain=4 xfin=55..71 tune=21.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Cello Section/trem/trem_G3_v2_1.wav" key=66..68 root=67 vel=0..127 gain=4 xfin=55..71 tune=9.5 sw=12..23:15

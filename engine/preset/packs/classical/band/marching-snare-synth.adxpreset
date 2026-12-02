@@ -1,0 +1,15 @@
+# phase_16.md: Marching Snare (Synth). The fallback.
+[PRESET]
+NAME="Marching Snare (Synth)"
+TYPE=drumsynth
+PACK=classical
+CATEGORY=Drums/Snare
+TAGS=band, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=8.70
+model=1
+character=1
+decay=0.2
+tone=0.7

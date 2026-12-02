@@ -1,0 +1,37 @@
+# phase_16.md: Horn Section a4.
+[RACK]
+NAME="Horn Section a4"
+PACK=classical
+CATEGORY=Brass
+TAGS=horns, section
+ROOT_HINT=F3
+FALLBACK="classical/French Horn (Synth)"
+VERSION=1
+
+[LAYER h0]
+PRESET="classical/French Horn Sustain"
+KEYS=0..127
+GAIN=-4
+PAN=-0.35
+PITCH=-4
+
+[LAYER h1]
+PRESET="classical/French Horn Sustain"
+KEYS=0..127
+GAIN=-4
+PAN=-0.25
+PITCH=3
+
+[LAYER h2]
+PRESET="classical/French Horn Sustain"
+KEYS=0..127
+GAIN=-4
+PAN=-0.15
+PITCH=-2
+
+[LAYER h3]
+PRESET="classical/French Horn Sustain"
+KEYS=0..127
+GAIN=-4
+PAN=-0.05
+PITCH=5

@@ -1,0 +1,21 @@
+# phase_16.md: Electric Guitar Crunch.
+[RACK]
+NAME="Electric Guitar Crunch"
+PACK=classical
+CATEGORY=Guitar
+TAGS=guitar, crunch, rock
+ROOT_HINT=E2
+VERSION=1
+
+[LAYER gtr]
+PRESET="classical/Electric Guitar Clean"
+KEYS=0..127
+
+[CHAIN]
+SLOT Overdrive drive=14 tone=3500 tightness=120 mode=1 level=-14
+SLOT Convolution ir="../irs/cab-2x12.wav" gain=0
+SLOT ParametricEq output=-12.55
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=4..30

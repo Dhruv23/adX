@@ -218,8 +218,14 @@ void DrumSynth::startVoice(graph::Voice& voice, const graph::BlockEvent& /*event
         }
         if (s.model == DrumModel::Cowbell) {
             s.fastDecay = timeConstant(0.015F, rate);
+            // The band-pass over the two squares: 600 Hz at tone 0 to 3.2 kHz at 1,
+            // exponentially. The real 808's sits low enough that 540/800 Hz carry the
+            // bell and the squares' upper harmonics fall away (phase_13.md 9, correction
+            // 11: the gate heard 2-3 kHz as "not an 808").
             s.filterCoefficients = dsp::svfCoefficients(
-                std::min((2000.0 + (1200.0 * tone)) * ratio, rateD * 0.45), 1.4, rateD);
+                std::min(600.0 * dsp::exp2(2.415037499278844 * static_cast<double>(tone)) * ratio,
+                         rateD * 0.45),
+                1.4, rateD);
         } else {
             s.fastDecay = decayPerSample(std::max(0.05F, decay * 0.25F), rate);
             s.filterCoefficients =

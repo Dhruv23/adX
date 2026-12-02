@@ -1,0 +1,1131 @@
+# phase_15.md: Happy Hardcore Piano, Salamander Grand Piano V3's Salamander Grand Piano V3. Bright, and not cheap: the research's warning.
+[PRESET]
+NAME="Happy Hardcore Piano"
+TYPE=sampler
+CATEGORY=Keys/Piano
+ROOT_HINT=C4
+TAGS=piano, happy hardcore, bright
+FALLBACK="hardcore/FM Rave Piano"
+PACK=hardcore
+
+[PARAMS]
+gain=3.17
+
+[ZONES]
+ZONE "lib://salamander/Samples/A0v1.flac" key=21..22 root=21 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v1.flac" key=23..25 root=24 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v1.flac" key=26..28 root=27 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v1.flac" key=29..31 root=30 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v1.flac" key=32..34 root=33 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v1.flac" key=35..37 root=36 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v1.flac" key=38..40 root=39 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v1.flac" key=41..43 root=42 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v1.flac" key=44..46 root=45 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v1.flac" key=47..49 root=48 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v1.flac" key=50..52 root=51 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v1.flac" key=53..55 root=54 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v1.flac" key=56..58 root=57 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v1.flac" key=59..61 root=60 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v1.flac" key=62..64 root=63 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v1.flac" key=65..67 root=66 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v1.flac" key=68..70 root=69 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v1.flac" key=71..73 root=72 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v1.flac" key=74..76 root=75 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v1.flac" key=77..79 root=78 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v1.flac" key=80..82 root=81 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v1.flac" key=83..85 root=84 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v1.flac" key=86..88 root=87 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v1.flac" key=89..91 root=90 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v1.flac" key=92..94 root=93 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v1.flac" key=95..97 root=96 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v1.flac" key=98..100 root=99 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v1.flac" key=101..103 root=102 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v1.flac" key=104..106 root=105 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v1.flac" key=107..108 root=108 vel=1..26 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v2.flac" key=21..22 root=21 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v2.flac" key=23..25 root=24 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v2.flac" key=26..28 root=27 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v2.flac" key=29..31 root=30 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v2.flac" key=32..34 root=33 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v2.flac" key=35..37 root=36 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v2.flac" key=38..40 root=39 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v2.flac" key=41..43 root=42 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v2.flac" key=44..46 root=45 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v2.flac" key=47..49 root=48 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v2.flac" key=50..52 root=51 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v2.flac" key=53..55 root=54 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v2.flac" key=56..58 root=57 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v2.flac" key=59..61 root=60 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v2.flac" key=62..64 root=63 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v2.flac" key=65..67 root=66 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v2.flac" key=68..70 root=69 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v2.flac" key=71..73 root=72 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v2.flac" key=74..76 root=75 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v2.flac" key=77..79 root=78 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v2.flac" key=80..82 root=81 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v2.flac" key=83..85 root=84 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v2.flac" key=86..88 root=87 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v2.flac" key=89..91 root=90 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v2.flac" key=92..94 root=93 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v2.flac" key=95..97 root=96 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v2.flac" key=98..100 root=99 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v2.flac" key=101..103 root=102 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v2.flac" key=104..106 root=105 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v2.flac" key=107..108 root=108 vel=27..34 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v3.flac" key=21..22 root=21 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v3.flac" key=23..25 root=24 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v3.flac" key=26..28 root=27 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v3.flac" key=29..31 root=30 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v3.flac" key=32..34 root=33 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v3.flac" key=35..37 root=36 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v3.flac" key=38..40 root=39 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v3.flac" key=41..43 root=42 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v3.flac" key=44..46 root=45 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v3.flac" key=47..49 root=48 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v3.flac" key=50..52 root=51 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v3.flac" key=53..55 root=54 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v3.flac" key=56..58 root=57 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v3.flac" key=59..61 root=60 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v3.flac" key=62..64 root=63 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v3.flac" key=65..67 root=66 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v3.flac" key=68..70 root=69 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v3.flac" key=71..73 root=72 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v3.flac" key=74..76 root=75 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v3.flac" key=77..79 root=78 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v3.flac" key=80..82 root=81 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v3.flac" key=83..85 root=84 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v3.flac" key=86..88 root=87 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v3.flac" key=89..91 root=90 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v3.flac" key=92..94 root=93 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v3.flac" key=95..97 root=96 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v3.flac" key=98..100 root=99 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v3.flac" key=101..103 root=102 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v3.flac" key=104..106 root=105 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v3.flac" key=107..108 root=108 vel=35..36 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v4.flac" key=21..22 root=21 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v4.flac" key=23..25 root=24 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v4.flac" key=26..28 root=27 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v4.flac" key=29..31 root=30 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v4.flac" key=32..34 root=33 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v4.flac" key=35..37 root=36 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v4.flac" key=38..40 root=39 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v4.flac" key=41..43 root=42 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v4.flac" key=44..46 root=45 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v4.flac" key=47..49 root=48 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v4.flac" key=50..52 root=51 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v4.flac" key=53..55 root=54 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v4.flac" key=56..58 root=57 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v4.flac" key=59..61 root=60 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v4.flac" key=62..64 root=63 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v4.flac" key=65..67 root=66 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v4.flac" key=68..70 root=69 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v4.flac" key=71..73 root=72 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v4.flac" key=74..76 root=75 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v4.flac" key=77..79 root=78 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v4.flac" key=80..82 root=81 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v4.flac" key=83..85 root=84 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v4.flac" key=86..88 root=87 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v4.flac" key=89..91 root=90 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v4.flac" key=92..94 root=93 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v4.flac" key=95..97 root=96 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v4.flac" key=98..100 root=99 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v4.flac" key=101..103 root=102 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v4.flac" key=104..106 root=105 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v4.flac" key=107..108 root=108 vel=37..43 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v5.flac" key=21..22 root=21 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v5.flac" key=23..25 root=24 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v5.flac" key=26..28 root=27 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v5.flac" key=29..31 root=30 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v5.flac" key=32..34 root=33 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v5.flac" key=35..37 root=36 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v5.flac" key=38..40 root=39 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v5.flac" key=41..43 root=42 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v5.flac" key=44..46 root=45 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v5.flac" key=47..49 root=48 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v5.flac" key=50..52 root=51 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v5.flac" key=53..55 root=54 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v5.flac" key=56..58 root=57 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v5.flac" key=59..61 root=60 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v5.flac" key=62..64 root=63 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v5.flac" key=65..67 root=66 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v5.flac" key=68..70 root=69 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v5.flac" key=71..73 root=72 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v5.flac" key=74..76 root=75 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v5.flac" key=77..79 root=78 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v5.flac" key=80..82 root=81 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v5.flac" key=83..85 root=84 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v5.flac" key=86..88 root=87 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v5.flac" key=89..91 root=90 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v5.flac" key=92..94 root=93 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v5.flac" key=95..97 root=96 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v5.flac" key=98..100 root=99 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v5.flac" key=101..103 root=102 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v5.flac" key=104..106 root=105 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v5.flac" key=107..108 root=108 vel=44..46 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v6.flac" key=21..22 root=21 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v6.flac" key=23..25 root=24 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v6.flac" key=26..28 root=27 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v6.flac" key=29..31 root=30 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v6.flac" key=32..34 root=33 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v6.flac" key=35..37 root=36 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v6.flac" key=38..40 root=39 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v6.flac" key=41..43 root=42 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v6.flac" key=44..46 root=45 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v6.flac" key=47..49 root=48 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v6.flac" key=50..52 root=51 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v6.flac" key=53..55 root=54 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v6.flac" key=56..58 root=57 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v6.flac" key=59..61 root=60 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v6.flac" key=62..64 root=63 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v6.flac" key=65..67 root=66 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v6.flac" key=68..70 root=69 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v6.flac" key=71..73 root=72 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v6.flac" key=74..76 root=75 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v6.flac" key=77..79 root=78 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v6.flac" key=80..82 root=81 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v6.flac" key=83..85 root=84 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v6.flac" key=86..88 root=87 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v6.flac" key=89..91 root=90 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v6.flac" key=92..94 root=93 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v6.flac" key=95..97 root=96 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v6.flac" key=98..100 root=99 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v6.flac" key=101..103 root=102 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v6.flac" key=104..106 root=105 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v6.flac" key=107..108 root=108 vel=47..50 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v7.flac" key=21..22 root=21 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v7.flac" key=23..25 root=24 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v7.flac" key=26..28 root=27 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v7.flac" key=29..31 root=30 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v7.flac" key=32..34 root=33 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v7.flac" key=35..37 root=36 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v7.flac" key=38..40 root=39 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v7.flac" key=41..43 root=42 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v7.flac" key=44..46 root=45 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v7.flac" key=47..49 root=48 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v7.flac" key=50..52 root=51 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v7.flac" key=53..55 root=54 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v7.flac" key=56..58 root=57 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v7.flac" key=59..61 root=60 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v7.flac" key=62..64 root=63 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v7.flac" key=65..67 root=66 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v7.flac" key=68..70 root=69 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v7.flac" key=71..73 root=72 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v7.flac" key=74..76 root=75 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v7.flac" key=77..79 root=78 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v7.flac" key=80..82 root=81 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v7.flac" key=83..85 root=84 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v7.flac" key=86..88 root=87 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v7.flac" key=89..91 root=90 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v7.flac" key=92..94 root=93 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v7.flac" key=95..97 root=96 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v7.flac" key=98..100 root=99 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v7.flac" key=101..103 root=102 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v7.flac" key=104..106 root=105 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v7.flac" key=107..108 root=108 vel=51..56 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v8.flac" key=21..22 root=21 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v8.flac" key=23..25 root=24 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v8.flac" key=26..28 root=27 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v8.flac" key=29..31 root=30 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v8.flac" key=32..34 root=33 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v8.flac" key=35..37 root=36 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v8.flac" key=38..40 root=39 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v8.flac" key=41..43 root=42 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v8.flac" key=44..46 root=45 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v8.flac" key=47..49 root=48 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v8.flac" key=50..52 root=51 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v8.flac" key=53..55 root=54 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v8.flac" key=56..58 root=57 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v8.flac" key=59..61 root=60 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v8.flac" key=62..64 root=63 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v8.flac" key=65..67 root=66 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v8.flac" key=68..70 root=69 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v8.flac" key=71..73 root=72 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v8.flac" key=74..76 root=75 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v8.flac" key=77..79 root=78 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v8.flac" key=80..82 root=81 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v8.flac" key=83..85 root=84 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v8.flac" key=86..88 root=87 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v8.flac" key=89..91 root=90 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v8.flac" key=92..94 root=93 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v8.flac" key=95..97 root=96 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v8.flac" key=98..100 root=99 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v8.flac" key=101..103 root=102 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v8.flac" key=104..106 root=105 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v8.flac" key=107..108 root=108 vel=57..64 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v9.flac" key=21..22 root=21 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v9.flac" key=23..25 root=24 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v9.flac" key=26..28 root=27 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v9.flac" key=29..31 root=30 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v9.flac" key=32..34 root=33 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v9.flac" key=35..37 root=36 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v9.flac" key=38..40 root=39 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v9.flac" key=41..43 root=42 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v9.flac" key=44..46 root=45 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v9.flac" key=47..49 root=48 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v9.flac" key=50..52 root=51 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v9.flac" key=53..55 root=54 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v9.flac" key=56..58 root=57 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v9.flac" key=59..61 root=60 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v9.flac" key=62..64 root=63 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v9.flac" key=65..67 root=66 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v9.flac" key=68..70 root=69 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v9.flac" key=71..73 root=72 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v9.flac" key=74..76 root=75 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v9.flac" key=77..79 root=78 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v9.flac" key=80..82 root=81 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v9.flac" key=83..85 root=84 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v9.flac" key=86..88 root=87 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v9.flac" key=89..91 root=90 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v9.flac" key=92..94 root=93 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v9.flac" key=95..97 root=96 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v9.flac" key=98..100 root=99 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v9.flac" key=101..103 root=102 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v9.flac" key=104..106 root=105 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v9.flac" key=107..108 root=108 vel=65..72 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v10.flac" key=21..22 root=21 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v10.flac" key=23..25 root=24 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v10.flac" key=26..28 root=27 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v10.flac" key=29..31 root=30 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v10.flac" key=32..34 root=33 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v10.flac" key=35..37 root=36 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v10.flac" key=38..40 root=39 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v10.flac" key=41..43 root=42 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v10.flac" key=44..46 root=45 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v10.flac" key=47..49 root=48 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v10.flac" key=50..52 root=51 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v10.flac" key=53..55 root=54 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v10.flac" key=56..58 root=57 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v10.flac" key=59..61 root=60 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v10.flac" key=62..64 root=63 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v10.flac" key=65..67 root=66 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v10.flac" key=68..70 root=69 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v10.flac" key=71..73 root=72 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v10.flac" key=74..76 root=75 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v10.flac" key=77..79 root=78 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v10.flac" key=80..82 root=81 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v10.flac" key=83..85 root=84 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v10.flac" key=86..88 root=87 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v10.flac" key=89..91 root=90 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v10.flac" key=92..94 root=93 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v10.flac" key=95..97 root=96 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v10.flac" key=98..100 root=99 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v10.flac" key=101..103 root=102 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v10.flac" key=104..106 root=105 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v10.flac" key=107..108 root=108 vel=73..80 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v11.flac" key=21..22 root=21 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v11.flac" key=23..25 root=24 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v11.flac" key=26..28 root=27 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v11.flac" key=29..31 root=30 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v11.flac" key=32..34 root=33 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v11.flac" key=35..37 root=36 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v11.flac" key=38..40 root=39 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v11.flac" key=41..43 root=42 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v11.flac" key=44..46 root=45 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v11.flac" key=47..49 root=48 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v11.flac" key=50..52 root=51 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v11.flac" key=53..55 root=54 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v11.flac" key=56..58 root=57 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v11.flac" key=59..61 root=60 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v11.flac" key=62..64 root=63 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v11.flac" key=65..67 root=66 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v11.flac" key=68..70 root=69 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v11.flac" key=71..73 root=72 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v11.flac" key=74..76 root=75 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v11.flac" key=77..79 root=78 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v11.flac" key=80..82 root=81 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v11.flac" key=83..85 root=84 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v11.flac" key=86..88 root=87 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v11.flac" key=89..91 root=90 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v11.flac" key=92..94 root=93 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v11.flac" key=95..97 root=96 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v11.flac" key=98..100 root=99 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v11.flac" key=101..103 root=102 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v11.flac" key=104..106 root=105 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v11.flac" key=107..108 root=108 vel=81..88 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v12.flac" key=21..22 root=21 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v12.flac" key=23..25 root=24 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v12.flac" key=26..28 root=27 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v12.flac" key=29..31 root=30 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v12.flac" key=32..34 root=33 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v12.flac" key=35..37 root=36 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v12.flac" key=38..40 root=39 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v12.flac" key=41..43 root=42 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v12.flac" key=44..46 root=45 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v12.flac" key=47..49 root=48 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v12.flac" key=50..52 root=51 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v12.flac" key=53..55 root=54 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v12.flac" key=56..58 root=57 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v12.flac" key=59..61 root=60 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v12.flac" key=62..64 root=63 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v12.flac" key=65..67 root=66 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v12.flac" key=68..70 root=69 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v12.flac" key=71..73 root=72 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v12.flac" key=74..76 root=75 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v12.flac" key=77..79 root=78 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v12.flac" key=80..82 root=81 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v12.flac" key=83..85 root=84 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v12.flac" key=86..88 root=87 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v12.flac" key=89..91 root=90 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v12.flac" key=92..94 root=93 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v12.flac" key=95..97 root=96 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v12.flac" key=98..100 root=99 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v12.flac" key=101..103 root=102 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v12.flac" key=104..106 root=105 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v12.flac" key=107..108 root=108 vel=89..96 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v13.flac" key=21..22 root=21 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v13.flac" key=23..25 root=24 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v13.flac" key=26..28 root=27 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v13.flac" key=29..31 root=30 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v13.flac" key=32..34 root=33 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v13.flac" key=35..37 root=36 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v13.flac" key=38..40 root=39 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v13.flac" key=41..43 root=42 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v13.flac" key=44..46 root=45 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v13.flac" key=47..49 root=48 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v13.flac" key=50..52 root=51 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v13.flac" key=53..55 root=54 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v13.flac" key=56..58 root=57 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v13.flac" key=59..61 root=60 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v13.flac" key=62..64 root=63 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v13.flac" key=65..67 root=66 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v13.flac" key=68..70 root=69 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v13.flac" key=71..73 root=72 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v13.flac" key=74..76 root=75 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v13.flac" key=77..79 root=78 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v13.flac" key=80..82 root=81 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v13.flac" key=83..85 root=84 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v13.flac" key=86..88 root=87 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v13.flac" key=89..91 root=90 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v13.flac" key=92..94 root=93 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v13.flac" key=95..97 root=96 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v13.flac" key=98..100 root=99 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v13.flac" key=101..103 root=102 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v13.flac" key=104..106 root=105 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v13.flac" key=107..108 root=108 vel=97..104 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v14.flac" key=21..22 root=21 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v14.flac" key=23..25 root=24 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v14.flac" key=26..28 root=27 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v14.flac" key=29..31 root=30 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v14.flac" key=32..34 root=33 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v14.flac" key=35..37 root=36 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v14.flac" key=38..40 root=39 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v14.flac" key=41..43 root=42 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v14.flac" key=44..46 root=45 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v14.flac" key=47..49 root=48 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v14.flac" key=50..52 root=51 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v14.flac" key=53..55 root=54 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v14.flac" key=56..58 root=57 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v14.flac" key=59..61 root=60 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v14.flac" key=62..64 root=63 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v14.flac" key=65..67 root=66 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v14.flac" key=68..70 root=69 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v14.flac" key=71..73 root=72 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v14.flac" key=74..76 root=75 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v14.flac" key=77..79 root=78 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v14.flac" key=80..82 root=81 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v14.flac" key=83..85 root=84 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v14.flac" key=86..88 root=87 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v14.flac" key=89..91 root=90 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v14.flac" key=92..94 root=93 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v14.flac" key=95..97 root=96 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v14.flac" key=98..100 root=99 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v14.flac" key=101..103 root=102 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v14.flac" key=104..106 root=105 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v14.flac" key=107..108 root=108 vel=105..112 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v15.flac" key=21..22 root=21 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v15.flac" key=23..25 root=24 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v15.flac" key=26..28 root=27 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v15.flac" key=29..31 root=30 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v15.flac" key=32..34 root=33 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v15.flac" key=35..37 root=36 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v15.flac" key=38..40 root=39 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v15.flac" key=41..43 root=42 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v15.flac" key=44..46 root=45 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v15.flac" key=47..49 root=48 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v15.flac" key=50..52 root=51 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v15.flac" key=53..55 root=54 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v15.flac" key=56..58 root=57 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v15.flac" key=59..61 root=60 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v15.flac" key=62..64 root=63 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v15.flac" key=65..67 root=66 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v15.flac" key=68..70 root=69 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v15.flac" key=71..73 root=72 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v15.flac" key=74..76 root=75 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v15.flac" key=77..79 root=78 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v15.flac" key=80..82 root=81 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v15.flac" key=83..85 root=84 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v15.flac" key=86..88 root=87 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v15.flac" key=89..91 root=90 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v15.flac" key=92..94 root=93 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v15.flac" key=95..97 root=96 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v15.flac" key=98..100 root=99 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v15.flac" key=101..103 root=102 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v15.flac" key=104..106 root=105 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v15.flac" key=107..108 root=108 vel=113..120 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v16.flac" key=21..22 root=21 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/C1v16.flac" key=23..25 root=24 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/D#1v16.flac" key=26..28 root=27 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/F#1v16.flac" key=29..31 root=30 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/A1v16.flac" key=32..34 root=33 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/C2v16.flac" key=35..37 root=36 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/D#2v16.flac" key=38..40 root=39 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/F#2v16.flac" key=41..43 root=42 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/A2v16.flac" key=44..46 root=45 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/C3v16.flac" key=47..49 root=48 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/D#3v16.flac" key=50..52 root=51 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/F#3v16.flac" key=53..55 root=54 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/A3v16.flac" key=56..58 root=57 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/C4v16.flac" key=59..61 root=60 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/D#4v16.flac" key=62..64 root=63 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/F#4v16.flac" key=65..67 root=66 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/A4v16.flac" key=68..70 root=69 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/C5v16.flac" key=71..73 root=72 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/D#5v16.flac" key=74..76 root=75 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/F#5v16.flac" key=77..79 root=78 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/A5v16.flac" key=80..82 root=81 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/C6v16.flac" key=83..85 root=84 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/D#6v16.flac" key=86..88 root=87 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/F#6v16.flac" key=89..91 root=90 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/A6v16.flac" key=92..94 root=93 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/C7v16.flac" key=95..97 root=96 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/D#7v16.flac" key=98..100 root=99 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/F#7v16.flac" key=101..103 root=102 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/A7v16.flac" key=104..106 root=105 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/C8v16.flac" key=107..108 root=108 vel=121..127 sw=12..13:12
+ZONE "lib://salamander/Samples/A0v1.flac" key=21..22 root=21 vel=1..26 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v1.flac" key=23..25 root=24 vel=1..26 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v1.flac" key=26..28 root=27 vel=1..26 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v1.flac" key=29..31 root=30 vel=1..26 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v1.flac" key=32..34 root=33 vel=1..26 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v1.flac" key=35..37 root=36 vel=1..26 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v1.flac" key=38..40 root=39 vel=1..26 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v1.flac" key=41..43 root=42 vel=1..26 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v1.flac" key=44..46 root=45 vel=1..26 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v1.flac" key=47..49 root=48 vel=1..26 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v1.flac" key=50..52 root=51 vel=1..26 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v1.flac" key=53..55 root=54 vel=1..26 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v1.flac" key=56..58 root=57 vel=1..26 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v1.flac" key=59..61 root=60 vel=1..26 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v1.flac" key=62..64 root=63 vel=1..26 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v1.flac" key=65..67 root=66 vel=1..26 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v1.flac" key=68..70 root=69 vel=1..26 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v1.flac" key=71..73 root=72 vel=1..26 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v1.flac" key=74..76 root=75 vel=1..26 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v1.flac" key=77..79 root=78 vel=1..26 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v1.flac" key=80..82 root=81 vel=1..26 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v1.flac" key=83..85 root=84 vel=1..26 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v1.flac" key=86..88 root=87 vel=1..26 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v1.flac" key=89..91 root=90 vel=1..26 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v1.flac" key=92..94 root=93 vel=1..26 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v1.flac" key=95..97 root=96 vel=1..26 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v1.flac" key=98..100 root=99 vel=1..26 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v1.flac" key=101..103 root=102 vel=1..26 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v1.flac" key=104..106 root=105 vel=1..26 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v1.flac" key=107..108 root=108 vel=1..26 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v2.flac" key=21..22 root=21 vel=27..34 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v2.flac" key=23..25 root=24 vel=27..34 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v2.flac" key=26..28 root=27 vel=27..34 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v2.flac" key=29..31 root=30 vel=27..34 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v2.flac" key=32..34 root=33 vel=27..34 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v2.flac" key=35..37 root=36 vel=27..34 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v2.flac" key=38..40 root=39 vel=27..34 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v2.flac" key=41..43 root=42 vel=27..34 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v2.flac" key=44..46 root=45 vel=27..34 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v2.flac" key=47..49 root=48 vel=27..34 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v2.flac" key=50..52 root=51 vel=27..34 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v2.flac" key=53..55 root=54 vel=27..34 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v2.flac" key=56..58 root=57 vel=27..34 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v2.flac" key=59..61 root=60 vel=27..34 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v2.flac" key=62..64 root=63 vel=27..34 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v2.flac" key=65..67 root=66 vel=27..34 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v2.flac" key=68..70 root=69 vel=27..34 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v2.flac" key=71..73 root=72 vel=27..34 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v2.flac" key=74..76 root=75 vel=27..34 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v2.flac" key=77..79 root=78 vel=27..34 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v2.flac" key=80..82 root=81 vel=27..34 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v2.flac" key=83..85 root=84 vel=27..34 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v2.flac" key=86..88 root=87 vel=27..34 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v2.flac" key=89..91 root=90 vel=27..34 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v2.flac" key=92..94 root=93 vel=27..34 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v2.flac" key=95..97 root=96 vel=27..34 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v2.flac" key=98..100 root=99 vel=27..34 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v2.flac" key=101..103 root=102 vel=27..34 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v2.flac" key=104..106 root=105 vel=27..34 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v2.flac" key=107..108 root=108 vel=27..34 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v3.flac" key=21..22 root=21 vel=35..36 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v3.flac" key=23..25 root=24 vel=35..36 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v3.flac" key=26..28 root=27 vel=35..36 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v3.flac" key=29..31 root=30 vel=35..36 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v3.flac" key=32..34 root=33 vel=35..36 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v3.flac" key=35..37 root=36 vel=35..36 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v3.flac" key=38..40 root=39 vel=35..36 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v3.flac" key=41..43 root=42 vel=35..36 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v3.flac" key=44..46 root=45 vel=35..36 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v3.flac" key=47..49 root=48 vel=35..36 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v3.flac" key=50..52 root=51 vel=35..36 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v3.flac" key=53..55 root=54 vel=35..36 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v3.flac" key=56..58 root=57 vel=35..36 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v3.flac" key=59..61 root=60 vel=35..36 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v3.flac" key=62..64 root=63 vel=35..36 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v3.flac" key=65..67 root=66 vel=35..36 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v3.flac" key=68..70 root=69 vel=35..36 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v3.flac" key=71..73 root=72 vel=35..36 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v3.flac" key=74..76 root=75 vel=35..36 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v3.flac" key=77..79 root=78 vel=35..36 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v3.flac" key=80..82 root=81 vel=35..36 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v3.flac" key=83..85 root=84 vel=35..36 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v3.flac" key=86..88 root=87 vel=35..36 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v3.flac" key=89..91 root=90 vel=35..36 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v3.flac" key=92..94 root=93 vel=35..36 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v3.flac" key=95..97 root=96 vel=35..36 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v3.flac" key=98..100 root=99 vel=35..36 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v3.flac" key=101..103 root=102 vel=35..36 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v3.flac" key=104..106 root=105 vel=35..36 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v3.flac" key=107..108 root=108 vel=35..36 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v4.flac" key=21..22 root=21 vel=37..43 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v4.flac" key=23..25 root=24 vel=37..43 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v4.flac" key=26..28 root=27 vel=37..43 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v4.flac" key=29..31 root=30 vel=37..43 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v4.flac" key=32..34 root=33 vel=37..43 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v4.flac" key=35..37 root=36 vel=37..43 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v4.flac" key=38..40 root=39 vel=37..43 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v4.flac" key=41..43 root=42 vel=37..43 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v4.flac" key=44..46 root=45 vel=37..43 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v4.flac" key=47..49 root=48 vel=37..43 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v4.flac" key=50..52 root=51 vel=37..43 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v4.flac" key=53..55 root=54 vel=37..43 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v4.flac" key=56..58 root=57 vel=37..43 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v4.flac" key=59..61 root=60 vel=37..43 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v4.flac" key=62..64 root=63 vel=37..43 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v4.flac" key=65..67 root=66 vel=37..43 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v4.flac" key=68..70 root=69 vel=37..43 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v4.flac" key=71..73 root=72 vel=37..43 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v4.flac" key=74..76 root=75 vel=37..43 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v4.flac" key=77..79 root=78 vel=37..43 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v4.flac" key=80..82 root=81 vel=37..43 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v4.flac" key=83..85 root=84 vel=37..43 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v4.flac" key=86..88 root=87 vel=37..43 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v4.flac" key=89..91 root=90 vel=37..43 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v4.flac" key=92..94 root=93 vel=37..43 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v4.flac" key=95..97 root=96 vel=37..43 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v4.flac" key=98..100 root=99 vel=37..43 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v4.flac" key=101..103 root=102 vel=37..43 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v4.flac" key=104..106 root=105 vel=37..43 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v4.flac" key=107..108 root=108 vel=37..43 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v5.flac" key=21..22 root=21 vel=44..46 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v5.flac" key=23..25 root=24 vel=44..46 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v5.flac" key=26..28 root=27 vel=44..46 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v5.flac" key=29..31 root=30 vel=44..46 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v5.flac" key=32..34 root=33 vel=44..46 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v5.flac" key=35..37 root=36 vel=44..46 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v5.flac" key=38..40 root=39 vel=44..46 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v5.flac" key=41..43 root=42 vel=44..46 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v5.flac" key=44..46 root=45 vel=44..46 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v5.flac" key=47..49 root=48 vel=44..46 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v5.flac" key=50..52 root=51 vel=44..46 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v5.flac" key=53..55 root=54 vel=44..46 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v5.flac" key=56..58 root=57 vel=44..46 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v5.flac" key=59..61 root=60 vel=44..46 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v5.flac" key=62..64 root=63 vel=44..46 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v5.flac" key=65..67 root=66 vel=44..46 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v5.flac" key=68..70 root=69 vel=44..46 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v5.flac" key=71..73 root=72 vel=44..46 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v5.flac" key=74..76 root=75 vel=44..46 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v5.flac" key=77..79 root=78 vel=44..46 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v5.flac" key=80..82 root=81 vel=44..46 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v5.flac" key=83..85 root=84 vel=44..46 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v5.flac" key=86..88 root=87 vel=44..46 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v5.flac" key=89..91 root=90 vel=44..46 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v5.flac" key=92..94 root=93 vel=44..46 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v5.flac" key=95..97 root=96 vel=44..46 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v5.flac" key=98..100 root=99 vel=44..46 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v5.flac" key=101..103 root=102 vel=44..46 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v5.flac" key=104..106 root=105 vel=44..46 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v5.flac" key=107..108 root=108 vel=44..46 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v6.flac" key=21..22 root=21 vel=47..50 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v6.flac" key=23..25 root=24 vel=47..50 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v6.flac" key=26..28 root=27 vel=47..50 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v6.flac" key=29..31 root=30 vel=47..50 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v6.flac" key=32..34 root=33 vel=47..50 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v6.flac" key=35..37 root=36 vel=47..50 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v6.flac" key=38..40 root=39 vel=47..50 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v6.flac" key=41..43 root=42 vel=47..50 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v6.flac" key=44..46 root=45 vel=47..50 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v6.flac" key=47..49 root=48 vel=47..50 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v6.flac" key=50..52 root=51 vel=47..50 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v6.flac" key=53..55 root=54 vel=47..50 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v6.flac" key=56..58 root=57 vel=47..50 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v6.flac" key=59..61 root=60 vel=47..50 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v6.flac" key=62..64 root=63 vel=47..50 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v6.flac" key=65..67 root=66 vel=47..50 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v6.flac" key=68..70 root=69 vel=47..50 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v6.flac" key=71..73 root=72 vel=47..50 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v6.flac" key=74..76 root=75 vel=47..50 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v6.flac" key=77..79 root=78 vel=47..50 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v6.flac" key=80..82 root=81 vel=47..50 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v6.flac" key=83..85 root=84 vel=47..50 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v6.flac" key=86..88 root=87 vel=47..50 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v6.flac" key=89..91 root=90 vel=47..50 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v6.flac" key=92..94 root=93 vel=47..50 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v6.flac" key=95..97 root=96 vel=47..50 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v6.flac" key=98..100 root=99 vel=47..50 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v6.flac" key=101..103 root=102 vel=47..50 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v6.flac" key=104..106 root=105 vel=47..50 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v6.flac" key=107..108 root=108 vel=47..50 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v7.flac" key=21..22 root=21 vel=51..56 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v7.flac" key=23..25 root=24 vel=51..56 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v7.flac" key=26..28 root=27 vel=51..56 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v7.flac" key=29..31 root=30 vel=51..56 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v7.flac" key=32..34 root=33 vel=51..56 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v7.flac" key=35..37 root=36 vel=51..56 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v7.flac" key=38..40 root=39 vel=51..56 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v7.flac" key=41..43 root=42 vel=51..56 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v7.flac" key=44..46 root=45 vel=51..56 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v7.flac" key=47..49 root=48 vel=51..56 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v7.flac" key=50..52 root=51 vel=51..56 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v7.flac" key=53..55 root=54 vel=51..56 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v7.flac" key=56..58 root=57 vel=51..56 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v7.flac" key=59..61 root=60 vel=51..56 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v7.flac" key=62..64 root=63 vel=51..56 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v7.flac" key=65..67 root=66 vel=51..56 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v7.flac" key=68..70 root=69 vel=51..56 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v7.flac" key=71..73 root=72 vel=51..56 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v7.flac" key=74..76 root=75 vel=51..56 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v7.flac" key=77..79 root=78 vel=51..56 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v7.flac" key=80..82 root=81 vel=51..56 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v7.flac" key=83..85 root=84 vel=51..56 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v7.flac" key=86..88 root=87 vel=51..56 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v7.flac" key=89..91 root=90 vel=51..56 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v7.flac" key=92..94 root=93 vel=51..56 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v7.flac" key=95..97 root=96 vel=51..56 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v7.flac" key=98..100 root=99 vel=51..56 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v7.flac" key=101..103 root=102 vel=51..56 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v7.flac" key=104..106 root=105 vel=51..56 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v7.flac" key=107..108 root=108 vel=51..56 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v8.flac" key=21..22 root=21 vel=57..64 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v8.flac" key=23..25 root=24 vel=57..64 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v8.flac" key=26..28 root=27 vel=57..64 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v8.flac" key=29..31 root=30 vel=57..64 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v8.flac" key=32..34 root=33 vel=57..64 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v8.flac" key=35..37 root=36 vel=57..64 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v8.flac" key=38..40 root=39 vel=57..64 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v8.flac" key=41..43 root=42 vel=57..64 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v8.flac" key=44..46 root=45 vel=57..64 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v8.flac" key=47..49 root=48 vel=57..64 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v8.flac" key=50..52 root=51 vel=57..64 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v8.flac" key=53..55 root=54 vel=57..64 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v8.flac" key=56..58 root=57 vel=57..64 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v8.flac" key=59..61 root=60 vel=57..64 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v8.flac" key=62..64 root=63 vel=57..64 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v8.flac" key=65..67 root=66 vel=57..64 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v8.flac" key=68..70 root=69 vel=57..64 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v8.flac" key=71..73 root=72 vel=57..64 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v8.flac" key=74..76 root=75 vel=57..64 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v8.flac" key=77..79 root=78 vel=57..64 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v8.flac" key=80..82 root=81 vel=57..64 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v8.flac" key=83..85 root=84 vel=57..64 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v8.flac" key=86..88 root=87 vel=57..64 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v8.flac" key=89..91 root=90 vel=57..64 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v8.flac" key=92..94 root=93 vel=57..64 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v8.flac" key=95..97 root=96 vel=57..64 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v8.flac" key=98..100 root=99 vel=57..64 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v8.flac" key=101..103 root=102 vel=57..64 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v8.flac" key=104..106 root=105 vel=57..64 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v8.flac" key=107..108 root=108 vel=57..64 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v9.flac" key=21..22 root=21 vel=65..72 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v9.flac" key=23..25 root=24 vel=65..72 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v9.flac" key=26..28 root=27 vel=65..72 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v9.flac" key=29..31 root=30 vel=65..72 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v9.flac" key=32..34 root=33 vel=65..72 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v9.flac" key=35..37 root=36 vel=65..72 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v9.flac" key=38..40 root=39 vel=65..72 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v9.flac" key=41..43 root=42 vel=65..72 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v9.flac" key=44..46 root=45 vel=65..72 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v9.flac" key=47..49 root=48 vel=65..72 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v9.flac" key=50..52 root=51 vel=65..72 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v9.flac" key=53..55 root=54 vel=65..72 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v9.flac" key=56..58 root=57 vel=65..72 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v9.flac" key=59..61 root=60 vel=65..72 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v9.flac" key=62..64 root=63 vel=65..72 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v9.flac" key=65..67 root=66 vel=65..72 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v9.flac" key=68..70 root=69 vel=65..72 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v9.flac" key=71..73 root=72 vel=65..72 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v9.flac" key=74..76 root=75 vel=65..72 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v9.flac" key=77..79 root=78 vel=65..72 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v9.flac" key=80..82 root=81 vel=65..72 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v9.flac" key=83..85 root=84 vel=65..72 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v9.flac" key=86..88 root=87 vel=65..72 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v9.flac" key=89..91 root=90 vel=65..72 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v9.flac" key=92..94 root=93 vel=65..72 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v9.flac" key=95..97 root=96 vel=65..72 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v9.flac" key=98..100 root=99 vel=65..72 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v9.flac" key=101..103 root=102 vel=65..72 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v9.flac" key=104..106 root=105 vel=65..72 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v9.flac" key=107..108 root=108 vel=65..72 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v10.flac" key=21..22 root=21 vel=73..80 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v10.flac" key=23..25 root=24 vel=73..80 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v10.flac" key=26..28 root=27 vel=73..80 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v10.flac" key=29..31 root=30 vel=73..80 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v10.flac" key=32..34 root=33 vel=73..80 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v10.flac" key=35..37 root=36 vel=73..80 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v10.flac" key=38..40 root=39 vel=73..80 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v10.flac" key=41..43 root=42 vel=73..80 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v10.flac" key=44..46 root=45 vel=73..80 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v10.flac" key=47..49 root=48 vel=73..80 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v10.flac" key=50..52 root=51 vel=73..80 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v10.flac" key=53..55 root=54 vel=73..80 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v10.flac" key=56..58 root=57 vel=73..80 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v10.flac" key=59..61 root=60 vel=73..80 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v10.flac" key=62..64 root=63 vel=73..80 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v10.flac" key=65..67 root=66 vel=73..80 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v10.flac" key=68..70 root=69 vel=73..80 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v10.flac" key=71..73 root=72 vel=73..80 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v10.flac" key=74..76 root=75 vel=73..80 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v10.flac" key=77..79 root=78 vel=73..80 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v10.flac" key=80..82 root=81 vel=73..80 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v10.flac" key=83..85 root=84 vel=73..80 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v10.flac" key=86..88 root=87 vel=73..80 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v10.flac" key=89..91 root=90 vel=73..80 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v10.flac" key=92..94 root=93 vel=73..80 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v10.flac" key=95..97 root=96 vel=73..80 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v10.flac" key=98..100 root=99 vel=73..80 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v10.flac" key=101..103 root=102 vel=73..80 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v10.flac" key=104..106 root=105 vel=73..80 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v10.flac" key=107..108 root=108 vel=73..80 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v11.flac" key=21..22 root=21 vel=81..88 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v11.flac" key=23..25 root=24 vel=81..88 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v11.flac" key=26..28 root=27 vel=81..88 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v11.flac" key=29..31 root=30 vel=81..88 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v11.flac" key=32..34 root=33 vel=81..88 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v11.flac" key=35..37 root=36 vel=81..88 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v11.flac" key=38..40 root=39 vel=81..88 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v11.flac" key=41..43 root=42 vel=81..88 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v11.flac" key=44..46 root=45 vel=81..88 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v11.flac" key=47..49 root=48 vel=81..88 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v11.flac" key=50..52 root=51 vel=81..88 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v11.flac" key=53..55 root=54 vel=81..88 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v11.flac" key=56..58 root=57 vel=81..88 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v11.flac" key=59..61 root=60 vel=81..88 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v11.flac" key=62..64 root=63 vel=81..88 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v11.flac" key=65..67 root=66 vel=81..88 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v11.flac" key=68..70 root=69 vel=81..88 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v11.flac" key=71..73 root=72 vel=81..88 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v11.flac" key=74..76 root=75 vel=81..88 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v11.flac" key=77..79 root=78 vel=81..88 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v11.flac" key=80..82 root=81 vel=81..88 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v11.flac" key=83..85 root=84 vel=81..88 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v11.flac" key=86..88 root=87 vel=81..88 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v11.flac" key=89..91 root=90 vel=81..88 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v11.flac" key=92..94 root=93 vel=81..88 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v11.flac" key=95..97 root=96 vel=81..88 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v11.flac" key=98..100 root=99 vel=81..88 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v11.flac" key=101..103 root=102 vel=81..88 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v11.flac" key=104..106 root=105 vel=81..88 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v11.flac" key=107..108 root=108 vel=81..88 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v12.flac" key=21..22 root=21 vel=89..96 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v12.flac" key=23..25 root=24 vel=89..96 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v12.flac" key=26..28 root=27 vel=89..96 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v12.flac" key=29..31 root=30 vel=89..96 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v12.flac" key=32..34 root=33 vel=89..96 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v12.flac" key=35..37 root=36 vel=89..96 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v12.flac" key=38..40 root=39 vel=89..96 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v12.flac" key=41..43 root=42 vel=89..96 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v12.flac" key=44..46 root=45 vel=89..96 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v12.flac" key=47..49 root=48 vel=89..96 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v12.flac" key=50..52 root=51 vel=89..96 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v12.flac" key=53..55 root=54 vel=89..96 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v12.flac" key=56..58 root=57 vel=89..96 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v12.flac" key=59..61 root=60 vel=89..96 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v12.flac" key=62..64 root=63 vel=89..96 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v12.flac" key=65..67 root=66 vel=89..96 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v12.flac" key=68..70 root=69 vel=89..96 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v12.flac" key=71..73 root=72 vel=89..96 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v12.flac" key=74..76 root=75 vel=89..96 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v12.flac" key=77..79 root=78 vel=89..96 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v12.flac" key=80..82 root=81 vel=89..96 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v12.flac" key=83..85 root=84 vel=89..96 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v12.flac" key=86..88 root=87 vel=89..96 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v12.flac" key=89..91 root=90 vel=89..96 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v12.flac" key=92..94 root=93 vel=89..96 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v12.flac" key=95..97 root=96 vel=89..96 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v12.flac" key=98..100 root=99 vel=89..96 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v12.flac" key=101..103 root=102 vel=89..96 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v12.flac" key=104..106 root=105 vel=89..96 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v12.flac" key=107..108 root=108 vel=89..96 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v13.flac" key=21..22 root=21 vel=97..104 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v13.flac" key=23..25 root=24 vel=97..104 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v13.flac" key=26..28 root=27 vel=97..104 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v13.flac" key=29..31 root=30 vel=97..104 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v13.flac" key=32..34 root=33 vel=97..104 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v13.flac" key=35..37 root=36 vel=97..104 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v13.flac" key=38..40 root=39 vel=97..104 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v13.flac" key=41..43 root=42 vel=97..104 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v13.flac" key=44..46 root=45 vel=97..104 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v13.flac" key=47..49 root=48 vel=97..104 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v13.flac" key=50..52 root=51 vel=97..104 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v13.flac" key=53..55 root=54 vel=97..104 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v13.flac" key=56..58 root=57 vel=97..104 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v13.flac" key=59..61 root=60 vel=97..104 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v13.flac" key=62..64 root=63 vel=97..104 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v13.flac" key=65..67 root=66 vel=97..104 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v13.flac" key=68..70 root=69 vel=97..104 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v13.flac" key=71..73 root=72 vel=97..104 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v13.flac" key=74..76 root=75 vel=97..104 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v13.flac" key=77..79 root=78 vel=97..104 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v13.flac" key=80..82 root=81 vel=97..104 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v13.flac" key=83..85 root=84 vel=97..104 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v13.flac" key=86..88 root=87 vel=97..104 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v13.flac" key=89..91 root=90 vel=97..104 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v13.flac" key=92..94 root=93 vel=97..104 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v13.flac" key=95..97 root=96 vel=97..104 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v13.flac" key=98..100 root=99 vel=97..104 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v13.flac" key=101..103 root=102 vel=97..104 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v13.flac" key=104..106 root=105 vel=97..104 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v13.flac" key=107..108 root=108 vel=97..104 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v14.flac" key=21..22 root=21 vel=105..112 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v14.flac" key=23..25 root=24 vel=105..112 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v14.flac" key=26..28 root=27 vel=105..112 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v14.flac" key=29..31 root=30 vel=105..112 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v14.flac" key=32..34 root=33 vel=105..112 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v14.flac" key=35..37 root=36 vel=105..112 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v14.flac" key=38..40 root=39 vel=105..112 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v14.flac" key=41..43 root=42 vel=105..112 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v14.flac" key=44..46 root=45 vel=105..112 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v14.flac" key=47..49 root=48 vel=105..112 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v14.flac" key=50..52 root=51 vel=105..112 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v14.flac" key=53..55 root=54 vel=105..112 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v14.flac" key=56..58 root=57 vel=105..112 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v14.flac" key=59..61 root=60 vel=105..112 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v14.flac" key=62..64 root=63 vel=105..112 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v14.flac" key=65..67 root=66 vel=105..112 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v14.flac" key=68..70 root=69 vel=105..112 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v14.flac" key=71..73 root=72 vel=105..112 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v14.flac" key=74..76 root=75 vel=105..112 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v14.flac" key=77..79 root=78 vel=105..112 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v14.flac" key=80..82 root=81 vel=105..112 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v14.flac" key=83..85 root=84 vel=105..112 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v14.flac" key=86..88 root=87 vel=105..112 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v14.flac" key=89..91 root=90 vel=105..112 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v14.flac" key=92..94 root=93 vel=105..112 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v14.flac" key=95..97 root=96 vel=105..112 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v14.flac" key=98..100 root=99 vel=105..112 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v14.flac" key=101..103 root=102 vel=105..112 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v14.flac" key=104..106 root=105 vel=105..112 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v14.flac" key=107..108 root=108 vel=105..112 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v15.flac" key=21..22 root=21 vel=113..120 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v15.flac" key=23..25 root=24 vel=113..120 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v15.flac" key=26..28 root=27 vel=113..120 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v15.flac" key=29..31 root=30 vel=113..120 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v15.flac" key=32..34 root=33 vel=113..120 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v15.flac" key=35..37 root=36 vel=113..120 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v15.flac" key=38..40 root=39 vel=113..120 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v15.flac" key=41..43 root=42 vel=113..120 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v15.flac" key=44..46 root=45 vel=113..120 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v15.flac" key=47..49 root=48 vel=113..120 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v15.flac" key=50..52 root=51 vel=113..120 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v15.flac" key=53..55 root=54 vel=113..120 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v15.flac" key=56..58 root=57 vel=113..120 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v15.flac" key=59..61 root=60 vel=113..120 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v15.flac" key=62..64 root=63 vel=113..120 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v15.flac" key=65..67 root=66 vel=113..120 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v15.flac" key=68..70 root=69 vel=113..120 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v15.flac" key=71..73 root=72 vel=113..120 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v15.flac" key=74..76 root=75 vel=113..120 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v15.flac" key=77..79 root=78 vel=113..120 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v15.flac" key=80..82 root=81 vel=113..120 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v15.flac" key=83..85 root=84 vel=113..120 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v15.flac" key=86..88 root=87 vel=113..120 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v15.flac" key=89..91 root=90 vel=113..120 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v15.flac" key=92..94 root=93 vel=113..120 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v15.flac" key=95..97 root=96 vel=113..120 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v15.flac" key=98..100 root=99 vel=113..120 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v15.flac" key=101..103 root=102 vel=113..120 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v15.flac" key=104..106 root=105 vel=113..120 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v15.flac" key=107..108 root=108 vel=113..120 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/A0v16.flac" key=21..22 root=21 vel=121..127 tune=10 sw=12..13:13
+ZONE "lib://salamander/Samples/C1v16.flac" key=23..25 root=24 vel=121..127 tune=13 sw=12..13:13
+ZONE "lib://salamander/Samples/D#1v16.flac" key=26..28 root=27 vel=121..127 tune=11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#1v16.flac" key=29..31 root=30 vel=121..127 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A1v16.flac" key=32..34 root=33 vel=121..127 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/C2v16.flac" key=35..37 root=36 vel=121..127 tune=-9 sw=12..13:13
+ZONE "lib://salamander/Samples/D#2v16.flac" key=38..40 root=39 vel=121..127 tune=-11 sw=12..13:13
+ZONE "lib://salamander/Samples/F#2v16.flac" key=41..43 root=42 vel=121..127 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/A2v16.flac" key=44..46 root=45 vel=121..127 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C3v16.flac" key=47..49 root=48 vel=121..127 sw=12..13:13
+ZONE "lib://salamander/Samples/D#3v16.flac" key=50..52 root=51 vel=121..127 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/F#3v16.flac" key=53..55 root=54 vel=121..127 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/A3v16.flac" key=56..58 root=57 vel=121..127 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/C4v16.flac" key=59..61 root=60 vel=121..127 tune=-6 sw=12..13:13
+ZONE "lib://salamander/Samples/D#4v16.flac" key=62..64 root=63 vel=121..127 tune=-3 sw=12..13:13
+ZONE "lib://salamander/Samples/F#4v16.flac" key=65..67 root=66 vel=121..127 sw=12..13:13
+ZONE "lib://salamander/Samples/A4v16.flac" key=68..70 root=69 vel=121..127 tune=-4 sw=12..13:13
+ZONE "lib://salamander/Samples/C5v16.flac" key=71..73 root=72 vel=121..127 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#5v16.flac" key=74..76 root=75 vel=121..127 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/F#5v16.flac" key=77..79 root=78 vel=121..127 tune=-5 sw=12..13:13
+ZONE "lib://salamander/Samples/A5v16.flac" key=80..82 root=81 vel=121..127 tune=-7 sw=12..13:13
+ZONE "lib://salamander/Samples/C6v16.flac" key=83..85 root=84 vel=121..127 tune=-8 sw=12..13:13
+ZONE "lib://salamander/Samples/D#6v16.flac" key=86..88 root=87 vel=121..127 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/F#6v16.flac" key=89..91 root=90 vel=121..127 tune=-13 sw=12..13:13
+ZONE "lib://salamander/Samples/A6v16.flac" key=92..94 root=93 vel=121..127 tune=-12 sw=12..13:13
+ZONE "lib://salamander/Samples/C7v16.flac" key=95..97 root=96 vel=121..127 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/D#7v16.flac" key=98..100 root=99 vel=121..127 tune=-17 sw=12..13:13
+ZONE "lib://salamander/Samples/F#7v16.flac" key=101..103 root=102 vel=121..127 tune=-27 sw=12..13:13
+ZONE "lib://salamander/Samples/A7v16.flac" key=104..106 root=105 vel=121..127 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/C8v16.flac" key=107..108 root=108 vel=121..127 tune=-38 sw=12..13:13
+ZONE "lib://salamander/Samples/harmLA0.flac" key=21..22 root=21 vel=45..127 gain=-4 trigger=release rtdecay=6 group=4
+ZONE "lib://salamander/Samples/harmLC1.flac" key=23..25 root=24 vel=45..127 gain=-4 trigger=release rtdecay=6 group=4
+ZONE "lib://salamander/Samples/harmLD#1.flac" key=26..28 root=27 vel=45..127 gain=-4 trigger=release rtdecay=6 group=4
+ZONE "lib://salamander/Samples/harmLF#1.flac" key=29..31 root=30 vel=45..127 gain=-4 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmLA1.flac" key=32..34 root=33 vel=45..127 gain=-4 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmLC2.flac" key=35..37 root=36 vel=45..127 gain=-4 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmLD#2.flac" key=38..40 root=39 vel=45..127 gain=-4 trigger=release rtdecay=8 group=4
+ZONE "lib://salamander/Samples/harmLF#2.flac" key=41..43 root=42 vel=45..127 gain=-4 trigger=release rtdecay=8 group=4
+ZONE "lib://salamander/Samples/harmLA2.flac" key=44..46 root=45 vel=45..127 gain=-4 trigger=release rtdecay=8 group=4
+ZONE "lib://salamander/Samples/harmLC3.flac" key=47..49 root=48 vel=45..127 gain=-4 trigger=release rtdecay=8 group=4
+ZONE "lib://salamander/Samples/harmLD#3.flac" key=50..52 root=51 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLF#3.flac" key=53..55 root=54 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLA3.flac" key=56..58 root=57 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLC4.flac" key=59..61 root=60 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLD#4.flac" key=62..64 root=63 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLF#4.flac" key=65..67 root=66 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLA4.flac" key=68..70 root=69 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLC5.flac" key=71..73 root=72 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLD#5.flac" key=74..76 root=75 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLF#5.flac" key=77..79 root=78 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLA5.flac" key=80..82 root=81 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLC6.flac" key=83..85 root=84 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmLD#6.flac" key=86..88 root=87 vel=45..127 gain=-4 trigger=release rtdecay=9 group=4
+ZONE "lib://salamander/Samples/harmSA0.flac" key=21..22 root=21 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSC1.flac" key=23..25 root=24 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSD#1.flac" key=26..28 root=27 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSF#1.flac" key=29..31 root=30 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSA1.flac" key=32..34 root=33 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSC2.flac" key=35..37 root=36 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSD#2.flac" key=38..40 root=39 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSF#2.flac" key=41..43 root=42 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSA2.flac" key=44..46 root=45 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSC3.flac" key=47..49 root=48 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSD#3.flac" key=50..52 root=51 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSF#3.flac" key=53..55 root=54 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSA3.flac" key=56..58 root=57 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSC4.flac" key=59..61 root=60 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSD#4.flac" key=62..64 root=63 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSF#4.flac" key=65..67 root=66 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSA4.flac" key=68..70 root=69 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSC5.flac" key=71..73 root=72 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSD#5.flac" key=74..76 root=75 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSF#5.flac" key=77..79 root=78 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSA5.flac" key=80..82 root=81 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSC6.flac" key=83..85 root=84 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmSD#6.flac" key=86..88 root=87 vel=0..44 trigger=release rtdecay=7 group=4
+ZONE "lib://salamander/Samples/harmV3A0.flac" key=21..22 root=21 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3C1.flac" key=23..25 root=24 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3D#1.flac" key=26..28 root=27 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3F#1.flac" key=29..31 root=30 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3A1.flac" key=32..34 root=33 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3C2.flac" key=35..37 root=36 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3D#2.flac" key=38..40 root=39 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3F#2.flac" key=41..43 root=42 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3A2.flac" key=44..46 root=45 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3C3.flac" key=47..49 root=48 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3D#3.flac" key=50..52 root=51 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3F#3.flac" key=53..55 root=54 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3A3.flac" key=56..58 root=57 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3C4.flac" key=59..61 root=60 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3D#4.flac" key=62..64 root=63 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3F#4.flac" key=65..67 root=66 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3A4.flac" key=68..70 root=69 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3C5.flac" key=71..73 root=72 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3D#5.flac" key=74..76 root=75 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3F#5.flac" key=77..79 root=78 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3A5.flac" key=80..82 root=81 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3C6.flac" key=83..85 root=84 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/harmV3D#6.flac" key=86..88 root=87 vel=0..127 trigger=release rtdecay=2 group=5
+ZONE "lib://salamander/Samples/rel1.flac" key=21 root=21 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel2.flac" key=22 root=22 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel3.flac" key=23 root=23 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel4.flac" key=24 root=24 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel5.flac" key=25 root=25 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel6.flac" key=26 root=26 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel7.flac" key=27 root=27 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel8.flac" key=28 root=28 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel9.flac" key=29 root=29 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel10.flac" key=30 root=30 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel11.flac" key=31 root=31 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel12.flac" key=32 root=32 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel13.flac" key=33 root=33 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel14.flac" key=34 root=34 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel15.flac" key=35 root=35 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel16.flac" key=36 root=36 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel17.flac" key=37 root=37 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel18.flac" key=38 root=38 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel19.flac" key=39 root=39 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel20.flac" key=40 root=40 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel21.flac" key=41 root=41 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel22.flac" key=42 root=42 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel23.flac" key=43 root=43 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel24.flac" key=44 root=44 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel25.flac" key=45 root=45 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel26.flac" key=46 root=46 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel27.flac" key=47 root=47 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel28.flac" key=48 root=48 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel29.flac" key=49 root=49 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel30.flac" key=50 root=50 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel31.flac" key=51 root=51 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel32.flac" key=52 root=52 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel33.flac" key=53 root=53 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel34.flac" key=54 root=54 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel35.flac" key=55 root=55 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel36.flac" key=56 root=56 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel37.flac" key=57 root=57 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel38.flac" key=58 root=58 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel39.flac" key=59 root=59 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel40.flac" key=60 root=60 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel41.flac" key=61 root=61 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel42.flac" key=62 root=62 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel43.flac" key=63 root=63 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel44.flac" key=64 root=64 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel45.flac" key=65 root=65 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel46.flac" key=66 root=66 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel47.flac" key=67 root=67 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel48.flac" key=68 root=68 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel49.flac" key=69 root=69 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel50.flac" key=70 root=70 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel51.flac" key=71 root=71 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel52.flac" key=72 root=72 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel53.flac" key=73 root=73 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel54.flac" key=74 root=74 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel55.flac" key=75 root=75 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel56.flac" key=76 root=76 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel57.flac" key=77 root=77 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel58.flac" key=78 root=78 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel59.flac" key=79 root=79 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel60.flac" key=80 root=80 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel61.flac" key=81 root=81 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel62.flac" key=82 root=82 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel63.flac" key=83 root=83 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel64.flac" key=84 root=84 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel65.flac" key=85 root=85 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel66.flac" key=86 root=86 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel67.flac" key=87 root=87 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel68.flac" key=88 root=88 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel69.flac" key=89 root=89 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel70.flac" key=90 root=90 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel71.flac" key=91 root=91 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel72.flac" key=92 root=92 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel73.flac" key=93 root=93 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel74.flac" key=94 root=94 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel75.flac" key=95 root=95 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel76.flac" key=96 root=96 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel77.flac" key=97 root=97 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel78.flac" key=98 root=98 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel79.flac" key=99 root=99 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel80.flac" key=100 root=100 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel81.flac" key=101 root=101 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel82.flac" key=102 root=102 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel83.flac" key=103 root=103 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel84.flac" key=104 root=104 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel85.flac" key=105 root=105 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel86.flac" key=106 root=106 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel87.flac" key=107 root=107 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3
+ZONE "lib://salamander/Samples/rel88.flac" key=108 root=108 vel=0..127 gain=-37 trigger=release rtdecay=2 group=3

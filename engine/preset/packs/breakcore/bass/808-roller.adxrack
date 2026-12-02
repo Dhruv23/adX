@@ -1,0 +1,18 @@
+# phase_18.md: 808 Roller.
+[RACK]
+NAME="808 Roller"
+PACK=breakcore
+CATEGORY=Bass/808
+TAGS=808, roller, dnb
+TEMPO_HINT=174
+ROOT_HINT=G1
+VERSION=1
+
+[LAYER 808]
+PRESET="core/808 Long Glide"
+KEYS=0..127
+
+[CHAIN]
+SLOT Overdrive drive=22 tone=4000 level=-16
+SLOT Clipper mode=0 drive=6
+SLOT ParametricEq output=1.24

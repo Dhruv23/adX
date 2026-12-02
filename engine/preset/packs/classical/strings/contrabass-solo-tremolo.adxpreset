@@ -1,0 +1,32 @@
+# phase_16.md: Contrabass Solo Tremolo. Tremolo.
+[PRESET]
+NAME="Contrabass Solo Tremolo"
+TYPE=sampler
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, tremolo, sampled
+ROOT_HINT=F2
+FALLBACK="classical/Contrabass Solo (Synth)"
+
+[PARAMS]
+env.attack=0.001
+env.release=0.8
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_B2_v1_rr1.wav" key=58..60 root=59 vel=0..127 gain=18 xfout=54..70 tune=12.5
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_C1_v1_rr1.wav" key=34..37 root=36 vel=0..127 gain=18 xfout=54..70 tune=-12.5
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E0_v1_rr1.wav" key=24..29 root=28 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E1_v1_rr1.wav" key=38..41 root=40 vel=0..127 gain=18 xfout=54..70 tune=16.5
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E2_v1_rr1.wav" key=48..53 root=52 vel=0..127 gain=18 xfout=54..70 tune=30.0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G#1_v1_rr1.wav" key=42..47 root=44 vel=0..127 gain=18 xfout=54..70 tune=-13.5
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G#2_v1_rr1.wav" key=54..57 root=56 vel=0..127 gain=18 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G0_v1_rr1.wav" key=30..33 root=31 vel=0..127 gain=18 xfout=54..70 tune=26.5
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_B2_v2_rr1.wav" key=58..60 root=59 vel=0..127 gain=6 xfin=55..71 tune=-14.5
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_C1_v2_rr1.wav" key=34..37 root=36 vel=0..127 gain=6 xfin=55..71 tune=20.0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E0_v2_rr1.wav" key=24..29 root=28 vel=0..127 gain=6 xfin=55..71 tune=7.0
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E1_v2_rr1.wav" key=38..41 root=40 vel=0..127 gain=6 xfin=55..71 tune=7.5
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E2_v2_rr1.wav" key=48..53 root=52 vel=0..127 gain=6 xfin=55..71 tune=16.5
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G#1_v2_rr1.wav" key=42..47 root=44 vel=0..127 gain=6 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G#2_v2_rr1.wav" key=54..57 root=56 vel=0..127 gain=6 xfin=55..71 tune=12.5
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G0_v2_rr1.wav" key=30..33 root=31 vel=0..127 gain=6 xfin=55..71

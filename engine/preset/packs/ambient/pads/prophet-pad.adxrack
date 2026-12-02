@@ -1,0 +1,36 @@
+# phase_17.md: Prophet Pad.
+[RACK]
+NAME="Prophet Pad"
+PACK=ambient
+CATEGORY=Pad
+TAGS=prophet, pad, pwm
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER pad]
+TYPE=va
+KEYS=0..127
+GAIN=-6.56
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.8
+PARAM lfo2.rate=0.3
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.4
+PARAM filter.type=0
+PARAM filter.cutoff=2200
+PARAM filter.resonance=0.2
+PARAM filter.envAmount=1.5
+PARAM filterEnv.attack=1.2
+PARAM filterEnv.decay=2
+PARAM filterEnv.sustain=0.5
+PARAM env.attack=0.9
+PARAM env.sustain=1
+PARAM env.release=2.5
+
+[CHAIN]
+SLOT Ensemble voices=3 mode=1 rate=0.5 depth=0.5
+
+[SEND space]
+LEVEL=-9
+SLOT Hall size=0.8 decay=4

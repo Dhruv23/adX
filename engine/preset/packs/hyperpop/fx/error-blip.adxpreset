@@ -1,0 +1,20 @@
+# phase_14.md: Error Blip.
+[PRESET]
+NAME="Error Blip"
+TYPE=fm
+PACK=hyperpop
+CATEGORY=FX/Impact
+TAGS=blip, error, glitch
+ROOT_HINT=C5
+
+[PARAMS]
+level=-1.32
+algorithm=1
+op1.decay=0.08
+op1.sustain=0
+op2.ratio=3
+op2.level=0.6
+op2.decay=0.05
+op2.sustain=0
+pitchEnv.amount=12
+pitchEnv.time=0.02

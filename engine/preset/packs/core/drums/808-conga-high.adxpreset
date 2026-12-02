@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Conga High.
+# phase_13.md 4.1: 808 Conga High. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Conga High"
 TYPE=drumsynth
@@ -7,5 +7,8 @@ CATEGORY=Drums/Perc
 TAGS=808, conga
 
 [PARAMS]
+level=2.21
 model=11
-tune=5
+tune=11.497
+decay=0.2358
+tone=0.8196

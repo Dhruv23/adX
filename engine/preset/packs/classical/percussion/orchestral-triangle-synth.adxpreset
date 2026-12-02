@@ -1,0 +1,17 @@
+# phase_16.md: Orchestral Triangle (Synth). The fallback.
+[PRESET]
+NAME="Orchestral Triangle (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=-16.14
+model=2
+modes.table=1
+exciter.hardness=0.9
+modes.decay=3
+modes.decayTilt=1
+env.release=2

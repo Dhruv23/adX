@@ -1,0 +1,26 @@
+# phase_17.md: Arp Glass. Play it with templates/aria_math_like_96's 1/16 arpeggio.
+[RACK]
+NAME="Arp Glass"
+PACK=ambient
+CATEGORY=Pluck
+TAGS=arpeggio, glass, cascading
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER glass]
+TYPE=wavetable
+KEYS=0..127
+GAIN=2.62
+PARAM table=2
+PARAM position=0.6
+PARAM env.attack=0.001
+PARAM env.decay=0.2
+PARAM env.sustain=0
+PARAM env.release=0.2
+
+[CHAIN]
+SLOT Delay sync=5 feedback=0.45 pingPong=1 mix=0.35
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.8 decay=3

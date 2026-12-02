@@ -1,0 +1,24 @@
+# phase_14.md: Talkbox Lead.
+[RACK]
+NAME="Talkbox Lead"
+PACK=hyperpop
+CATEGORY=Lead
+TAGS=talkbox, formant, funky
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM noise.level=0.15
+PARAM osc2.level=0
+PARAM env.sustain=0.9
+PARAM voice.mode=2
+PARAM glide=0.05
+
+[CHAIN]
+SLOT FormantFilter vowelA=0 vowelB=3 lfoRate=2 lfoDepth=0.8 set=1
+SLOT Filter type=2 cutoff=1200 resonance=0.3
+SLOT Clipper mode=0 drive=8 ceiling=-1
+SLOT ParametricEq output=19.14

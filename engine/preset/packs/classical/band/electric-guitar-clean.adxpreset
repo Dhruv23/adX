@@ -1,0 +1,16 @@
+# phase_16.md: Electric Guitar Clean.
+[PRESET]
+NAME="Electric Guitar Clean"
+TYPE=physical
+PACK=classical
+CATEGORY=Guitar
+TAGS=guitar, electric, clean
+ROOT_HINT=E3
+
+[PARAMS]
+level=-0.74
+model=0
+string.decay=3
+string.brightness=0.7
+exciter.position=0.15
+body.type=0

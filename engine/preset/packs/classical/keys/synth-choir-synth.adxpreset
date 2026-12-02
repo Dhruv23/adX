@@ -1,0 +1,23 @@
+# phase_16.md: Synth Choir (Synth). Formant choir: ah; the morph macro walks oh, ee, oo, mm. The fallback.
+[PRESET]
+NAME="Synth Choir (Synth)"
+TYPE=additive
+PACK=classical
+CATEGORY=Choir/Vocal
+TAGS=keys, synthesized
+ROOT_HINT=F#4
+
+[PARAMS]
+level=-22.97
+formant.vowelA=0
+formant.vowelB=1
+formant.amount=0.9
+formant.morph=0
+env.attack=0.25
+env.sustain=1
+env.release=0.8
+vibrato.rate=5
+vibrato.depthCents=10
+vibrato.delayMs=300
+osc.unison=3
+osc.detuneCents=10

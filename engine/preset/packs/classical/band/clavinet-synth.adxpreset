@@ -1,0 +1,17 @@
+# phase_16.md: Clavinet (Synth). The fallback.
+[PRESET]
+NAME="Clavinet (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/EP
+TAGS=band, synthesized
+ROOT_HINT=A#3
+
+[PARAMS]
+level=-1.95
+model=0
+string.brightness=0.95
+string.decay=1.2
+exciter.hardness=0.9
+body.type=0
+body.mix=0

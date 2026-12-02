@@ -1,0 +1,485 @@
+# phase_18.md 5: orchestral_breakcore. Breaks and classical strings together (the Rossz Csillag idea).
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 175
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Violin Section Sustain]
+INSTRUMENT=sampler
+OUTPUT=insert.1
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=-1.86
+PARAM env.attack=0.001
+PARAM env.release=0.8
+PARAM xfade.source=1
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav" key=56..57 root=57 vel=0..127 tune=7.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav" key=68..70 root=69 vel=0..127 tune=3.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav" key=58..60 root=59 vel=0..127 tune=3.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav" key=81..84 root=83 vel=0..127 tune=-5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav" key=71..73 root=72 vel=0..127 tune=-3.5 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav" key=61..63 root=62 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav" key=85..86 root=86 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav" key=74..77 root=76 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav" key=64..67 root=66 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav" key=55 root=55 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav" key=78..80 root=79 vel=0..127 gain=20 xfout=54..70
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A2_v2.wav" key=56..57 root=57 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav" key=68..70 root=69 vel=0..127 tune=-4.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B2_v2.wav" key=58..60 root=59 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav" key=81..84 root=83 vel=0..127 tune=-5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav" key=71..73 root=72 vel=0..127 tune=5.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav" key=61..63 root=62 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav" key=85..86 root=86 vel=0..127 tune=-10.5 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav" key=74..77 root=76 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav" key=64..67 root=66 vel=0..127 tune=10 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav" key=55 root=55 vel=0..127 gain=7 xfin=55..71
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav" key=78..80 root=79 vel=0..127 tune=-6.5 gain=7 xfin=55..71
+
+[CHANNEL Think Funky/break]
+INSTRUMENT=slicer
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM gain=1.55
+PARAM choke=1
+PARAM oneShot=1
+PARAM env.release=0.01
+PARAM tune=0
+ZONE "lib://rendered/breakcore/think-funky.wav" key=48 root=48 end=1792
+ZONE "lib://rendered/breakcore/think-funky.wav" key=49 root=49 start=1792 end=13312
+ZONE "lib://rendered/breakcore/think-funky.wav" key=50 root=50 start=13312 end=26112
+ZONE "lib://rendered/breakcore/think-funky.wav" key=51 root=51 start=26112 end=38912
+ZONE "lib://rendered/breakcore/think-funky.wav" key=52 root=52 start=38912 end=47360
+ZONE "lib://rendered/breakcore/think-funky.wav" key=53 root=53 start=47360 end=51968
+ZONE "lib://rendered/breakcore/think-funky.wav" key=54 root=54 start=51968 end=59392
+ZONE "lib://rendered/breakcore/think-funky.wav" key=55 root=55 start=59392 end=64512
+ZONE "lib://rendered/breakcore/think-funky.wav" key=56 root=56 start=64512 end=77568
+ZONE "lib://rendered/breakcore/think-funky.wav" key=57 root=57 start=77568 end=83968
+ZONE "lib://rendered/breakcore/think-funky.wav" key=58 root=58 start=83968 end=90368
+ZONE "lib://rendered/breakcore/think-funky.wav" key=59 root=59 start=90368 end=98560
+ZONE "lib://rendered/breakcore/think-funky.wav" key=60 root=60 start=98560 end=103168
+ZONE "lib://rendered/breakcore/think-funky.wav" key=61 root=61 start=103168 end=110080
+ZONE "lib://rendered/breakcore/think-funky.wav" key=62 root=62 start=110080 end=115968
+ZONE "lib://rendered/breakcore/think-funky.wav" key=63 root=63 start=115968 end=121344
+ZONE "lib://rendered/breakcore/think-funky.wav" key=64 root=64 start=121344 end=129024
+ZONE "lib://rendered/breakcore/think-funky.wav" key=65 root=65 start=129024 end=141824
+ZONE "lib://rendered/breakcore/think-funky.wav" key=66 root=66 start=141824 end=150016
+ZONE "lib://rendered/breakcore/think-funky.wav" key=67 root=67 start=150016 end=154624
+ZONE "lib://rendered/breakcore/think-funky.wav" key=68 root=68 start=154624 end=163072
+ZONE "lib://rendered/breakcore/think-funky.wav" key=69 root=69 start=163072 end=167680
+ZONE "lib://rendered/breakcore/think-funky.wav" key=70 root=70 start=167680 end=175872
+ZONE "lib://rendered/breakcore/think-funky.wav" key=71 root=71 start=175872 end=180480
+ZONE "lib://rendered/breakcore/think-funky.wav" key=72 root=72 start=180480 end=193280
+ZONE "lib://rendered/breakcore/think-funky.wav" key=73 root=73 start=193280 end=203776
+ZONE "lib://rendered/breakcore/think-funky.wav" key=74 root=74 start=203776 end=210688
+ZONE "lib://rendered/breakcore/think-funky.wav" key=75 root=75 start=210688 end=215040
+ZONE "lib://rendered/breakcore/think-funky.wav" key=76 root=76 start=215040 end=219136
+ZONE "lib://rendered/breakcore/think-funky.wav" key=77 root=77 start=219136 end=226304
+ZONE "lib://rendered/breakcore/think-funky.wav" key=78 root=78 start=226304 end=228864
+ZONE "lib://rendered/breakcore/think-funky.wav" key=79 root=79 start=228864 end=231936
+ZONE "lib://rendered/breakcore/think-funky.wav" key=80 root=80 start=231936 end=239872
+ZONE "lib://rendered/breakcore/think-funky.wav" key=81 root=81 start=239872 end=244736
+ZONE "lib://rendered/breakcore/think-funky.wav" key=82 root=82 start=244736 end=253184
+ZONE "lib://rendered/breakcore/think-funky.wav" key=83 root=83 start=253184 end=257536
+ZONE "lib://rendered/breakcore/think-funky.wav" key=84 root=84 start=257536 end=265984
+ZONE "lib://rendered/breakcore/think-funky.wav" key=85 root=85 start=265984 end=270336
+ZONE "lib://rendered/breakcore/think-funky.wav" key=86 root=86 start=270336 end=283392
+ZONE "lib://rendered/breakcore/think-funky.wav" key=87 root=87 start=283392 end=296192
+ZONE "lib://rendered/breakcore/think-funky.wav" key=88 root=88 start=296192 end=304384
+ZONE "lib://rendered/breakcore/think-funky.wav" key=89 root=89 start=304384 end=308992
+ZONE "lib://rendered/breakcore/think-funky.wav" key=90 root=90 start=308992 end=315904
+ZONE "lib://rendered/breakcore/think-funky.wav" key=91 root=91 start=315904 end=321792
+ZONE "lib://rendered/breakcore/think-funky.wav" key=92 root=92 start=321792 end=327168
+ZONE "lib://rendered/breakcore/think-funky.wav" key=93 root=93 start=327168 end=334848
+ZONE "lib://rendered/breakcore/think-funky.wav" key=94 root=94 start=334848 end=347392
+ZONE "lib://rendered/breakcore/think-funky.wav" key=95 root=95 start=347392 end=355840
+ZONE "lib://rendered/breakcore/think-funky.wav" key=96 root=96 start=355840 end=360448
+ZONE "lib://rendered/breakcore/think-funky.wav" key=97 root=97 start=360448 end=368640
+ZONE "lib://rendered/breakcore/think-funky.wav" key=98 root=98 start=368640 end=373248
+ZONE "lib://rendered/breakcore/think-funky.wav" key=99 root=99 start=373248 end=381184
+ZONE "lib://rendered/breakcore/think-funky.wav" key=100 root=100 start=381184 end=386048
+ZONE "lib://rendered/breakcore/think-funky.wav" key=101 root=101 start=386048 end=393472
+ZONE "lib://rendered/breakcore/think-funky.wav" key=102 root=102 start=393472 end=398848
+ZONE "lib://rendered/breakcore/think-funky.wav" key=103 root=103 start=398848 end=407040
+ZONE "lib://rendered/breakcore/think-funky.wav" key=104 root=104 start=407040 end=411429
+
+[CHANNEL Orchestral Hit/brass]
+INSTRUMENT=sampler
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=1.1130124
+PAN=0
+PARAM gain=1.29
+PARAM env.attack=0.001
+PARAM env.release=2
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A#3_v1_rr1.wav" key=69..71 root=70 vel=0..41 gain=23 rr=1:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A2_v1_rr1.wav" key=55..58 root=57 vel=0..41 tune=9.5 gain=23 rr=2:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A4_v1_rr1.wav" key=79..82 root=81 vel=0..41 gain=23 rr=3:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C3_v1_rr1.wav" key=59..61 root=60 vel=0..41 tune=-5 gain=23 rr=4:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C5_v1_rr1.wav" key=83..84 root=84 vel=0..41 gain=23 rr=5:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D#3_v1_rr1.wav" key=62..63 root=63 vel=0..41 tune=33 gain=23 rr=6:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D4_v1_rr1.wav" key=72..75 root=74 vel=0..41 gain=23 rr=7:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F2_v1_rr1.wav" key=52..54 root=53 vel=0..41 tune=-5 gain=23 rr=8:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F3_v1_rr1.wav" key=64..65 root=65 vel=0..41 gain=23 rr=9:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F4_v1_rr1.wav" key=76..78 root=77 vel=0..41 tune=-6.5 gain=23 rr=10:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_G3_v1_rr1.wav" key=66..68 root=67 vel=0..41 tune=5 gain=23 rr=11:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A#3_v2_rr1.wav" key=69..71 root=70 vel=42..83 gain=14 rr=12:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A2_v2_rr1.wav" key=55..58 root=57 vel=42..83 tune=-6 gain=14 rr=13:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A4_v2_rr1.wav" key=79..82 root=81 vel=42..83 gain=14 rr=14:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C3_v2_rr1.wav" key=59..61 root=60 vel=42..83 tune=-14.5 gain=14 rr=15:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C5_v2_rr1.wav" key=83..84 root=84 vel=42..83 tune=-10 gain=14 rr=16:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D#3_v2_rr1.wav" key=62..63 root=63 vel=42..83 gain=14 rr=17:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D4_v2_rr1.wav" key=72..75 root=74 vel=42..83 gain=14 rr=18:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F2_v2_rr1.wav" key=52..54 root=53 vel=42..83 tune=-27.5 gain=14 rr=19:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F3_v2_rr1.wav" key=64..65 root=65 vel=42..83 gain=14 rr=20:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F4_v2_rr1.wav" key=76..78 root=77 vel=42..83 tune=-10.5 gain=14 rr=21:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_G3_v2_rr1.wav" key=66..68 root=67 vel=42..83 tune=-6.5 gain=14 rr=22:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A#3_v3_rr1.wav" key=69..71 root=70 vel=84..127 gain=5 rr=23:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A2_v3_rr1.wav" key=55..58 root=57 vel=84..127 gain=5 rr=24:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A4_v3_rr1.wav" key=79..82 root=81 vel=84..127 tune=-13 gain=5 rr=25:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C3_v3_rr1.wav" key=59..61 root=60 vel=84..127 gain=5 rr=26:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C5_v3_rr1.wav" key=83..84 root=84 vel=84..127 tune=3.5 gain=5 rr=27:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D#3_v3_rr1.wav" key=62..63 root=63 vel=84..127 tune=-5.5 gain=5 rr=28:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D4_v3_rr1.wav" key=72..75 root=74 vel=84..127 tune=-11.5 gain=5 rr=29:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F2_v3_rr1.wav" key=52..54 root=53 vel=84..127 tune=-8 gain=5 rr=30:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F3_v3_rr1.wav" key=64..65 root=65 vel=84..127 gain=5 rr=31:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F4_v3_rr1.wav" key=76..78 root=77 vel=84..127 tune=-14.5 gain=5 rr=32:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_G3_v3_rr1.wav" key=66..68 root=67 vel=84..127 gain=5 rr=33:0
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A#3_v1_rr2.wav" key=69..71 root=70 vel=0..41 tune=-4 gain=23 rr=1:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A2_v1_rr2.wav" key=55..58 root=57 vel=0..41 tune=-4.5 gain=23 rr=2:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A4_v1_rr2.wav" key=79..82 root=81 vel=0..41 gain=23 rr=3:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C3_v1_rr2.wav" key=59..61 root=60 vel=0..41 tune=-10 gain=23 rr=4:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C5_v1_rr2.wav" key=83..84 root=84 vel=0..41 gain=23 rr=5:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D#3_v1_rr2.wav" key=62..63 root=63 vel=0..41 tune=6 gain=23 rr=6:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D4_v1_rr2.wav" key=72..75 root=74 vel=0..41 tune=9.5 gain=23 rr=7:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F2_v1_rr2.wav" key=52..54 root=53 vel=0..41 tune=6.5 gain=23 rr=8:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F3_v1_rr2.wav" key=64..65 root=65 vel=0..41 tune=3.5 gain=23 rr=9:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F4_v1_rr2.wav" key=76..78 root=77 vel=0..41 tune=-6 gain=23 rr=10:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_G3_v1_rr2.wav" key=66..68 root=67 vel=0..41 tune=9.5 gain=23 rr=11:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A#3_v2_rr2.wav" key=69..71 root=70 vel=42..83 gain=14 rr=12:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A2_v2_rr2.wav" key=55..58 root=57 vel=42..83 gain=14 rr=13:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A4_v2_rr2.wav" key=79..82 root=81 vel=42..83 tune=-6.5 gain=14 rr=14:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C3_v2_rr2.wav" key=59..61 root=60 vel=42..83 tune=-4.5 gain=14 rr=15:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C5_v2_rr2.wav" key=83..84 root=84 vel=42..83 gain=14 rr=16:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D#3_v2_rr2.wav" key=62..63 root=63 vel=42..83 gain=14 rr=17:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D4_v2_rr2.wav" key=72..75 root=74 vel=42..83 tune=4.5 gain=14 rr=18:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F2_v2_rr2.wav" key=52..54 root=53 vel=42..83 tune=-20.5 gain=14 rr=19:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F3_v2_rr2.wav" key=64..65 root=65 vel=42..83 tune=-7 gain=14 rr=20:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F4_v2_rr2.wav" key=76..78 root=77 vel=42..83 gain=14 rr=21:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_G3_v2_rr2.wav" key=66..68 root=67 vel=42..83 tune=-6.5 gain=14 rr=22:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A#3_v3_rr2.wav" key=69..71 root=70 vel=84..127 tune=-12 gain=5 rr=23:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A2_v3_rr2.wav" key=55..58 root=57 vel=84..127 gain=5 rr=24:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_A4_v3_rr2.wav" key=79..82 root=81 vel=84..127 gain=5 rr=25:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C3_v3_rr2.wav" key=59..61 root=60 vel=84..127 tune=-10 gain=5 rr=26:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_C5_v3_rr2.wav" key=83..84 root=84 vel=84..127 tune=-6 gain=5 rr=27:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D#3_v3_rr2.wav" key=62..63 root=63 vel=84..127 gain=5 rr=28:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_D4_v3_rr2.wav" key=72..75 root=74 vel=84..127 gain=5 rr=29:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F2_v3_rr2.wav" key=52..54 root=53 vel=84..127 tune=-32 gain=5 rr=30:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F3_v3_rr2.wav" key=64..65 root=65 vel=84..127 gain=5 rr=31:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_F4_v3_rr2.wav" key=76..78 root=77 vel=84..127 tune=-11 gain=5 rr=32:1
+ZONE "lib://vsco2ce/Brass/Trumpet/stac/Sum_SHTrumpet_stac_G3_v3_rr2.wav" key=66..68 root=67 vel=84..127 tune=-6.5 gain=5 rr=33:1
+
+[CHANNEL Orchestral Hit/strings]
+INSTRUMENT=sampler
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=1.1130124
+PAN=0
+PARAM gain=-0.83
+PARAM env.attack=0.001
+PARAM env.release=4
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr1.wav" key=56..57 root=57 vel=0..62 tune=-10.5 gain=17 rr=1:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr1.wav" key=68..70 root=69 vel=0..62 gain=17 rr=2:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr1.wav" key=58..60 root=59 vel=0..62 tune=-7.5 gain=17 rr=3:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr1.wav" key=81..84 root=83 vel=0..62 gain=17 rr=4:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr1.wav" key=71..73 root=72 vel=0..62 tune=-6 gain=17 rr=5:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr1.wav" key=61..63 root=62 vel=0..62 tune=10.5 gain=17 rr=6:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr1.wav" key=85..86 root=86 vel=0..62 gain=17 rr=7:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr1.wav" key=74..77 root=76 vel=0..62 gain=17 rr=8:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr1.wav" key=64..67 root=66 vel=0..62 gain=17 rr=9:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr1.wav" key=55 root=55 vel=0..62 tune=-6 gain=17 rr=10:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr1.wav" key=78..80 root=79 vel=0..62 tune=-3.5 gain=17 rr=11:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr1.wav" key=56..57 root=57 vel=63..127 gain=6 rr=12:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr1.wav" key=68..70 root=69 vel=63..127 tune=-4.5 gain=6 rr=13:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B2_v2_rr1.wav" key=58..60 root=59 vel=63..127 tune=-10 gain=6 rr=14:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr1.wav" key=81..84 root=83 vel=63..127 gain=6 rr=15:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr1.wav" key=71..73 root=72 vel=63..127 tune=17.5 gain=6 rr=16:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr1.wav" key=61..63 root=62 vel=63..127 gain=6 rr=17:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr1.wav" key=85..86 root=86 vel=63..127 gain=6 rr=18:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr1.wav" key=74..77 root=76 vel=63..127 tune=3.5 gain=6 rr=19:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr1.wav" key=64..67 root=66 vel=63..127 tune=-8.5 gain=6 rr=20:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr1.wav" key=55 root=55 vel=63..127 tune=7.5 gain=6 rr=21:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr1.wav" key=78..80 root=79 vel=63..127 gain=6 rr=22:0
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr2.wav" key=56..57 root=57 vel=0..62 tune=-6 gain=17 rr=1:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr2.wav" key=68..70 root=69 vel=0..62 tune=-6 gain=17 rr=2:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr2.wav" key=58..60 root=59 vel=0..62 tune=-11.5 gain=17 rr=3:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr2.wav" key=81..84 root=83 vel=0..62 tune=5.5 gain=17 rr=4:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr2.wav" key=71..73 root=72 vel=0..62 tune=-8.5 gain=17 rr=5:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr2.wav" key=61..63 root=62 vel=0..62 gain=17 rr=6:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr2.wav" key=85..86 root=86 vel=0..62 tune=-9 gain=17 rr=7:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr2.wav" key=74..77 root=76 vel=0..62 tune=-13 gain=17 rr=8:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr2.wav" key=64..67 root=66 vel=0..62 tune=-16.5 gain=17 rr=9:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr2.wav" key=55 root=55 vel=0..62 gain=17 rr=10:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr2.wav" key=78..80 root=79 vel=0..62 gain=17 rr=11:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr2.wav" key=56..57 root=57 vel=63..127 gain=6 rr=12:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr2.wav" key=68..70 root=69 vel=63..127 tune=-6.5 gain=6 rr=13:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B2_v2_rr2.wav" key=58..60 root=59 vel=63..127 gain=6 rr=14:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr2.wav" key=81..84 root=83 vel=63..127 gain=6 rr=15:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr2.wav" key=71..73 root=72 vel=63..127 gain=6 rr=16:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr2.wav" key=61..63 root=62 vel=63..127 tune=-4 gain=6 rr=17:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr2.wav" key=85..86 root=86 vel=63..127 tune=-15 gain=6 rr=18:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr2.wav" key=74..77 root=76 vel=63..127 tune=-12 gain=6 rr=19:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr2.wav" key=64..67 root=66 vel=63..127 tune=-8 gain=6 rr=20:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr2.wav" key=55 root=55 vel=63..127 tune=-5 gain=6 rr=21:1
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr2.wav" key=78..80 root=79 vel=63..127 gain=6 rr=22:1
+
+[CHANNEL Orchestral Hit/low]
+INSTRUMENT=sampler
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=1.1130124
+PAN=0
+PITCH=-1200
+PARAM gain=5.19
+PARAM env.attack=0.001
+PARAM env.release=3
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v1_rr1.wav" key=34..37 root=34 vel=0..30 tune=-7 gain=23 rr=1:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v1_rr1.wav" key=44..49 root=46 vel=0..30 tune=9 gain=23 rr=2:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v1_rr1.wav" key=56..59 root=58 vel=0..30 gain=23 rr=3:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v1_rr1.wav" key=60..63 root=62 vel=0..30 tune=-7.5 gain=23 rr=4:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v1_rr1.wav" key=38..43 root=41 vel=0..30 tune=4.5 gain=23 rr=5:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v1_rr1.wav" key=50..55 root=53 vel=0..30 gain=23 rr=6:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v1_rr1.wav" key=64..70 root=65 vel=0..30 tune=14 gain=23 rr=7:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v2_rr1.wav" key=34..37 root=34 vel=31..62 tune=11.5 gain=16 rr=8:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v2_rr1.wav" key=44..49 root=46 vel=31..62 gain=16 rr=9:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v2_rr1.wav" key=56..59 root=58 vel=31..62 gain=16 rr=10:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v2_rr1.wav" key=60..63 root=62 vel=31..62 gain=16 rr=11:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v2_rr1.wav" key=38..43 root=41 vel=31..62 tune=4 gain=16 rr=12:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v2_rr1.wav" key=50..55 root=53 vel=31..62 tune=-8 gain=16 rr=13:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v2_rr1.wav" key=64..70 root=65 vel=31..62 gain=16 rr=14:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v3_rr1.wav" key=34..37 root=34 vel=63..94 tune=19 gain=10 rr=15:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v3_rr1.wav" key=44..49 root=46 vel=63..94 tune=8.5 gain=10 rr=16:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v3_rr1.wav" key=56..59 root=58 vel=63..94 gain=10 rr=17:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v3_rr1.wav" key=60..63 root=62 vel=63..94 gain=10 rr=18:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v3_rr1.wav" key=38..43 root=41 vel=63..94 tune=5.5 gain=10 rr=19:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v3_rr1.wav" key=50..55 root=53 vel=63..94 tune=-8.5 gain=10 rr=20:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v3_rr1.wav" key=64..70 root=65 vel=63..94 gain=10 rr=21:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v4_rr1.wav" key=34..37 root=34 vel=95..127 tune=-3.5 gain=3 rr=22:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v4_rr1.wav" key=44..49 root=46 vel=95..127 gain=3 rr=23:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v4_rr1.wav" key=56..59 root=58 vel=95..127 tune=-4 gain=3 rr=24:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v4_rr1.wav" key=60..63 root=62 vel=95..127 tune=3.5 gain=3 rr=25:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v4_rr1.wav" key=38..43 root=41 vel=95..127 tune=-5.5 gain=3 rr=26:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v4_rr1.wav" key=50..55 root=53 vel=95..127 tune=10.5 gain=3 rr=27:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v4_rr1.wav" key=64..70 root=65 vel=95..127 tune=7.5 gain=3 rr=28:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v1_rr2.wav" key=34..37 root=34 vel=0..30 tune=12.5 gain=23 rr=1:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v1_rr2.wav" key=44..49 root=46 vel=0..30 tune=-13.5 gain=23 rr=2:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v1_rr2.wav" key=56..59 root=58 vel=0..41 gain=22 rr=29:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v1_rr2.wav" key=60..63 root=62 vel=0..30 tune=-5.5 gain=23 rr=4:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v1_rr2.wav" key=38..43 root=41 vel=0..30 gain=23 rr=5:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v1_rr2.wav" key=50..55 root=53 vel=0..30 gain=23 rr=6:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v1_rr2.wav" key=64..70 root=65 vel=0..30 gain=23 rr=7:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v2_rr2.wav" key=34..37 root=34 vel=31..62 tune=27.5 gain=16 rr=8:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v2_rr2.wav" key=44..49 root=46 vel=31..62 tune=6 gain=16 rr=9:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v2_rr2.wav" key=56..59 root=58 vel=42..83 gain=13 rr=30:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v2_rr2.wav" key=60..63 root=62 vel=31..62 gain=16 rr=11:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v2_rr2.wav" key=38..43 root=41 vel=31..62 gain=16 rr=12:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v2_rr2.wav" key=50..55 root=53 vel=31..62 tune=-11.5 gain=16 rr=13:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v2_rr2.wav" key=64..70 root=65 vel=31..62 gain=16 rr=14:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v3_rr2.wav" key=34..37 root=34 vel=63..94 tune=-8.5 gain=10 rr=15:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v3_rr2.wav" key=44..49 root=46 vel=63..94 tune=5 gain=10 rr=16:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v3_rr2.wav" key=56..59 root=58 vel=84..127 tune=-5.5 gain=4 rr=31:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v3_rr2.wav" key=60..63 root=62 vel=63..94 tune=4.5 gain=10 rr=18:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v3_rr2.wav" key=38..43 root=41 vel=63..94 tune=7 gain=10 rr=19:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v3_rr2.wav" key=50..55 root=53 vel=63..94 gain=10 rr=20:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v3_rr2.wav" key=64..70 root=65 vel=63..94 gain=10 rr=21:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v4_rr2.wav" key=34..37 root=34 vel=95..127 tune=26 gain=3 rr=22:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v4_rr2.wav" key=44..49 root=46 vel=95..127 tune=8 gain=3 rr=23:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v4_rr2.wav" key=60..63 root=62 vel=95..127 tune=-5.5 gain=3 rr=25:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v4_rr2.wav" key=38..43 root=41 vel=95..127 gain=3 rr=26:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v4_rr2.wav" key=50..55 root=53 vel=95..127 tune=-5 gain=3 rr=27:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v4_rr2.wav" key=64..70 root=65 vel=95..127 tune=5 gain=3 rr=28:1
+
+[PATTERN Think Funky 1a]
+LENGTH=8:0:0
+NOTES "Think Funky/break"
+  C3 0:0:0 0:0:840 104
+  C#3 0:0:960 0:0:840 104
+  D3 0:0:1920 0:0:840 104
+  D3 0:0:2880 0:0:840 104
+  D#3 0:1:0 0:0:840 104
+  E3 0:1:1920 0:0:840 104
+  F3 0:2:0 0:0:840 104
+  F#3 0:2:960 0:0:840 104
+  G3 0:2:1920 0:0:840 104
+  G3 0:2:2880 0:0:840 104
+  G#3 0:3:0 0:0:840 104
+  A3 0:3:1920 0:0:840 104
+  C3 1:0:0 0:0:840 104
+  C#3 1:0:960 0:0:840 104
+  D3 1:0:1920 0:0:840 104
+  D3 1:0:2880 0:0:840 104
+  D#3 1:1:0 0:0:840 104
+  E3 1:1:1920 0:0:840 104
+  F3 1:2:0 0:0:840 104
+  F#3 1:2:960 0:0:840 104
+  G3 1:2:1920 0:0:840 104
+  G3 1:2:2880 0:0:840 104
+  G#3 1:3:0 0:0:840 104
+  A3 1:3:1920 0:0:840 104
+  C3 2:0:0 0:0:840 104
+  C#3 2:0:960 0:0:840 104
+  D3 2:0:1920 0:0:840 104
+  D3 2:0:2880 0:0:840 104
+  D#3 2:1:0 0:0:840 104
+  E3 2:1:1920 0:0:840 104
+  F3 2:2:0 0:0:840 104
+  F#3 2:2:960 0:0:840 104
+  G3 2:2:1920 0:0:840 104
+  G3 2:2:2880 0:0:840 104
+  G#3 2:3:0 0:0:840 104
+  A3 2:3:1920 0:0:840 104
+  C3 3:0:0 0:0:840 104
+  C#3 3:0:960 0:0:840 104
+  D3 3:0:1920 0:0:840 104
+  D3 3:0:2880 0:0:840 104
+  D#3 3:1:0 0:0:840 104
+  E3 3:1:1920 0:0:840 104
+  F3 3:2:0 0:0:840 104
+  F#3 3:2:960 0:0:840 104
+  G3 3:2:1920 0:0:840 104
+  G3 3:2:2880 0:0:840 104
+  G#3 3:3:0 0:0:840 104
+  A3 3:3:1920 0:0:840 104
+  C3 4:0:0 0:0:840 104
+  C#3 4:0:960 0:0:840 104
+  D3 4:0:1920 0:0:840 104
+  D3 4:0:2880 0:0:840 104
+  D#3 4:1:0 0:0:840 104
+  E3 4:1:1920 0:0:840 104
+  F3 4:2:0 0:0:840 104
+  F#3 4:2:960 0:0:840 104
+  G3 4:2:1920 0:0:840 104
+  G3 4:2:2880 0:0:840 104
+  G#3 4:3:0 0:0:840 104
+  A3 4:3:1920 0:0:840 104
+  C3 5:0:0 0:0:840 104
+  C#3 5:0:960 0:0:840 104
+  D3 5:0:1920 0:0:840 104
+  D3 5:0:2880 0:0:840 104
+  D#3 5:1:0 0:0:840 104
+  E3 5:1:1920 0:0:840 104
+  F3 5:2:0 0:0:840 104
+  F#3 5:2:960 0:0:840 104
+  G3 5:2:1920 0:0:840 104
+  G3 5:2:2880 0:0:840 104
+  G#3 5:3:0 0:0:840 104
+  A3 5:3:1920 0:0:840 104
+  C3 6:0:0 0:0:840 104
+  C#3 6:0:960 0:0:840 104
+  D3 6:0:1920 0:0:840 104
+  D3 6:0:2880 0:0:840 104
+  D#3 6:1:0 0:0:840 104
+  E3 6:1:1920 0:0:840 104
+  F3 6:2:0 0:0:840 104
+  F#3 6:2:960 0:0:840 104
+  G3 6:2:1920 0:0:840 104
+  G3 6:2:2880 0:0:840 104
+  G#3 6:3:0 0:0:840 104
+  A3 6:3:1920 0:0:840 104
+  C3 7:0:0 0:0:840 104
+  C#3 7:0:960 0:0:840 104
+  D3 7:0:1920 0:0:840 104
+  D3 7:0:2880 0:0:840 104
+  D#3 7:1:0 0:0:840 104
+  E3 7:1:1920 0:0:840 104
+  F3 7:2:0 0:0:840 104
+  F#3 7:2:960 0:0:840 104
+  G3 7:2:1920 0:0:840 104
+  G3 7:2:2880 0:0:840 104
+  G#3 7:3:0 0:0:840 104
+  A3 7:3:1920 0:0:840 104
+
+[PATTERN Violin Section Sustain 2a]
+LENGTH=8:0:0
+NOTES "Violin Section Sustain"
+  D4 0:0:0 1:3:3720 104
+  F4 0:0:0 1:3:3720 104
+  A4 0:0:0 1:3:3720 104
+  C4 2:0:0 1:3:3720 104
+  E4 2:0:0 1:3:3720 104
+  G4 2:0:0 1:3:3720 104
+  D4 4:0:0 1:3:3720 104
+  F4 4:0:0 1:3:3720 104
+  A4 4:0:0 1:3:3720 104
+  C4 6:0:0 1:3:3720 104
+  E4 6:0:0 1:3:3720 104
+  G4 6:0:0 1:3:3720 104
+
+[PATTERN Orchestral Hit 3a]
+LENGTH=8:0:0
+NOTES "Orchestral Hit/brass"
+  D4 0:0:0 0:0:1800 104
+  D4 2:0:0 0:0:1800 104
+  D4 4:0:0 0:0:1800 104
+  D4 6:0:0 0:0:1800 104
+NOTES "Orchestral Hit/strings"
+  D4 0:0:0 0:0:1800 104
+  D4 2:0:0 0:0:1800 104
+  D4 4:0:0 0:0:1800 104
+  D4 6:0:0 0:0:1800 104
+NOTES "Orchestral Hit/low"
+  D4 0:0:0 0:0:1800 104
+  D4 2:0:0 0:0:1800 104
+  D4 4:0:0 0:0:1800 104
+  D4 6:0:0 0:0:1800 104
+
+[PLAYLIST]
+TRACK 1 name="Think Funky 1a"
+  PATTERN "Think Funky 1a" 0:0:0
+TRACK 2 name="Violin Section Sustain 2a"
+  PATTERN "Violin Section Sustain 2a" 0:0:0
+TRACK 3 name="Orchestral Hit 3a"
+  PATTERN "Orchestral Hit 3a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Think Funky"
+  SLOT 1 Compressor threshold=-18 ratio=6 attack=2 release=60
+  SLOT 2 Saturation model=1 drive=6
+  SLOT 3 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 4 ParametricEq output=-2.26
+  SEND 1 insert.3 level=0.12589253
+INSERT 3 name="Think Funky/room"
+  SLOT 5 Hall size=0.4 decay=0.8 predelay=6
+INSERT 4 name="Orchestral Hit"
+  SEND 2 insert.5 level=0.5011872
+INSERT 5 name="Orchestral Hit/space"
+  SLOT 6 Hall size=0.9 decay=2.5
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.1
+ROUTE insert.4 -> insert.1
+ROUTE insert.5 -> insert.1
+
+[MACRO Think Funky/Pitch]
+VALUE=0.5
+TARGET channel."Think Funky/break".tune range=-1200..1200
+
+[MACRO Think Funky/Decay]
+VALUE=0.5
+TARGET channel."Think Funky/break".env.release range=0.005..0.4 curve=exponential(0.4)
+
+[MACRO Think Funky/Drive]
+VALUE=0.5
+TARGET insert.2.slot.3.drive range=0..18
+
+[MACRO Think Funky/Space]
+VALUE=0.5
+TARGET insert.2.send.1.level range=-40..-4

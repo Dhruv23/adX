@@ -1,0 +1,29 @@
+# phase_14.md: Aggressive Y2K Bass.
+[RACK]
+NAME="Aggressive Y2K Bass"
+PACK=hyperpop
+CATEGORY=Bass/Synth
+TAGS=y2k, aggressive, distorted
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER bass]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=2
+PARAM osc2.wave=1
+PARAM osc2.level=0.8
+PARAM unison.voices=3
+PARAM unison.detune=15
+PARAM filter.drive=2
+PARAM env.sustain=0.9
+PARAM voice.mode=1
+
+[CHAIN]
+SLOT Overdrive drive=18 tone=3500 level=-16
+SLOT Filter type=1 cutoff=900 resonance=0.3 follow.amount=0.5
+SLOT ParametricEq output=7.14
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=6..30

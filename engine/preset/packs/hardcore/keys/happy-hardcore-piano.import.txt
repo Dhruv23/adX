@@ -1,0 +1,2202 @@
+C:\Users\dhruv\AppData\Local\adX\libraries\salamander@3382bf9496bb\Salamander Grand Piano V3.sfz
+1117 regions, 0 samples missing, 0 unknown, 1198 ignored, 1001 approximated
+
+33:1 ignored label_cc7 - a label
+34:1 ignored label_cc10 - a label
+35:1 ignored label_cc64 - a label
+36:1 ignored label_cc20 - a label
+37:1 ignored label_cc21 - a label
+38:1 ignored label_cc22 - a label
+39:1 ignored label_cc72 - a label
+40:1 ignored label_cc98 - a label
+41:1 ignored label_cc99 - a label
+43:1 ignored set_cc7 - a controller's power-on value
+44:1 ignored set_hdcc10 - a controller's power-on value
+45:1 ignored set_hdcc20 - a controller's power-on value
+46:1 ignored set_hdcc21 - a controller's power-on value
+47:1 ignored set_hdcc22 - a controller's power-on value
+48:1 ignored set_hdcc72 - a controller's power-on value
+49:1 ignored set_hdcc98 - a controller's power-on value
+50:1 ignored set_hdcc99 - a controller's power-on value
+55:1 approximated amplitude_oncc7 - controller-driven level is not applied
+56:1 approximated amplitude_curvecc7 - controller-driven level is not applied
+57:1 approximated pan_oncc10 - controller-driven pan is not applied
+58:1 approximated pan_curvecc10 - controller-driven pan is not applied
+59:1 approximated amp_veltrack_oncc99 - controller modulation of an opcode is not applied
+60:1 approximated amp_veltrack_curvecc99 - controller modulation of an opcode is not applied
+61:1 approximated ampeg_release_oncc72 - controller modulation of an opcode is not applied
+62:1 approximated ampeg_attack_oncc98 - controller modulation of an opcode is not applied
+63:1 approximated ampeg_attack_curvecc98 - controller modulation of an opcode is not applied
+64:1 ignored note_polyphony - polyphony is the channel's
+65:1 ignored off_time - a choke fades in 2 ms
+68:1 ignored sw_default - the lowest switch key is the default
+72:1 ignored sw_label - a label
+1:1 ignored master_label - a label
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+78:1 ignored sw_label - a label
+1:1 ignored master_label - a label
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+1:1 ignored group_label - a label
+4:10 ignored region_label - a label
+4:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+5:10 ignored region_label - a label
+5:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+6:10 ignored region_label - a label
+6:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+7:10 ignored region_label - a label
+7:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+8:10 ignored region_label - a label
+8:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+9:10 ignored region_label - a label
+9:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+10:10 ignored region_label - a label
+10:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+11:10 ignored region_label - a label
+11:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+12:10 ignored region_label - a label
+12:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+13:10 ignored region_label - a label
+13:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+14:10 ignored region_label - a label
+14:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+15:10 ignored region_label - a label
+15:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+16:10 ignored region_label - a label
+16:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+17:10 ignored region_label - a label
+17:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+18:10 ignored region_label - a label
+18:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+19:10 ignored region_label - a label
+19:33 approximated offset_oncc98 - controller modulation of an opcode is not applied
+20:10 ignored region_label - a label
+20:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+21:10 ignored region_label - a label
+21:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+22:10 ignored region_label - a label
+22:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+23:10 ignored region_label - a label
+23:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+24:10 ignored region_label - a label
+24:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+25:10 ignored region_label - a label
+25:34 approximated offset_oncc98 - controller modulation of an opcode is not applied
+26:10 ignored region_label - a label
+26:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+29:10 ignored region_label - a label
+29:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+30:10 ignored region_label - a label
+30:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+31:10 ignored region_label - a label
+31:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+32:10 ignored region_label - a label
+32:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+33:10 ignored region_label - a label
+33:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+34:10 ignored region_label - a label
+34:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+35:10 ignored region_label - a label
+35:35 approximated offset_oncc98 - controller modulation of an opcode is not applied
+85:1 approximated amplitude_oncc7 - controller-driven level is not applied
+86:1 approximated amplitude_curvecc7 - controller-driven level is not applied
+87:1 approximated pan_oncc10 - controller-driven pan is not applied
+88:1 approximated pan_curvecc10 - controller-driven pan is not applied
+90:1 ignored note_polyphony - polyphony is the channel's
+91:1 ignored off_time - a choke fades in 2 ms
+94:1 approximated locc20 - the zone plays whatever the controller's value
+95:1 approximated amplitude_oncc20 - controller-driven level is not applied
+1:1 ignored master_label - a label
+5:9 ignored group_label - a label
+6:10 ignored region_label - a label
+7:10 ignored region_label - a label
+8:10 ignored region_label - a label
+10:9 ignored group_label - a label
+11:10 ignored region_label - a label
+12:10 ignored region_label - a label
+13:10 ignored region_label - a label
+15:9 ignored group_label - a label
+16:10 ignored region_label - a label
+17:10 ignored region_label - a label
+18:10 ignored region_label - a label
+19:10 ignored region_label - a label
+21:9 ignored group_label - a label
+22:10 ignored region_label - a label
+23:10 ignored region_label - a label
+24:10 ignored region_label - a label
+25:10 ignored region_label - a label
+26:10 ignored region_label - a label
+27:10 ignored region_label - a label
+28:10 ignored region_label - a label
+29:10 ignored region_label - a label
+30:10 ignored region_label - a label
+31:10 ignored region_label - a label
+32:10 ignored region_label - a label
+33:10 ignored region_label - a label
+34:10 ignored region_label - a label
+37:9 ignored group_label - a label
+38:10 ignored region_label - a label
+39:10 ignored region_label - a label
+40:10 ignored region_label - a label
+41:10 ignored region_label - a label
+42:10 ignored region_label - a label
+43:10 ignored region_label - a label
+44:10 ignored region_label - a label
+45:10 ignored region_label - a label
+47:9 ignored group_label - a label
+48:10 ignored region_label - a label
+49:10 ignored region_label - a label
+50:10 ignored region_label - a label
+51:10 ignored region_label - a label
+52:10 ignored region_label - a label
+53:10 ignored region_label - a label
+54:10 ignored region_label - a label
+55:10 ignored region_label - a label
+56:10 ignored region_label - a label
+57:10 ignored region_label - a label
+58:10 ignored region_label - a label
+59:10 ignored region_label - a label
+60:10 ignored region_label - a label
+61:10 ignored region_label - a label
+62:10 ignored region_label - a label
+65:9 ignored group_label - a label
+66:10 ignored region_label - a label
+67:10 ignored region_label - a label
+68:10 ignored region_label - a label
+69:10 ignored region_label - a label
+70:10 ignored region_label - a label
+71:10 ignored region_label - a label
+72:10 ignored region_label - a label
+73:10 ignored region_label - a label
+74:10 ignored region_label - a label
+75:10 ignored region_label - a label
+76:10 ignored region_label - a label
+77:10 ignored region_label - a label
+78:10 ignored region_label - a label
+79:10 ignored region_label - a label
+80:10 ignored region_label - a label
+81:10 ignored region_label - a label
+82:10 ignored region_label - a label
+83:10 ignored region_label - a label
+84:10 ignored region_label - a label
+85:10 ignored region_label - a label
+86:10 ignored region_label - a label
+87:10 ignored region_label - a label
+88:10 ignored region_label - a label
+99:1 approximated locc21 - the zone plays whatever the controller's value
+100:1 approximated amplitude_oncc21 - controller-driven level is not applied
+1:1 ignored master_label - a label
+5:1 ignored group_label - a label
+10:10 ignored region_label - a label
+11:10 ignored region_label - a label
+12:10 ignored region_label - a label
+13:10 ignored region_label - a label
+14:10 ignored region_label - a label
+15:10 ignored region_label - a label
+16:10 ignored region_label - a label
+17:10 ignored region_label - a label
+18:10 ignored region_label - a label
+19:10 ignored region_label - a label
+20:10 ignored region_label - a label
+21:10 ignored region_label - a label
+22:10 ignored region_label - a label
+23:10 ignored region_label - a label
+24:10 ignored region_label - a label
+25:10 ignored region_label - a label
+26:10 ignored region_label - a label
+27:10 ignored region_label - a label
+28:10 ignored region_label - a label
+29:10 ignored region_label - a label
+30:10 ignored region_label - a label
+31:10 ignored region_label - a label
+32:10 ignored region_label - a label
+33:10 ignored region_label - a label
+34:10 ignored region_label - a label
+35:10 ignored region_label - a label
+36:10 ignored region_label - a label
+37:10 ignored region_label - a label
+38:10 ignored region_label - a label
+39:10 ignored region_label - a label
+40:10 ignored region_label - a label
+41:10 ignored region_label - a label
+42:10 ignored region_label - a label
+43:10 ignored region_label - a label
+44:10 ignored region_label - a label
+45:10 ignored region_label - a label
+46:10 ignored region_label - a label
+47:10 ignored region_label - a label
+48:10 ignored region_label - a label
+49:10 ignored region_label - a label
+50:10 ignored region_label - a label
+51:10 ignored region_label - a label
+52:10 ignored region_label - a label
+53:10 ignored region_label - a label
+54:10 ignored region_label - a label
+55:10 ignored region_label - a label
+56:10 ignored region_label - a label
+57:10 ignored region_label - a label
+58:10 ignored region_label - a label
+59:10 ignored region_label - a label
+60:10 ignored region_label - a label
+61:10 ignored region_label - a label
+62:10 ignored region_label - a label
+63:10 ignored region_label - a label
+64:10 ignored region_label - a label
+65:10 ignored region_label - a label
+66:10 ignored region_label - a label
+67:10 ignored region_label - a label
+68:10 ignored region_label - a label
+69:10 ignored region_label - a label
+70:10 ignored region_label - a label
+71:10 ignored region_label - a label
+72:10 ignored region_label - a label
+73:10 ignored region_label - a label
+74:10 ignored region_label - a label
+75:10 ignored region_label - a label
+76:10 ignored region_label - a label
+77:10 ignored region_label - a label
+78:10 ignored region_label - a label
+79:10 ignored region_label - a label
+80:10 ignored region_label - a label
+81:10 ignored region_label - a label
+82:10 ignored region_label - a label
+83:10 ignored region_label - a label
+84:10 ignored region_label - a label
+85:10 ignored region_label - a label
+86:10 ignored region_label - a label
+87:10 ignored region_label - a label
+88:10 ignored region_label - a label
+89:10 ignored region_label - a label
+90:10 ignored region_label - a label
+91:10 ignored region_label - a label
+92:10 ignored region_label - a label
+93:10 ignored region_label - a label
+94:10 ignored region_label - a label
+95:10 ignored region_label - a label
+96:10 ignored region_label - a label
+97:10 ignored region_label - a label
+106:1 approximated amplitude_oncc7 - controller-driven level is not applied
+107:1 approximated amplitude_curvecc7 - controller-driven level is not applied
+108:1 approximated pan_oncc10 - controller-driven pan is not applied
+109:1 approximated pan_curvecc10 - controller-driven pan is not applied
+110:1 approximated locc22 - the zone plays whatever the controller's value
+111:1 approximated amplitude_oncc22 - controller-driven level is not applied
+1:1 ignored master_label - a label
+5:1 ignored polyphony - polyphony is the channel's
+6:1 ignored off_time - a choke fades in 2 ms
+9:1 ignored group_label - a label
+11:1 approximated on_locc64 - a controller-triggered region is not imported
+12:1 approximated on_hicc64 - a controller-triggered region is not imported
+13:1 approximated locc64 - the zone plays whatever the controller's value
+14:1 approximated hicc64 - the zone plays whatever the controller's value
+15:10 ignored region_label - a label
+15:25 approximated lorand - random selection plays as a round robin
+15:34 approximated hirand - random selection plays as a round robin
+16:10 ignored region_label - a label
+16:25 approximated lorand - random selection plays as a round robin
+16:36 approximated hirand - random selection plays as a round robin
+19:1 ignored group_label - a label
+21:1 approximated on_locc64 - a controller-triggered region is not imported
+22:1 approximated on_hicc64 - a controller-triggered region is not imported
+23:1 approximated locc64 - the zone plays whatever the controller's value
+24:1 approximated hicc64 - the zone plays whatever the controller's value
+25:10 ignored region_label - a label
+25:25 approximated lorand - random selection plays as a round robin
+25:34 approximated hirand - random selection plays as a round robin
+26:10 ignored region_label - a label
+26:25 approximated lorand - random selection plays as a round robin
+26:36 approximated hirand - random selection plays as a round robin
+117:1 ignored curve_index - a <curve> table
+118:1 ignored v000 - a <curve> table
+119:1 ignored v001 - a <curve> table
+120:1 ignored v127 - a <curve> table
+0:0 approximated ampeg_release - 224 region(s) differ from the instrument's own env.release
+0:0 approximated amp_veltrack - 157 region(s) differ from the instrument's own velocity

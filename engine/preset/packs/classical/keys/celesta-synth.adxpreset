@@ -1,0 +1,17 @@
+# phase_16.md: Celesta (Synth). No CC0 celesta: the modal glockenspiel table, softer. Known weak until a CC0 recording appears.
+[PRESET]
+NAME="Celesta (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=keys, synthesized, known weak
+ROOT_HINT=C6
+
+[PARAMS]
+level=12.00
+model=2
+modes.table=5
+exciter.hardness=0.4
+modes.decay=1.4
+modes.decayTilt=1.5
+env.release=1.4

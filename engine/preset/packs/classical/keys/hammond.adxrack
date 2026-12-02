@@ -1,0 +1,28 @@
+# phase_16.md: Hammond. 888000000 with key click; Rotary slow.
+[RACK]
+NAME="Hammond"
+PACK=classical
+CATEGORY=Keys/Organ
+TAGS=hammond, rotary, organ
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER organ]
+PRESET="classical/Hammond 888"
+KEYS=0..127
+GAIN=-1.20
+
+[LAYER click]
+TYPE=va
+KEYS=0..127
+GAIN=-25.20
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM env.attack=0.001
+PARAM env.decay=0.01
+PARAM env.sustain=0
+PARAM env.release=0.01
+
+[CHAIN]
+SLOT Rotary speed=0 drive=3

@@ -1,0 +1,44 @@
+{
+  "stacks/choir-of-one.adxrack": {
+    "a": -4.69,
+    "b": -4.69,
+    "c": -4.69,
+    "d": -4.69
+  },
+  "stacks/double-track.adxrack": {
+    "a": -2.57,
+    "b": -2.57
+  },
+  "stacks/harmony-third.adxrack": {
+    "lead": -4.24,
+    "third": -8.24
+  },
+  "stacks/octave-stack.adxrack": {
+    "high": -11.46,
+    "lead": -1.46
+  },
+  "voices/ballad.adxpreset": {
+    "level": -8.04
+  },
+  "voices/belt.adxpreset": {
+    "level": -7.08
+  },
+  "voices/bright-pop.adxpreset": {
+    "level": -8.28
+  },
+  "voices/child-like.adxpreset": {
+    "level": -8.31
+  },
+  "voices/deep.adxpreset": {
+    "level": -7.06
+  },
+  "voices/natural.adxpreset": {
+    "level": -8.12
+  },
+  "voices/robotic.adxpreset": {
+    "level": -8.09
+  },
+  "voices/soft-whisper.adxpreset": {
+    "level": -8.39
+  }
+}

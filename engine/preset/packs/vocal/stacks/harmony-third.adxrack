@@ -1,0 +1,19 @@
+# phase_19.md: Harmony Third. A major third above; for the scale's own third use the piano roll's scale-degree transpose (+2 degrees).
+[RACK]
+NAME="Harmony Third"
+PACK=vocal
+CATEGORY=Choir/Vocal
+TAGS=voice, harmony
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER lead]
+PRESET="vocal/Natural"
+KEYS=0..127
+GAIN=-4.24
+
+[LAYER third]
+PRESET="vocal/Natural"
+KEYS=0..127
+GAIN=-8.24
+PITCH=400

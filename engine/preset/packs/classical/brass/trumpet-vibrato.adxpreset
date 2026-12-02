@@ -1,0 +1,39 @@
+# phase_16.md: Trumpet Vibrato. Vibrato.
+[PRESET]
+NAME="Trumpet Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Brass
+TAGS=brass, vibrato, sampled
+ROOT_HINT=G4
+FALLBACK="classical/Trumpet (Synth)"
+
+[PARAMS]
+gain=1.73
+env.attack=0.001
+env.release=0.5
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A#3_v1_rr1.wav" key=69..71 root=70 vel=0..127 gain=15 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A2_v1_rr1.wav" key=55..58 root=57 vel=0..127 gain=15 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A4_v1_rr1.wav" key=79..82 root=81 vel=0..127 gain=15 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_C3_v1_rr1.wav" key=59..61 root=60 vel=0..127 gain=15 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_C5_v1_rr1.wav" key=83..84 root=84 vel=0..127 gain=15 xfout=54..70 tune=4.0
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_D#3_v1_rr1.wav" key=62..63 root=63 vel=0..127 gain=15 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_D4_v1_rr1.wav" key=72..75 root=74 vel=0..127 gain=15 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F2_v1_rr1.wav" key=52..54 root=53 vel=0..127 gain=15 xfout=54..70 tune=11.0
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F3_v1_rr1.wav" key=64..65 root=65 vel=0..127 gain=15 xfout=54..70 tune=-5.5
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F4_v1_rr1.wav" key=76..78 root=77 vel=0..127 gain=15 xfout=54..70 tune=-4.5
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_G3_v1_rr1.wav" key=66..68 root=67 vel=0..127 gain=15 xfout=54..70
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A#3_v2_rr1.wav" key=69..71 root=70 vel=0..127 gain=5 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A2_v2_rr1.wav" key=55..58 root=57 vel=0..127 gain=5 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A4_v2_rr1.wav" key=79..82 root=81 vel=0..127 gain=5 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_C3_v2_rr1.wav" key=59..61 root=60 vel=0..127 gain=5 xfin=55..71 tune=5.0
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_C5_v2_rr1.wav" key=83..84 root=84 vel=0..127 gain=5 xfin=55..71 tune=3.5
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_D#3_v2_rr1.wav" key=62..63 root=63 vel=0..127 gain=5 xfin=55..71 tune=-6.5
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_D4_v2_rr1.wav" key=72..75 root=74 vel=0..127 gain=5 xfin=55..71 tune=5.0
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F2_v2_rr1.wav" key=52..54 root=53 vel=0..127 gain=5 xfin=55..71 tune=6.0
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F3_v2_rr1.wav" key=64..65 root=65 vel=0..127 gain=5 xfin=55..71 tune=-9.5
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F4_v2_rr1.wav" key=76..78 root=77 vel=0..127 gain=5 xfin=55..71
+ZONE "lib://vsco2ce/Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_G3_v2_rr1.wav" key=66..68 root=67 vel=0..127 gain=5 xfin=55..71

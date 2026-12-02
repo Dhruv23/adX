@@ -1,0 +1,15 @@
+# phase_19.md: Airy Pop. An effect-only rack.
+[RACK]
+NAME="Airy Pop"
+PACK=vocal
+CATEGORY=Chain/Vocal
+TAGS=vocal, airy, pop
+VERSION=1
+
+[CHAIN]
+SLOT Compressor threshold=-20 ratio=3
+SLOT ParametricEq band1.type=3 band1.freq=10000 band1.gain=4
+
+[SEND plate]
+LEVEL=-12
+SLOT Convolution ir="../irs/plate-short.wav" gain=0

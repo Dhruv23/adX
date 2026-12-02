@@ -1,0 +1,11 @@
+# phase_17.md: Vocoder Choir. A mic or a Voice channel into it: the microKORG vocoder.
+[RACK]
+NAME="Vocoder Choir"
+PACK=ambient
+CATEGORY=Chain/Vocal
+TAGS=vocoder, choir, microkorg
+VERSION=1
+
+[CHAIN]
+SLOT Vocoder bands=24 carrier=3 carrierPitch=110 sibilance=0.4
+SLOT Ensemble voices=4 mode=2

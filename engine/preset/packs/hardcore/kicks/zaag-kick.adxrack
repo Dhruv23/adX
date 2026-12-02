@@ -1,0 +1,85 @@
+# phase_15.md: Zaag Kick. A saw tail, low-passed: the zaag kick.
+[RACK]
+NAME="Zaag Kick"
+PACK=hardcore
+CATEGORY=Drums/Kick
+TAGS=kick, raw, hardstyle
+TEMPO_HINT=157
+ROOT_HINT=F1
+VERSION=1
+
+[LAYER click]
+TYPE=drumsynth
+KEYS=0..127
+GAIN=-6
+PARAM model=0
+PARAM click=1
+PARAM decay=0.01
+PARAM pitchDrop=0
+PARAM tone=0.8
+PARAM sub=0
+SLOT ParametricEq band1.type=4 band1.freq=1000 band1.q=0.9
+
+[LAYER punch]
+TYPE=drumsynth
+KEYS=0..127
+GAIN=-4
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=30
+PARAM pitchTime=0.035
+PARAM decay=0.08
+PARAM tune=0
+PARAM click=0.6
+SLOT ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+
+[LAYER tail]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.level=0
+PARAM pitchEnv.amount=34
+PARAM pitchEnv.time=0.04
+PARAM env.attack=0.001
+PARAM env.decay=0.42
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=2000
+
+[CHAIN]
+SLOT ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+SLOT Clipper mode=1 drive=16
+SLOT ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
+SLOT Clipper mode=1 drive=10
+SLOT ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+SLOT OTT depth=0.2
+SLOT Clipper mode=0 drive=3 ceiling=-1
+SLOT Limiter ceiling=-0.5
+SLOT Shaper drive=6 knot2=-0.8 knot3=-0.8 knot5=0.8 knot6=0.8
+SLOT ParametricEq output=-5.32
+
+[MACRO Pitch]
+VALUE=0.5
+TARGET layer.tail.pitchEnv.amount range=20.4..44.2
+
+[MACRO Decay]
+VALUE=0.5
+TARGET layer.tail.env.decay range=0.21..0.672
+
+[MACRO Punch]
+VALUE=0.5
+TARGET layer.tail.pitchEnv.time range=0.02..0.08
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.2.drive range=8..26
+TARGET chain.4.drive range=4..20
+
+[MACRO Tone]
+VALUE=0.5
+TARGET chain.3.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO Body]
+VALUE=0.5
+TARGET chain.5.band2.gain range=-6..6

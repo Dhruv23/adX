@@ -1,0 +1,26 @@
+# phase_19.md: Phonk Riser.
+[RACK]
+NAME="Phonk Riser"
+PACK=phonk
+CATEGORY=FX/Riser
+TAGS=riser, tape
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER noise]
+TYPE=va
+KEYS=0..127
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM filter.type=3
+PARAM filter.cutoff=200
+PARAM filter.envAmount=5.3
+PARAM filterEnv.attack=8
+PARAM filterEnv.sustain=1
+PARAM env.attack=2
+PARAM env.sustain=1
+
+[CHAIN]
+SLOT Tape wow.depth=0.3 flutter.depth=0.15 hiss=0.06 age=0.6 saturation=0.4
+SLOT ParametricEq output=-3.13

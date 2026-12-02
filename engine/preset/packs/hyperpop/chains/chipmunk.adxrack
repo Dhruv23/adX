@@ -1,0 +1,15 @@
+# phase_14.md: Chipmunk. An effect-only rack.
+[RACK]
+NAME="Chipmunk"
+PACK=hyperpop
+CATEGORY=Chain/Vocal
+TAGS=vocal, pitched up, chipmunk
+VERSION=1
+
+[CHAIN]
+SLOT PitchShifter semitones=7
+SLOT FormantFilter shift=-3 set=1
+SLOT PitchCorrect scale=1 retune=0 humanize=0 formant=1
+SLOT Compressor threshold=-18 ratio=4 attack=5 release=80
+SLOT ParametricEq band1.type=3 band1.freq=12000 band1.gain=3
+SLOT Clipper mode=0 drive=3 ceiling=-1

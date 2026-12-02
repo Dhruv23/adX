@@ -7,7 +7,7 @@ CATEGORY=FX/Riser
 TAGS=riser, pitch, build
 
 [PARAMS]
-level=5.50
+level=0.58
 osc1.wave=1
 unison.voices=8
 unison.detune=30

@@ -4,18 +4,18 @@ NAME="808 Reese"
 PACK=core
 CATEGORY=Bass/Reese
 TAGS=808, reese, bass
-ROOT_HINT=C1
+ROOT_HINT=C2
 VERSION=1
 
 [LAYER 808]
 PRESET="core/808 Clean"
 KEYS=0..127
-GAIN=3.23
+GAIN=-1.25
 
 [LAYER reese]
 TYPE=va
 KEYS=0..127
-GAIN=-6.77
+GAIN=-11.25
 PARAM osc1.wave=1
 PARAM osc2.wave=1
 PARAM osc2.fine=12

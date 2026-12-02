@@ -1,0 +1,25 @@
+# phase_19.md: Phonk Impact.
+[RACK]
+NAME="Phonk Impact"
+PACK=phonk
+CATEGORY=FX/Impact
+TAGS=impact, distorted
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER drop]
+PRESET="core/Sub Drop"
+KEYS=0..127
+
+[LAYER crash]
+PRESET="core/808 Cymbal"
+KEYS=0..127
+GAIN=-8
+
+[CHAIN]
+SLOT Distortion drive=12
+SLOT ParametricEq output=-9.19
+
+[SEND space]
+LEVEL=-6
+SLOT Hall size=0.9 decay=5

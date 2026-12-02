@@ -1,0 +1,21 @@
+# phase_14.md: Bass Guitar Finger.
+[RACK]
+NAME="Bass Guitar Finger"
+PACK=hyperpop
+CATEGORY=Bass/Acoustic
+TAGS=bass guitar, finger, physical
+ROOT_HINT=E1
+VERSION=1
+
+[LAYER bass]
+TYPE=physical
+KEYS=0..127
+PARAM model=0
+PARAM string.decay=2.5
+PARAM string.damping=0.6
+PARAM body.type=0
+
+[CHAIN]
+SLOT Compressor threshold=-20 ratio=4 attack=10 release=120
+SLOT Saturation model=1 drive=6
+SLOT ParametricEq output=3.06

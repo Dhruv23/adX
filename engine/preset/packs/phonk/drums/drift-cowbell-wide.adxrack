@@ -1,0 +1,34 @@
+# phase_19.md: Drift Cowbell Wide.
+[RACK]
+NAME="Drift Cowbell Wide"
+PACK=phonk
+CATEGORY=Drums/Perc
+TAGS=cowbell, wide
+TEMPO_HINT=150
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER left]
+PRESET="core/808 Cowbell"
+KEYS=0..127
+PAN=-0.3
+PITCH=-8
+PARAM keyTrack=1
+PARAM decay=0.35
+
+[LAYER right]
+PRESET="core/808 Cowbell"
+KEYS=0..127
+PAN=0.3
+PITCH=8
+PARAM keyTrack=1
+PARAM decay=0.35
+
+[CHAIN]
+SLOT Overdrive drive=16 tone=5000 tightness=200 mode=1 level=-16
+SLOT ParametricEq band1.type=1 band1.freq=2000 band1.gain=4
+SLOT ParametricEq output=2.98
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.5 decay=1.2

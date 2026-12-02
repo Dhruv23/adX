@@ -1,0 +1,16 @@
+# phase_16.md: Acoustic Guitar Steel.
+[PRESET]
+NAME="Acoustic Guitar Steel"
+TYPE=physical
+PACK=classical
+CATEGORY=Guitar
+TAGS=guitar, acoustic, steel
+ROOT_HINT=E3
+
+[PARAMS]
+level=-1.09
+model=0
+string.decay=3.5
+string.brightness=0.75
+body.type=1
+body.mix=0.8

@@ -1,0 +1,19 @@
+# phase_18.md: DnB Kick.
+[PRESET]
+NAME="DnB Kick"
+TYPE=drumsynth
+PACK=breakcore
+CATEGORY=Drums/Kick
+TAGS=kick, dnb
+ROOT_HINT=C2
+
+[PARAMS]
+level=2.52
+model=0
+character=1
+tune=3
+decay=0.18
+click=0.8
+pitchDrop=26
+pitchTime=0.02
+drive=4

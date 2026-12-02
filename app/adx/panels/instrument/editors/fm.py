@@ -18,7 +18,7 @@ from adx.panels.instrument.editors.common import tabbed
 from adx.panels.instrument.generic_editor import channel_target
 from adx.panels.params import ParamTarget
 from adx.session import Session
-from adx.theme.tokens import DARK
+from adx.theme.tokens import active
 
 OPERATORS = 6
 
@@ -69,10 +69,10 @@ class AlgorithmView(QWidget):
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
         painter.setRenderHint(QPainter.RenderHint.Antialiasing)
-        painter.fillRect(self.rect(), QColor(DARK.raised))
+        painter.fillRect(self.rect(), QColor(active().raised))
         modulators, carriers, source, target = engine_bridge.fm_algorithm(self.algorithm)
         boxes = self.layout_boxes()
-        painter.setPen(QPen(QColor(DARK.text_dim), 1.5))
+        painter.setPen(QPen(QColor(active().text_dim), 1.5))
         for op, box in boxes.items():
             for m in range(OPERATORS):
                 if modulators[op] & (1 << m) and m in boxes:
@@ -81,23 +81,23 @@ class AlgorithmView(QWidget):
                     )
         if source in boxes and target in boxes:
             # The feedback loop: a ring round its source, a line to where it feeds.
-            painter.setPen(QPen(QColor(DARK.roles["curve"]), 1.5))
+            painter.setPen(QPen(QColor(active().roles["curve"]), 1.5))
             painter.drawEllipse(boxes[source].adjusted(-6, -6, 6, 6))
             if target != source:
                 painter.drawLine(boxes[source].center(), boxes[target].center())
         for op, box in boxes.items():
             carrier = bool(carriers & (1 << op))
-            painter.fillRect(box, QColor(DARK.accent if carrier else DARK.border))
+            painter.fillRect(box, QColor(active().accent if carrier else active().border))
             fill = QRectF(
                 box.left(),
                 box.bottom() - box.height() * self.levels[op],
                 4,
                 box.height() * self.levels[op],
             )
-            painter.fillRect(fill, QColor(DARK.text))
-            painter.setPen(QColor(DARK.window if carrier else DARK.text))
+            painter.fillRect(fill, QColor(active().text))
+            painter.setPen(QColor(active().window if carrier else active().text))
             painter.drawText(box, Qt.AlignmentFlag.AlignCenter, str(op + 1))
-        painter.setPen(QColor(DARK.text_dim))
+        painter.setPen(QColor(active().text_dim))
         painter.drawText(
             QRectF(4, 2, 200, 14), Qt.AlignmentFlag.AlignLeft, f"Algorithm {self.algorithm}"
         )

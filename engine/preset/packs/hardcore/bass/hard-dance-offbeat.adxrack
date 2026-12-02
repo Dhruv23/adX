@@ -1,0 +1,26 @@
+# phase_15.md: Hard Dance Offbeat.
+[RACK]
+NAME="Hard Dance Offbeat"
+PACK=hardcore
+CATEGORY=Bass/Synth
+TAGS=hard dance, offbeat, pluck
+TEMPO_HINT=150
+ROOT_HINT=F2
+VERSION=1
+
+[LAYER bass]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.level=0
+PARAM filter.type=0
+PARAM filter.cutoff=500
+PARAM filter.envAmount=4
+PARAM filterEnv.decay=0.12
+PARAM filterEnv.sustain=0
+PARAM env.decay=0.15
+PARAM env.sustain=0.2
+
+[CHAIN]
+SLOT Clipper mode=0 drive=6
+SLOT ParametricEq output=3.43

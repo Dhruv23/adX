@@ -1,0 +1,11 @@
+# phase_14.md: Nightcore Up. Raise the project tempo by 1.2x with it for the full nightcore effect.
+[RACK]
+NAME="Nightcore Up"
+PACK=hyperpop
+CATEGORY=Chain/Vocal
+TAGS=vocal, nightcore
+VERSION=1
+
+[CHAIN]
+SLOT PitchShifter semitones=4
+SLOT FormantFilter shift=-2 set=1 mix=0.5

@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Hat Pair.
+# phase_13.md 4.1: 808 Hat Pair. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Hat Pair"
 TYPE=drumsynth
@@ -7,9 +7,11 @@ CATEGORY=Drums/Hat
 TAGS=808, hat, choke
 
 [PARAMS]
-level=9.30
+level=10.23
 model=2
-decay=0.05
-tone=0.7
-hat.openDecay=0.45
+decay=0.1305
+tone=0.7277
+hat.openDecay=0.5127
 hat.choke=1
+noise=0.8602
+tune=-0.373

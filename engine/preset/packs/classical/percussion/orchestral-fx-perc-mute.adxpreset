@@ -1,0 +1,22 @@
+# phase_16.md: Orchestral FX Perc Mute. Mute. One kit of the one-shots; castanets are the short clap fallback (gap).
+[PRESET]
+NAME="Orchestral FX Perc Mute"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, mute, sampled
+ROOT_HINT=E4
+FALLBACK="classical/Orchestral FX Perc (Synth)"
+
+[PARAMS]
+gain=12.00
+env.attack=0.004
+env.release=3
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_asc1.wav" key=60 root=60 vel=0..127 start=891 gain=23.54
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_desc1.wav" key=61 root=61 vel=0..127 start=233 gain=23.54
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_fastAsc1.wav" key=62 root=62 vel=0..127 start=2248 gain=23.54
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_random.wav" key=63 root=63 vel=0..127 start=3001 gain=23.54
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_slowAsc1.wav" key=64 root=64 vel=0..127 start=1814 gain=23.54
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_slowDesc1.wav" key=65 root=65 vel=0..127 start=1608 gain=23.54

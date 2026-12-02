@@ -10,10 +10,10 @@ VERSION=1
 [LAYER kick]
 PRESET="core/909 Kick"
 KEYS=0..127
-GAIN=-0.57
 
 [SEND rumble]
-LEVEL=-6
-SLOT Hall size=0.6 decay=2.5
-SLOT Filter type=0 cutoff=180
-SLOT VolumeShaper length=1 shape=0 depth=0.9
+LEVEL=-3
+SLOT Hall size=0.8 decay=3.5 predelay=8 damping=0.5
+SLOT Filter type=0 cutoff=260
+SLOT Saturation model=0 drive=6
+SLOT VolumeShaper length=2 shape=0 depth=0.7

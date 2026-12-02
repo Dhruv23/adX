@@ -1,0 +1,12 @@
+# phase_14.md: Phone Vocal. An effect-only rack.
+[RACK]
+NAME="Phone Vocal"
+PACK=hyperpop
+CATEGORY=Chain/Vocal
+TAGS=vocal, phone, lofi
+VERSION=1
+
+[CHAIN]
+SLOT ParametricEq band1.type=4 band1.freq=900 band2.type=5 band2.freq=3000
+SLOT Clipper mode=0 drive=10
+SLOT Bitcrush bits=10 rate=16000

@@ -1,0 +1,10 @@
+# phase_17.md: Shimmer Hall. An effect-only rack.
+[RACK]
+NAME="Shimmer Hall"
+PACK=ambient
+CATEGORY=Chain/Space
+TAGS=hall, shimmer
+VERSION=1
+
+[CHAIN]
+SLOT Hall size=1 decay=9 shimmer=0.35 shimmerInterval=1

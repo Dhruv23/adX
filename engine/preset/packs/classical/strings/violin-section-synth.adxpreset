@@ -1,0 +1,31 @@
+# phase_16.md: Violin Section (Synth). The fallback.
+[PRESET]
+NAME="Violin Section (Synth)"
+TYPE=va
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, synthesized
+ROOT_HINT=D#5
+
+[PARAMS]
+level=-16.90
+osc1.wave=1
+osc1.octave=0
+osc2.wave=1
+osc2.octave=0
+osc2.level=1
+osc2.fine=9
+unison.voices=4
+unison.detune=14
+filter.type=1
+filter.cutoff=4000
+env.attack=0.18
+env.sustain=1
+env.release=0.5
+lfo1.target=1
+lfo1.rate=5.5
+lfo1.delay=0.3
+lfo1.depth=0.008
+mod.1.source=5
+mod.1.dest=5
+mod.1.amount=0.15

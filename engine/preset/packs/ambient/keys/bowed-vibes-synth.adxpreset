@@ -1,0 +1,18 @@
+# phase_17.md: Bowed Vibes (Synth). The fallback.
+[PRESET]
+NAME="Bowed Vibes (Synth)"
+TYPE=physical
+PACK=ambient
+CATEGORY=Keys/Mallet
+TAGS=vibraphone, bowed, synthesized
+ROOT_HINT=C4
+
+[PARAMS]
+level=-2.32
+model=2
+modes.table=4
+exciter.hardness=0.25
+modes.decay=5
+env.attack=0.6
+env.sustain=1
+env.release=2

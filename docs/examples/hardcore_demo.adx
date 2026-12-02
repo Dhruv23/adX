@@ -1,0 +1,1357 @@
+# phase_15.md: One drop per style: euphoric, raw, early with its reverse bass, UK hardcore with a hoover, frenchcore and gabber, all from the hardcore pack and core.
+# (tools/packs/build_hardcore.py)
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 155
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Euphoric Kick/click]
+INSTRUMENT=drumsynth
+OUTPUT=insert.3
+POLYPHONY=16
+VOLUME=0.39810717
+PAN=0
+PARAM model=0
+PARAM click=1
+PARAM decay=0.01
+PARAM pitchDrop=0
+PARAM tone=0.8
+PARAM sub=0
+
+[CHANNEL Euphoric Kick/punch]
+INSTRUMENT=drumsynth
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=0.63095737
+PAN=0
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=30
+PARAM pitchTime=0.035
+PARAM decay=0.08
+PARAM tune=0
+PARAM click=0.6
+
+[CHANNEL Euphoric Kick/tail]
+INSTRUMENT=va
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM pitchEnv.amount=31
+PARAM pitchEnv.time=0.04
+PARAM env.attack=0.001
+PARAM env.decay=0.28
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHANNEL Euphoric Lead/saw]
+INSTRUMENT=va
+OUTPUT=insert.8
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.fine=0
+PARAM osc2.level=1
+PARAM unison.voices=8
+PARAM unison.detune=34
+PARAM unison.spread=0.9
+PARAM lfo1.sync=6
+PARAM mod.1.source=3
+PARAM mod.1.dest=10
+PARAM mod.1.amount=0.0875
+PARAM pitchEnv.amount=2
+PARAM pitchEnv.time=0.025
+PARAM filter.type=1
+PARAM filter.cutoff=12000
+PARAM env.attack=0.003
+PARAM env.decay=0.5
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=2
+PARAM glide=0.02
+
+[CHANNEL Euphoric Lead/air]
+INSTRUMENT=va
+OUTPUT=insert.9
+POLYPHONY=16
+VOLUME=0.35481343
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.fine=0
+PARAM osc2.level=1
+PARAM unison.voices=8
+PARAM unison.detune=34
+PARAM unison.spread=0.9
+PARAM lfo1.sync=6
+PARAM mod.1.source=3
+PARAM mod.1.dest=10
+PARAM mod.1.amount=0.0875
+PARAM pitchEnv.amount=2
+PARAM pitchEnv.time=0.025
+PARAM filter.type=1
+PARAM filter.cutoff=12000
+PARAM env.attack=0.003
+PARAM env.decay=0.5
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=2
+PARAM glide=0.02
+PARAM osc1.octave=1
+PARAM osc2.octave=1
+
+[CHANNEL Euphoric Lead/noise]
+INSTRUMENT=va
+OUTPUT=insert.5
+POLYPHONY=16
+VOLUME=0.12589253
+PAN=0
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM filter.type=3
+PARAM filter.cutoff=3000
+PARAM filter.envAmount=2
+PARAM filterEnv.decay=0.2
+PARAM env.sustain=0.9
+PARAM env.decay=0.5
+PARAM env.release=0.3
+
+[CHANNEL Raw Kick/click]
+INSTRUMENT=drumsynth
+OUTPUT=insert.11
+POLYPHONY=16
+VOLUME=0.5011872
+PAN=0
+PARAM model=0
+PARAM click=1
+PARAM decay=0.01
+PARAM pitchDrop=0
+PARAM tone=0.8
+PARAM sub=0
+
+[CHANNEL Raw Kick/punch]
+INSTRUMENT=drumsynth
+OUTPUT=insert.12
+POLYPHONY=16
+VOLUME=0.63095737
+PAN=0
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=30
+PARAM pitchTime=0.035
+PARAM decay=0.09
+PARAM tune=0
+PARAM click=0.6
+
+[CHANNEL Raw Kick/tail]
+INSTRUMENT=va
+OUTPUT=insert.10
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=3
+PARAM osc2.level=0
+PARAM pitchEnv.amount=36
+PARAM pitchEnv.time=0.045
+PARAM env.attack=0.001
+PARAM env.decay=0.4
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHANNEL Rawstyle Screech/saw]
+INSTRUMENT=va
+OUTPUT=insert.13
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.level=1
+PARAM osc2.fine=0
+PARAM unison.voices=6
+PARAM unison.detune=25
+PARAM lfo1.rate=20
+PARAM lfo1.sync=0
+PARAM mod.1.source=3
+PARAM mod.1.dest=1
+PARAM mod.1.amount=0.0375
+PARAM filter.type=1
+PARAM filter.cutoff=6000
+PARAM env.attack=0.003
+PARAM env.sustain=1
+PARAM env.release=0.15
+PARAM voice.mode=2
+PARAM glide=0.03
+
+[CHANNEL Tok Kick/click]
+INSTRUMENT=drumsynth
+OUTPUT=insert.15
+POLYPHONY=16
+VOLUME=0.7943282
+PAN=0
+PARAM model=0
+PARAM click=1
+PARAM decay=0.01
+PARAM pitchDrop=0
+PARAM tone=0.95
+PARAM sub=0
+
+[CHANNEL Tok Kick/punch]
+INSTRUMENT=drumsynth
+OUTPUT=insert.16
+POLYPHONY=16
+VOLUME=0.63095737
+PAN=0
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=34
+PARAM pitchTime=0.03
+PARAM decay=0.09
+PARAM tune=0
+PARAM click=0.6
+
+[CHANNEL Tok Kick/tail]
+INSTRUMENT=va
+OUTPUT=insert.14
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM pitchEnv.amount=28
+PARAM pitchEnv.time=0.035
+PARAM env.attack=0.001
+PARAM env.decay=0.16
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHANNEL Reverse Bass/saw]
+INSTRUMENT=va
+OUTPUT=insert.17
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.level=0
+PARAM env.attack=0.001
+PARAM env.decay=0.18
+PARAM env.sustain=0
+PARAM env.release=0.05
+
+[CHANNEL UK Hardcore Kick/click]
+INSTRUMENT=drumsynth
+OUTPUT=insert.19
+POLYPHONY=16
+VOLUME=0.5011872
+PAN=0
+PARAM model=0
+PARAM click=1
+PARAM decay=0.01
+PARAM pitchDrop=0
+PARAM tone=0.8
+PARAM sub=0
+
+[CHANNEL UK Hardcore Kick/punch]
+INSTRUMENT=drumsynth
+OUTPUT=insert.20
+POLYPHONY=16
+VOLUME=0.63095737
+PAN=0
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=30
+PARAM pitchTime=0.035
+PARAM decay=0.08
+PARAM tune=0
+PARAM click=0.6
+
+[CHANNEL UK Hardcore Kick/tail]
+INSTRUMENT=va
+OUTPUT=insert.18
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM pitchEnv.amount=28
+PARAM pitchEnv.time=0.025
+PARAM env.attack=0.001
+PARAM env.decay=0.2
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHANNEL Hoover (Juno A)/low]
+INSTRUMENT=va
+OUTPUT=insert.21
+POLYPHONY=16
+VOLUME=0.4275629
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.9
+PARAM osc2.fine=0
+PARAM osc2.pulseWidth=0.5
+PARAM lfo2.rate=6.5
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.6
+PARAM pitchEnv.amount=-12
+PARAM pitchEnv.time=0.18
+PARAM filter.type=0
+PARAM filter.cutoff=3500
+PARAM filter.resonance=0.4
+PARAM env.attack=0.005
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=2
+PARAM glide=0.05
+PARAM osc1.octave=-1
+PARAM osc2.octave=-1
+
+[CHANNEL Hoover (Juno A)/mid]
+INSTRUMENT=va
+OUTPUT=insert.21
+POLYPHONY=16
+VOLUME=0.6776415
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.9
+PARAM osc2.fine=0
+PARAM osc2.pulseWidth=0.5
+PARAM lfo2.rate=6.5
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.6
+PARAM pitchEnv.amount=-12
+PARAM pitchEnv.time=0.18
+PARAM filter.type=0
+PARAM filter.cutoff=3500
+PARAM filter.resonance=0.4
+PARAM env.attack=0.005
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=2
+PARAM glide=0.05
+
+[CHANNEL Hoover (Juno A)/high]
+INSTRUMENT=va
+OUTPUT=insert.21
+POLYPHONY=16
+VOLUME=0.33962527
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=4
+PARAM osc2.level=0.9
+PARAM osc2.fine=0
+PARAM osc2.pulseWidth=0.5
+PARAM lfo2.rate=6.5
+PARAM lfo2.target=5
+PARAM lfo2.depth=0.6
+PARAM pitchEnv.amount=-12
+PARAM pitchEnv.time=0.18
+PARAM filter.type=0
+PARAM filter.cutoff=3500
+PARAM filter.resonance=0.4
+PARAM env.attack=0.005
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=2
+PARAM glide=0.05
+PARAM osc1.octave=1
+PARAM osc2.octave=1
+
+[CHANNEL Frenchcore Kick/punch]
+INSTRUMENT=drumsynth
+OUTPUT=insert.24
+POLYPHONY=16
+VOLUME=0.63095737
+PAN=0
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=30
+PARAM pitchTime=0.035
+PARAM decay=0.08
+PARAM tune=0
+PARAM click=0.6
+
+[CHANNEL Frenchcore Kick/tail]
+INSTRUMENT=va
+OUTPUT=insert.23
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM pitchEnv.amount=30
+PARAM pitchEnv.time=0.03
+PARAM env.attack=0.001
+PARAM env.decay=0.18
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHANNEL Frenchcore Kick/resonance]
+INSTRUMENT=va
+OUTPUT=insert.23
+POLYPHONY=16
+VOLUME=0.31622776
+PAN=0
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM env.attack=0.002
+PARAM env.decay=0.4
+PARAM env.sustain=0
+PARAM filter.drive=2
+
+[CHANNEL Gabber Kick/tail]
+INSTRUMENT=drumsynth
+OUTPUT=insert.25
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM level=-0.67
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=34
+PARAM pitchTime=0.035
+PARAM click=0.85
+PARAM decay=0.35
+PARAM drive=11
+PARAM sub=0.2355
+PARAM tone=0.5
+PARAM tune=0
+
+[PATTERN Euphoric Kick 1a]
+LENGTH=8:0:0
+NOTES "Euphoric Kick/click"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Euphoric Kick/punch"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Euphoric Kick/tail"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+
+[PATTERN Euphoric Lead 2a]
+LENGTH=4:0:0
+NOTES "Euphoric Lead/saw"
+  F4 0:0:0 0:0:3720 104
+  G#4 0:1:0 0:0:1800 104
+  A#4 0:1:1920 0:0:1800 104
+  C5 0:2:0 0:0:3720 104
+  A#4 0:3:0 0:0:1800 104
+  G#4 0:3:1920 0:0:1800 104
+  F4 1:0:0 0:0:3720 104
+  D#4 1:1:0 0:0:3720 104
+  F4 1:2:0 0:1:3720 104
+  F4 2:0:0 0:0:3720 104
+  G#4 2:1:0 0:0:1800 104
+  A#4 2:1:1920 0:0:1800 104
+  C5 2:2:0 0:0:3720 104
+  A#4 2:3:0 0:0:1800 104
+  G#4 2:3:1920 0:0:1800 104
+  F4 3:0:0 0:0:3720 104
+  D#4 3:1:0 0:0:3720 104
+  F4 3:2:0 0:1:3720 104
+NOTES "Euphoric Lead/air"
+  F4 0:0:0 0:0:3720 104
+  G#4 0:1:0 0:0:1800 104
+  A#4 0:1:1920 0:0:1800 104
+  C5 0:2:0 0:0:3720 104
+  A#4 0:3:0 0:0:1800 104
+  G#4 0:3:1920 0:0:1800 104
+  F4 1:0:0 0:0:3720 104
+  D#4 1:1:0 0:0:3720 104
+  F4 1:2:0 0:1:3720 104
+  F4 2:0:0 0:0:3720 104
+  G#4 2:1:0 0:0:1800 104
+  A#4 2:1:1920 0:0:1800 104
+  C5 2:2:0 0:0:3720 104
+  A#4 2:3:0 0:0:1800 104
+  G#4 2:3:1920 0:0:1800 104
+  F4 3:0:0 0:0:3720 104
+  D#4 3:1:0 0:0:3720 104
+  F4 3:2:0 0:1:3720 104
+NOTES "Euphoric Lead/noise"
+  F4 0:0:0 0:0:3720 104
+  G#4 0:1:0 0:0:1800 104
+  A#4 0:1:1920 0:0:1800 104
+  C5 0:2:0 0:0:3720 104
+  A#4 0:3:0 0:0:1800 104
+  G#4 0:3:1920 0:0:1800 104
+  F4 1:0:0 0:0:3720 104
+  D#4 1:1:0 0:0:3720 104
+  F4 1:2:0 0:1:3720 104
+  F4 2:0:0 0:0:3720 104
+  G#4 2:1:0 0:0:1800 104
+  A#4 2:1:1920 0:0:1800 104
+  C5 2:2:0 0:0:3720 104
+  A#4 2:3:0 0:0:1800 104
+  G#4 2:3:1920 0:0:1800 104
+  F4 3:0:0 0:0:3720 104
+  D#4 3:1:0 0:0:3720 104
+  F4 3:2:0 0:1:3720 104
+
+[PATTERN Raw Kick 3a]
+LENGTH=8:0:0
+NOTES "Raw Kick/click"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Raw Kick/punch"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Raw Kick/tail"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+
+[PATTERN Rawstyle Screech 4a]
+LENGTH=4:0:0
+NOTES "Rawstyle Screech/saw"
+  F4 0:0:0 0:0:1800 104
+  F4 0:0:1920 0:0:1800 104
+  F#4 0:1:1920 0:0:1800 104
+  F4 0:2:0 0:0:3720 104
+  F4 1:0:0 0:0:1800 104
+  F4 1:0:1920 0:0:1800 104
+  F#4 1:1:1920 0:0:1800 104
+  F4 1:2:0 0:0:3720 104
+  F4 2:0:0 0:0:1800 104
+  F4 2:0:1920 0:0:1800 104
+  F#4 2:1:1920 0:0:1800 104
+  F4 2:2:0 0:0:3720 104
+  F4 3:0:0 0:0:1800 104
+  F4 3:0:1920 0:0:1800 104
+  F#4 3:1:1920 0:0:1800 104
+  F4 3:2:0 0:0:3720 104
+
+[PATTERN Tok Kick 5a]
+LENGTH=4:0:0
+NOTES "Tok Kick/click"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+NOTES "Tok Kick/punch"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+NOTES "Tok Kick/tail"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+
+[PATTERN Reverse Bass 6a]
+LENGTH=4:0:0
+NOTES "Reverse Bass/saw"
+  F2 0:0:1920 0:0:840 104
+  F2 0:1:1920 0:0:840 104
+  F2 0:2:1920 0:0:840 104
+  F2 0:3:1920 0:0:840 104
+  F2 1:0:1920 0:0:840 104
+  F2 1:1:1920 0:0:840 104
+  F2 1:2:1920 0:0:840 104
+  F2 1:3:1920 0:0:840 104
+  F2 2:0:1920 0:0:840 104
+  F2 2:1:1920 0:0:840 104
+  F2 2:2:1920 0:0:840 104
+  F2 2:3:1920 0:0:840 104
+  F2 3:0:1920 0:0:840 104
+  F2 3:1:1920 0:0:840 104
+  F2 3:2:1920 0:0:840 104
+  F2 3:3:1920 0:0:840 104
+
+[PATTERN Uk Hardcore Kick 7a]
+LENGTH=4:0:0
+NOTES "UK Hardcore Kick/click"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+NOTES "UK Hardcore Kick/punch"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+NOTES "UK Hardcore Kick/tail"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+
+[PATTERN Hoover Juno A 8a]
+LENGTH=4:0:0
+NOTES "Hoover (Juno A)/low"
+  F3 0:0:0 0:0:3720 104
+  F3 0:1:0 0:0:1800 104
+  G#3 0:1:1920 0:0:1800 104
+  A#3 0:2:0 0:0:3720 104
+  G#3 0:3:0 0:0:3720 104
+  F3 1:0:0 0:0:3720 104
+  F3 1:1:0 0:0:1800 104
+  G#3 1:1:1920 0:0:1800 104
+  A#3 1:2:0 0:0:3720 104
+  G#3 1:3:0 0:0:3720 104
+  F3 2:0:0 0:0:3720 104
+  F3 2:1:0 0:0:1800 104
+  G#3 2:1:1920 0:0:1800 104
+  A#3 2:2:0 0:0:3720 104
+  G#3 2:3:0 0:0:3720 104
+  F3 3:0:0 0:0:3720 104
+  F3 3:1:0 0:0:1800 104
+  G#3 3:1:1920 0:0:1800 104
+  A#3 3:2:0 0:0:3720 104
+  G#3 3:3:0 0:0:3720 104
+NOTES "Hoover (Juno A)/mid"
+  F3 0:0:0 0:0:3720 104
+  F3 0:1:0 0:0:1800 104
+  G#3 0:1:1920 0:0:1800 104
+  A#3 0:2:0 0:0:3720 104
+  G#3 0:3:0 0:0:3720 104
+  F3 1:0:0 0:0:3720 104
+  F3 1:1:0 0:0:1800 104
+  G#3 1:1:1920 0:0:1800 104
+  A#3 1:2:0 0:0:3720 104
+  G#3 1:3:0 0:0:3720 104
+  F3 2:0:0 0:0:3720 104
+  F3 2:1:0 0:0:1800 104
+  G#3 2:1:1920 0:0:1800 104
+  A#3 2:2:0 0:0:3720 104
+  G#3 2:3:0 0:0:3720 104
+  F3 3:0:0 0:0:3720 104
+  F3 3:1:0 0:0:1800 104
+  G#3 3:1:1920 0:0:1800 104
+  A#3 3:2:0 0:0:3720 104
+  G#3 3:3:0 0:0:3720 104
+NOTES "Hoover (Juno A)/high"
+  F3 0:0:0 0:0:3720 104
+  F3 0:1:0 0:0:1800 104
+  G#3 0:1:1920 0:0:1800 104
+  A#3 0:2:0 0:0:3720 104
+  G#3 0:3:0 0:0:3720 104
+  F3 1:0:0 0:0:3720 104
+  F3 1:1:0 0:0:1800 104
+  G#3 1:1:1920 0:0:1800 104
+  A#3 1:2:0 0:0:3720 104
+  G#3 1:3:0 0:0:3720 104
+  F3 2:0:0 0:0:3720 104
+  F3 2:1:0 0:0:1800 104
+  G#3 2:1:1920 0:0:1800 104
+  A#3 2:2:0 0:0:3720 104
+  G#3 2:3:0 0:0:3720 104
+  F3 3:0:0 0:0:3720 104
+  F3 3:1:0 0:0:1800 104
+  G#3 3:1:1920 0:0:1800 104
+  A#3 3:2:0 0:0:3720 104
+  G#3 3:3:0 0:0:3720 104
+
+[PATTERN Frenchcore Kick 9a]
+LENGTH=4:0:0
+NOTES "Frenchcore Kick/punch"
+  F1 0:0:0 0:0:840 104
+  F1 0:0:2880 0:0:840 104
+  F1 0:1:1920 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:2:2880 0:0:840 104
+  F1 0:3:1920 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:0:2880 0:0:840 104
+  F1 1:1:1920 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:2:2880 0:0:840 104
+  F1 1:3:1920 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:0:2880 0:0:840 104
+  F1 2:1:1920 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:2:2880 0:0:840 104
+  F1 2:3:1920 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:0:2880 0:0:840 104
+  F1 3:1:1920 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:2:2880 0:0:840 104
+  F1 3:3:1920 0:0:840 104
+NOTES "Frenchcore Kick/tail"
+  F1 0:0:0 0:0:840 104
+  F1 0:0:2880 0:0:840 104
+  F1 0:1:1920 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:2:2880 0:0:840 104
+  F1 0:3:1920 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:0:2880 0:0:840 104
+  F1 1:1:1920 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:2:2880 0:0:840 104
+  F1 1:3:1920 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:0:2880 0:0:840 104
+  F1 2:1:1920 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:2:2880 0:0:840 104
+  F1 2:3:1920 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:0:2880 0:0:840 104
+  F1 3:1:1920 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:2:2880 0:0:840 104
+  F1 3:3:1920 0:0:840 104
+NOTES "Frenchcore Kick/resonance"
+  F1 0:0:0 0:0:840 104
+  F1 0:0:2880 0:0:840 104
+  F1 0:1:1920 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:2:2880 0:0:840 104
+  F1 0:3:1920 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:0:2880 0:0:840 104
+  F1 1:1:1920 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:2:2880 0:0:840 104
+  F1 1:3:1920 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:0:2880 0:0:840 104
+  F1 2:1:1920 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:2:2880 0:0:840 104
+  F1 2:3:1920 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:0:2880 0:0:840 104
+  F1 3:1:1920 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:2:2880 0:0:840 104
+  F1 3:3:1920 0:0:840 104
+
+[PATTERN Gabber Kick 10a]
+LENGTH=4:0:0
+NOTES "Gabber Kick/tail"
+  C2 0:0:0 0:0:840 104
+  C2 0:1:0 0:0:840 104
+  C2 0:2:0 0:0:840 104
+  C2 0:3:0 0:0:840 104
+  C2 1:0:0 0:0:840 104
+  C2 1:1:0 0:0:840 104
+  C2 1:2:0 0:0:840 104
+  C2 1:3:0 0:0:840 104
+  C2 2:0:0 0:0:840 104
+  C2 2:1:0 0:0:840 104
+  C2 2:2:0 0:0:840 104
+  C2 2:3:0 0:0:840 104
+  C2 3:0:0 0:0:840 104
+  C2 3:1:0 0:0:840 104
+  C2 3:2:0 0:0:840 104
+  C2 3:3:0 0:0:840 104
+
+[PLAYLIST]
+TRACK 1 name="Euphoric Kick 1a"
+  PATTERN "Euphoric Kick 1a" 0:0:0
+TRACK 2 name="Euphoric Lead 2a"
+  PATTERN "Euphoric Lead 2a" 4:0:0
+TRACK 3 name="Raw Kick 3a"
+  PATTERN "Raw Kick 3a" 8:0:0
+TRACK 4 name="Rawstyle Screech 4a"
+  PATTERN "Rawstyle Screech 4a" 12:0:0
+TRACK 5 name="Tok Kick 5a"
+  PATTERN "Tok Kick 5a" 16:0:0
+TRACK 6 name="Reverse Bass 6a"
+  PATTERN "Reverse Bass 6a" 16:0:0
+TRACK 7 name="Uk Hardcore Kick 7a"
+  PATTERN "Uk Hardcore Kick 7a" 20:0:0
+TRACK 8 name="Hoover Juno A 8a"
+  PATTERN "Hoover Juno A 8a" 20:0:0
+TRACK 9 name="Frenchcore Kick 9a"
+  PATTERN "Frenchcore Kick 9a" 24:0:0
+TRACK 10 name="Gabber Kick 10a"
+  PATTERN "Gabber Kick 10a" 28:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Euphoric Kick"
+  SLOT 1 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 2 Clipper mode=0 drive=10
+  SLOT 3 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
+  SLOT 4 Overdrive drive=12 tone=6000 tightness=60 mode=1 level=-18
+  SLOT 5 ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+  SLOT 6 OTT depth=0.2
+  SLOT 7 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 8 Limiter ceiling=-0.5
+  SLOT 9 ParametricEq output=16.42
+INSERT 3 name="Euphoric Kick/click"
+  SLOT 10 ParametricEq band1.type=4 band1.freq=1000 band1.q=0.9
+INSERT 4 name="Euphoric Kick/punch"
+  SLOT 11 ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+INSERT 5 name="Euphoric Lead"
+  SLOT 12 ParametricEq band1.type=4 band1.freq=120
+  SLOT 13 OTT depth=0.3
+  SLOT 14 ParametricEq output=2.22
+  SEND 1 insert.6 level=0.31622776
+  SEND 2 insert.7 level=0.19952625
+INSERT 6 name="Euphoric Lead/reverb"
+  SLOT 15 Hall size=0.8 decay=3
+  SLOT 16 VolumeShaper length=2 shape=0 depth=0.9
+INSERT 7 name="Euphoric Lead/delay"
+  SLOT 17 Delay sync=7 feedback=0.35
+  SLOT 18 VolumeShaper length=2 shape=0 depth=0.9
+INSERT 8 name="Euphoric Lead/saw"
+  SLOT 19 Compressor threshold=-16 ratio=4 attack=3 release=60
+  SLOT 20 Clipper mode=0 drive=4
+INSERT 9 name="Euphoric Lead/air"
+  SLOT 21 Compressor threshold=-16 ratio=4 attack=3 release=60
+  SLOT 22 Clipper mode=0 drive=4
+INSERT 10 name="Raw Kick"
+  SLOT 23 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 24 Clipper mode=1 drive=18
+  SLOT 25 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
+  SLOT 26 Clipper mode=1 drive=14
+  SLOT 27 ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+  SLOT 28 OTT depth=0.2
+  SLOT 29 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 30 Limiter ceiling=-0.5
+  SLOT 31 ParametricEq output=-1.03
+INSERT 11 name="Raw Kick/click"
+  SLOT 32 ParametricEq band1.type=4 band1.freq=1000 band1.q=0.9
+INSERT 12 name="Raw Kick/punch"
+  SLOT 33 ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+INSERT 13 name="Rawstyle Screech"
+  SLOT 34 Filter type=7 cutoff=1200 resonance=0.5 lfo.rate=3 lfo.depth=1.5
+  SLOT 35 Resonator mix=0.3 voices=2 note1=0 note2=12 feedback=0.7
+  SLOT 36 Clipper mode=1 drive=16
+  SLOT 37 Shaper drive=8 knot2=-0.9 knot6=0.9
+  SLOT 38 OTT depth=0.5
+  SLOT 39 ParametricEq output=0.75
+INSERT 14 name="Tok Kick"
+  SLOT 40 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 41 Clipper mode=0 drive=10
+  SLOT 42 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=1200 band2.gain=6 band2.q=1
+  SLOT 43 Overdrive drive=10 tone=6000 tightness=60 mode=1 level=-18
+  SLOT 44 ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+  SLOT 45 OTT depth=0.2
+  SLOT 46 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 47 Limiter ceiling=-0.5
+  SLOT 48 ParametricEq output=19.94
+INSERT 15 name="Tok Kick/click"
+  SLOT 49 ParametricEq band1.type=4 band1.freq=1000 band1.q=0.9
+INSERT 16 name="Tok Kick/punch"
+  SLOT 50 ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+INSERT 17 name="Reverse Bass"
+  SLOT 51 ParametricEq band1.type=4 band1.freq=80 band2.type=1 band2.freq=700 band2.gain=8
+  SLOT 52 Clipper mode=1 drive=10
+  SLOT 53 Shaper drive=6 knot3=-0.2 knot5=0.2
+  SLOT 54 StereoImager width=1.3 lowWidth=0 crossover=150
+  SLOT 55 ParametricEq output=-2.52
+INSERT 18 name="UK Hardcore Kick"
+  SLOT 56 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 57 Clipper mode=0 drive=10
+  SLOT 58 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
+  SLOT 59 Overdrive drive=18 tone=6000 tightness=60 mode=1 level=-18
+  SLOT 60 ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+  SLOT 61 OTT depth=0.2
+  SLOT 62 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 63 Limiter ceiling=-0.5
+  SLOT 64 ParametricEq output=16.2
+INSERT 19 name="UK Hardcore Kick/click"
+  SLOT 65 ParametricEq band1.type=4 band1.freq=1000 band1.q=0.9
+INSERT 20 name="UK Hardcore Kick/punch"
+  SLOT 66 ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+INSERT 21 name="Hoover (Juno A)"
+  SLOT 67 Ensemble voices=4 mode=2 rate=0.8 depth=0.8 width=1
+  SEND 3 insert.22 level=0.25118864
+INSERT 22 name="Hoover (Juno A)/space"
+  SLOT 68 Hall size=0.7 decay=2.5
+INSERT 23 name="Frenchcore Kick"
+  SLOT 69 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 70 Clipper mode=1 drive=20
+  SLOT 71 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
+  SLOT 72 Shaper drive=10 knot2=-0.9 knot6=0.9
+  SLOT 73 ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+  SLOT 74 OTT depth=0.2
+  SLOT 75 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 76 Limiter ceiling=-0.5
+  SLOT 77 OTT depth=0.3
+  SLOT 78 ParametricEq output=5.09
+INSERT 24 name="Frenchcore Kick/punch"
+  SLOT 79 ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+INSERT 25 name="Gabber Kick"
+  SLOT 80 Overdrive drive=36 tone=5000 tightness=40 mode=1 level=-20
+  SLOT 81 ParametricEq band1.type=1 band1.freq=200 band1.gain=10 band2.type=1 band2.freq=1500 band2.gain=-6
+  SLOT 82 Overdrive drive=24 tone=6000 tightness=60 mode=1 level=-18
+  SLOT 83 Limiter ceiling=-0.5
+  SLOT 84 ParametricEq output=13.19
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.2
+ROUTE insert.4 -> insert.2
+ROUTE insert.5 -> insert.1
+ROUTE insert.6 -> insert.1
+ROUTE insert.7 -> insert.1
+ROUTE insert.8 -> insert.5
+ROUTE insert.9 -> insert.5
+ROUTE insert.10 -> insert.1
+ROUTE insert.11 -> insert.10
+ROUTE insert.12 -> insert.10
+ROUTE insert.13 -> insert.1
+ROUTE insert.14 -> insert.1
+ROUTE insert.15 -> insert.14
+ROUTE insert.16 -> insert.14
+ROUTE insert.17 -> insert.1
+ROUTE insert.18 -> insert.1
+ROUTE insert.19 -> insert.18
+ROUTE insert.20 -> insert.18
+ROUTE insert.21 -> insert.1
+ROUTE insert.22 -> insert.1
+ROUTE insert.23 -> insert.1
+ROUTE insert.24 -> insert.23
+ROUTE insert.25 -> insert.1
+
+[MACRO Euphoric Kick/Pitch]
+VALUE=0.5
+TARGET channel."Euphoric Kick/tail".pitchEnv.amount range=18.6..40.3
+
+[MACRO Euphoric Kick/Decay]
+VALUE=0.5
+TARGET channel."Euphoric Kick/tail".env.decay range=0.14..0.448
+
+[MACRO Euphoric Kick/Punch]
+VALUE=0.5
+TARGET channel."Euphoric Kick/tail".pitchEnv.time range=0.02..0.08
+
+[MACRO Euphoric Kick/Drive]
+VALUE=0.5
+TARGET insert.2.slot.2.drive range=4..18
+TARGET insert.2.slot.4.drive range=6..20
+
+[MACRO Euphoric Kick/Tone]
+VALUE=0.5
+TARGET insert.2.slot.3.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO Euphoric Kick/Body]
+VALUE=0.5
+TARGET insert.2.slot.5.band2.gain range=-6..6
+
+[MACRO Euphoric Lead/Brightness]
+VALUE=0.5
+TARGET channel."Euphoric Lead/saw".filter.cutoff range=2000..16000 curve=exponential(0.4)
+TARGET channel."Euphoric Lead/air".filter.cutoff range=2000..16000 curve=exponential(0.4)
+
+[MACRO Euphoric Lead/Detune]
+VALUE=0.5
+TARGET channel."Euphoric Lead/saw".unison.detune range=15..60
+TARGET channel."Euphoric Lead/air".unison.detune range=15..60
+
+[MACRO Raw Kick/Pitch]
+VALUE=0.5
+TARGET channel."Raw Kick/tail".pitchEnv.amount range=21.6..46.8
+
+[MACRO Raw Kick/Decay]
+VALUE=0.5
+TARGET channel."Raw Kick/tail".env.decay range=0.2..0.64
+
+[MACRO Raw Kick/Punch]
+VALUE=0.5
+TARGET channel."Raw Kick/tail".pitchEnv.time range=0.0225..0.09
+
+[MACRO Raw Kick/Drive]
+VALUE=0.5
+TARGET insert.10.slot.24.drive range=10..28
+TARGET insert.10.slot.26.drive range=8..24
+
+[MACRO Raw Kick/Tone]
+VALUE=0.5
+TARGET insert.10.slot.25.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO Raw Kick/Body]
+VALUE=0.5
+TARGET insert.10.slot.27.band2.gain range=-6..6
+
+[MACRO Rawstyle Screech/Brightness]
+VALUE=0.5
+TARGET channel."Rawstyle Screech/saw".filter.cutoff range=1500..12000 curve=exponential(0.4)
+
+[MACRO Rawstyle Screech/Vibrato]
+VALUE=0.5
+TARGET channel."Rawstyle Screech/saw".mod.1.amount range=0..0.08
+
+[MACRO Rawstyle Screech/Drive]
+VALUE=0.5
+TARGET insert.13.slot.36.drive range=6..30
+
+[MACRO Tok Kick/Pitch]
+VALUE=0.5
+TARGET channel."Tok Kick/tail".pitchEnv.amount range=16.8..36.4
+
+[MACRO Tok Kick/Decay]
+VALUE=0.5
+TARGET channel."Tok Kick/tail".env.decay range=0.06..0.192
+
+[MACRO Tok Kick/Punch]
+VALUE=0.5
+TARGET channel."Tok Kick/tail".pitchEnv.time range=0.0175..0.07
+
+[MACRO Tok Kick/Drive]
+VALUE=0.5
+TARGET insert.14.slot.41.drive range=4..16
+TARGET insert.14.slot.43.drive range=4..18
+
+[MACRO Tok Kick/Tone]
+VALUE=0.5
+TARGET insert.14.slot.42.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO Tok Kick/Body]
+VALUE=0.5
+TARGET insert.14.slot.44.band2.gain range=-6..6
+
+[MACRO Reverse Bass/Drive]
+VALUE=0.5
+TARGET insert.17.slot.52.drive range=0..20
+
+[MACRO Reverse Bass/Decay]
+VALUE=0.5
+TARGET channel."Reverse Bass/saw".env.decay range=0.08..0.4
+
+[MACRO UK Hardcore Kick/Pitch]
+VALUE=0.5
+TARGET channel."UK Hardcore Kick/tail".pitchEnv.amount range=16.8..36.4
+
+[MACRO UK Hardcore Kick/Decay]
+VALUE=0.5
+TARGET channel."UK Hardcore Kick/tail".env.decay range=0.1..0.32
+
+[MACRO UK Hardcore Kick/Punch]
+VALUE=0.5
+TARGET channel."UK Hardcore Kick/tail".pitchEnv.time range=0.0125..0.05
+
+[MACRO UK Hardcore Kick/Drive]
+VALUE=0.5
+TARGET insert.18.slot.57.drive range=4..16
+TARGET insert.18.slot.59.drive range=8..26
+
+[MACRO UK Hardcore Kick/Tone]
+VALUE=0.5
+TARGET insert.18.slot.58.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO UK Hardcore Kick/Body]
+VALUE=0.5
+TARGET insert.18.slot.60.band2.gain range=-6..6
+
+[MACRO Hoover (Juno A)/Brightness]
+VALUE=0.5
+TARGET channel."Hoover (Juno A)/low".filter.cutoff range=1200..9000 curve=exponential(0.4)
+TARGET channel."Hoover (Juno A)/mid".filter.cutoff range=1200..9000 curve=exponential(0.4)
+TARGET channel."Hoover (Juno A)/high".filter.cutoff range=1200..9000 curve=exponential(0.4)
+
+[MACRO Hoover (Juno A)/Vibrato]
+VALUE=0.5
+TARGET channel."Hoover (Juno A)/low".lfo2.rate range=2..12
+TARGET channel."Hoover (Juno A)/mid".lfo2.rate range=2..12
+TARGET channel."Hoover (Juno A)/high".lfo2.rate range=2..12
+
+[MACRO Frenchcore Kick/Pitch]
+VALUE=0.5
+TARGET channel."Frenchcore Kick/tail".pitchEnv.amount range=18..39
+
+[MACRO Frenchcore Kick/Decay]
+VALUE=0.5
+TARGET channel."Frenchcore Kick/tail".env.decay range=0.09..0.288
+
+[MACRO Frenchcore Kick/Punch]
+VALUE=0.5
+TARGET channel."Frenchcore Kick/tail".pitchEnv.time range=0.015..0.06
+
+[MACRO Frenchcore Kick/Drive]
+VALUE=0.5
+TARGET insert.23.slot.70.drive range=10..30
+TARGET insert.23.slot.72.drive range=4..20
+
+[MACRO Frenchcore Kick/Tone]
+VALUE=0.5
+TARGET insert.23.slot.71.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO Frenchcore Kick/Body]
+VALUE=0.5
+TARGET insert.23.slot.73.band2.gain range=-6..6
+
+[MACRO Gabber Kick/Decay]
+VALUE=0.5
+TARGET channel."Gabber Kick/tail".decay range=0.15..0.6
+
+[MACRO Gabber Kick/Drive]
+VALUE=0.5
+TARGET insert.25.slot.80.drive range=18..44
+TARGET insert.25.slot.82.drive range=12..36
+
+[MACRO Gabber Kick/Tone]
+VALUE=0.5
+TARGET insert.25.slot.81.band1.freq range=120..400

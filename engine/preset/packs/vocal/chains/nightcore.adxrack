@@ -1,0 +1,11 @@
+# phase_19.md: Nightcore. An effect-only rack.
+[RACK]
+NAME="Nightcore"
+PACK=vocal
+CATEGORY=Chain/Vocal
+TAGS=vocal, nightcore
+VERSION=1
+
+[CHAIN]
+SLOT PitchShifter semitones=4
+SLOT FormantFilter shift=-2 set=1 mix=0.5

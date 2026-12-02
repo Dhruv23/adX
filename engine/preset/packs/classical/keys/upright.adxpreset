@@ -1,0 +1,85 @@
+# phase_16.md: Upright. Sustain.
+[PRESET]
+NAME="Upright"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, sustain, sampled
+ROOT_HINT=E4
+FALLBACK="classical/Upright (Synth)"
+
+[PARAMS]
+gain=8.48
+env.attack=0.001
+env.release=0.6
+
+[ZONES]
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_000.wav" key=21..22 root=21 vel=0..60 gain=23 tune=-7.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_002.wav" key=23..26 root=25 vel=0..60 gain=23 tune=4.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_004.wav" key=27..30 root=29 vel=0..60 gain=23 tune=-5.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_006.wav" key=31..34 root=33 vel=0..60 gain=23 tune=4.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_008.wav" key=35..38 root=37 vel=0..60 gain=23 tune=9.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_010.wav" key=39..42 root=41 vel=0..60 gain=23
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_012.wav" key=43..46 root=45 vel=0..60 gain=23 tune=6.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_014.wav" key=47..50 root=49 vel=0..60 gain=23
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_016.wav" key=51..54 root=53 vel=0..60 gain=23
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_018.wav" key=55..58 root=57 vel=0..60 gain=23
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_020.wav" key=59..62 root=61 vel=0..60 gain=23
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_022.wav" key=63..66 root=65 vel=0..60 gain=23
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_024.wav" key=67..70 root=69 vel=0..60 gain=23
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_026.wav" key=71..74 root=73 vel=0..60 gain=23 tune=-5.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_028.wav" key=75..78 root=77 vel=0..60 gain=23 tune=-6.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_030.wav" key=79..82 root=81 vel=0..60 gain=23 tune=-11.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_032.wav" key=83..86 root=85 vel=0..60 gain=23 tune=-14.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_034.wav" key=87..90 root=89 vel=0..60 gain=23 tune=-8.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_036.wav" key=91..94 root=93 vel=0..60 gain=23 tune=-14.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_038.wav" key=95..98 root=97 vel=0..60 gain=23 tune=-12.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_040.wav" key=99..102 root=101 vel=0..60 gain=23
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_042.wav" key=103..106 root=105 vel=0..60 gain=23 tune=-44.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn1_rr1_044.wav" key=107..108 root=108 vel=0..60 gain=23
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_000.wav" key=21..22 root=21 vel=61..110 gain=10 tune=-8.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_002.wav" key=23..26 root=25 vel=61..110 gain=10 tune=3.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_004.wav" key=27..30 root=29 vel=61..110 gain=10 tune=-6.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_006.wav" key=31..34 root=33 vel=61..110 gain=10 tune=4.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_008.wav" key=35..38 root=37 vel=61..110 gain=10 tune=8.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_010.wav" key=39..42 root=41 vel=61..110 gain=10
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_012.wav" key=43..46 root=45 vel=61..110 gain=10 tune=6.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_014.wav" key=47..50 root=49 vel=61..110 gain=10
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_016.wav" key=51..54 root=53 vel=61..110 gain=10
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_018.wav" key=55..58 root=57 vel=61..110 gain=10
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_020.wav" key=59..62 root=61 vel=61..110 gain=10
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_022.wav" key=63..66 root=65 vel=61..110 gain=10
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_024.wav" key=67..70 root=69 vel=61..110 gain=10
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_026.wav" key=71..74 root=73 vel=61..110 gain=10 tune=-5.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_028.wav" key=75..78 root=77 vel=61..110 gain=10 tune=-4.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_030.wav" key=79..82 root=81 vel=61..110 gain=10 tune=-3.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_032.wav" key=83..86 root=85 vel=61..110 gain=10 tune=-9.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_034.wav" key=87..90 root=89 vel=61..110 gain=10 tune=-13.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_036.wav" key=91..94 root=93 vel=61..110 gain=10 tune=-14.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_038.wav" key=95..98 root=97 vel=61..110 gain=10 tune=-11.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_040.wav" key=99..102 root=101 vel=61..110 gain=10 tune=-30.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_042.wav" key=103..106 root=105 vel=61..110 gain=10 tune=-44.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn2_rr1_044.wav" key=107..108 root=108 vel=61..110 gain=10
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_000.wav" key=21..22 root=21 vel=111..127 gain=2 tune=-9.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_002.wav" key=23..26 root=25 vel=111..127 gain=2
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_004.wav" key=27..30 root=29 vel=111..127 gain=2 tune=-7.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_006.wav" key=31..34 root=33 vel=111..127 gain=2 tune=4.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_008.wav" key=35..38 root=37 vel=111..127 gain=2 tune=7.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_010.wav" key=39..42 root=41 vel=111..127 gain=2
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_012.wav" key=43..46 root=45 vel=111..127 gain=2 tune=4.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_014.wav" key=47..50 root=49 vel=111..127 gain=2
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_016.wav" key=51..54 root=53 vel=111..127 gain=2
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_018.wav" key=55..58 root=57 vel=111..127 gain=2
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_020.wav" key=59..62 root=61 vel=111..127 gain=2 tune=-3.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_022.wav" key=63..66 root=65 vel=111..127 gain=2 tune=-4.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_024.wav" key=67..70 root=69 vel=111..127 gain=2 tune=-4.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_026.wav" key=71..74 root=73 vel=111..127 gain=2 tune=-6.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_028.wav" key=75..78 root=77 vel=111..127 gain=2 tune=-4.0
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_030.wav" key=79..82 root=81 vel=111..127 gain=2
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_032.wav" key=83..86 root=85 vel=111..127 gain=2 tune=-13.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_034.wav" key=87..90 root=89 vel=111..127 gain=2 tune=-13.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_036.wav" key=91..94 root=93 vel=111..127 gain=2 tune=-13.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_038.wav" key=95..98 root=97 vel=111..127 gain=2 tune=-11.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_040.wav" key=99..102 root=101 vel=111..127 gain=2 tune=-30.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_042.wav" key=103..106 root=105 vel=111..127 gain=2 tune=-38.5
+ZONE "lib://vsco2ce/Keys/Upright Piano/Player_dyn3_rr1_044.wav" key=107..108 root=108 vel=111..127 gain=2

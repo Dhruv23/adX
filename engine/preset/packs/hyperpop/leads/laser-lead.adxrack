@@ -1,0 +1,23 @@
+# phase_14.md: Laser Lead.
+[RACK]
+NAME="Laser Lead"
+PACK=hyperpop
+CATEGORY=Lead
+TAGS=laser, pitch dive, sync
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER saw]
+TYPE=wavetable
+KEYS=0..127
+GAIN=0.73
+PARAM table=0
+PARAM pitchEnv.amount=24
+PARAM pitchEnv.time=0.08
+PARAM warp.mode=1
+PARAM warp.amount=0.5
+PARAM env.sustain=0.7
+PARAM env.release=0.15
+
+[CHAIN]
+SLOT Delay sync=2 feedback=0.3 pingPong=1 mix=0.2

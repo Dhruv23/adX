@@ -1,0 +1,26 @@
+# phase_17.md: Prodigy Mono.
+[RACK]
+NAME="Prodigy Mono"
+PACK=ambient
+CATEGORY=Lead
+TAGS=mono, ladder, vintage
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+GAIN=7.29
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.level=1
+PARAM osc2.fine=7
+PARAM filter.type=0
+PARAM filter.cutoff=900
+PARAM filter.resonance=0.45
+PARAM filter.envAmount=4.8
+PARAM filterEnv.decay=0.3
+PARAM filterEnv.sustain=0.2
+PARAM env.sustain=0.85
+PARAM voice.mode=2
+PARAM glide=0.045

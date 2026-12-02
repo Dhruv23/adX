@@ -1,0 +1,166 @@
+# phase_16.md: Steinway B. Sustain.
+[PRESET]
+NAME="Steinway B"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, sustain, sampled
+ROOT_HINT=D4
+FALLBACK="classical/Steinway B (Synth)"
+
+[PARAMS]
+gain=2.93
+env.attack=0.004
+env.release=0.4
+
+[ZONES]
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#0_vl2_rr1.wav" key=21..23 root=22 vel=0..65 gain=0.157074 tune=18.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C1_vl2_rr1.wav" key=24..25 root=24 vel=0..65 gain=0.931249 tune=15.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D1_vl2_rr1.wav" key=26..27 root=26 vel=0..65 gain=-0.049155
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E1_vl2_rr1.wav" key=28..29 root=28 vel=0..65 gain=-0.452946 tune=10.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#1_vl2_rr1.wav" key=30..31 root=30 vel=0..65 gain=0.273407 tune=3.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#1_vl2_rr1.wav" key=32..33 root=32 vel=0..65 gain=-0.279228 tune=5.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#1_vl2_rr1.wav" key=34..35 root=34 vel=0..65 gain=-0.22208 tune=5.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C2_vl2_rr1.wav" key=36..37 root=36 vel=0..65 gain=1.187884 tune=4.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D2_vl2_rr1.wav" key=38..39 root=38 vel=0..65 gain=0.14494
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E2_vl2_rr1.wav" key=40..41 root=40 vel=0..65 gain=-0.798776
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#2_vl2_rr1.wav" key=42..43 root=42 vel=0..65 gain=-1.53925
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#2_vl2_rr1.wav" key=44..45 root=44 vel=0..65 gain=0.90378
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#2_vl2_rr1.wav" key=46..47 root=46 vel=0..65 gain=0.993362
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C3_vl2_rr1.wav" key=48..49 root=48 vel=0..65 gain=-0.120522
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D3_vl2_rr1.wav" key=50..51 root=50 vel=0..65 gain=0.285933
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E3_vl2_rr1.wav" key=52..53 root=52 vel=0..65 gain=0.561674
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#3_vl2_rr1.wav" key=54..55 root=54 vel=0..65 gain=0.339593
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#3_vl2_rr1.wav" key=56..57 root=56 vel=0..65 gain=1.438034
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#3_vl2_rr1.wav" key=58..59 root=58 vel=0..65 gain=0.738089
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C4_vl2_rr1.wav" key=60..61 root=60 vel=0..65 gain=-0.388603
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D4_vl2_rr1.wav" key=62..63 root=62 vel=0..65 gain=0.701851
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E4_vl2_rr1.wav" key=64..65 root=64 vel=0..65 gain=-0.831648
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#4_vl2_rr1.wav" key=66..67 root=66 vel=0..65 gain=2.264634
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#4_vl2_rr1.wav" key=68..69 root=68 vel=0..65 gain=0.706117
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#4_vl2_rr1.wav" key=70..71 root=70 vel=0..65 gain=-0.339963
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C5_vl2_rr1.wav" key=72..73 root=72 vel=0..65 gain=0.197136
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D5_vl2_rr1.wav" key=74..75 root=74 vel=0..65 gain=0.28908
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E5_vl2_rr1.wav" key=76..77 root=76 vel=0..65 gain=0.841648
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#5_vl2_rr1.wav" key=78..79 root=78 vel=0..65 gain=1.171149
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#5_vl2_rr1.wav" key=80..81 root=80 vel=0..65 gain=-1.980919
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#5_vl2_rr1.wav" key=82..83 root=82 vel=0..65 gain=0.599064
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C6_vl2_rr1.wav" key=84..85 root=84 vel=0..65 gain=2.516734 tune=-3.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D6_vl2_rr1.wav" key=86..87 root=86 vel=0..65 gain=-2.183171 tune=-3.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E6_vl2_rr1.wav" key=88..89 root=88 vel=0..65 gain=-0.451153 tune=-5.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#6_vl2_rr1.wav" key=90..91 root=90 vel=0..65 gain=0.196902 tune=5.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#6_vl2_rr1.wav" key=92..93 root=92 vel=0..65 gain=2.450249
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#6_vl2_rr1.wav" key=94..95 root=94 vel=0..65 gain=1.39397
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C7_vl2_rr1.wav" key=96..97 root=96 vel=0..65 gain=-0.58632 tune=-13.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D7_vl2_rr1.wav" key=98..99 root=98 vel=0..65 gain=0.46147 tune=-10.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_E7_vl2_rr1.wav" key=100..101 root=100 vel=0..65 gain=1.791189 tune=-14.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#7_vl2_rr1.wav" key=102..103 root=102 vel=0..65 gain=-2.014605 tune=-6.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_G#7_vl2_rr1.wav" key=104..108 root=104 vel=0..65 gain=4.86738 tune=-8.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_A#0_vl4_rr1.wav" key=21..23 root=22 vel=66..127 gain=-0.778387 tune=13.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C1_vl4_rr1.wav" key=24..25 root=24 vel=66..127 gain=1.747589 tune=9.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_D1_vl4_rr1.wav" key=26..27 root=26 vel=66..127 gain=-0.125294 tune=3.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E1_vl4_rr1.wav" key=28..29 root=28 vel=66..127 gain=-0.337922 tune=9.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#1_vl4_rr1.wav" key=30..31 root=30 vel=66..127 gain=-0.560368 tune=4.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#1_vl4_rr1.wav" key=32..33 root=32 vel=66..127 gain=-0.315219 tune=4.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_A#1_vl4_rr1.wav" key=34..35 root=34 vel=66..127 gain=0.271118 tune=4.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C2_vl4_rr1.wav" key=36..37 root=36 vel=66..127 gain=1.258022 tune=4.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_D2_vl4_rr1.wav" key=38..39 root=38 vel=66..127 gain=0.453838 tune=3.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E2_vl4_rr1.wav" key=40..41 root=40 vel=66..127 gain=-3.048803
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#2_vl4_rr1.wav" key=42..43 root=42 vel=66..127 gain=0.450571
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#2_vl4_rr1.wav" key=44..45 root=44 vel=66..127 gain=1.497896
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_A#2_vl4_rr1.wav" key=46..47 root=46 vel=66..127 gain=-0.86093
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C3_vl4_rr1.wav" key=48..49 root=48 vel=66..127 gain=-0.981885
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_D3_vl4_rr1.wav" key=50..51 root=50 vel=66..127 gain=-0.742935
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E3_vl4_rr1.wav" key=52..53 root=52 vel=66..127 gain=0.618644
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#3_vl4_rr1.wav" key=54..55 root=54 vel=66..127 gain=0.104483
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#3_vl4_rr1.wav" key=56..57 root=56 vel=66..127 gain=-0.226538
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_A#3_vl4_rr1.wav" key=58..59 root=58 vel=66..127 gain=0.392344
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C4_vl4_rr1.wav" key=60..61 root=60 vel=66..127 gain=-1.667153
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_D4_vl4_rr1.wav" key=62..63 root=62 vel=66..127 gain=0.195863
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E4_vl4_rr1.wav" key=64..65 root=64 vel=66..127 gain=-1.323157
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#4_vl4_rr1.wav" key=66..67 root=66 vel=66..127 gain=3.706707
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#4_vl4_rr1.wav" key=68..69 root=68 vel=66..127 gain=-1.429495
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_A#4_vl4_rr1.wav" key=70..71 root=70 vel=66..127 gain=-0.874262
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C5_vl4_rr1.wav" key=72..73 root=72 vel=66..127 gain=1.099254
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_D5_vl4_rr1.wav" key=74..75 root=74 vel=66..127 gain=0.134947
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E5_vl4_rr1.wav" key=76..77 root=76 vel=66..127 gain=-0.784616
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#5_vl4_rr1.wav" key=78..79 root=78 vel=66..127 gain=1.859533
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#5_vl4_rr1.wav" key=80..81 root=80 vel=66..127 start=650 gain=-0.579873
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_A#5_vl4_rr1.wav" key=82..83 root=82 vel=66..127 start=500 gain=-0.403745
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C6_vl4_rr1.wav" key=84..85 root=84 vel=66..127 gain=3.444454
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_D6_vl4_rr1.wav" key=86..87 root=86 vel=66..127 gain=-1.345986 tune=-5.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E6_vl4_rr1.wav" key=88..89 root=88 vel=66..127 gain=0.093085 tune=-5.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#6_vl4_rr1.wav" key=90..91 root=90 vel=66..127 gain=-1.575831 tune=4.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#6_vl4_rr1.wav" key=92..93 root=92 vel=66..127 gain=2.526346
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_A#6_vl4_rr1.wav" key=94..95 root=94 vel=66..127 gain=4.172813
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C7_vl4_rr1.wav" key=96..97 root=96 vel=66..127 gain=0.524251 tune=-13.0
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_D7_vl4_rr1.wav" key=98..99 root=98 vel=66..127 gain=3.532002 tune=-10.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_E7_vl4_rr1.wav" key=100..101 root=100 vel=66..127 gain=-3.964346 tune=-16.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_F#7_vl4_rr1.wav" key=102..103 root=102 vel=66..127 gain=-3.895289 tune=-18.5
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_G#7_vl4_rr1.wav" key=104..108 root=104 vel=66..127 gain=7.838073
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#0_vl2_rr1.wav" key=21..23 root=22 vel=0..65 gain=8.891696 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#0_vl4_rr1.wav" key=21..23 root=22 vel=66..127 gain=1.974433 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C1_vl2_rr1.wav" key=24..25 root=24 vel=0..65 gain=12.276748 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C1_vl4_rr1.wav" key=24..25 root=24 vel=66..127 gain=-4.518082 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D1_vl2_rr1.wav" key=26..27 root=26 vel=0..65 gain=13.224989 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D1_vl4_rr1.wav" key=26..27 root=26 vel=66..127 gain=-6.949507 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_E1_vl2_rr1.wav" key=28..29 root=28 vel=0..65 gain=11.598647 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_E1_vl4_rr1.wav" key=28..29 root=28 vel=66..127 gain=-9.246335 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_F#1_vl2_rr1.wav" key=30..31 root=30 vel=0..65 gain=10.198335 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_F#1_vl4_rr1.wav" key=30..31 root=30 vel=66..127 gain=1.756967 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_G#1_vl2_rr1.wav" key=32..33 root=32 vel=0..65 gain=7.823451 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_G#1_vl4_rr1.wav" key=32..33 root=32 vel=66..127 gain=-3.043465 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#1_vl2_rr1.wav" key=34..35 root=34 vel=0..65 gain=10.947064 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#1_vl4_rr1.wav" key=34..35 root=34 vel=66..127 gain=-5.470845 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C2_vl2_rr1.wav" key=36..37 root=36 vel=0..65 gain=13.220248 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C2_vl4_rr1.wav" key=36..37 root=36 vel=66..127 gain=-2.643797 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D2_vl2_rr1.wav" key=38..39 root=38 vel=0..65 gain=13.431244 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D2_vl4_rr1.wav" key=38..39 root=38 vel=66..127 gain=-9.879736 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_E2_vl2_rr1.wav" key=40..41 root=40 vel=0..65 gain=12.000088 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_E2_vl4_rr1.wav" key=40..41 root=40 vel=66..127 gain=-7.02811 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_F#2_vl2_rr1.wav" key=42..43 root=42 vel=0..65 gain=6.049398 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_F#2_vl4_rr1.wav" key=42..43 root=42 vel=66..127 gain=-1.493999 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_G#2_vl2_rr1.wav" key=44..45 root=44 vel=0..65 gain=5.513452 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_G#2_vl4_rr1.wav" key=44..45 root=44 vel=66..127 gain=-0.291747 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#2_vl2_rr1.wav" key=46..47 root=46 vel=0..65 gain=8.811272 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#2_vl4_rr1.wav" key=46..47 root=46 vel=66..127 gain=-5.911919 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C3_vl2_rr1.wav" key=48..49 root=48 vel=0..65 gain=9.704743 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C3_vl4_rr1.wav" key=48..49 root=48 vel=66..127 gain=-9.372147 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D3_vl2_rr1.wav" key=50..51 root=50 vel=0..65 gain=7.684134 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D3_vl4_rr1.wav" key=50..51 root=50 vel=66..127 gain=-0.309445 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_E3_vl2_rr1.wav" key=52..53 root=52 vel=0..65 gain=8.913129 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_E3_vl4_rr1.wav" key=52..53 root=52 vel=66..127 gain=-4.060197 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_F#3_vl2_rr1.wav" key=54..55 root=54 vel=0..65 gain=4.747921 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_F#3_vl4_rr1.wav" key=54..55 root=54 vel=66..127 gain=2.464581 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_G#3_vl2_rr1.wav" key=56..57 root=56 vel=0..65 gain=1.642427 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_G#3_vl4_rr1.wav" key=56..57 root=56 vel=66..127 gain=7.585646 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#3_vl2_rr1.wav" key=58..59 root=58 vel=0..65 gain=9.091036 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#3_vl4_rr1.wav" key=58..59 root=58 vel=66..127 gain=-9.019935 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C4_vl2_rr1.wav" key=60..61 root=60 vel=0..65 gain=7.538611 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C4_vl4_rr1.wav" key=60..61 root=60 vel=66..127 gain=-9.061434 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D4_vl2_rr1.wav" key=62..63 root=62 vel=0..65 gain=9.958501 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D4_vl4_rr1.wav" key=62..63 root=62 vel=66..127 gain=-0.982004 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_E4_vl2_rr1.wav" key=64..65 root=64 vel=0..65 gain=5.103895 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_E4_vl4_rr1.wav" key=64..65 root=64 vel=66..127 gain=-6.973427 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_F#4_vl2_rr1.wav" key=66..67 root=66 vel=0..65 gain=2.972742 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_F#4_vl4_rr1.wav" key=66..67 root=66 vel=66..127 gain=3.109197 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_G#4_vl2_rr1.wav" key=68..69 root=68 vel=0..65 gain=4.95139 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_G#4_vl4_rr1.wav" key=68..69 root=68 vel=66..127 gain=3.43071 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#4_vl2_rr1.wav" key=70..71 root=70 vel=0..65 gain=2.615504 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#4_vl4_rr1.wav" key=70..71 root=70 vel=66..127 gain=-5.504927 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C5_vl2_rr1.wav" key=72..73 root=72 vel=0..65 gain=1.379573 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C5_vl4_rr1.wav" key=72..73 root=72 vel=66..127 gain=-7.988936 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D5_vl2_rr1.wav" key=74..75 root=74 vel=0..65 gain=1.774288 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D5_vl4_rr1.wav" key=74..75 root=74 vel=66..127 gain=5.138277 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_E5_vl2_rr1.wav" key=76..77 root=76 vel=0..65 gain=3.559286 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_E5_vl4_rr1.wav" key=76..77 root=76 vel=66..127 gain=-0.651063 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_F#5_vl2_rr1.wav" key=78..79 root=78 vel=0..65 gain=-2.873051 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_F#5_vl4_rr1.wav" key=78..79 root=78 vel=66..127 gain=-3.908205 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_G#5_vl2_rr1.wav" key=80..81 root=80 vel=0..65 gain=-1.446601 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_G#5_vl4_rr1.wav" key=80..81 root=80 vel=66..127 gain=0.041253 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#5_vl2_rr1.wav" key=82..83 root=82 vel=0..65 gain=-1.361428 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_A#5_vl4_rr1.wav" key=82..83 root=82 vel=66..127 gain=2.138509 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C6_vl2_rr1.wav" key=84..85 root=84 vel=0..65 gain=1.175666 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_C6_vl4_rr1.wav" key=84..85 root=84 vel=66..127 gain=0.655571 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D6_vl2_rr1.wav" key=86..87 root=86 vel=0..65 gain=-2.24741 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Rel/JHPiano_NoSusRel_Close_D6_vl4_rr1.wav" key=86..87 root=86 vel=66..127 gain=-4.587132 trigger=release

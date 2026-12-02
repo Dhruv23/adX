@@ -1,0 +1,38 @@
+# phase_16.md: Hammond 838.
+[PRESET]
+NAME="Hammond 838"
+TYPE=additive
+PACK=classical
+CATEGORY=Keys/Organ
+TAGS=hammond, drawbars, organ
+ROOT_HINT=C4
+
+[PARAMS]
+level=-13.46
+harmonic.1=1
+harmonic.2=1
+harmonic.3=0.375
+harmonic.4=0
+harmonic.5=0
+harmonic.6=0
+harmonic.7=0
+harmonic.8=0
+harmonic.9=0
+harmonic.10=0
+harmonic.11=0
+harmonic.12=0
+harmonic.13=0
+harmonic.14=0
+harmonic.15=0
+harmonic.16=0
+harmonic.17=0
+harmonic.18=0
+harmonic.19=0
+harmonic.20=0
+harmonic.21=0
+harmonic.22=0
+harmonic.23=0
+harmonic.24=0
+env.attack=0.005
+env.sustain=1
+env.release=0.05

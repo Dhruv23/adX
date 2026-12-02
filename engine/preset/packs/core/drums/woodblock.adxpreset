@@ -9,7 +9,7 @@ FALLBACK="core/808 Clave"
 PACK=core
 
 [PARAMS]
-gain=2.17
+gain=7.65
 env.attack=0.004
 env.release=10
 

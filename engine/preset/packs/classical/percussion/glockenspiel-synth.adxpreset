@@ -1,0 +1,17 @@
+# phase_16.md: Glockenspiel (Synth). The fallback.
+[PRESET]
+NAME="Glockenspiel (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, synthesized
+ROOT_HINT=A6
+
+[PARAMS]
+level=-0.18
+model=2
+modes.table=5
+exciter.hardness=0.8
+modes.decay=2
+modes.decayTilt=1
+env.release=2

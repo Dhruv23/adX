@@ -1,0 +1,13 @@
+# phase_16.md: Temple Blocks (Synth). The fallback.
+[PRESET]
+NAME="Temple Blocks (Synth)"
+TYPE=drumsynth
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=6.19
+model=9
+tune=0

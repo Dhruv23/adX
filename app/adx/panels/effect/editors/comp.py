@@ -15,7 +15,7 @@ from PySide6.QtWidgets import QWidget
 
 from adx.panels.effect.generic_editor import slot_target
 from adx.session import Session
-from adx.theme.tokens import DARK
+from adx.theme.tokens import active
 
 FLOOR = -60.0
 
@@ -77,7 +77,7 @@ class DynamicsView(QWidget):
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
         painter.setRenderHint(QPainter.RenderHint.Antialiasing)
-        painter.fillRect(self.rect(), QColor(DARK.raised))
+        painter.fillRect(self.rect(), QColor(active().raised))
         side = min(self.width() - 40, self.height()) - 8
         box = QRectF(4, 4, side, side)
         threshold, ratio, knee = self._law()
@@ -88,22 +88,22 @@ class DynamicsView(QWidget):
                 box.bottom() - (out - FLOOR) / -FLOOR * box.height(),
             )
 
-        painter.setPen(QColor(DARK.border))
+        painter.setPen(QColor(active().border))
         painter.drawLine(point(FLOOR, FLOOR), point(0.0, 0.0))
         path = QPainterPath(point(FLOOR, FLOOR))
         for step in range(121):
             level = FLOOR + step * (-FLOOR) / 120
             path.lineTo(point(level, level + static_gain(level, threshold, ratio, knee)))
-        painter.setPen(QPen(QColor(DARK.accent), 2))
+        painter.setPen(QPen(QColor(active().accent), 2))
         painter.drawPath(path)
         meter = QRectF(box.right() + 12, 4, 18, box.height())
-        painter.fillRect(meter, QColor(DARK.window))
+        painter.fillRect(meter, QColor(active().window))
         depth = min(1.0, -self.reduction / 24.0)
         painter.fillRect(
             QRectF(meter.left(), meter.top(), meter.width(), meter.height() * depth),
-            QColor(DARK.roles["meter_hot"]),
+            QColor(active().roles["meter_hot"]),
         )
-        painter.setPen(QColor(DARK.text_dim))
+        painter.setPen(QColor(active().text_dim))
         painter.drawText(
             QRectF(meter.left() - 10, meter.bottom() - 14, 40, 14),
             Qt.AlignmentFlag.AlignCenter,

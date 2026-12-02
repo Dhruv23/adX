@@ -1,0 +1,43 @@
+# phase_17.md: Kalimba Tanzania, Versilian Community Sample Library (SFZ)'s Kalimba, Tanzania.
+[PRESET]
+NAME="Kalimba Tanzania"
+TYPE=sampler
+CATEGORY=Keys/Mallet
+ROOT_HINT=C5
+TAGS=kalimba, sampled
+FALLBACK="c418/Kalimba"
+PACK=ambient
+
+[PARAMS]
+gain=2.92
+env.attack=0.004
+env.release=10
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_G1_k12_50_100_rr2.wav" key=43 root=43 vel=0..127 start=3843 tune=-9 gain=-3.065671
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_G#1_k11_50_100_rr2.wav" key=44..45 root=44 vel=0..127 start=2810 gain=-0.775472
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_B1_k13_50_100_rr2.wav" key=46..48 root=47 vel=0..127 start=3800 tune=78 gain=6.961577
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_C#2_k10_50_100_rr2.wav" key=49..50 root=49 vel=0..127 start=4561 tune=24 gain=-0.519795
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_D#2_k14_50_100_rr2.wav" key=51..52 root=51 vel=0..127 start=3229 tune=-38 gain=0.283634
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_F2_k9alt_50_100_rr2.wav" key=53..54 root=53 vel=0..127 start=4561 tune=-41 gain=2.599445
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_G2_k15_50_100_rr2.wav" key=55..56 root=55 vel=0..127 start=4666 tune=-45 gain=4.060146
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_A#2_k8_50_100_rr2.wav" key=57..59 root=58 vel=0..127 start=4666 tune=-54 gain=-1.640063
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_C#3_k16_50_100_rr2.wav" key=60..62 root=61 vel=0..127 start=3641 tune=43 gain=-2.701336
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_D#3_k7_50_100_rr2.wav" key=63..64 root=63 vel=0..127 start=4680 tune=-49 gain=-1.423243
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_F3_k17_50_100_rr2.wav" key=65..66 root=65 vel=0..127 start=4667 tune=-39 gain=3.670689
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_G3_k6_50_100_rr2.wav" key=67..68 root=67 vel=0..127 start=4686 tune=-16 gain=-4.930473
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_A#3_k18_50_100_rr2.wav" key=69..71 root=70 vel=0..127 start=4650 tune=-38 gain=9.913765
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_C#4_k5_50_100_rr2.wav" key=72..73 root=73 vel=0..127 start=4393 gain=5.783757
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_D4_k19_50_100_rr2.wav" key=74 root=74 vel=0..127 start=4513 tune=-18 gain=0.706556
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_D#4_k4_50_100_rr2.wav" key=75..76 root=75 vel=0..127 start=4567 tune=-30 gain=-5.160262 rr=1:0
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_D#4_k20_50_100_rr2.wav" key=75..76 root=75 vel=0..127 start=4650 tune=-19 gain=-2.752871 rr=1:1
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_F4_k21_50_100_rr2.wav" key=77..78 root=77 vel=0..127 start=4655 tune=-34 gain=-0.477684 rr=2:0
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_F4_k3_50_100_rr2.wav" key=77..78 root=77 vel=0..127 start=4457 tune=-20 gain=-1.484838 rr=2:1
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_G4_k22_50_100_rr2.wav" key=79..80 root=79 vel=0..127 start=4647 gain=2.74316
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_A#4_k2_50_100_rr2.wav" key=81..82 root=82 vel=0..127 start=4654 tune=-40 gain=4.505621
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_B4_k23_50_100_rr2.wav" key=83..84 root=83 vel=0..127 start=4637 tune=47 gain=-2.931288
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_C#5_k24_50_100_rr2.wav" key=85..86 root=85 vel=0..127 start=4636 tune=-57 gain=-0.002467
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_E5_k25_50_100_rr2.wav" key=87..89 root=88 vel=0..127 start=4640 gain=3.248826
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_F#5_k1_50_100_rr2.wav" key=90..91 root=90 vel=0..127 start=4573 gain=0.736137
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_G#5_k26_50_100_rr2.wav" key=92..94 root=92 vel=0..127 start=4640 tune=-11 gain=-3.155076
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_C#6_k27_50_100_rr2.wav" key=95..98 root=97 vel=0..127 start=4555 tune=-67 gain=2.439337

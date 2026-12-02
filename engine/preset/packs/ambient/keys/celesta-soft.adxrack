@@ -1,0 +1,20 @@
+# phase_17.md: Celesta Soft.
+[RACK]
+NAME="Celesta Soft"
+PACK=ambient
+CATEGORY=Keys/Mallet
+TAGS=celesta, soft
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER celesta]
+PRESET="classical/Celesta (Synth)"
+KEYS=0..127
+GAIN=-10.03
+
+[CHAIN]
+SLOT Filter type=1 cutoff=6000 resonance=0.05
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.8 decay=3

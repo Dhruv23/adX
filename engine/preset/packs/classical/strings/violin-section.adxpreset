@@ -1,0 +1,148 @@
+# phase_16.md: Violin Section. Keyswitches (C0 = 12): Sustain 12, Spiccato 18, Pizzicato 14, Tremolo 15.
+[PRESET]
+NAME="Violin Section"
+TYPE=sampler
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, keyswitch, sampled
+ROOT_HINT=A#4
+FALLBACK="classical/Violin Section (Synth)"
+
+[PARAMS]
+gain=-1.86
+env.attack=0.001
+env.release=0.8
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav" key=56..57 root=57 vel=0..127 gain=20 xfout=54..70 tune=7.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav" key=68..70 root=69 vel=0..127 gain=20 xfout=54..70 tune=3.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav" key=58..60 root=59 vel=0..127 gain=20 xfout=54..70 tune=3.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav" key=81..84 root=83 vel=0..127 gain=20 xfout=54..70 tune=-5.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav" key=71..73 root=72 vel=0..127 gain=20 xfout=54..70 tune=-3.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav" key=61..63 root=62 vel=0..127 gain=20 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav" key=85..86 root=86 vel=0..127 gain=20 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav" key=74..77 root=76 vel=0..127 gain=20 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav" key=64..67 root=66 vel=0..127 gain=20 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav" key=55 root=55 vel=0..127 gain=20 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav" key=78..80 root=79 vel=0..127 gain=20 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A2_v2.wav" key=56..57 root=57 vel=0..127 gain=7 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav" key=68..70 root=69 vel=0..127 gain=7 xfin=55..71 tune=-4.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B2_v2.wav" key=58..60 root=59 vel=0..127 gain=7 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav" key=81..84 root=83 vel=0..127 gain=7 xfin=55..71 tune=-5.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav" key=71..73 root=72 vel=0..127 gain=7 xfin=55..71 tune=5.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav" key=61..63 root=62 vel=0..127 gain=7 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav" key=85..86 root=86 vel=0..127 gain=7 xfin=55..71 tune=-10.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav" key=74..77 root=76 vel=0..127 gain=7 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav" key=64..67 root=66 vel=0..127 gain=7 xfin=55..71 tune=10.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav" key=55 root=55 vel=0..127 gain=7 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav" key=78..80 root=79 vel=0..127 gain=7 xfin=55..71 tune=-6.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr1.wav" key=56..57 root=57 vel=0..62 gain=17 rr=1:0 tune=-10.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr1.wav" key=68..70 root=69 vel=0..62 gain=17 rr=2:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr1.wav" key=58..60 root=59 vel=0..62 gain=17 rr=3:0 tune=-7.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr1.wav" key=81..84 root=83 vel=0..62 gain=17 rr=4:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr1.wav" key=71..73 root=72 vel=0..62 gain=17 rr=5:0 tune=-6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr1.wav" key=61..63 root=62 vel=0..62 gain=17 rr=6:0 tune=10.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr1.wav" key=85..86 root=86 vel=0..62 gain=17 rr=7:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr1.wav" key=74..77 root=76 vel=0..62 gain=17 rr=8:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr1.wav" key=64..67 root=66 vel=0..62 gain=17 rr=9:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr1.wav" key=55 root=55 vel=0..62 gain=17 rr=10:0 tune=-6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr1.wav" key=78..80 root=79 vel=0..62 gain=17 rr=11:0 tune=-3.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr1.wav" key=56..57 root=57 vel=63..127 gain=6 rr=12:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr1.wav" key=68..70 root=69 vel=63..127 gain=6 rr=13:0 tune=-4.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B2_v2_rr1.wav" key=58..60 root=59 vel=63..127 gain=6 rr=14:0 tune=-10.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr1.wav" key=81..84 root=83 vel=63..127 gain=6 rr=15:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr1.wav" key=71..73 root=72 vel=63..127 gain=6 rr=16:0 tune=17.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr1.wav" key=61..63 root=62 vel=63..127 gain=6 rr=17:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr1.wav" key=85..86 root=86 vel=63..127 gain=6 rr=18:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr1.wav" key=74..77 root=76 vel=63..127 gain=6 rr=19:0 tune=3.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr1.wav" key=64..67 root=66 vel=63..127 gain=6 rr=20:0 tune=-8.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr1.wav" key=55 root=55 vel=63..127 gain=6 rr=21:0 tune=7.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr1.wav" key=78..80 root=79 vel=63..127 gain=6 rr=22:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr2.wav" key=56..57 root=57 vel=0..62 gain=17 rr=1:1 tune=-6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr2.wav" key=68..70 root=69 vel=0..62 gain=17 rr=2:1 tune=-6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr2.wav" key=58..60 root=59 vel=0..62 gain=17 rr=3:1 tune=-11.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr2.wav" key=81..84 root=83 vel=0..62 gain=17 rr=4:1 tune=5.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr2.wav" key=71..73 root=72 vel=0..62 gain=17 rr=5:1 tune=-8.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr2.wav" key=61..63 root=62 vel=0..62 gain=17 rr=6:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr2.wav" key=85..86 root=86 vel=0..62 gain=17 rr=7:1 tune=-9.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr2.wav" key=74..77 root=76 vel=0..62 gain=17 rr=8:1 tune=-13.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr2.wav" key=64..67 root=66 vel=0..62 gain=17 rr=9:1 tune=-16.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr2.wav" key=55 root=55 vel=0..62 gain=17 rr=10:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr2.wav" key=78..80 root=79 vel=0..62 gain=17 rr=11:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr2.wav" key=56..57 root=57 vel=63..127 gain=6 rr=12:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr2.wav" key=68..70 root=69 vel=63..127 gain=6 rr=13:1 tune=-6.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B2_v2_rr2.wav" key=58..60 root=59 vel=63..127 gain=6 rr=14:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr2.wav" key=81..84 root=83 vel=63..127 gain=6 rr=15:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr2.wav" key=71..73 root=72 vel=63..127 gain=6 rr=16:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr2.wav" key=61..63 root=62 vel=63..127 gain=6 rr=17:1 tune=-4.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr2.wav" key=85..86 root=86 vel=63..127 gain=6 rr=18:1 tune=-15.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr2.wav" key=74..77 root=76 vel=63..127 gain=6 rr=19:1 tune=-12.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr2.wav" key=64..67 root=66 vel=63..127 gain=6 rr=20:1 tune=-8.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr2.wav" key=55 root=55 vel=63..127 gain=6 rr=21:1 tune=-5.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr2.wav" key=78..80 root=79 vel=63..127 gain=6 rr=22:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr1.wav" key=56..57 root=57 vel=0..62 gain=17 rr=1:0 tune=-9.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav" key=68..70 root=69 vel=0..62 gain=17 rr=2:0 tune=-7.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav" key=58..60 root=59 vel=0..62 gain=17 rr=3:0 tune=-5.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr1.wav" key=81..84 root=83 vel=0..62 gain=17 rr=4:0 tune=4.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav" key=71..73 root=72 vel=0..62 gain=17 rr=5:0 tune=35.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav" key=61..63 root=62 vel=0..62 gain=17 rr=6:0 tune=-6.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr1.wav" key=85..86 root=86 vel=0..62 gain=17 rr=7:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav" key=74..77 root=76 vel=0..62 gain=17 rr=8:0 tune=11.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav" key=64..67 root=66 vel=0..62 gain=17 rr=9:0 tune=7.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav" key=55 root=55 vel=0..62 gain=17 rr=10:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav" key=78..80 root=79 vel=0..62 gain=17 rr=11:0 tune=7.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr1.wav" key=56..57 root=57 vel=63..127 gain=6 rr=12:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr1.wav" key=68..70 root=69 vel=63..127 gain=6 rr=13:0 tune=-7.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr1.wav" key=58..60 root=59 vel=63..127 gain=6 rr=14:0 tune=6.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr1.wav" key=81..84 root=83 vel=63..127 gain=6 rr=15:0 tune=11.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr1.wav" key=71..73 root=72 vel=63..127 gain=6 rr=16:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr1.wav" key=61..63 root=62 vel=63..127 gain=6 rr=17:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr1.wav" key=85..86 root=86 vel=63..127 gain=6 rr=18:0 tune=-14.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr1.wav" key=74..77 root=76 vel=63..127 gain=6 rr=19:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr1.wav" key=64..67 root=66 vel=63..127 gain=6 rr=20:0 tune=6.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr1.wav" key=55 root=55 vel=63..127 gain=6 rr=21:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr1.wav" key=78..80 root=79 vel=63..127 gain=6 rr=22:0 tune=-3.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr2.wav" key=56..57 root=57 vel=0..62 gain=17 rr=1:1 tune=19.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr2.wav" key=68..70 root=69 vel=0..62 gain=17 rr=2:1 tune=-7.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr2.wav" key=58..60 root=59 vel=0..62 gain=17 rr=3:1 tune=8.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr2.wav" key=81..84 root=83 vel=0..62 gain=17 rr=4:1 tune=7.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr2.wav" key=71..73 root=72 vel=0..62 gain=17 rr=5:1 tune=-8.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr2.wav" key=61..63 root=62 vel=0..62 gain=17 rr=6:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr2.wav" key=85..86 root=86 vel=0..62 gain=17 rr=7:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr2.wav" key=74..77 root=76 vel=0..62 gain=17 rr=8:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr2.wav" key=64..67 root=66 vel=0..62 gain=17 rr=9:1 tune=17.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr2.wav" key=55 root=55 vel=0..62 gain=17 rr=10:1 tune=6.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr2.wav" key=78..80 root=79 vel=0..62 gain=17 rr=11:1 tune=-5.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr2.wav" key=56..57 root=57 vel=63..127 gain=6 rr=12:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr2.wav" key=68..70 root=69 vel=63..127 gain=6 rr=13:1 tune=-8.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr2.wav" key=58..60 root=59 vel=63..127 gain=6 rr=14:1 tune=-3.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr2.wav" key=81..84 root=83 vel=63..127 gain=6 rr=15:1 tune=4.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr2.wav" key=71..73 root=72 vel=63..127 gain=6 rr=16:1 tune=-13.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr2.wav" key=61..63 root=62 vel=63..127 gain=6 rr=17:1 tune=-6.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr2.wav" key=85..86 root=86 vel=63..127 gain=6 rr=18:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr2.wav" key=74..77 root=76 vel=63..127 gain=6 rr=19:1 tune=-7.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr2.wav" key=64..67 root=66 vel=63..127 gain=6 rr=20:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr2.wav" key=55 root=55 vel=63..127 gain=6 rr=21:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr2.wav" key=78..80 root=79 vel=63..127 gain=6 rr=22:1 tune=-7.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_A2_v1.wav" key=56..57 root=57 vel=0..127 gain=20 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_A3_v1.wav" key=68..70 root=69 vel=0..127 gain=20 xfout=54..70 tune=12.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_B2_v1.wav" key=58..60 root=59 vel=0..127 gain=20 xfout=54..70 tune=24.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_B4_v1.wav" key=81..84 root=83 vel=0..127 gain=20 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_C4_v1.wav" key=71..73 root=72 vel=0..127 gain=20 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_D3_v1.wav" key=61..63 root=62 vel=0..127 gain=20 xfout=54..70 tune=-3.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_D5_v1.wav" key=85..86 root=86 vel=0..127 gain=20 xfout=54..70 tune=-10.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_E4_v1.wav" key=74..77 root=76 vel=0..127 gain=20 xfout=54..70 tune=5.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_F#3_v1.wav" key=64..67 root=66 vel=0..127 gain=13 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_G2_v1.wav" key=55 root=55 vel=0..127 gain=20 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_G4_v1.wav" key=78..80 root=79 vel=0..127 gain=20 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_A2_v2.wav" key=56..57 root=57 vel=0..127 xfin=55..71 tune=9.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_A3_v2.wav" key=68..70 root=69 vel=0..127 xfin=55..71 tune=9.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_B2_v2.wav" key=58..60 root=59 vel=0..127 xfin=55..71 tune=-7.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_B4_v2.wav" key=81..84 root=83 vel=0..127 xfin=55..71 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_C4_v2.wav" key=71..73 root=72 vel=0..127 xfin=55..71 tune=-12.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_D3_v2.wav" key=61..63 root=62 vel=0..127 xfin=55..71 tune=-15.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_D5_v2.wav" key=85..86 root=86 vel=0..127 xfin=55..71 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_E4_v2.wav" key=74..77 root=76 vel=0..127 xfin=55..71 tune=6.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_G2_v2.wav" key=55 root=55 vel=0..127 xfin=55..71 tune=-18.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Violin Section/Trem/VlnEns_Trem_G4_v2.wav" key=78..80 root=79 vel=0..127 xfin=55..71 tune=7.0 sw=12..23:15

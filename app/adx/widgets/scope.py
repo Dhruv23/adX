@@ -9,7 +9,7 @@ from PySide6.QtCore import QPointF
 from PySide6.QtGui import QColor, QPainter, QPaintEvent, QPen, QPolygonF
 from PySide6.QtWidgets import QWidget
 
-from adx.theme.tokens import DARK, Theme
+from adx.theme.tokens import Theme, active
 
 
 class Scope(QWidget):
@@ -18,7 +18,7 @@ class Scope(QWidget):
     def __init__(self, parent: QWidget | None = None) -> None:
         super().__init__(parent)
         self._samples: npt.NDArray[np.float32] = np.zeros(0, dtype=np.float32)
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self.setMinimumSize(120, 60)
 
     def set_theme(self, theme: Theme) -> None:

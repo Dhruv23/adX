@@ -7,7 +7,7 @@ CATEGORY=FX/Impact
 TAGS=sub, drop, impact
 
 [PARAMS]
-level=-3.45
+level=-2.71
 osc1.wave=0
 osc2.level=0
 pitchEnv.amount=24

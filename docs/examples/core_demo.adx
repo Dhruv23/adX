@@ -13,190 +13,232 @@ TUNING=440
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=5.54
+PARAM level=3.58
 PARAM model=0
 PARAM character=0
-PARAM tune=-5
-PARAM decay=0.35
-PARAM pitchDrop=5
-PARAM pitchTime=0.06
-PARAM click=0.2
+PARAM tune=-2.6979
+PARAM decay=0.3115
+PARAM pitchDrop=4.3693
+PARAM pitchTime=0.2682
+PARAM click=0.7473
+PARAM drive=0.0962
+PARAM sub=0.4289
+PARAM tone=0.1678
 KEYS=35..36
 
 [CHANNEL 808 Kit/snare]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=6.92
+PARAM level=9.2
 PARAM model=1
 PARAM character=0
-PARAM tune=0
-PARAM tone=0.45
-PARAM noise=0.6
-PARAM decay=0.18
+PARAM tune=-3.2971
+PARAM tone=0.5516
+PARAM noise=0.2202
+PARAM decay=0.3589
+PARAM click=0
 KEYS=37..38
 
 [CHANNEL 808 Kit/clap]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=7.69
+PARAM level=8.74
 PARAM model=3
 PARAM character=0
-PARAM decay=0.3
+PARAM decay=0.6869
+PARAM noise=0.0773
+PARAM tone=0.1556
 KEYS=39..39
 
 [CHANNEL 808 Kit/hat]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=9.3
+PARAM level=4.99
 PARAM model=2
-PARAM decay=0.05
-PARAM tone=0.7
-PARAM hat.openDecay=0.45
+PARAM decay=0.1305
+PARAM tone=0.7277
+PARAM hat.openDecay=0.5127
 PARAM hat.choke=1
+PARAM noise=0.8602
+PARAM tune=-0.373
 KEYS=42..46
 
 [CHANNEL 808 Kit/tomfloor]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=-4.47
 PARAM model=4
-PARAM tune=-7
-PARAM decay=0.5
+PARAM tune=-6.9236
+PARAM decay=0.6099
+PARAM click=0.328
+PARAM pitchDrop=48
+PARAM pitchTime=0.1035
+PARAM tone=0.674
 KEYS=41..41
 
 [CHANNEL 808 Kit/tomfloorhigh]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=-4.47
 PARAM model=4
-PARAM tune=-7
-PARAM decay=0.5
+PARAM tune=-6.9236
+PARAM decay=0.6099
+PARAM click=0.328
+PARAM pitchDrop=48
+PARAM pitchTime=0.1035
+PARAM tone=0.674
 KEYS=43..43
 
 [CHANNEL 808 Kit/tomlow]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=-5.48
+PARAM level=-4.9
 PARAM model=4
 PARAM tune=0
-PARAM decay=0.5
+PARAM decay=0.3951
+PARAM click=0
+PARAM pitchDrop=47.1209
+PARAM pitchTime=0.087
+PARAM tone=1
 KEYS=45..45
 
 [CHANNEL 808 Kit/tommid]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=-5.48
+PARAM level=-4.9
 PARAM model=4
 PARAM tune=0
-PARAM decay=0.5
+PARAM decay=0.3951
+PARAM click=0
+PARAM pitchDrop=47.1209
+PARAM pitchTime=0.087
+PARAM tone=1
 KEYS=47..48
 
 [CHANNEL 808 Kit/tomhigh]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
+PARAM level=-3.92
 PARAM model=4
-PARAM tune=5
-PARAM decay=0.5
+PARAM tune=7.7634
+PARAM decay=0.2914
+PARAM click=0
+PARAM pitchDrop=48
+PARAM pitchTime=0.0295
+PARAM tone=0.1002
 KEYS=50..50
 
 [CHANNEL 808 Kit/cymbal]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=1.51
+PARAM level=1.1
 PARAM model=7
-PARAM decay=2.5
+PARAM decay=2.7855
+PARAM tone=0.7019
+PARAM noise=1
+PARAM tune=16.7157
 KEYS=49..49
 
 [CHANNEL 808 Kit/ride]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=1.51
+PARAM level=1.1
 PARAM model=7
-PARAM decay=2.5
+PARAM decay=2.7855
+PARAM tone=0.7019
+PARAM noise=1
+PARAM tune=16.7157
 KEYS=51..51
 
 [CHANNEL 808 Kit/cowbell]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=1.82
+PARAM level=-0.5
 PARAM model=6
 PARAM character=0
-PARAM decay=0.25
+PARAM decay=0.6311
 PARAM keyTrack=1
+PARAM tone=0.3173
+PARAM tune=5.0326
 KEYS=56..56
 
 [CHANNEL 808 Kit/conga]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
+PARAM level=-4.08
 PARAM model=11
-PARAM tune=0
+PARAM tune=4.8556
+PARAM decay=0.2843
+PARAM tone=0.866
 KEYS=60..64
 
 [CHANNEL 808 Kit/clave]
 INSTRUMENT=drumsynth
 OUTPUT=insert.2
 POLYPHONY=16
-VOLUME=1
+VOLUME=1.7238522
 PAN=0
-PARAM level=1.17
+PARAM level=4.25
 PARAM model=9
+PARAM decay=0.0247
+PARAM tone=0.0536
+PARAM tune=-0.5788
 KEYS=75..77
 
 [CHANNEL 808 Distorted/808]
 INSTRUMENT=va
 OUTPUT=insert.3
 POLYPHONY=16
-VOLUME=7.277798
+VOLUME=1.0901845
 PAN=0
 PARAM osc1.wave=0
 PARAM osc2.level=0
 PARAM env.attack=0.002
-PARAM env.decay=1.8
+PARAM env.decay=1.0166
 PARAM env.sustain=0
 PARAM env.release=0.2
-PARAM pitchEnv.amount=7
-PARAM pitchEnv.time=0.05
+PARAM pitchEnv.amount=3.5439
+PARAM pitchEnv.time=0.0085
 PARAM voice.mode=2
 PARAM glide=0.06
 PARAM filter.cutoff=20000
+PARAM filter.drive=0
 
 [CHANNEL Noise Riser 8/noise]
 INSTRUMENT=va
@@ -220,7 +262,7 @@ PARAM env.release=1
 INSTRUMENT=va
 OUTPUT=insert.6
 POLYPHONY=16
-VOLUME=1.1614486
+VOLUME=1.0777053
 PAN=0
 PARAM level=-3.45
 PARAM osc1.wave=0
@@ -239,18 +281,18 @@ PARAM filter.cutoff=20000
 INSTRUMENT=drumsynth
 OUTPUT=insert.6
 POLYPHONY=16
-VOLUME=0.58210325
+VOLUME=0.5401321
 PAN=0
-PARAM level=-7.94
+PARAM level=3.38
 PARAM model=10
-PARAM tone=0.75
+PARAM tone=0.2465
 PARAM decay=0.4
 
 [CHANNEL Impact/crash]
 INSTRUMENT=sampler
 OUTPUT=insert.6
 POLYPHONY=16
-VOLUME=0.46238104
+VOLUME=0.42904222
 PAN=0
 PARAM gain=12
 PARAM env.attack=0.004

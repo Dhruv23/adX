@@ -1,0 +1,18 @@
+# phase_18.md: Amen-Free Crash.
+[RACK]
+NAME="Amen-Free Crash"
+PACK=breakcore
+CATEGORY=Drums/Cymbal
+TAGS=crash, long
+ROOT_HINT=C#3
+FALLBACK="core/808 Cymbal"
+VERSION=1
+
+[LAYER crash]
+PRESET="core/Crash"
+KEYS=0..127
+PARAM env.release=4
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.8 decay=3

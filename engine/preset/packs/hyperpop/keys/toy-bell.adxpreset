@@ -1,0 +1,19 @@
+# phase_14.md: Toy Bell.
+[PRESET]
+NAME="Toy Bell"
+TYPE=fm
+PACK=hyperpop
+CATEGORY=Keys/Mallet
+TAGS=bell, toy, fm
+ROOT_HINT=C5
+
+[PARAMS]
+level=-12.27
+algorithm=1
+op1.ratio=1
+op1.decay=0.9
+op1.sustain=0
+op2.ratio=7.1
+op2.level=0.4
+op2.decay=0.25
+op2.sustain=0

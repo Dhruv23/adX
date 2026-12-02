@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Not started |
+| **Status** | Built 2026-11-21: code, tests and the listening session ready; the gate and the listening log are the user's |
 | **Governs** | `engine/preset/packs/ambient/` — steel pan and handpan, mallets and music boxes, soft pianos, analog pads and leads, Dorian-Concept keys, granular/spectral textures, space and tape chains |
 | **FINAL_PLAN refs** | §5.9 (extends the C418 suite), §5.12, §7 Phase 17 |
 | **Entry criteria** | [phase_16.md](phase_16.md) §7 complete (the orchestral parts of this pack reuse its presets) |
@@ -204,3 +204,28 @@ presets now feed.
 [Bass steelpan modes](https://labs.sonicfield.org/library/vibrational-modes-and-sound-spectra-of-bass-steelpans) ·
 [Steel pan layout (jaced)](https://jaced.com/2005/06/27/steel-drum-tuning-and-layout/) ·
 [Zarek — vibration of steel band pans (IOA)](https://www.ioa.org.uk/system/files/publications/JHB%20ZAREK%20VIBRATION%20OF%20STEEL%20BAND%20PANS.pdf)
+
+---
+
+## 11. Corrections
+
+1. **Generated** by `tools/packs/build_ambient.py` (packlib).
+2. **The steel pan's aftersound is its own layer**: a keyed sine at the twelfth ringing 1.6x
+   the modal body (`modes.decayTilt` can only shorten the upper modes), and the coupling
+   layer is an octave up at -24 dB (a fifth would put a partial between the first two).
+3. **Arp Glass carries no arpeggiator**: a rack layer has no ARP; the 1/16 arpeggio is in
+   `templates/aria_math_like_96.adx`.
+4. **Granular Cloud grains a saw tone**, not a render of Juno Pad, so it plays without the
+   library store.
+5. **Felt Piano's velocity brightness** is a filter with an envelope follower after the
+   sampler (the sampler has no filter).
+6. **Vocoder Choir is a chain** (Chain/Vocal): its key is the mic or a Voice channel.
+7. **Celesta Soft, Tape Strings, Breath Flute Pad, Distant Brass Swell** layer the
+   classical presets, falling back to their (Synth) versions without the libraries.
+8. **Recalibrated after classical** (Jazz Organ layers classical's Hammond 888, and was
+    measured while classical was being rebuilt). Tape Hiss Bed's noise layer -30 -> -8 dB:
+    its trim had reached +24 dB.
+9. **`long_tail_no_denormals` found an engine bug, not a denormal**: OfflineBackend reserved
+    its loopback history to the exact new size on every call, copying all of it each block,
+    so a long offline run went quadratic (2 s chunks took 0.02 s at the start and 1.1 s after
+    a minute). It grows geometrically now; the chunks are flat.

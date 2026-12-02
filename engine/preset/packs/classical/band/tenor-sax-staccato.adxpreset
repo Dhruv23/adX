@@ -1,0 +1,56 @@
+# phase_16.md: Tenor Sax Staccato. Staccato.
+[PRESET]
+NAME="Tenor Sax Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=band, staccato, sampled
+ROOT_HINT=F#4
+FALLBACK="classical/Tenor Sax (Synth)"
+
+[PARAMS]
+gain=-2.70
+env.attack=0.004
+env.release=1.5
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#1_vl2_rr1.wav" key=44..45 root=44 vel=0..127 start=87 gain=13.836573
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A#1_vl2_rr5.wav" key=46..47 root=46 vel=0..127 gain=14.05288
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C2_vl2_rr1.wav" key=48..49 root=48 vel=0..127 tune=-6.5 gain=14.236339
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D2_vl1_rr5.wav" key=50..51 root=50 vel=0..83 gain=18.555119
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D2_vl2_rr4.wav" key=50..51 root=50 vel=84..127 tune=-7.0 gain=14.821673
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E2_vl1_rr2.wav" key=52..53 root=52 vel=0..83 gain=17.049389
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E2_vl2_rr1.wav" key=52..53 root=52 vel=84..127 gain=13.594091
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_F#2_vl1_rr4.wav" key=54..55 root=54 vel=0..83 start=158 gain=18.796892
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_F#2_vl2_rr7.wav" key=54..55 root=54 vel=84..127 tune=-8.0 gain=14.752491
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#2_vl1_rr1.wav" key=56 root=56 vel=0..83 tune=-29.0 gain=19.225746
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#2_vl2_rr1.wav" key=56 root=56 vel=84..127 tune=-9.5 gain=14.708068
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A2_vl1_rr1.wav" key=57..58 root=57 vel=0..83 gain=16.487305
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A2_vl2_rr4.wav" key=57..58 root=57 vel=84..127 tune=3.5 gain=13.9238
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C3_vl1_rr4.wav" key=59..61 root=60 vel=0..83 start=195 tune=-10.0 gain=20.834429
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C3_vl2_rr4.wav" key=59..61 root=60 vel=84..127 gain=15.740983
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D3_vl1_rr1.wav" key=62..63 root=62 vel=0..83 start=166 tune=-5.0 gain=21.242212
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D3_vl2_rr5.wav" key=62..63 root=62 vel=84..127 tune=6.0 gain=14.972777
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E3_vl1_rr4.wav" key=64..65 root=64 vel=0..83 tune=5.5 gain=13.623085
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E3_vl2_rr3.wav" key=64..65 root=64 vel=84..127 start=136 tune=-6.5 gain=10.977176
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_F#3_vl1_rr3.wav" key=66..67 root=66 vel=0..83 tune=-9.5 gain=18.11754
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_F#3_vl2_rr6.wav" key=66..67 root=66 vel=84..127 start=398 gain=15.761636
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#3_vl1_rr1.wav" key=68..69 root=68 vel=0..83 tune=-6.0 gain=18.514503
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#3_vl2_rr1.wav" key=68..69 root=68 vel=84..127 start=451 gain=15.144105
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A#3_vl1_rr3.wav" key=70..71 root=70 vel=0..83 tune=-6.5 gain=17.093416
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A#3_vl2_rr4.wav" key=70..71 root=70 vel=84..127 start=217 tune=-6.0 gain=14.87914
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C4_vl1_rr7.wav" key=72..73 root=72 vel=0..83 gain=20.185497
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C4_vl2_rr3.wav" key=72..73 root=72 vel=84..127 start=426 gain=14.447735
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D4_vl1_rr4.wav" key=74..75 root=74 vel=0..83 tune=-7.0 gain=22.484957
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D4_vl2_rr2.wav" key=74..75 root=74 vel=84..127 start=296 gain=18.726767
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E4_vl1_rr1.wav" key=76 root=76 vel=0..83 tune=4.5 gain=16.47039
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E4_vl2_rr4.wav" key=76 root=76 vel=84..127 start=286 gain=11.090801
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_F4_vl1_rr1.wav" key=77..78 root=77 vel=0..83 gain=14.902416
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_F4_vl2_rr1.wav" key=77..78 root=77 vel=84..127 start=204 tune=-14.5 gain=12.957412
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#4_vl2_rr2.wav" key=79..80 root=80 vel=0..127 start=109 tune=-4.0 gain=17.094118
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A4_vl1_rr5.wav" key=81..82 root=81 vel=0..83 gain=20.414745
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A4_vl2_rr3.wav" key=81..82 root=81 vel=84..127 start=108 tune=-5.0 gain=15.595984
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C5_vl1_rr4.wav" key=83..85 root=84 vel=0..83 gain=16.038694
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C5_vl2_rr1.wav" key=83..85 root=84 vel=84..127 start=185 gain=13.584064
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_D5_vl2_rr3.wav" key=86..87 root=86 vel=0..127 start=30 gain=13.347111
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E5_vl2_rr1.wav" key=88..89 root=88 vel=0..127 start=7 gain=12.863302

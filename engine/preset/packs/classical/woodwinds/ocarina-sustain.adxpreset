@@ -1,0 +1,39 @@
+# phase_16.md: Ocarina Sustain. Sustain.
+[PRESET]
+NAME="Ocarina Sustain"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, sustain, sampled
+ROOT_HINT=F5
+FALLBACK="classical/Ocarina (Synth)"
+
+[PARAMS]
+gain=1.67
+env.attack=0.004
+env.release=0.1
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_A3.wav" key=69..70 root=69 vel=0..127 gain=2.019876 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_B3.wav" key=71..72 root=71 vel=0..127 gain=-1.458856 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_C#4.wav" key=73 root=73 vel=0..127 gain=-1.084597 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_D4.wav" key=74..75 root=74 vel=0..127 gain=2.773652 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_E4.wav" key=76..77 root=76 vel=0..127 gain=3.109056 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_F#4.wav" key=78..79 root=78 vel=0..127 gain=-2.244453 xfout=119..127 tune=-5.0
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_G#4.wav" key=80 root=80 vel=0..127 tune=12.0 gain=-1.614593 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_A4.wav" key=81 root=81 vel=0..127 tune=-6.5 gain=-0.058993 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_A#4.wav" key=82..83 root=82 vel=0..127 tune=-7.5 gain=-0.81809 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_C5.wav" key=84 root=84 vel=0..127 gain=5.009126 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_C#5.wav" key=85..86 root=85 vel=0..127 tune=-8.5 gain=-1.646234 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_A3_rel.wav" key=69..70 root=69 vel=0..127 tune=13 gain=-6.664647 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_B3_rel.wav" key=71..72 root=71 vel=0..127 gain=2.175354 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_C#4_rel.wav" key=73 root=73 vel=0..127 tune=12 gain=12.864017 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_D4_rel.wav" key=74..75 root=74 vel=0..127 tune=1 gain=-1.427192 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_E4_rel.wav" key=76..77 root=76 vel=0..127 tune=9 gain=3.668378 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_F#4_rel.wav" key=78..79 root=78 vel=0..127 tune=7 gain=-4.047365 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_G#4_rel.wav" key=80 root=80 vel=0..127 tune=18 gain=4.452053 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_A4_rel.wav" key=81 root=81 vel=0..127 tune=43 gain=3.776966 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_A#4_rel.wav" key=82..83 root=82 vel=0..127 tune=16 gain=-3.393385 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_C5_rel.wav" key=84 root=84 vel=0..127 tune=18 gain=-0.906254 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Releases/Sus/StdOcarina_Sus_C#5_rel.wav" key=85..86 root=85 vel=0..127 tune=27 gain=2.201628 trigger=release xfin=0..8

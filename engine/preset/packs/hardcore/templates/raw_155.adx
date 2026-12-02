@@ -1,0 +1,288 @@
+# phase_15.md 5: raw_155. A 155 BPM template from the hardcore pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 155
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Raw Kick/click]
+INSTRUMENT=drumsynth
+OUTPUT=insert.3
+POLYPHONY=16
+VOLUME=0.5011872
+PAN=0
+PARAM model=0
+PARAM click=1
+PARAM decay=0.01
+PARAM pitchDrop=0
+PARAM tone=0.8
+PARAM sub=0
+
+[CHANNEL Raw Kick/punch]
+INSTRUMENT=drumsynth
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=0.63095737
+PAN=0
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=30
+PARAM pitchTime=0.035
+PARAM decay=0.09
+PARAM tune=0
+PARAM click=0.6
+
+[CHANNEL Raw Kick/tail]
+INSTRUMENT=va
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=3
+PARAM osc2.level=0
+PARAM pitchEnv.amount=36
+PARAM pitchEnv.time=0.045
+PARAM env.attack=0.001
+PARAM env.decay=0.4
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHANNEL Rawstyle Screech/saw]
+INSTRUMENT=va
+OUTPUT=insert.5
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.level=1
+PARAM osc2.fine=0
+PARAM unison.voices=6
+PARAM unison.detune=25
+PARAM lfo1.rate=20
+PARAM lfo1.sync=0
+PARAM mod.1.source=3
+PARAM mod.1.dest=1
+PARAM mod.1.amount=0.0375
+PARAM filter.type=1
+PARAM filter.cutoff=6000
+PARAM env.attack=0.003
+PARAM env.sustain=1
+PARAM env.release=0.15
+PARAM voice.mode=2
+PARAM glide=0.03
+
+[PATTERN Raw Kick 1a]
+LENGTH=8:0:0
+NOTES "Raw Kick/click"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Raw Kick/punch"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Raw Kick/tail"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+
+[PATTERN Rawstyle Screech 2a]
+LENGTH=8:0:0
+NOTES "Rawstyle Screech/saw"
+  F4 0:0:0 0:0:1800 104
+  F4 0:0:1920 0:0:1800 104
+  F#4 0:1:1920 0:0:1800 104
+  F4 0:2:0 0:0:3720 104
+  F4 1:0:0 0:0:1800 104
+  F4 1:0:1920 0:0:1800 104
+  F#4 1:1:1920 0:0:1800 104
+  F4 1:2:0 0:0:3720 104
+  F4 2:0:0 0:0:1800 104
+  F4 2:0:1920 0:0:1800 104
+  F#4 2:1:1920 0:0:1800 104
+  F4 2:2:0 0:0:3720 104
+  F4 3:0:0 0:0:1800 104
+  F4 3:0:1920 0:0:1800 104
+  F#4 3:1:1920 0:0:1800 104
+  F4 3:2:0 0:0:3720 104
+  F4 4:0:0 0:0:1800 104
+  F4 4:0:1920 0:0:1800 104
+  F#4 4:1:1920 0:0:1800 104
+  F4 4:2:0 0:0:3720 104
+  F4 5:0:0 0:0:1800 104
+  F4 5:0:1920 0:0:1800 104
+  F#4 5:1:1920 0:0:1800 104
+  F4 5:2:0 0:0:3720 104
+  F4 6:0:0 0:0:1800 104
+  F4 6:0:1920 0:0:1800 104
+  F#4 6:1:1920 0:0:1800 104
+  F4 6:2:0 0:0:3720 104
+  F4 7:0:0 0:0:1800 104
+  F4 7:0:1920 0:0:1800 104
+  F#4 7:1:1920 0:0:1800 104
+  F4 7:2:0 0:0:3720 104
+
+[PLAYLIST]
+TRACK 1 name="Raw Kick 1a"
+  PATTERN "Raw Kick 1a" 0:0:0
+TRACK 2 name="Rawstyle Screech 2a"
+  PATTERN "Rawstyle Screech 2a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Raw Kick"
+  SLOT 1 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 2 Clipper mode=1 drive=18
+  SLOT 3 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
+  SLOT 4 Clipper mode=1 drive=14
+  SLOT 5 ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+  SLOT 6 OTT depth=0.2
+  SLOT 7 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 8 Limiter ceiling=-0.5
+  SLOT 9 ParametricEq output=-1.03
+INSERT 3 name="Raw Kick/click"
+  SLOT 10 ParametricEq band1.type=4 band1.freq=1000 band1.q=0.9
+INSERT 4 name="Raw Kick/punch"
+  SLOT 11 ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+INSERT 5 name="Rawstyle Screech"
+  SLOT 12 Filter type=7 cutoff=1200 resonance=0.5 lfo.rate=3 lfo.depth=1.5
+  SLOT 13 Resonator mix=0.3 voices=2 note1=0 note2=12 feedback=0.7
+  SLOT 14 Clipper mode=1 drive=16
+  SLOT 15 Shaper drive=8 knot2=-0.9 knot6=0.9
+  SLOT 16 OTT depth=0.5
+  SLOT 17 ParametricEq output=0.75
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.2
+ROUTE insert.4 -> insert.2
+ROUTE insert.5 -> insert.1
+
+[MACRO Raw Kick/Pitch]
+VALUE=0.5
+TARGET channel."Raw Kick/tail".pitchEnv.amount range=21.6..46.8
+
+[MACRO Raw Kick/Decay]
+VALUE=0.5
+TARGET channel."Raw Kick/tail".env.decay range=0.2..0.64
+
+[MACRO Raw Kick/Punch]
+VALUE=0.5
+TARGET channel."Raw Kick/tail".pitchEnv.time range=0.0225..0.09
+
+[MACRO Raw Kick/Drive]
+VALUE=0.5
+TARGET insert.2.slot.2.drive range=10..28
+TARGET insert.2.slot.4.drive range=8..24
+
+[MACRO Raw Kick/Tone]
+VALUE=0.5
+TARGET insert.2.slot.3.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO Raw Kick/Body]
+VALUE=0.5
+TARGET insert.2.slot.5.band2.gain range=-6..6
+
+[MACRO Rawstyle Screech/Brightness]
+VALUE=0.5
+TARGET channel."Rawstyle Screech/saw".filter.cutoff range=1500..12000 curve=exponential(0.4)
+
+[MACRO Rawstyle Screech/Vibrato]
+VALUE=0.5
+TARGET channel."Rawstyle Screech/saw".mod.1.amount range=0..0.08
+
+[MACRO Rawstyle Screech/Drive]
+VALUE=0.5
+TARGET insert.5.slot.14.drive range=6..30

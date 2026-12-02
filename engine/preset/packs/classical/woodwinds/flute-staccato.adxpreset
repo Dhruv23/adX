@@ -1,0 +1,64 @@
+# phase_16.md: Flute Staccato. Staccato.
+[PRESET]
+NAME="Flute Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, staccato, sampled
+ROOT_HINT=G#5
+FALLBACK="classical/Flute (Synth)"
+
+[PARAMS]
+gain=2.85
+env.attack=0.001
+env.release=3
+
+[ZONES]
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A3_v1_rr1.wav" key=65..70 root=69 vel=0..41 gain=17 rr=1:0 tune=-4.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A4_v1_rr1.wav" key=79..82 root=81 vel=0..41 gain=17 rr=2:0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A5_v1_rr1.wav" key=91..94 root=93 vel=0..41 gain=17 rr=3:0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C4_v1_rr1.wav" key=71..73 root=72 vel=0..30 gain=18 rr=4:0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C5_v1_rr1.wav" key=83..85 root=84 vel=0..41 gain=17 rr=5:0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C6_v1_rr1.wav" key=95..96 root=96 vel=0..62 gain=15 rr=6:0 tune=4.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E4_v1_rr1.wav" key=74..78 root=76 vel=0..41 gain=17 rr=7:0 tune=11.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E5_v1_rr1.wav" key=86..90 root=88 vel=0..41 gain=17 rr=8:0 tune=7.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A3_v2_rr1.wav" key=65..70 root=69 vel=42..83 gain=10 rr=9:0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A4_v2_rr1.wav" key=79..82 root=81 vel=42..83 gain=10 rr=10:0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A5_v2_rr1.wav" key=91..94 root=93 vel=42..83 gain=10 rr=11:0 tune=6.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C4_v2_rr1.wav" key=71..73 root=72 vel=31..62 gain=13 rr=12:0 tune=12.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C5_v2_rr1.wav" key=83..85 root=84 vel=42..83 gain=10 rr=13:0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C6_v2_rr1.wav" key=95..96 root=96 vel=63..127 gain=5 rr=14:0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E4_v2_rr1.wav" key=74..78 root=76 vel=42..83 gain=10 rr=15:0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E5_v2_rr1.wav" key=86..90 root=88 vel=42..83 gain=10 rr=16:0 tune=8.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A3_v3_rr1.wav" key=65..70 root=69 vel=84..127 gain=3 rr=17:0 tune=4.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A4_v3_rr1.wav" key=79..82 root=81 vel=84..127 gain=3 rr=18:0 tune=3.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A5_v3_rr1.wav" key=91..94 root=93 vel=84..127 gain=3 rr=19:0 tune=-5.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C4_v3_rr1.wav" key=71..73 root=72 vel=63..94 gain=8 rr=20:0 tune=25.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C5_v3_rr1.wav" key=83..85 root=84 vel=84..127 gain=3 rr=21:0 tune=5.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E4_v3_rr1.wav" key=74..78 root=76 vel=84..127 gain=3 rr=22:0 tune=6.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E5_v3_rr1.wav" key=86..90 root=88 vel=84..127 gain=3 rr=23:0 tune=4.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C4_v4_rr1.wav" key=71..73 root=72 vel=95..127 gain=3 rr=24:0 tune=7.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A3_v1_rr2.wav" key=65..70 root=69 vel=0..41 gain=17 rr=1:1 tune=16.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A4_v1_rr2.wav" key=79..82 root=81 vel=0..41 gain=17 rr=2:1
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A5_v1_rr2.wav" key=91..94 root=93 vel=0..41 gain=17 rr=3:1
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C4_v1_rr2.wav" key=71..73 root=72 vel=0..30 gain=18 rr=4:1
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C5_v1_rr2.wav" key=83..85 root=84 vel=0..41 gain=17 rr=5:1 tune=-7.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C6_v1_rr2.wav" key=95..96 root=96 vel=0..62 gain=15 rr=6:1 tune=7.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E4_v1_rr2.wav" key=74..78 root=76 vel=0..41 gain=17 rr=7:1 tune=13.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E5_v1_rr2.wav" key=86..90 root=88 vel=0..41 gain=17 rr=8:1
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A3_v2_rr2.wav" key=65..70 root=69 vel=42..83 gain=10 rr=9:1
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A4_v2_rr2.wav" key=79..82 root=81 vel=42..83 gain=10 rr=10:1
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A5_v2_rr2.wav" key=91..94 root=93 vel=42..83 gain=10 rr=11:1 tune=-4.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C4_v2_rr2.wav" key=71..73 root=72 vel=31..62 gain=13 rr=12:1 tune=16.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C5_v2_rr2.wav" key=83..85 root=84 vel=42..83 gain=10 rr=13:1 tune=-6.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C6_v2_rr2.wav" key=95..96 root=96 vel=63..127 gain=5 rr=14:1 tune=6.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E4_v2_rr2.wav" key=74..78 root=76 vel=42..83 gain=10 rr=15:1
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E5_v2_rr2.wav" key=86..90 root=88 vel=42..83 gain=10 rr=16:1 tune=19.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A3_v3_rr2.wav" key=65..70 root=69 vel=84..127 gain=3 rr=17:1 tune=3.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A4_v3_rr2.wav" key=79..82 root=81 vel=84..127 gain=3 rr=18:1 tune=8.0
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_A5_v3_rr2.wav" key=91..94 root=93 vel=84..127 gain=3 rr=19:1
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C4_v3_rr2.wav" key=71..73 root=72 vel=63..94 gain=8 rr=20:1 tune=8.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C5_v3_rr2.wav" key=83..85 root=84 vel=84..127 gain=3 rr=21:1
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E4_v3_rr2.wav" key=74..78 root=76 vel=84..127 gain=3 rr=22:1 tune=4.5
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_E5_v3_rr2.wav" key=86..90 root=88 vel=84..127 gain=3 rr=23:1
+ZONE "lib://vsco2ce/Woodwinds/Flute/stac/LDFlute_stac_C4_v4_rr2.wav" key=71..73 root=72 vel=95..127 gain=3 rr=24:1 tune=28.0

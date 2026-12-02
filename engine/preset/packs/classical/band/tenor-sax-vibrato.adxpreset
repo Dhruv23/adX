@@ -1,0 +1,36 @@
+# phase_16.md: Tenor Sax Vibrato. Vibrato.
+[PRESET]
+NAME="Tenor Sax Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=band, vibrato, sampled
+ROOT_HINT=F4
+FALLBACK="classical/Tenor Sax (Synth)"
+
+[PARAMS]
+gain=-6.76
+env.attack=0.004
+env.release=0.5
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_A#1_var2.wav" key=44..47 root=46 vel=0..127 tune=9.5 gain=13.918139
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_C2_var4.wav" key=48..49 root=48 vel=0..127 start=15 gain=17.629778 tune=-3.5
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_D2_var2.wav" key=50..51 root=50 vel=0..127 start=45 tune=-6.5 gain=17.60241
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_E2_var2.wav" key=52..53 root=52 vel=0..127 start=3903 gain=12.647922 tune=-6.5
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_F#2_var3.wav" key=54..56 root=54 vel=0..127 gain=14.183489
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_A#2_var4.wav" key=57..59 root=58 vel=0..127 start=1901 tune=9.0 gain=22.455734
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_C3_var1.wav" key=60..61 root=60 vel=0..127 gain=22.718748
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_D3_var1.wav" key=62..63 root=62 vel=0..127 tune=-6.0 gain=21.156322
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_E3_var3.wav" key=64..65 root=64 vel=0..127 tune=-9.0 gain=18.068064
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_F#3_var2.wav" key=66..68 root=66 vel=0..127 start=819 tune=10.5 gain=17.089535
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_A#3_var3.wav" key=69..71 root=70 vel=0..127 start=1055 tune=5.5 gain=14.97823
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_C4_var2.wav" key=72..73 root=72 vel=0..127 gain=15.509365
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_D4_var1.wav" key=74..75 root=74 vel=0..127 start=284 tune=-7.0 gain=20.29982
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_E4_var4.wav" key=76..77 root=76 vel=0..127 tune=5.0 gain=14.68648
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_G4_var3.wav" key=78..79 root=79 vel=0..127 start=114 gain=13.361822
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_G#4_var3.wav" key=80..81 root=80 vel=0..127 gain=19.007298 tune=8.0
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_A#4_var2.wav" key=82..83 root=82 vel=0..127 tune=4.5 gain=16.746317
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_C5_var2.wav" key=84..85 root=84 vel=0..127 tune=-12.0 gain=18.647163
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Tenor Saxophone/Vibrato/BrettTenor_Vib_Main_D5_var3.wav" key=86..89 root=86 vel=0..127 tune=-25.0 gain=12.443134

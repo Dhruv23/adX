@@ -1,0 +1,28 @@
+# phase_14.md: Choir Chop Pad.
+[RACK]
+NAME="Choir Chop Pad"
+PACK=hyperpop
+CATEGORY=Pad
+TAGS=choir, chopped, stutter
+TEMPO_HINT=122
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER choir]
+TYPE=additive
+KEYS=0..127
+GAIN=-14.15
+PARAM formant.vowelA=0
+PARAM formant.vowelB=1
+PARAM formant.morph=0.3
+PARAM formant.amount=0.9
+PARAM env.attack=0.05
+PARAM env.sustain=1
+PARAM env.release=0.4
+
+[CHAIN]
+SLOT GrossBeat pattern=3 length=2 depth=0.8
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.8 decay=3

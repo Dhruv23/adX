@@ -1,0 +1,31 @@
+# phase_14.md: Complextro Grind.
+[RACK]
+NAME="Complextro Grind"
+PACK=hyperpop
+CATEGORY=Bass/Synth
+TAGS=complextro, growl, grind
+TEMPO_HINT=128
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER grind]
+TYPE=wavetable
+KEYS=0..127
+PARAM table=0
+PARAM position=0.5
+PARAM warp.mode=6
+PARAM warp.amount=0.6
+PARAM osc2.level=0.5
+PARAM osc2.semi=-12
+PARAM env.sustain=1
+PARAM voice.mode=1
+
+[CHAIN]
+SLOT Filter type=5 cutoff=400 resonance=0.6 lfo.sync=2 lfo.depth=1.5
+SLOT Clipper mode=1 drive=8
+SLOT OTT depth=0.6
+SLOT ParametricEq output=8.84
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.2.drive range=0..18

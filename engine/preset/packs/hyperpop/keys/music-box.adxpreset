@@ -1,0 +1,17 @@
+# phase_14.md: Music Box.
+[PRESET]
+NAME="Music Box"
+TYPE=physical
+PACK=hyperpop
+CATEGORY=Keys/Mallet
+TAGS=music box, toy, mallet
+ROOT_HINT=C6
+
+[PARAMS]
+level=-10.62
+model=2
+modes.table=1
+exciter.hardness=0.9
+modes.decay=1.4
+modes.decayTilt=1.5
+env.release=1

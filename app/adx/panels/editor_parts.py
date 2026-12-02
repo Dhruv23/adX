@@ -19,7 +19,7 @@ from PySide6.QtWidgets import QGroupBox, QHBoxLayout, QTabWidget, QVBoxLayout, Q
 
 from adx.engine_bridge import PeakCache, Peaks, WaveformGeometry
 from adx.panels.params import GenericEditor, ParamTarget
-from adx.theme.tokens import DARK
+from adx.theme.tokens import active
 from adx.widgets.curve_editor import CurveEditor, adsr_shape, adsr_values
 
 ADSR = ("attack", "decay", "sustain", "release")
@@ -162,7 +162,7 @@ class WaveView(QWidget):
 
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
-        theme = DARK
+        theme = active()
         painter.fillRect(self.rect(), QColor(theme.raised))
         if self._line:
             path = QPainterPath(self._line[0])

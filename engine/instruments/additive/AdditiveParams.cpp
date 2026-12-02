@@ -508,7 +508,23 @@ constexpr std::array<project::ParamDescriptor, static_cast<std::size_t>(Additive
 } // namespace
 
 const std::array<project::ParamDescriptor,
-                 static_cast<std::size_t>(AdditiveParam::Count) + kModParamCount>
-    kAdditiveParams = withModParams(kAdditiveOwnParams);
+                 static_cast<std::size_t>(AdditiveParam::Count) + kModParamCount + 1>
+    kAdditiveParams = [] {
+        constexpr auto kWithMod = withModParams(kAdditiveOwnParams);
+        std::array<project::ParamDescriptor, kWithMod.size() + 1> table{};
+        for (std::size_t i = 0; i < kWithMod.size(); ++i) {
+            table[i] = kWithMod[i];
+        }
+        // NOLINTNEXTLINE(modernize-use-designated-initializers) - as the rows above.
+        table[kWithMod.size()] = {"level",
+                                  -48.0F,
+                                  12.0F,
+                                  0.0F,
+                                  project::Unit::Decibels,
+                                  project::ScaleKind::Linear,
+                                  project::RateClass::Block,
+                                  project::CurvePart::None};
+        return table;
+    }();
 
 } // namespace adx::instruments

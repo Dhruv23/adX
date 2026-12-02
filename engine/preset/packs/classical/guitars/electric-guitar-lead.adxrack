@@ -1,0 +1,27 @@
+# phase_16.md: Electric Guitar Lead.
+[RACK]
+NAME="Electric Guitar Lead"
+PACK=classical
+CATEGORY=Guitar
+TAGS=guitar, lead, rock
+ROOT_HINT=E3
+VERSION=1
+
+[LAYER gtr]
+PRESET="classical/Electric Guitar Clean"
+KEYS=0..127
+PARAM string.decay=5
+
+[CHAIN]
+SLOT Overdrive drive=26 tone=4000 tightness=150 mode=1 level=-18
+SLOT Convolution ir="../irs/cab-4x12.wav" gain=0
+SLOT Delay sync=5 feedback=0.3 mix=0.2
+SLOT ParametricEq output=-12.23
+
+[SEND space]
+LEVEL=-14
+SLOT Hall size=0.6 decay=2
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=12..40

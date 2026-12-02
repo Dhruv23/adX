@@ -1,0 +1,27 @@
+# phase_16.md: Tenor Recorder Staccato. Staccato.
+[PRESET]
+NAME="Tenor Recorder Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, staccato, sampled
+ROOT_HINT=B4
+FALLBACK="classical/Tenor Recorder (Synth)"
+
+[PARAMS]
+env.attack=0.004
+env.release=10
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_C3_rr1_Main.wav" key=60..61 root=60 vel=0..127 start=946 tune=-13.5 gain=15.176264
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_D3_rr1_Main.wav" key=62..63 root=62 vel=0..127 start=834 tune=15.0 gain=12.519714
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_E3_rr1_Main.wav" key=64..65 root=64 vel=0..127 start=709 tune=-10.0 gain=11.890295
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_F#3_rr1_Main.wav" key=66..67 root=66 vel=0..127 start=154 gain=11.16674 tune=6.5
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_G#3_rr1_Main.wav" key=68..69 root=68 vel=0..127 start=410 tune=-12.0 gain=10.581037
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_A#3_rr1_Main.wav" key=70..71 root=70 vel=0..127 start=301 tune=10.0 gain=7.207331
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_C4_rr1_Main.wav" key=72..73 root=72 vel=0..127 start=92 gain=11.946526
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_D4_rr1_Main.wav" key=74..75 root=74 vel=0..127 start=201 tune=-17.5 gain=11.7382
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_E4_rr1_Main.wav" key=76..77 root=76 vel=0..127 start=364 gain=16.26807
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_F#4_rr1_Main.wav" key=78..79 root=78 vel=0..127 start=304 tune=10.5 gain=11.865087
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_G#4_rr1_Main.wav" key=80..81 root=80 vel=0..127 start=544 tune=-4.0 gain=6.53537
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/Staccato/TenRecorder_Stac_B4_rr1_Main.wav" key=82..86 root=83 vel=0..127 start=265 tune=-4.0 gain=8.145192

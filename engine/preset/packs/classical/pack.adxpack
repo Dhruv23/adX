@@ -1,0 +1,13 @@
+# phase_16.md: the orchestra, concert and marching band, rock and jazz band; articulations, sections, seating, orchestral templates.
+[PACK]
+ID=classical
+NAME="Classical"
+VERSION=1
+REQUIRES=adx>=0.1, core
+LIBRARIES=vsco2ce, vcsl, salamander
+LICENCE=CC0-1.0
+
+[ASSETS]
+ASSET "lib://vsco2ce/" licence=CC0-1.0 redistributable=yes credit="Versilian Studios"
+ASSET "lib://vcsl/" licence=CC0-1.0 redistributable=yes credit="Versilian Studios"
+ASSET "lib://salamander/" licence=CC-BY-3.0 redistributable=yes credit="Alexander Holm"

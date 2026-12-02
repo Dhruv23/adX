@@ -7,114 +7,38 @@ Three consumers read these and nothing else defines a colour:
 - the scene-graph items, through :func:`role_colors` - one colour per
   ``engine/geometry/ColorPalette.h`` role, resolved at upload. Switching theme
   recolours the piano roll without rebuilding a single vertex.
+
+Painted widgets that are not handed a theme read :func:`active`, the one the main
+window last switched to.
 """
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-
 from PySide6.QtGui import QColor
 
-#: engine/geometry/ColorPalette.h's roles, index for index. Copied rather than
-#: imported so this module stays free of the engine; test_bridge_contract.py checks the
-#: two lists agree.
-ROLE_NAMES: tuple[str, ...] = (
-    "background",
-    "row_white",
-    "row_black",
-    "row_in_scale",
-    "row_root",
-    "grid_sub",
-    "grid_beat",
-    "grid_bar",
-    "note",
-    "note_selected",
-    "note_muted",
-    "ghost",
-    "density",
-    "lane",
-    "lane_selected",
-    "curve",
-    "playhead",
-    "wave_fill",
-    "wave_pending",
-    "selection_rect",
-    "track_a",
-    "track_b",
-    "clip",
-    "clip_selected",
-    "clip_muted",
-    "clip_header",
-    "clip_preview",
-    "automation_line",
-    "automation_point",
-    "automation_point_selected",
-    "step_off",
-    "step_on",
-    "step_group",
-    "step_velocity",
-    "meter_back",
-    "meter_rms",
-    "meter_peak",
-    "meter_hot",
-    "meter_clip",
-    "eq_curve",
-    "analyzer_grid",
-    "spectrum_fill",
-    "spectrum_line",
-    "spectrum_peak",
-    "scope_left",
-    "scope_right",
-    "vector_trace",
-    "correlation",
-    "loudness",
-    "particle_young",
-    "particle_old",
-    "session_empty",
-    "session_stopped",
-    "session_queued",
-    "session_playing",
-    "session_queued_stop",
-    "session_recording",
-    "session_progress",
-)
+from adx.theme import qss
+from adx.theme.base import ROLE_NAMES, Metrics, Style, Theme, accent2, color
 
-
-@dataclass(frozen=True, slots=True)
-class Metrics:
-    """Sizes shared by widgets and QML."""
-
-    spacing: int = 6
-    radius: int = 4
-    toolbar_icon: int = 18
-    font_pt: float = 9.5
-    keyboard_width: int = 56
-    ruler_height: int = 22
-    lane_height: int = 84
-
-
-@dataclass(frozen=True, slots=True)
-class Theme:
-    """A complete theme: chrome colours, role colours and metrics."""
-
-    name: str
-    window: str
-    panel: str
-    raised: str
-    border: str
-    text: str
-    text_dim: str
-    accent: str
-    danger: str
-    roles: dict[str, str]
-    metrics: Metrics = field(default_factory=Metrics)
-    #: The editor panel's colours, by engine token kind (engine/format/adx/Tokenize.h)
-    #: and for diagnostics and the playing step (phase_7.md 4.6).
-    syntax: dict[str, str] = field(default_factory=dict)
-
+__all__ = [
+    "DARK",
+    "LIGHT",
+    "ROLE_NAMES",
+    "THEMES",
+    "Metrics",
+    "Style",
+    "Theme",
+    "accent2",
+    "active",
+    "color",
+    "qml_palette",
+    "role_colors",
+    "set_active",
+    "stylesheet",
+]
 
 DARK = Theme(
     name="dark",
+    label="Dark (classic)",
     window="#1b1d21",
     panel="#23262b",
     raised="#2d3137",
@@ -216,6 +140,7 @@ DARK = Theme(
 
 LIGHT = Theme(
     name="light",
+    label="Light (classic)",
     window="#eef0f3",
     panel="#f7f8fa",
     raised="#ffffff",
@@ -315,16 +240,23 @@ LIGHT = Theme(
     },
 )
 
-THEMES: dict[str, Theme] = {DARK.name: DARK, LIGHT.name: LIGHT}
+from adx.theme.palettes import GRAPHITE, NOCTURNE, PAPER, PHOSPHOR  # noqa: E402
+
+THEMES: dict[str, Theme] = {
+    theme.name: theme for theme in (DARK, LIGHT, GRAPHITE, NOCTURNE, PAPER, PHOSPHOR)
+}
+
+_active: list[Theme] = [DARK]
 
 
-def color(text: str) -> QColor:
-    """A QColor from ``#rrggbb`` or ``#rrggbbaa`` (CSS order, not Qt's ``#aarrggbb``)."""
-    if len(text) == 9:
-        result = QColor(text[:7])
-        result.setAlpha(int(text[7:9], 16))
-        return result
-    return QColor(text)
+def active() -> Theme:
+    """The theme the window is showing."""
+    return _active[0]
+
+
+def set_active(theme: Theme) -> None:
+    """Record the theme the window switched to."""
+    _active[0] = theme
 
 
 def role_colors(theme: Theme) -> list[QColor]:
@@ -349,61 +281,4 @@ def qml_palette(theme: Theme) -> dict[str, str]:
 
 def stylesheet(theme: Theme) -> str:
     """The application stylesheet for the Widgets chrome."""
-    m = theme.metrics
-    t = theme
-    box = f"background: {t.raised}; border: 1px solid {t.border}; border-radius: {m.radius}px"
-    rules = [
-        ("QWidget", f"background: {t.window}; color: {t.text}; font-size: {m.font_pt}pt"),
-        ("QMainWindow::separator", f"background: {t.border}; width: 3px; height: 3px"),
-        (
-            "QDockWidget::title",
-            f"background: {t.panel}; padding: 4px 8px; border-bottom: 1px solid {t.border}",
-        ),
-        ("QToolBar", f"background: {t.panel}; border: none; spacing: {m.spacing}px; padding: 3px"),
-        (
-            "QToolButton",
-            "background: transparent; border: 1px solid transparent; "
-            f"border-radius: {m.radius}px; padding: 3px 6px",
-        ),
-        ("QToolButton:hover", f"background: {t.raised}; border-color: {t.border}"),
-        (
-            "QToolButton:checked",
-            f"background: {t.raised}; border-color: {t.accent}; color: {t.accent}",
-        ),
-        ("QToolButton:disabled", f"color: {t.text_dim}"),
-        # Toggles (StepButton: mute, solo, bypass...): a visible box, no padding - at
-        # 3px 6px an "M" was clipped to a "V" - and a filled, coloured "on" state.
-        (
-            'QToolButton[toggle="true"]',
-            f"padding: 0px; border: 1px solid {t.border}; background: {t.raised}; "
-            "font-weight: bold",
-        ),
-        (
-            'QToolButton[toggle="true"]:checked',
-            f"background: {t.accent}; border-color: {t.accent}; color: {t.window}",
-        ),
-        ("QLabel#columnHeader", f"color: {t.text_dim}; font-size: {m.font_pt - 1}pt"),
-        ('QToolButton[kind="mute"]:checked', "background: #e0a040; border-color: #e0a040"),
-        ('QToolButton[kind="solo"]:checked', "background: #5ec27a; border-color: #5ec27a"),
-        ("QComboBox, QSpinBox, QDoubleSpinBox, QLineEdit", f"{box}; padding: 2px 6px"),
-        ("QComboBox:hover, QSpinBox:hover, QDoubleSpinBox:hover", f"border-color: {t.accent}"),
-        ("QMenuBar, QMenu", f"background: {t.panel}"),
-        (
-            "QMenu::item:selected, QMenuBar::item:selected",
-            f"background: {t.raised}; color: {t.accent}",
-        ),
-        ("QStatusBar", f"background: {t.panel}; color: {t.text_dim}"),
-        ("QTreeView", f"background: {t.panel}; border: none"),
-        ("QTreeView::item:selected", f"background: {t.raised}; color: {t.accent}"),
-        (
-            "QHeaderView::section",
-            f"background: {t.panel}; border: none; padding: 3px; color: {t.text_dim}",
-        ),
-        ("QPushButton", f"{box}; padding: 4px 12px"),
-        ("QPushButton:hover", f"border-color: {t.accent}"),
-        (
-            "QLabel#position",
-            f"font-family: Consolas, monospace; font-size: {m.font_pt + 2}pt; color: {t.accent}",
-        ),
-    ]
-    return "\n".join(f"{selector} {{ {body}; }}" for selector, body in rules)
+    return qss.stylesheet(theme)

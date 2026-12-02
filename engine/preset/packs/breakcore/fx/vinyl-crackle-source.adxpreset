@@ -1,0 +1,19 @@
+# phase_18.md: Vinyl Crackle Source.
+[PRESET]
+NAME="Vinyl Crackle Source"
+TYPE=va
+PACK=breakcore
+CATEGORY=FX/Texture
+TAGS=vinyl, crackle
+ROOT_HINT=C3
+
+[PARAMS]
+level=2.15
+osc1.level=0
+osc2.level=0
+noise.level=1
+env.sustain=1
+env.release=0.5
+filter.type=2
+filter.cutoff=3000
+filter.resonance=0.4

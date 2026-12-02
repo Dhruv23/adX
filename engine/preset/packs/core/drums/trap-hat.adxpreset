@@ -1,4 +1,4 @@
-# phase_13.md 4.1: Trap Hat.
+# phase_13.md 4.1: Trap Hat. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="Trap Hat"
 TYPE=drumsynth
@@ -7,9 +7,11 @@ CATEGORY=Drums/Hat
 TAGS=trap, hat, rolls, choke
 
 [PARAMS]
-level=10.95
+level=10.99
 model=2
-decay=0.035
-tone=0.85
+decay=0.1418
+tone=0.6901
 hat.openDecay=0.3
 hat.choke=1
+noise=0.0712
+tune=1.517

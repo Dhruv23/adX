@@ -1,0 +1,7 @@
+# phase_19.md: drift, Memphis and Brazilian phonk: cowbells, growl 808s, Memphis tape, chops.
+[PACK]
+ID=phonk
+NAME="Phonk"
+VERSION=1
+REQUIRES=adx>=0.1, core, stakillaz, classical, breakcore
+LICENCE=CC0-1.0

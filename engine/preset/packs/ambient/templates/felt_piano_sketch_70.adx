@@ -1,0 +1,253 @@
+# phase_17.md 5: felt_piano_sketch_70. A 70 BPM template from the ambient pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 70
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Felt Piano/piano]
+INSTRUMENT=sampler
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM env.attack=0.004
+PARAM env.release=0.4
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_A-1.wav" key=21..22 root=21 vel=0..83 start=27 tune=-8.5 gain=13.726113
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A-1.wav" key=21..22 root=21 vel=84..127 start=84 tune=-9 gain=8.125745
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_B-1.wav" key=23..24 root=23 vel=0..83 gain=16.309017
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B-1.wav" key=23..24 root=23 vel=84..127 start=43 gain=12.915818
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_C#0.wav" key=25..26 root=25 vel=0..83 start=23 tune=3.5 gain=14.0792
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#0.wav" key=25..26 root=25 vel=84..127 start=107 gain=9.440931
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_D#0.wav" key=27..28 root=27 vel=0..83 start=11 tune=6 gain=18.63597
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#0.wav" key=27..28 root=27 vel=84..127 start=119 tune=6 gain=9.555793
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_F0.wav" key=29..30 root=29 vel=0..83 tune=-6 gain=15.514986
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F0.wav" key=29..30 root=29 vel=84..127 start=112 tune=-7 gain=9.333895
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_G0.wav" key=31..32 root=31 vel=0..83 gain=16.623096
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G0.wav" key=31..32 root=31 vel=84..127 start=88 gain=8.855169
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_A0.wav" key=33..34 root=33 vel=0..83 start=49 tune=4 gain=15.442128
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A0.wav" key=33..34 root=33 vel=84..127 start=64 tune=4 gain=9.590246
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_B0.wav" key=35..36 root=35 vel=0..83 start=34 tune=7 gain=15.702747
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B0.wav" key=35..36 root=35 vel=84..127 start=196 tune=7 gain=9.082596
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_C#1.wav" key=37..38 root=37 vel=0..83 start=113 tune=8 gain=12.432254
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#1.wav" key=37..38 root=37 vel=84..127 start=137 tune=7 gain=7.820678
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_D#1.wav" key=39..40 root=39 vel=0..83 start=94 tune=3.5 gain=19.10293
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#1.wav" key=39..40 root=39 vel=84..127 gain=12.927714
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_F1.wav" key=41..42 root=41 vel=0..83 gain=14.624667
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F1.wav" key=41..42 root=41 vel=84..127 start=55 gain=9.56268
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_G1.wav" key=43..44 root=43 vel=0..83 start=39 tune=6 gain=14.426242
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G1.wav" key=43..44 root=43 vel=84..127 start=63 tune=5 gain=9.48909
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_A1.wav" key=45..46 root=45 vel=0..83 start=142 tune=6 gain=16.193995
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A1.wav" key=45..46 root=45 vel=84..127 start=62 tune=4.5 gain=8.154194
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_B1.wav" key=47..48 root=47 vel=0..83 start=97 gain=17.836626
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B1.wav" key=47..48 root=47 vel=84..127 start=45 gain=9.967591
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_C#2.wav" key=49..50 root=49 vel=0..83 start=106 gain=16.524832
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#2.wav" key=49..50 root=49 vel=84..127 start=84 gain=8.492202
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_D#2.wav" key=51..52 root=51 vel=0..83 start=99 tune=-4.5 gain=16.123188
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#2.wav" key=51..52 root=51 vel=84..127 start=186 tune=-5.5 gain=7.043593
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_F2.wav" key=53..54 root=53 vel=0..83 gain=20.45496
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F2.wav" key=53..54 root=53 vel=84..127 start=41 gain=10.636086
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_G2.wav" key=55..56 root=55 vel=0..83 gain=15.716778
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G2.wav" key=55..56 root=55 vel=84..127 start=38 gain=8.320363
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_A2.wav" key=57..58 root=57 vel=0..83 gain=19.889051
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A2.wav" key=57..58 root=57 vel=84..127 start=600 gain=9.877372
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_B2.wav" key=59..60 root=59 vel=0..83 gain=19.24928
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B2.wav" key=59..60 root=59 vel=84..127 start=61 gain=4.615042
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_C#3.wav" key=61..62 root=61 vel=0..83 gain=21.76887
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#3.wav" key=61..62 root=61 vel=84..127 start=7 tune=-3.5 gain=11.311949
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_D#3.wav" key=63..64 root=63 vel=0..83 tune=-5 gain=20.818264
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#3.wav" key=63..64 root=63 vel=84..127 start=5 tune=-6 gain=14.179975
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_F3.wav" key=65..66 root=65 vel=0..83 start=2 gain=16.96074
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F3.wav" key=65..66 root=65 vel=84..127 start=48 tune=-4 gain=6.193389
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_G3.wav" key=67..68 root=67 vel=0..83 gain=15.978057
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G3.wav" key=67..68 root=67 vel=84..127 start=20 tune=-3.5 gain=5.422894
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_A3.wav" key=69..70 root=69 vel=0..83 gain=17.853996
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A3.wav" key=69..70 root=69 vel=84..127 start=35 tune=-4 gain=7.77219
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_B3.wav" key=71..72 root=71 vel=0..83 tune=-7.5 gain=19.395697
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B3.wav" key=71..72 root=71 vel=84..127 start=31 tune=-7.5 gain=10.463143
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_C#4.wav" key=73..74 root=73 vel=0..83 tune=-5 gain=18.09294
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#4.wav" key=73..74 root=73 vel=84..127 start=31 tune=-6.5 gain=10.303608
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_D#4.wav" key=75..76 root=75 vel=0..83 gain=19.498281
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#4.wav" key=75..76 root=75 vel=84..127 start=73 gain=4.601272
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_F4.wav" key=77..78 root=77 vel=0..83 tune=-4 gain=19.559319
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F4.wav" key=77..78 root=77 vel=84..127 start=500 tune=-4 gain=10.510053
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_G4.wav" key=79..80 root=79 vel=0..83 gain=25.206148
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G4.wav" key=79..80 root=79 vel=84..127 start=31 gain=12.096729
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_A4.wav" key=81..82 root=81 vel=0..83 tune=-3.5 gain=22.409119
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A4.wav" key=81..82 root=81 vel=84..127 start=36 gain=7.382234
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_B4.wav" key=83..84 root=83 vel=0..83 tune=-8 gain=21.244158
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B4.wav" key=83..84 root=83 vel=84..127 start=16 tune=-8.5 gain=3.970966
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_C#5.wav" key=85..86 root=85 vel=0..83 tune=-9 gain=21.254305
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#5.wav" key=85..86 root=85 vel=84..127 start=45 tune=-13.5 gain=8.571677
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_D#5.wav" key=87..88 root=87 vel=0..83 tune=-5 gain=21.711327
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#5.wav" key=87..88 root=87 vel=84..127 start=36 tune=-6.5 gain=10.341835
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_F5.wav" key=89..90 root=89 vel=0..83 tune=-13.5 gain=22.093996
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F5.wav" key=89..90 root=89 vel=84..127 start=36 tune=-13.5 gain=7.257663
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_G5.wav" key=91..92 root=91 vel=0..83 tune=-10.5 gain=16.698551
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G5.wav" key=91..92 root=91 vel=84..127 start=30 tune=-10.5 gain=3.659914
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_A5.wav" key=93..94 root=93 vel=0..83 tune=-14 gain=20.195385
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A5.wav" key=93..94 root=93 vel=84..127 start=33 tune=-13.5 gain=11.246929
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_B5.wav" key=95..96 root=95 vel=0..83 start=2 tune=-16 gain=21.167294
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B5.wav" key=95..96 root=95 vel=84..127 start=20 tune=-8.5 gain=10.755345
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_C#6.wav" key=97..98 root=97 vel=0..83 start=5 tune=-11.5 gain=11.679822
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C#6.wav" key=97..98 root=97 vel=84..127 start=30 tune=-11.5 gain=8.270212
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_D#6.wav" key=99..100 root=99 vel=0..83 tune=-27 gain=19.764448
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_D#6.wav" key=99..100 root=99 vel=84..127 start=29 tune=-27 gain=12.580966
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_F6.wav" key=101..102 root=101 vel=0..83 tune=-30.5 gain=18.726492
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_F6.wav" key=101..102 root=101 vel=84..127 start=26 tune=-30.5 gain=13.832113
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_G6.wav" key=103..104 root=103 vel=0..83 tune=-32 gain=17.61827
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_G6.wav" key=103..104 root=103 vel=84..127 start=27 tune=-28.5 gain=11.197131
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_A6.wav" key=105..106 root=105 vel=0..83 start=16 tune=-44 gain=16.143244
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_A6.wav" key=105..106 root=105 vel=84..127 start=25 tune=-38.5 gain=9.86176
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_B6.wav" key=107 root=107 vel=0..83 start=24 gain=10.745283
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_B6.wav" key=107 root=107 vel=84..127 start=28 tune=-43 gain=10.159665
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_C7.wav" key=108..109 root=108 vel=0..83 start=34 gain=13.721507
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl2_rr1_C7.wav" key=108..109 root=108 vel=84..127 start=27 gain=10.355329
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_A-1.wav" key=21..22 root=21 vel=0..127 tune=-3 gain=-8.389517 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_B-1.wav" key=23..24 root=23 vel=0..127 tune=-39 gain=-3.826186 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_C#0.wav" key=25..26 root=25 vel=0..127 tune=11 gain=-3.78047 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_D#0.wav" key=27..28 root=27 vel=0..127 tune=8 gain=-5.347043 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_F0.wav" key=29..30 root=29 vel=0..127 tune=-4 gain=-4.438419 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_G0.wav" key=31..32 root=31 vel=0..127 tune=2 gain=-2.659154 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_A0.wav" key=33..34 root=33 vel=0..127 tune=6 gain=-7.258629 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_B0.wav" key=35..36 root=35 vel=0..127 tune=3 gain=-3.315393 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_C#1.wav" key=37..38 root=37 vel=0..127 tune=8 gain=-4.055729 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_D#1.wav" key=39..40 root=39 vel=0..127 tune=-3 gain=-5.249149 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_F1.wav" key=41..42 root=41 vel=0..127 tune=-11 gain=-0.517805 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_G1.wav" key=43..44 root=43 vel=0..127 tune=-12 gain=-8.845829 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_A1.wav" key=45..46 root=45 vel=0..127 tune=6 gain=-7.976634 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_B1.wav" key=47..48 root=47 vel=0..127 tune=-2 gain=2.058051 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_C#2.wav" key=49..50 root=49 vel=0..127 tune=-2 gain=-1.580702 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_D#2.wav" key=51..52 root=51 vel=0..127 tune=-5 gain=-11.008915 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_F2.wav" key=53..54 root=53 vel=0..127 tune=-8 gain=-1.36793 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_G2.wav" key=55..56 root=55 vel=0..127 tune=-3 gain=-5.564089 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_A2.wav" key=57..58 root=57 vel=0..127 tune=-7 gain=-4.251276 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_B2.wav" key=59..60 root=59 vel=0..127 tune=-5 gain=-4.469175 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_C#3.wav" key=61..62 root=61 vel=0..127 tune=-5 gain=-3.106311 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_D#3.wav" key=63..64 root=63 vel=0..127 tune=-6 gain=-5.98424 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_F3.wav" key=65..66 root=65 vel=0..127 tune=-9 gain=-2.033088 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_G3.wav" key=67..68 root=67 vel=0..127 tune=-3 gain=-8.728796 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_A3.wav" key=69..70 root=69 vel=0..127 tune=-6 gain=0.21349 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_B3.wav" key=71..72 root=71 vel=0..127 tune=-9 gain=-6.610518 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_C#4.wav" key=73..74 root=73 vel=0..127 gain=-5.579862 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_D#4.wav" key=75..76 root=75 vel=0..127 gain=-4.620701 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_F4.wav" key=77..78 root=77 vel=0..127 tune=-43 gain=-3 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_G4.wav" key=79..80 root=79 vel=0..127 tune=-10 gain=-6.168557 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_A4.wav" key=81..82 root=81 vel=0..127 tune=-43 gain=-6.446248 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_B4.wav" key=83..84 root=83 vel=0..127 tune=-11 gain=-8.160571 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_C#5.wav" key=85..86 root=85 vel=0..127 tune=-20 gain=-5.722443 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_D#5.wav" key=87..88 root=87 vel=0..127 tune=-14 gain=-2.062333 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_F5.wav" key=89..90 root=89 vel=0..127 tune=-19 gain=-3.259175 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_G5.wav" key=91..92 root=91 vel=0..127 tune=-19 gain=-8.956888 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_A5.wav" key=93..94 root=93 vel=0..127 tune=-39 gain=-1.179475 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_B5.wav" key=95..96 root=95 vel=0..127 gain=-2.487765 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_C#6.wav" key=97..98 root=97 vel=0..127 tune=-73 gain=-4.211358 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_D#6.wav" key=99..100 root=99 vel=0..127 gain=-2.843893 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_F6.wav" key=101..102 root=101 vel=0..127 start=25 gain=-7.520187 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_G6.wav" key=103..104 root=103 vel=0..127 start=1320 gain=-7.525712 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_A6.wav" key=105..106 root=105 vel=0..127 gain=1.116547 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_B6.wav" key=107 root=107 vel=0..127 gain=-5.831956 trigger=release rtdecay=2
+ZONE "lib://vcsl/Chordophones/Zithers/Upright Piano, Knight/Releases/Player_rel_rr1_C7.wav" key=108..109 root=108 vel=0..127 start=95 gain=-6.134833 trigger=release rtdecay=2
+
+[CHANNEL Felt Piano/felt]
+INSTRUMENT=va
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=0.03162278
+PAN=0
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM filter.type=1
+PARAM filter.cutoff=600
+PARAM env.attack=0.001
+PARAM env.decay=0.04
+PARAM env.sustain=0
+PARAM env.release=0.03
+
+[CHANNEL Tape Hiss Bed/tone]
+INSTRUMENT=va
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=0.39810717
+PAN=0
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM env.attack=2
+PARAM env.sustain=1
+PARAM env.release=3
+PARAM filter.type=1
+PARAM filter.cutoff=3000
+
+[PATTERN Felt Piano 1a]
+LENGTH=8:0:0
+NOTES "Felt Piano/piano"
+  C4 0:0:0 0:1:3720 104
+  G4 0:0:0 0:1:3720 104
+  E4 1:0:0 0:1:3720 104
+  B4 1:0:0 0:1:3720 104
+  D4 2:0:0 0:3:3720 104
+  A4 2:0:0 0:3:3720 104
+  G3 3:0:0 0:3:3720 104
+  D4 3:0:0 0:3:3720 104
+  C4 4:0:0 0:1:3720 104
+  G4 4:0:0 0:1:3720 104
+  E4 5:0:0 0:1:3720 104
+  B4 5:0:0 0:1:3720 104
+  D4 6:0:0 0:3:3720 104
+  A4 6:0:0 0:3:3720 104
+  G3 7:0:0 0:3:3720 104
+  D4 7:0:0 0:3:3720 104
+NOTES "Felt Piano/felt"
+  C4 0:0:0 0:1:3720 104
+  G4 0:0:0 0:1:3720 104
+  E4 1:0:0 0:1:3720 104
+  B4 1:0:0 0:1:3720 104
+  D4 2:0:0 0:3:3720 104
+  A4 2:0:0 0:3:3720 104
+  G3 3:0:0 0:3:3720 104
+  D4 3:0:0 0:3:3720 104
+  C4 4:0:0 0:1:3720 104
+  G4 4:0:0 0:1:3720 104
+  E4 5:0:0 0:1:3720 104
+  B4 5:0:0 0:1:3720 104
+  D4 6:0:0 0:3:3720 104
+  A4 6:0:0 0:3:3720 104
+  G3 7:0:0 0:3:3720 104
+  D4 7:0:0 0:3:3720 104
+
+[PATTERN Tape Hiss Bed 2a]
+LENGTH=8:0:0
+NOTES "Tape Hiss Bed/tone"
+  C3 0:0:0 7:3:3720 104
+
+[PLAYLIST]
+TRACK 1 name="Felt Piano 1a"
+  PATTERN "Felt Piano 1a" 0:0:0
+TRACK 2 name="Tape Hiss Bed 2a"
+  PATTERN "Tape Hiss Bed 2a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Felt Piano"
+  SLOT 1 Filter type=1 cutoff=3000 resonance=0 follow.amount=1
+  SLOT 2 Tape age=0.2 wow.depth=0.1
+  SLOT 3 ParametricEq output=-4.41
+  SEND 1 insert.3 level=0.39810717
+INSERT 3 name="Felt Piano/space"
+  SLOT 4 Hall size=0.8 decay=3
+INSERT 4 name="Tape Hiss Bed"
+  SLOT 5 Tape hiss=0.6 age=0.5 wow.depth=0.1
+  SLOT 6 ParametricEq output=10.6
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.1
+ROUTE insert.4 -> insert.1
+
+[MACRO Felt Piano/Brightness]
+VALUE=0.5
+TARGET insert.2.slot.1.cutoff range=1500..5000 curve=exponential(0.4)

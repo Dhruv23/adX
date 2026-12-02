@@ -1,0 +1,70 @@
+# phase_16.md: Harpsichord English Mute. Mute.
+[PRESET]
+NAME="Harpsichord English Mute"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, mute, sampled
+ROOT_HINT=C#4
+FALLBACK="classical/Harpsichord English (Synth)"
+
+[PARAMS]
+gain=9.29
+env.attack=0.004
+env.release=0.35
+velocity=0
+
+[ZONES]
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_A#0_rr1.wav" key=34..35 root=34 vel=0..127 gain=1.763723 tune=4.5
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_C1_rr1.wav" key=36..37 root=36 vel=0..127 gain=1.832042
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_D1_rr1.wav" key=38..39 root=38 vel=0..127 gain=0.767934
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_E1_rr1.wav" key=40..41 root=40 vel=0..127 start=146 gain=-2.484285
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_F#1_rr1.wav" key=42..43 root=42 vel=0..127 gain=-1
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_G#1_rr1.wav" key=44..45 root=44 vel=0..127 gain=2.157181 tune=4.5
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_A#1_rr1.wav" key=46..48 root=46 vel=0..127 start=44 gain=-4.643962 tune=4.0
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_D2_rr1.wav" key=49..51 root=50 vel=0..127 gain=1
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_E2_rr1.wav" key=52..53 root=52 vel=0..127 gain=1.14802 tune=-6.0
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_F#2_rr1.wav" key=54..55 root=54 vel=0..127 start=94 gain=-3.111599
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_G#2_rr1.wav" key=56..57 root=56 vel=0..127 gain=9.348472 tune=-3.5
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_A#2_rr1.wav" key=58..59 root=58 vel=0..127 gain=-0.41728
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_C3_rr1.wav" key=60..61 root=60 vel=0..127 gain=-2.726479
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_D3_rr1.wav" key=62..63 root=62 vel=0..127 gain=-2.188249
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_E3_rr1.wav" key=64..65 root=64 vel=0..127 gain=1.042084
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_F#3_rr1.wav" key=66..67 root=66 vel=0..127 gain=3
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_G#3_rr1.wav" key=68..69 root=68 vel=0..127 gain=1.961144
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_A#3_rr1.wav" key=70..71 root=70 vel=0..127 gain=-2 tune=-6.5
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_C4_rr1.wav" key=72..73 root=72 vel=0..127 gain=3 tune=-6.0
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_D4_rr1.wav" key=74..75 root=74 vel=0..127 gain=-1.510287 tune=-4.0
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_E4_rr1.wav" key=76..77 root=76 vel=0..127 gain=-0.737975 tune=-6.5
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_F#4_rr1.wav" key=78..79 root=78 vel=0..127 gain=0.148233 tune=-5.0
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_G#4_rr1.wav" key=80..81 root=80 vel=0..127 gain=-0.220671
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_A#4_rr1.wav" key=82..83 root=82 vel=0..127 gain=-1.170932 tune=4.0
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_C5_rr1.wav" key=84..85 root=84 vel=0..127 gain=2 tune=16.0
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_D5_rr1.wav" key=86..87 root=86 vel=0..127 gain=2.73266 tune=-11.0
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Sustains/Lute/ZuckermannKitHarpsi_Lute_Sus_E5_rr1.wav" key=88..89 root=88 vel=0..127 gain=4.462697
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_A#0_rr1.wav" key=34..35 root=34 vel=0..127 gain=-7.090658 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_C1_rr1.wav" key=36..37 root=36 vel=0..127 gain=-4.524784 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_D1_rr1.wav" key=38..39 root=38 vel=0..127 gain=-6.70207 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_E1_rr1.wav" key=40..41 root=40 vel=0..127 gain=-8.904123 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_F#1_rr1.wav" key=42..43 root=42 vel=0..127 gain=-11.072442 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_G#1_rr1.wav" key=44..45 root=44 vel=0..127 gain=-6.487487 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_A#1_rr1.wav" key=46..48 root=46 vel=0..127 gain=-8.941996 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_D2_rr1.wav" key=49..51 root=50 vel=0..127 gain=-8.002517 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_E2_rr1.wav" key=52..53 root=52 vel=0..127 gain=-7.304161 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_G2_rr1.wav" key=54..55 root=55 vel=0..127 gain=-6.645541 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_G#2_rr1.wav" key=56 root=56 vel=0..127 gain=-4.141532 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_A2_rr1.wav" key=57..58 root=57 vel=0..127 gain=-8.679448 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_C3_rr1.wav" key=59..61 root=60 vel=0..127 gain=-12.332802 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_D3_rr1.wav" key=62..63 root=62 vel=0..127 gain=-5.34735 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_E3_rr1.wav" key=64..65 root=64 vel=0..127 gain=-7.282378 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_F#3_rr1.wav" key=66..67 root=66 vel=0..127 gain=-7.393965 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_G#3_rr1.wav" key=68..69 root=68 vel=0..127 gain=-10.717479 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_A#3_rr1.wav" key=70..71 root=70 vel=0..127 gain=-4.627871 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_C4_rr1.wav" key=72..73 root=72 vel=0..127 gain=-5.168406 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_D4_rr1.wav" key=74..75 root=74 vel=0..127 gain=-7.411885 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_E4_rr1.wav" key=76..77 root=76 vel=0..127 gain=-10.483735 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_F#4_rr1.wav" key=78..79 root=78 vel=0..127 gain=-10.225799 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_G#4_rr1.wav" key=80..81 root=80 vel=0..127 gain=-6.079718 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_A#4_rr1.wav" key=82..84 root=82 vel=0..127 gain=-4.501149 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_D5_rr1.wav" key=85..87 root=86 vel=0..127 gain=-10.475509 trigger=release
+ZONE "lib://vcsl/Chordophones/Zithers/Harpsichord, English/Releases/Lute/ZuckermannKitHarpsi_Lute_Rel_E5_rr1.wav" key=88..89 root=88 vel=0..127 gain=-7.232084 trigger=release

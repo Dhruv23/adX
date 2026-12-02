@@ -1,0 +1,21 @@
+# phase_17.md: Tape Strings.
+[RACK]
+NAME="Tape Strings"
+PACK=ambient
+CATEGORY=Strings
+TAGS=strings, tape, soft
+ROOT_HINT=C4
+FALLBACK="classical/Violin Section (Synth)"
+VERSION=1
+
+[LAYER strings]
+PRESET="classical/Violin Section Sustain"
+KEYS=0..127
+
+[CHAIN]
+SLOT Tape age=0.3 wow.depth=0.2
+SLOT ParametricEq output=-8.58
+
+[SEND space]
+LEVEL=-6
+SLOT Hall size=1 decay=6

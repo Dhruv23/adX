@@ -1,0 +1,11 @@
+# phase_16.md: Stage Back. Early reflections for the section's place, into the shared hall.
+[RACK]
+NAME="Stage Back"
+PACK=classical
+CATEGORY=Chain/Space
+TAGS=stage, seating, hall
+VERSION=1
+
+[CHAIN]
+SLOT Convolution ir="../irs/stage-back.wav" gain=0
+SLOT Hall size=0.9 decay=2.4 predelay=25 mix=0.35

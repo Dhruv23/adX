@@ -1,0 +1,40 @@
+# phase_17.md: Felt Piano. The hammer's felt thump is a short filtered noise; velocity brightens through the follower.
+[RACK]
+NAME="Felt Piano"
+PACK=ambient
+CATEGORY=Keys/Piano
+TAGS=piano, felt, soft
+ROOT_HINT=C4
+FALLBACK="classical/Upright Knight (Synth)"
+VERSION=1
+
+[LAYER piano]
+PRESET="classical/Upright Knight"
+KEYS=0..127
+
+[LAYER felt]
+TYPE=va
+KEYS=0..127
+GAIN=-30
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM filter.type=1
+PARAM filter.cutoff=600
+PARAM env.attack=0.001
+PARAM env.decay=0.04
+PARAM env.sustain=0
+PARAM env.release=0.03
+
+[CHAIN]
+SLOT Filter type=1 cutoff=3000 resonance=0 follow.amount=1
+SLOT Tape age=0.2 wow.depth=0.1
+SLOT ParametricEq output=-4.41
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.8 decay=3
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET chain.1.cutoff range=1500..5000 curve=exponential(0.4)

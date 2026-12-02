@@ -1,0 +1,34 @@
+# phase_16.md: Marching Snare. Sustain.
+[PRESET]
+NAME="Marching Snare"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Snare
+TAGS=band, sustain, sampled
+ROOT_HINT=C4
+FALLBACK="classical/Marching Snare (Synth)"
+
+[PARAMS]
+gain=12.00
+env.attack=0.004
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_ppp_rr1.wav" key=60 root=60 vel=0..42 start=908 gain=26.99 rr=1:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_ppp_rr2.wav" key=60 root=60 vel=0..42 start=846 gain=28.05 rr=1:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_ppp_rr3.wav" key=60 root=60 vel=0..42 start=1393 gain=37.35 rr=1:2
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_pp_rr1.wav" key=60 root=60 vel=43..65 start=885 gain=27.51 rr=2:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_pp_rr2.wav" key=60 root=60 vel=43..65 start=727 gain=31.02 rr=2:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_p_rr1.wav" key=60 root=60 vel=66..83 start=274 gain=24.52 rr=3:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_p_rr2.wav" key=60 root=60 vel=66..83 start=437 gain=26.08 rr=3:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_p_rr3.wav" key=60 root=60 vel=66..83 start=154 gain=25.80 rr=3:2
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_p_rr4.wav" key=60 root=60 vel=66..83 start=782 gain=25.83 rr=3:3
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_mp_rr1.wav" key=60 root=60 vel=0..127 start=598 gain=17.36 xfout=91..107
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_f_rr1.wav" key=60 root=60 vel=100..113 start=1433 gain=9.04 rr=4:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_f_rr2.wav" key=60 root=60 vel=100..113 start=996 gain=12.52 rr=4:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_fff_rr1.wav" key=60 root=60 vel=0..127 gain=6.63 xfin=106..122
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_click_rr1.wav" key=61 root=61 vel=0..127 start=986 gain=21.38 rr=5:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_click_rr2.wav" key=61 root=61 vel=0..127 start=859 gain=16.12 rr=5:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_rimshot_f_rr1.wav" key=62 root=62 vel=0..127 start=873 gain=21.96 xfout=75..91
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Legacy Snares/drum3_marching/snare3_rimshot_ff_rr1.wav" key=62 root=62 vel=0..127 start=515 gain=15.82 xfin=76..92

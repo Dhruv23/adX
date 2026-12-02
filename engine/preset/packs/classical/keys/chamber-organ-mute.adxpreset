@@ -1,0 +1,37 @@
+# phase_16.md: Chamber Organ Mute. Mute.
+[PRESET]
+NAME="Chamber Organ Mute"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Organ
+TAGS=keys, mute, sampled
+ROOT_HINT=F4
+FALLBACK="classical/Chamber Organ (Synth)"
+
+[PARAMS]
+gain=3.14
+env.attack=0.001
+env.release=0.7
+
+[ZONES]
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_122_rr1.wav" key=36..37 root=36 vel=0..127 gain=12 tune=8.0
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_125_rr1.wav" key=38..40 root=39 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_128_rr1.wav" key=41..43 root=42 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_131_rr1.wav" key=44..46 root=45 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_134_rr1.wav" key=47..49 root=48 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_137_rr1.wav" key=50..52 root=51 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_140_rr1.wav" key=53..55 root=54 vel=0..127 gain=12 tune=-4.5
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_143_rr1.wav" key=56..58 root=57 vel=0..127 gain=12 tune=-4.0
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_146_rr1.wav" key=59..61 root=60 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_149_rr1.wav" key=62..64 root=63 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_152_rr1.wav" key=65..67 root=66 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_155_rr1.wav" key=68..70 root=69 vel=0..127 gain=12 tune=3.5
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_158_rr1.wav" key=71..73 root=72 vel=0..127 gain=12 tune=3.5
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_161_rr1.wav" key=74..76 root=75 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_164_rr1.wav" key=77..79 root=78 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_167_rr1.wav" key=80..82 root=81 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_170_rr1.wav" key=83..85 root=84 vel=0..127 gain=12 tune=3.5
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_173_rr1.wav" key=86..88 root=87 vel=0..127 gain=12 tune=8.0
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_176_rr1.wav" key=89..91 root=90 vel=0..127 gain=12 tune=4.0
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_179_rr1.wav" key=92..94 root=93 vel=0..127 gain=12
+ZONE "lib://vsco2ce/Keys/Organ/Quiet/NT5_Man3Quiet_182_rr1.wav" key=95..96 root=96 vel=0..127 gain=12

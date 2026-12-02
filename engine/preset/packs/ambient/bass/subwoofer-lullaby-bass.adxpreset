@@ -1,0 +1,21 @@
+# phase_17.md: Subwoofer Lullaby Bass.
+[PRESET]
+NAME="Subwoofer Lullaby Bass"
+TYPE=va
+PACK=ambient
+CATEGORY=Bass/Sub
+TAGS=sub, soft, lullaby
+ROOT_HINT=C2
+
+[PARAMS]
+level=-0.71
+osc1.wave=0
+osc2.wave=3
+osc2.octave=-1
+osc2.fine=0
+osc2.level=0.5
+filter.type=1
+filter.cutoff=300
+env.attack=0.3
+env.sustain=1
+env.release=1.5

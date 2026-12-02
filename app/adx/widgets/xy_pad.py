@@ -7,7 +7,7 @@ from PySide6.QtCore import QPointF, Qt, Signal
 from PySide6.QtGui import QColor, QMouseEvent, QPainter, QPaintEvent
 from PySide6.QtWidgets import QWidget
 
-from adx.theme.tokens import DARK, Theme
+from adx.theme.tokens import Theme, active
 
 
 class XYPad(QWidget):
@@ -20,8 +20,13 @@ class XYPad(QWidget):
         super().__init__(parent)
         self._x, self._y = x, y
         self._dragging = False
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self.setMinimumSize(90, 90)
+
+    def set_theme(self, theme: Theme) -> None:
+        """Recolour."""
+        self._theme = theme
+        self.update()
 
     @property
     def position(self) -> tuple[float, float]:

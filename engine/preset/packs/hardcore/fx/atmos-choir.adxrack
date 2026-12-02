@@ -1,0 +1,26 @@
+# phase_15.md: Atmos Choir.
+[RACK]
+NAME="Atmos Choir"
+PACK=hardcore
+CATEGORY=Choir/Vocal
+TAGS=choir, breakdown, atmos
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER choir]
+TYPE=additive
+KEYS=0..127
+GAIN=-9.38
+PARAM formant.vowelA=0
+PARAM formant.vowelB=0
+PARAM formant.amount=0.9
+PARAM env.attack=0.6
+PARAM env.sustain=1
+PARAM env.release=2
+
+[CHAIN]
+SLOT Ensemble voices=6 mode=2 rate=0.3 depth=0.6
+
+[SEND space]
+LEVEL=-4
+SLOT Hall size=1 decay=8

@@ -1,0 +1,14 @@
+# phase_16.md: Orchestral FX Perc (Synth). One kit of the one-shots; castanets are the short clap fallback (gap). The fallback.
+[PRESET]
+NAME="Orchestral FX Perc (Synth)"
+TYPE=drumsynth
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=5.48
+model=3
+decay=0.05
+tone=0.9

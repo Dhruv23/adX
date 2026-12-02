@@ -1,0 +1,25 @@
+# phase_16.md: Bassoon (Synth). The fallback.
+[PRESET]
+NAME="Bassoon (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, synthesized
+ROOT_HINT=G3
+
+[PARAMS]
+level=-1.70
+model=3
+tube.kind=2
+breath.pressure=0.85
+breath.noise=0.05
+reed.stiffness=0.45
+jet.ratio=0.32
+env.attack=0.04
+env.sustain=1
+env.release=0.15
+lfo1.rate=5
+lfo1.delay=0.4
+mod.1.source=3
+mod.1.dest=1
+mod.1.amount=0.002

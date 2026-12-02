@@ -1,0 +1,28 @@
+# phase_15.md: Frenchcore Bass.
+[RACK]
+NAME="Frenchcore Bass"
+PACK=hardcore
+CATEGORY=Bass/Synth
+TAGS=frenchcore, distorted
+TEMPO_HINT=198
+ROOT_HINT=F1
+VERSION=1
+
+[LAYER tail]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM pitchEnv.amount=18
+PARAM pitchEnv.time=0.03
+PARAM env.attack=0.001
+PARAM env.decay=0.3
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHAIN]
+SLOT Shaper drive=12 knot2=-0.9 knot6=0.9
+SLOT Clipper mode=1 drive=8
+SLOT ParametricEq output=-7.76

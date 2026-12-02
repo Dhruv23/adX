@@ -162,6 +162,11 @@ TEST_CASE("golden_pack_racks", "[render][golden][preset]") {
         if (entry.path().extension() != ".adxrack") {
             continue;
         }
+        // A voice stack renders silence without a voicebank (phase_19.md 7): its
+        // goldens are the voicebank-tagged tests', never CI's.
+        if (entry.path().parent_path().filename() == "stacks") {
+            continue;
+        }
         INFO(entry.path().string());
         const RackRender rendered = render(entry.path(), library);
         if (rendered.hash.empty()) {
@@ -251,4 +256,219 @@ TEST_CASE("pack_core_cpu", "[preset][perf]") {
     const double share = adx::tests::deadlineSlackAllowed() ? 0.20 : 0.10;
     CHECK(perBlock < share * budget);
 #endif
+}
+
+// --- the packs of Phases 14-19 (phase_14.md 6 .. phase_19.md 7) --------------------------
+
+namespace {
+
+/// A rack and what it plays: each step's chord (empty is a rest), one step long.
+struct Part {
+    fs::path rack;
+    std::vector<std::vector<std::uint8_t>> steps;
+    std::int64_t step{960};
+};
+
+/// Several racks in one project, each looping its steps, rendered on one thread.
+RackRender renderParts(const std::vector<Part>& parts, const adx::preset::PresetLibrary& library,
+                       std::uint64_t frames, int bpm) {
+    adx::project::Project project;
+    adx::project::CommandStack stack;
+    adx::format::DiagnosticList diagnostics;
+    adx::format::load("[PROJECT]\nADX_VERSION=2\n\n[TEMPO]\n0:0:0 " + std::to_string(bpm) +
+                          "\n\n[MIXER]\nINSERT 1 name=\"Master\"\n",
+                      project, stack, diagnostics);
+    const auto ticks = static_cast<std::int64_t>(frames * static_cast<std::uint64_t>(bpm) * 3840 /
+                                                 (std::uint64_t{48000} * 60));
+    adx::project::Pattern prototype;
+    prototype.name = "Parts";
+    prototype.length = adx::core::Ticks{ticks + 3840};
+    auto pattern = std::make_unique<adx::project::AddPattern>(prototype);
+    const adx::project::AddPattern* patternRaw = pattern.get();
+    stack.execute(std::move(pattern), project);
+    for (const Part& part : parts) {
+        adx::project::Rack rack;
+        REQUIRE(adx::preset::loadRack(part.rack, rack, diagnostics));
+        adx::preset::resolveRackPresets(rack, library, diagnostics);
+        adx::preset::anchorRackPaths(rack, part.rack.parent_path());
+        auto insert = std::make_unique<adx::project::InsertRack>(std::move(rack));
+        const adx::project::InsertRack* raw = insert.get();
+        stack.execute(std::move(insert), project);
+        for (const adx::core::ChannelId channel : raw->channels()) {
+            std::vector<adx::project::Note> notes;
+            for (std::int64_t n = 0; n * part.step < ticks; ++n) {
+                const auto& chord = part.steps[static_cast<std::size_t>(n) % part.steps.size()];
+                for (const std::uint8_t key : chord) {
+                    adx::project::Note note;
+                    note.start = adx::core::Ticks{n * part.step};
+                    note.length = adx::core::Ticks{part.step * 7 / 8};
+                    note.pitch = key;
+                    note.velocity = 110;
+                    notes.push_back(note);
+                }
+            }
+            stack.execute(std::make_unique<adx::project::AddNotes>(
+                              patternRaw->created(), channel, std::move(notes),
+                              std::vector<adx::project::NoteExtrasAt>{}),
+                          project);
+        }
+    }
+    adx::project::PlaylistTrack row;
+    row.name = "Parts";
+    auto track = std::make_unique<adx::project::AddPlaylistTrack>(row);
+    const adx::project::AddPlaylistTrack* trackRaw = track.get();
+    stack.execute(std::move(track), project);
+    adx::project::PlaylistItem item;
+    item.content = adx::project::PatternRef{.pattern = patternRaw->created()};
+    stack.execute(std::make_unique<adx::project::AddPlaylistItem>(trackRaw->created(), item),
+                  project);
+    adx::render::OfflineRenderOptions options;
+    options.frames = frames;
+    options.renderWorkers = 0;
+    adx::render::RenderStats stats;
+    const auto began = std::chrono::steady_clock::now();
+    const std::vector<float> out = adx::render::renderOffline(project, options, stats);
+    const std::chrono::duration<double> took = std::chrono::steady_clock::now() - began;
+    CHECK(std::ranges::any_of(out, [](float s) { return s != 0.0F; }));
+    return RackRender{.hash = adx::render::hashSamples(out).hex(),
+                      .violations = stats.violations,
+                      .seconds = took.count()};
+}
+
+/// The share of a 256-frame block `parts` take, rendered `seconds` on one thread.
+[[maybe_unused]] double blockShare(const std::vector<Part>& parts, int bpm, double seconds = 20.0) {
+    const EmptyStore store;
+    const fs::path packs = adx::preset::packsDirectory(adx::tests::repoRoot());
+    adx::format::DiagnosticList diagnostics;
+    adx::preset::PresetLibrary library;
+    library.scan(packs, diagnostics);
+    const auto frames = static_cast<std::uint64_t>(48000.0 * seconds);
+    const RackRender rendered = renderParts(parts, library, frames, bpm);
+    CHECK(rendered.violations == 0);
+    const double perBlock = rendered.seconds / (static_cast<double>(frames) / 256.0);
+    return perBlock / (256.0 / 48000.0);
+}
+
+[[maybe_unused]] fs::path packRack(const char* relative) {
+    return adx::preset::packsDirectory(adx::tests::repoRoot()) / relative;
+}
+
+[[maybe_unused]] double ciRoom(double share) {
+    // A shared CI runner gets twice the room (pack_core_cpu's reasoning).
+    return adx::tests::deadlineSlackAllowed() ? share * 2.0 : share;
+}
+
+} // namespace
+
+// NOLINTBEGIN(modernize-use-designated-initializers) - each part reads as a row.
+TEST_CASE("pack_hyperpop_cpu", "[preset][perf]") {
+    // phase_14.md 6: Hyper Saw, an 8-note chord: 8 unison x 2 oscillators x 8 notes, 128
+    // oscillators, under 20 % of a 256-frame block.
+#ifndef NDEBUG
+    SUCCEED("timed in Release and RelWithDebInfo only");
+#else
+    const double share = blockShare(
+        {{packRack("hyperpop/leads/hyper-saw.adxrack"), {{48, 52, 55, 59, 60, 64, 67, 71}}, 3840}},
+        160);
+    INFO("share " << share);
+    CHECK(share < ciRoom(0.20));
+#endif
+}
+
+TEST_CASE("pack_hardcore_cpu", "[preset][perf]") {
+    // phase_15.md 6: the live Euphoric Lead (3 layers x 8 unison x 2 oscillators) and the
+    // Raw Kick rack together, under 30 % of a block.
+#ifndef NDEBUG
+    SUCCEED("timed in Release and RelWithDebInfo only");
+#else
+    const double share = blockShare(
+        {{packRack("hardcore/leads/euphoric-lead.adxrack"), {{65}, {68}, {70}, {72}}, 960},
+         {packRack("hardcore/kicks/raw-kick.adxrack"), {{29}}, 960}},
+        157);
+    INFO("share " << share);
+    CHECK(share < ciRoom(0.30));
+#endif
+}
+
+TEST_CASE("pack_ambient_cpu", "[preset][perf]") {
+    // phase_17.md 6: the pan echo's four-note chords over the granular cloud, under 25 %
+    // of a block (the long halls are sized once; the cloud's density is capped).
+#ifndef NDEBUG
+    SUCCEED("timed in Release and RelWithDebInfo only");
+#else
+    const double share =
+        blockShare({{packRack("ambient/keys/aria-pan-echo.adxrack"), {{62, 66, 69, 73}}, 1920},
+                    {packRack("ambient/fx/granular-cloud.adxrack"), {{50, 57}}, 15360}},
+                   96);
+    INFO("share " << share);
+    CHECK(share < ciRoom(0.25));
+#endif
+}
+
+TEST_CASE("pack_breakcore_cpu", "[preset][perf]") {
+    // phase_18.md 6: a break chopped in 32nds at 180 BPM with the reese under it, under
+    // 15 % of a block.
+#ifndef NDEBUG
+    SUCCEED("timed in Release and RelWithDebInfo only");
+#else
+    std::vector<std::vector<std::uint8_t>> chops;
+    chops.reserve(16);
+    for (int i = 0; i < 16; ++i) {
+        chops.push_back({static_cast<std::uint8_t>(48 + ((i * 5) % 16))});
+    }
+    const double share =
+        blockShare({{packRack("breakcore/breaks/think-funky.adxrack"), chops, 480},
+                    {packRack("breakcore/bass/reese-classic.adxrack"), {{36}}, 3840}},
+                   180);
+    INFO("share " << share);
+    CHECK(share < ciRoom(0.15));
+#endif
+}
+
+TEST_CASE("pack_phonk_cpu", "[preset][perf]") {
+    // phase_19.md 7: the wide cowbell melody over the growl 808 and the kit, under 15 %.
+#ifndef NDEBUG
+    SUCCEED("timed in Release and RelWithDebInfo only");
+#else
+    const double share = blockShare(
+        {{packRack("phonk/drums/drift-cowbell-wide.adxrack"), {{72}, {75}, {79}, {75}}, 960},
+         {packRack("phonk/bass/phonk-808-growl.adxrack"), {{36}, {}, {39}, {}}, 1920},
+         {packRack("phonk/kits/phonk-kit.adxrack"), {{36}, {42}, {38}, {42}}, 960}},
+        150);
+    INFO("share " << share);
+    CHECK(share < ciRoom(0.15));
+#endif
+}
+// NOLINTEND(modernize-use-designated-initializers)
+
+TEST_CASE("packs_no_alloc", "[preset][rt][.slow]") {
+    // Each Phase 14-19 pack's racks, 10 s each under the allocator hook (each phase's
+    // pack_<id>_no_alloc). Voice stacks render silence without a bank and are left to the
+    // voicebank-tagged tests.
+    if (!adx::rt::allocGuardCompiledIn()) {
+        SUCCEED("allocator hook not compiled in (Release)");
+        return;
+    }
+    const EmptyStore store;
+    const fs::path packs = adx::preset::packsDirectory(adx::tests::repoRoot());
+    adx::format::DiagnosticList diagnostics;
+    adx::preset::PresetLibrary library;
+    library.scan(packs, diagnostics);
+    std::size_t racks = 0;
+    for (const char* pack :
+         {"hyperpop", "hardcore", "classical", "ambient", "breakcore", "phonk"}) {
+        if (!fs::is_directory(packs / pack)) {
+            continue;
+        }
+        for (const auto& entry : fs::recursive_directory_iterator(packs / pack)) {
+            if (entry.path().extension() != ".adxrack") {
+                continue;
+            }
+            INFO(entry.path().string());
+            const RackRender rendered = render(entry.path(), library, std::uint64_t{48000} * 10);
+            CHECK(rendered.violations == 0);
+            racks += rendered.hash.empty() ? 0 : 1;
+        }
+    }
+    CHECK(racks >= 150);
 }

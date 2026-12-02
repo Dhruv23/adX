@@ -1,0 +1,12 @@
+# phase_18.md: Break Fallback. What the Slices presets play where their renders are missing: a General MIDI kit.
+[PRESET]
+NAME="Break Fallback"
+TYPE=drumsynth
+PACK=breakcore
+CATEGORY=Drums/Kit
+TAGS=kit, fallback
+ROOT_HINT=C3
+
+[PARAMS]
+level=5.31
+model=5

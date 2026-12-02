@@ -1,0 +1,22 @@
+# phase_14.md: Crushed Snare.
+[RACK]
+NAME="Crushed Snare"
+PACK=hyperpop
+CATEGORY=Drums/Snare
+TAGS=snare, crushed, distorted
+ROOT_HINT=D2
+VERSION=1
+
+[LAYER snare]
+PRESET="core/909 Snare"
+KEYS=0..127
+
+[LAYER clap]
+PRESET="core/808 Clap"
+KEYS=0..127
+GAIN=-4
+
+[CHAIN]
+SLOT Clipper mode=1 drive=12 ceiling=-1
+SLOT Bitcrush bits=10 rate=22050
+SLOT ParametricEq output=-3.57

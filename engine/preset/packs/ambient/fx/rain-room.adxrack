@@ -1,0 +1,29 @@
+# phase_17.md: Rain Room.
+[RACK]
+NAME="Rain Room"
+PACK=ambient
+CATEGORY=FX/Texture
+TAGS=rain, room, noise
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER noise]
+TYPE=va
+KEYS=0..127
+GAIN=5.11
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM env.attack=2
+PARAM env.sustain=1
+PARAM env.release=3
+PARAM filter.type=1
+PARAM filter.cutoff=5000
+
+[CHAIN]
+SLOT Filter type=3 cutoff=800
+SLOT VolumeShaper length=0 shape=3 depth=0.4
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.6 decay=2

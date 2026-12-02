@@ -1,0 +1,47 @@
+# phase_14.md: Gliding 808.
+[RACK]
+NAME="Gliding 808"
+PACK=hyperpop
+CATEGORY=Bass/808
+TAGS=808, glide, legato
+TEMPO_HINT=160
+ROOT_HINT=G1
+VERSION=1
+
+[LAYER 808]
+PRESET="core/808 Long Glide"
+KEYS=0..127
+PARAM glide=0.14
+PARAM voice.mode=2
+PARAM pitchEnv.amount=12
+PARAM pitchEnv.time=0.03
+
+[LAYER body]
+TYPE=va
+KEYS=0..127
+GAIN=-12
+PARAM osc1.wave=1
+PARAM osc2.level=0
+PARAM filter.type=1
+PARAM filter.cutoff=1000
+PARAM env.attack=0.002
+PARAM env.decay=1.2
+PARAM env.sustain=0.6
+PARAM env.release=0.2
+PARAM voice.mode=2
+PARAM glide=0.14
+
+[CHAIN]
+SLOT Overdrive drive=24 tone=4000 tightness=30 mode=1 level=-18
+SLOT Clipper mode=1 drive=6 ceiling=-1
+SLOT ParametricEq band1.type=4 band1.freq=25
+SLOT ParametricEq output=4.20
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=10..40
+
+[MACRO Glide]
+VALUE=0.5
+TARGET layer.808.glide range=0.02..0.3
+TARGET layer.body.glide range=0.02..0.3

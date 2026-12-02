@@ -1,0 +1,16 @@
+# phase_19.md: Phonk Hat Roll. Play it with core's trap_hats_rolls pattern.
+[RACK]
+NAME="Phonk Hat Roll"
+PACK=phonk
+CATEGORY=Drums/Hat
+TAGS=hat, roll, trap
+ROOT_HINT=F#2
+VERSION=1
+
+[LAYER hat]
+PRESET="core/Trap Hat"
+KEYS=0..127
+
+[CHAIN]
+SLOT Saturation model=1 drive=4
+SLOT ParametricEq output=-2.05

@@ -1,0 +1,31 @@
+# phase_16.md: Tenor Recorder Vibrato. Vibrato.
+[PRESET]
+NAME="Tenor Recorder Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, vibrato, sampled
+ROOT_HINT=B4
+FALLBACK="classical/Tenor Recorder (Synth)"
+
+[PARAMS]
+gain=-0.94
+env.attack=0.004
+env.release=0.3
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_C3_rr1_Main.wav" key=60..61 root=60 vel=0..127 start=2165 gain=11.812789
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_D3_rr1_Main.wav" key=62..63 root=62 vel=0..127 start=1103 gain=8.312453
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_E3_rr1_Main.wav" key=64..65 root=64 vel=0..127 start=924 tune=-3.5 gain=16.132347
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_F#3_rr1_Main.wav" key=66 root=66 vel=0..127 start=161 gain=13.094486
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_G3_rr1_Main.wav" key=67..68 root=67 vel=0..127 start=469 tune=-6.0 gain=7.234425
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_A3_rr1_Main.wav" key=69..70 root=69 vel=0..127 start=575 gain=9.945456 tune=-4.0
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_B3_rr1_Main.wav" key=71 root=71 vel=0..127 start=389 tune=-3.5 gain=9.986942
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_C4_rr1_Main.wav" key=72..73 root=72 vel=0..127 start=426 gain=10.955048
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_D4_rr1_Main.wav" key=74..75 root=74 vel=0..127 start=277 tune=3.5 gain=6.541167
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_E4_rr1_Main.wav" key=76..77 root=76 vel=0..127 start=601 tune=3.5 gain=16.241358
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_F#4_rr1_Main.wav" key=78 root=78 vel=0..127 start=447 gain=12.651877
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_G4_rr1_Main.wav" key=79..80 root=79 vel=0..127 start=260 gain=11.822791
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_A4_rr1_Main.wav" key=81..82 root=81 vel=0..127 start=387 gain=4.408735 tune=-4.5
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Baroque Tenor Recorder/SusVib/TenRecorder_SusVib_B4_rr1_Main.wav" key=83..86 root=83 vel=0..127 start=630 gain=13.278322

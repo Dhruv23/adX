@@ -1,0 +1,18 @@
+# phase_19.md: Drift Lead Screech.
+[RACK]
+NAME="Drift Lead Screech"
+PACK=phonk
+CATEGORY=Lead
+TAGS=screech, drift, trashwave
+TEMPO_HINT=150
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER lead]
+PRESET="stakillaz/Screech Lead"
+KEYS=0..127
+
+[CHAIN]
+SLOT Clipper mode=1 drive=8
+SLOT OTT depth=0.4
+SLOT ParametricEq output=-3.72

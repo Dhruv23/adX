@@ -1,0 +1,25 @@
+# phase_16.md: Alto Flute (Synth). Iowa MIS is not fetched yet (STATE.md P16-1): synthesized. Known weak until a CC0 recording appears.
+[PRESET]
+NAME="Alto Flute (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, synthesized, known weak
+ROOT_HINT=C#5
+
+[PARAMS]
+level=-7.15
+model=3
+tube.kind=0
+breath.pressure=0.95
+breath.noise=0.14
+reed.stiffness=0.5
+jet.ratio=0.32
+env.attack=0.04
+env.sustain=1
+env.release=0.15
+lfo1.rate=5
+lfo1.delay=0.4
+mod.1.source=3
+mod.1.dest=1
+mod.1.amount=0.002

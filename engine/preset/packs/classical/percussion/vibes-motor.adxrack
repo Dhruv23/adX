@@ -1,0 +1,17 @@
+# phase_16.md: Vibes Motor.
+[RACK]
+NAME="Vibes Motor"
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=vibraphone, tremolo, jazz
+ROOT_HINT=C4
+FALLBACK="classical/Vibes Jazz (Synth)"
+VERSION=1
+
+[LAYER vibes]
+PRESET="classical/Vibes Jazz"
+KEYS=0..127
+GAIN=4.17
+
+[CHAIN]
+SLOT Tremolo rate=5 depth=0.4 stereo=0.3

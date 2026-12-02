@@ -9,7 +9,7 @@ FALLBACK="core/Shaker"
 PACK=core
 
 [PARAMS]
-gain=-3.85
+gain=-3.17
 env.attack=0.004
 env.release=10
 

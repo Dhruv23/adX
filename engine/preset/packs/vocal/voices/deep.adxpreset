@@ -1,0 +1,17 @@
+# phase_19.md: Deep. Tuned for Kasane Teto; other banks may want gender or breathiness moved.
+[PRESET]
+NAME="Deep"
+TYPE=voice
+PACK=vocal
+CATEGORY=Choir/Vocal
+TAGS=voice, utau, deep
+ROOT_HINT=C4
+
+[PARAMS]
+level=-7.06
+gender=35
+breathiness=45
+peakCompression=86
+vibrato.depth=25
+vibrato.rate=5.5
+vibrato.delay=0.3

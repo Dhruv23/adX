@@ -1,0 +1,10 @@
+# phase_16.md: Studio Room. An effect-only rack.
+[RACK]
+NAME="Studio Room"
+PACK=classical
+CATEGORY=Chain/Space
+TAGS=room, studio
+VERSION=1
+
+[CHAIN]
+SLOT Convolution ir="../irs/room-small.wav" gain=0

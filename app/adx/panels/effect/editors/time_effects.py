@@ -9,7 +9,7 @@ from PySide6.QtWidgets import QWidget
 
 from adx.panels.effect.generic_editor import slot_target
 from adx.session import Session
-from adx.theme.tokens import DARK
+from adx.theme.tokens import active
 
 
 class DelayTaps(QWidget):
@@ -29,7 +29,7 @@ class DelayTaps(QWidget):
 
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
-        painter.fillRect(self.rect(), QColor(DARK.raised))
+        painter.fillRect(self.rect(), QColor(active().raised))
         time_ms = max(1.0, self.values.get("timeMs", 375.0))
         feedback = max(0.0, min(0.99, self.values.get("feedback", 0.4)))
         span_ms = 2000.0
@@ -37,10 +37,10 @@ class DelayTaps(QWidget):
         while at <= span_ms and level > 0.01:
             x = at / span_ms * self.width()
             height = level * (self.height() - 16)
-            painter.fillRect(QRectF(x, self.height() - height, 4, height), QColor(DARK.accent))
+            painter.fillRect(QRectF(x, self.height() - height, 4, height), QColor(active().accent))
             at += time_ms
             level *= feedback
-        painter.setPen(QColor(DARK.text_dim))
+        painter.setPen(QColor(active().text_dim))
         painter.drawText(
             QRectF(4, 2, 200, 14),
             Qt.AlignmentFlag.AlignLeft,
@@ -66,10 +66,10 @@ class ReverbDecay(QWidget):
 
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
-        painter.fillRect(self.rect(), QColor(DARK.raised))
+        painter.fillRect(self.rect(), QColor(active().raised))
         room = max(0.05, self.values.get("room", 0.5))
         damp = max(0.0, min(1.0, self.values.get("damp", 0.5)))
-        color = QColor(DARK.accent)
+        color = QColor(active().accent)
         color.setAlpha(int(255 * (1.0 - 0.6 * damp)))
         columns = max(1, self.width() // 3)
         for column in range(columns):

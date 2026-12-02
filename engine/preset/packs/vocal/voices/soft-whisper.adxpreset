@@ -1,0 +1,18 @@
+# phase_19.md: Soft Whisper. Tuned for Kasane Teto; other banks may want gender or breathiness moved.
+[PRESET]
+NAME="Soft Whisper"
+TYPE=voice
+PACK=vocal
+CATEGORY=Choir/Vocal
+TAGS=voice, utau, soft, whisper
+ROOT_HINT=C4
+
+[PARAMS]
+level=-8.39
+gender=0
+breathiness=90
+peakCompression=70
+vibrato.depth=25
+vibrato.rate=5.5
+vibrato.delay=0.3
+velocity=0.4

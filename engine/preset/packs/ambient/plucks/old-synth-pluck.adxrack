@@ -1,0 +1,25 @@
+# phase_17.md: Old Synth Pluck.
+[RACK]
+NAME="Old Synth Pluck"
+PACK=ambient
+CATEGORY=Pluck
+TAGS=old synth, pluck, tape
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER pluck]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=2
+PARAM osc2.level=0
+PARAM filter.type=0
+PARAM filter.cutoff=700
+PARAM filter.envAmount=4
+PARAM filterEnv.decay=0.2
+PARAM filterEnv.sustain=0
+PARAM env.decay=0.3
+PARAM env.sustain=0
+
+[CHAIN]
+SLOT Tape wow.depth=0.4 flutter.depth=0.15 age=0.3
+SLOT ParametricEq output=-5.81

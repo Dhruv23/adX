@@ -1,0 +1,12 @@
+# phase_14.md: Glitch Vocal. An effect-only rack.
+[RACK]
+NAME="Glitch Vocal"
+PACK=hyperpop
+CATEGORY=Chain/Vocal
+TAGS=vocal, glitch, stutter
+VERSION=1
+
+[CHAIN]
+SLOT GrossBeat pattern=3 length=1 depth=1
+SLOT Bitcrush bits=8 rate=16000
+SLOT Delay sync=1 feedback=0.4 mix=0.3

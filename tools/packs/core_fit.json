@@ -1,0 +1,179 @@
+{
+  "808 Clap": {
+    "decay": 0.6869,
+    "noise": 0.0773,
+    "tone": 0.1556
+  },
+  "808 Clave": {
+    "decay": 0.0247,
+    "tone": 0.0536,
+    "tune": -0.5788
+  },
+  "808 Clean": {
+    "env.decay": 1.0087,
+    "filter.drive": 0.0211,
+    "osc2.level": 0.0295,
+    "pitchEnv.amount": 9.564,
+    "pitchEnv.time": 0.2414
+  },
+  "808 Closed Hat": {
+    "decay": 0.1305,
+    "noise": 0.8602,
+    "tone": 0.7277,
+    "tune": -0.373
+  },
+  "808 Conga High": {
+    "decay": 0.2358,
+    "tone": 0.8196,
+    "tune": 11.497
+  },
+  "808 Conga Low": {
+    "decay": 0.5259,
+    "tone": 0.5506,
+    "tune": -0.7443
+  },
+  "808 Conga Mid": {
+    "decay": 0.2843,
+    "tone": 0.866,
+    "tune": 4.8556
+  },
+  "808 Cowbell": {
+    "decay": 0.6364,
+    "tone": 0.1381,
+    "tune": 0.0
+  },
+  "808 Cymbal": {
+    "decay": 2.7855,
+    "noise": 1.0,
+    "tone": 0.7019,
+    "tune": 16.7157
+  },
+  "808 Hat Pair": {
+    "decay": 0.1305,
+    "hat.openDecay": 0.5127,
+    "noise": 0.8602,
+    "tone": 0.7277,
+    "tune": -0.373
+  },
+  "808 Kick Long": {
+    "click": 0.4325,
+    "decay": 1.6,
+    "drive": 1.5682,
+    "pitchDrop": 5.1111,
+    "pitchTime": 0.06,
+    "sub": 0.379,
+    "tone": 0.0,
+    "tune": 4.4551
+  },
+  "808 Kick Short": {
+    "click": 0.7473,
+    "decay": 0.3115,
+    "drive": 0.0962,
+    "pitchDrop": 4.3693,
+    "pitchTime": 0.2682,
+    "sub": 0.4289,
+    "tone": 0.1678,
+    "tune": -2.6979
+  },
+  "808 Long Glide": {
+    "env.decay": 0.3515,
+    "filter.drive": 0.0,
+    "osc2.level": 0.0165,
+    "pitchEnv.amount": 21.3485,
+    "pitchEnv.time": 0.3
+  },
+  "808 Open Hat": {
+    "decay": 0.5127,
+    "noise": 0.0315,
+    "tone": 0.0,
+    "tune": 4.5382
+  },
+  "808 Snare": {
+    "click": 0.0,
+    "decay": 0.3589,
+    "noise": 0.2202,
+    "tone": 0.5516,
+    "tune": -3.2971
+  },
+  "808 Tom High": {
+    "click": 0.0,
+    "decay": 0.2914,
+    "pitchDrop": 48.0,
+    "pitchTime": 0.0295,
+    "tone": 0.1002,
+    "tune": 7.7634
+  },
+  "808 Tom Low": {
+    "click": 0.328,
+    "decay": 0.6099,
+    "pitchDrop": 48.0,
+    "pitchTime": 0.1035,
+    "tone": 0.674,
+    "tune": -6.9236
+  },
+  "808 Tom Mid": {
+    "click": 0.0,
+    "decay": 0.3951,
+    "pitchDrop": 47.1209,
+    "pitchTime": 0.087,
+    "tone": 1.0,
+    "tune": 0.0
+  },
+  "909 Kick": {
+    "click": 0.5493,
+    "decay": 0.2353,
+    "drive": 7.6587,
+    "pitchDrop": 40.736,
+    "pitchTime": 0.035,
+    "sub": 0.2355,
+    "tone": 0.3412,
+    "tune": 0.0
+  },
+  "909 Snare": {
+    "click": 0.0,
+    "decay": 0.1272,
+    "noise": 0.0361,
+    "tone": 0.3221,
+    "tune": -7.6271
+  },
+  "House Kick": {
+    "click": 0.6137,
+    "decay": 0.0804,
+    "drive": 0.8003,
+    "pitchDrop": 25.3592,
+    "pitchTime": 0.042,
+    "sub": 0.2065,
+    "tone": 0.0,
+    "tune": 2.8345
+  },
+  "Rimshot 808": {
+    "decay": 0.1171,
+    "tone": 0.0,
+    "tune": -22.5156
+  },
+  "Shaker": {
+    "decay": 0.0618,
+    "tone": 0.2465
+  },
+  "Snap": {
+    "decay": 0.4822,
+    "noise": 0.577,
+    "tone": 0.0154
+  },
+  "Trap Hat": {
+    "decay": 0.1418,
+    "noise": 0.0712,
+    "tone": 0.6901,
+    "tune": 1.517
+  },
+  "Trap Kick": {
+    "click": 0.8779,
+    "decay": 0.7476,
+    "drive": 0.0,
+    "pitchDrop": 48.0,
+    "pitchTime": 0.0261,
+    "sub": 0.0137,
+    "tone": 0.5786,
+    "tune": 2.0
+  }
+}

@@ -1,0 +1,12 @@
+# phase_18.md: Neuro Bus. An effect-only rack.
+[RACK]
+NAME="Neuro Bus"
+PACK=breakcore
+CATEGORY=Chain/Bus
+TAGS=neuro, bus
+VERSION=1
+
+[CHAIN]
+SLOT OTT depth=0.4
+SLOT Clipper mode=0 drive=6
+SLOT ParametricEq band1.type=4 band1.freq=30

@@ -1,0 +1,24 @@
+# phase_18.md: Neuro Stab.
+[RACK]
+NAME="Neuro Stab"
+PACK=breakcore
+CATEGORY=Bass/Synth
+TAGS=neuro, stab
+TEMPO_HINT=174
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER growl]
+TYPE=wavetable
+KEYS=0..127
+PARAM table=0
+PARAM position=0.6
+PARAM warp.mode=6
+PARAM warp.amount=0.5
+PARAM env.decay=0.25
+PARAM env.sustain=0
+
+[CHAIN]
+SLOT Clipper mode=1 drive=12
+SLOT OTT depth=0.5
+SLOT ParametricEq output=8.17

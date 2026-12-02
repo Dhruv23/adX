@@ -1,0 +1,14 @@
+# phase_16.md: Suspended Cymbal (Synth). The fallback.
+[PRESET]
+NAME="Suspended Cymbal (Synth)"
+TYPE=drumsynth
+PACK=classical
+CATEGORY=Drums/Cymbal
+TAGS=percussion, synthesized
+ROOT_HINT=C3
+
+[PARAMS]
+level=0.66
+model=7
+decay=3.5
+tone=0.6

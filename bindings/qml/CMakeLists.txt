@@ -14,9 +14,13 @@
 set(ADX_QT_VERSION "6.11.2" CACHE STRING "The Qt (and PySide6) version adx_quick builds against")
 
 set(adx_qt_prefix "${CMAKE_SOURCE_DIR}/.qt/${ADX_QT_VERSION}")
-if(EXISTS "${adx_qt_prefix}/lib/cmake/Qt6")
-    list(PREPEND CMAKE_PREFIX_PATH "${adx_qt_prefix}")
-endif()
+# The Mac archives may extract under a toolchain folder; take whichever holds Qt6.
+foreach(adx_qt_candidate "${adx_qt_prefix}" "${adx_qt_prefix}/macos" "${adx_qt_prefix}/clang_64")
+    if(EXISTS "${adx_qt_candidate}/lib/cmake/Qt6")
+        list(PREPEND CMAKE_PREFIX_PATH "${adx_qt_candidate}")
+        break()
+    endif()
+endforeach()
 
 # Every configuration consumes Qt's release libraries (see above). Set before
 # find_package: the variables initialise the imported targets it creates.
@@ -48,6 +52,13 @@ set_target_properties(adx_quick PROPERTIES
     DEBUG_POSTFIX ""
 )
 target_link_libraries(adx_quick PRIVATE Qt6::Quick Qt6::Qml)
+if(APPLE)
+    # Bind to PySide6's Qt frameworks, never the SDK's: the rpath points into the wheel,
+    # and dyld matches the install names PySide6 already loaded (phase_20.md 4.1).
+    set_target_properties(adx_quick PROPERTIES
+        BUILD_WITH_INSTALL_RPATH ON
+        INSTALL_RPATH "@loader_path/PySide6/Qt/lib")
+endif()
 target_include_directories(adx_quick PRIVATE "${CMAKE_SOURCE_DIR}")
 target_compile_definitions(adx_quick PRIVATE QT_NO_CAST_FROM_ASCII)
 adx_set_warnings(adx_quick)

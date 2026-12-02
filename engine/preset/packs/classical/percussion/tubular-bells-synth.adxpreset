@@ -1,0 +1,17 @@
+# phase_16.md: Tubular Bells (Synth). The fallback.
+[PRESET]
+NAME="Tubular Bells (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, synthesized
+ROOT_HINT=G#4
+
+[PARAMS]
+level=-3.38
+model=2
+modes.table=6
+exciter.hardness=0.7
+modes.decay=5
+modes.decayTilt=1
+env.release=2

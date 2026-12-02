@@ -1,0 +1,31 @@
+# phase_17.md: Kalimba (Sampled), Versilian Community Sample Library (SFZ)'s Kalimba, Kenya.
+[PRESET]
+NAME="Kalimba (Sampled)"
+TYPE=sampler
+CATEGORY=Keys/Mallet
+ROOT_HINT=C5
+TAGS=kalimba, sampled
+FALLBACK="c418/Kalimba"
+PACK=ambient
+
+[PARAMS]
+gain=9.28
+env.attack=0.004
+env.release=10
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B2_k8_vl3_rr2.wav" key=59..60 root=59 vel=0..127 gain=8.057059
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#3_k7_vl3_rr2.wav" key=61..62 root=61 vel=0..127 tune=-30 gain=4.773361
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#3_k6_vl3_rr2.wav" key=63..64 root=63 vel=0..127 tune=7 gain=9.083731 rr=1:0
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#3_k9_vl3_rr2.wav" key=63..64 root=63 vel=0..127 tune=5 gain=0.989334 rr=1:1
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#3_k10_vl3_rr2.wav" key=65..67 root=66 vel=0..127 gain=10.554622 rr=2:0
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#3_k5_vl3_rr2.wav" key=65..67 root=66 vel=0..127 tune=-38 gain=8.274535 rr=2:1
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_G#3_k4_vl3_rr2.wav" key=68..69 root=68 vel=0..127 tune=-38 gain=-1.418293 rr=3:0
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_G#3_k11_vl3_rr2.wav" key=68..69 root=68 vel=0..127 tune=-41 gain=5.528248 rr=3:1
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B3_k3_vl3_rr2.wav" key=70..72 root=71 vel=0..127 tune=-21 gain=3.556468 rr=4:0
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B3_k12_vl3_rr2.wav" key=70..72 root=71 vel=0..127 tune=-8 gain=6.591513 rr=4:1
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#4_k2_vl3_rr2.wav" key=73..74 root=73 vel=0..127 tune=-1 gain=2.96738
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#4_k13_vl3_rr2.wav" key=75..76 root=75 vel=0..127 gain=12.403903
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#4_k14_vl3_rr2.wav" key=77..79 root=78 vel=0..127 tune=-43 gain=2.831477
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_A4_k1_vl3_rr2.wav" key=80..82 root=81 vel=0..127 tune=44 gain=4.2803
+ZONE "lib://vcsl/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav" key=83..84 root=83 vel=0..127 gain=10

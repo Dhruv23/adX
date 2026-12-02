@@ -1,0 +1,17 @@
+# phase_16.md: Acoustic Guitar Nylon.
+[PRESET]
+NAME="Acoustic Guitar Nylon"
+TYPE=physical
+PACK=classical
+CATEGORY=Guitar
+TAGS=guitar, acoustic, nylon
+ROOT_HINT=E3
+
+[PARAMS]
+level=1.70
+model=0
+string.decay=3
+string.brightness=0.5
+string.damping=0.45
+body.type=1
+body.mix=0.8

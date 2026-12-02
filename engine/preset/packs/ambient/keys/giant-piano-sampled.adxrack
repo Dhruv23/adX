@@ -1,0 +1,21 @@
+# phase_17.md: Giant Piano (Sampled). The c418 Giant Piano's voicing as an EQ match.
+[RACK]
+NAME="Giant Piano (Sampled)"
+PACK=ambient
+CATEGORY=Keys/Piano
+TAGS=piano, giant, warm
+ROOT_HINT=C3
+FALLBACK="c418/Giant Piano"
+VERSION=1
+
+[LAYER piano]
+PRESET="classical/Steinway B"
+KEYS=0..127
+GAIN=1.10
+
+[CHAIN]
+SLOT ParametricEq band1.type=2 band1.freq=200 band1.gain=3 band2.type=3 band2.freq=6000 band2.gain=-4
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.8 decay=3

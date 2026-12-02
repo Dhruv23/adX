@@ -1,0 +1,17 @@
+# phase_16.md: Marimba (Synth). The fallback.
+[PRESET]
+NAME="Marimba (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, synthesized
+ROOT_HINT=F#4
+
+[PARAMS]
+level=-8.23
+model=2
+modes.table=2
+exciter.hardness=0.5
+modes.decay=1.5
+modes.decayTilt=1
+env.release=1.5

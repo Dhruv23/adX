@@ -1,0 +1,10 @@
+# phase_17.md: Tape Age. An effect-only rack.
+[RACK]
+NAME="Tape Age"
+PACK=ambient
+CATEGORY=Chain/Bus
+TAGS=tape, age
+VERSION=1
+
+[CHAIN]
+SLOT Tape wow.depth=0.25 flutter.depth=0.15 saturation=0.3 age=0.5 hiss=0.04

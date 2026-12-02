@@ -1,0 +1,16 @@
+# phase_14.md: Bit Keys Crushed.
+[RACK]
+NAME="Bit Keys Crushed"
+PACK=hyperpop
+CATEGORY=Keys/EP
+TAGS=chip, bitcrushed
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER keys]
+PRESET="hyperpop/Bit Keys"
+KEYS=0..127
+
+[CHAIN]
+SLOT Bitcrush bits=6 rate=11025
+SLOT ParametricEq output=0

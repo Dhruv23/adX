@@ -9,7 +9,7 @@ VERSION=1
 [LAYER noise]
 TYPE=va
 KEYS=0..127
-GAIN=18.80
+GAIN=6.95
 PARAM osc1.level=0
 PARAM osc2.level=0
 PARAM noise.level=1

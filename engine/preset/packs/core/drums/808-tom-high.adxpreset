@@ -1,4 +1,4 @@
-# phase_13.md 4.1: 808 Tom High.
+# phase_13.md 4.1: 808 Tom High. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Tom High"
 TYPE=drumsynth
@@ -7,6 +7,11 @@ CATEGORY=Drums/Perc
 TAGS=808, tom
 
 [PARAMS]
+level=1.47
 model=4
-tune=5
-decay=0.5
+tune=7.7634
+decay=0.2914
+click=0
+pitchDrop=48
+pitchTime=0.0295
+tone=0.1002

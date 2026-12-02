@@ -1,0 +1,23 @@
+# phase_15.md: Happy Hardcore Piano Bright.
+[RACK]
+NAME="Happy Hardcore Piano Bright"
+PACK=hardcore
+CATEGORY=Keys/Piano
+TAGS=piano, happy hardcore, bright
+TEMPO_HINT=175
+ROOT_HINT=C4
+FALLBACK="hardcore/FM Rave Piano"
+VERSION=1
+
+[LAYER piano]
+PRESET="hardcore/Happy Hardcore Piano"
+KEYS=0..127
+
+[CHAIN]
+SLOT ParametricEq band1.type=1 band1.freq=3000 band1.gain=4
+SLOT Compressor threshold=-18 ratio=4 attack=5 release=100
+SLOT ParametricEq output=7.50
+
+[SEND space]
+LEVEL=-12
+SLOT Hall size=0.5 decay=1.2

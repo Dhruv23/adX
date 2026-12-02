@@ -1,0 +1,20 @@
+# phase_15.md: Piano Stab.
+[RACK]
+NAME="Piano Stab"
+PACK=hardcore
+CATEGORY=Keys/Piano
+TAGS=piano, stab
+TEMPO_HINT=175
+ROOT_HINT=C4
+FALLBACK="hardcore/FM Rave Piano"
+VERSION=1
+
+[LAYER piano]
+PRESET="hardcore/Happy Hardcore Piano"
+KEYS=0..127
+PARAM env.release=0.1
+
+[CHAIN]
+SLOT ParametricEq band1.type=1 band1.freq=3000 band1.gain=4
+SLOT Compressor threshold=-18 ratio=4
+SLOT ParametricEq output=6.76

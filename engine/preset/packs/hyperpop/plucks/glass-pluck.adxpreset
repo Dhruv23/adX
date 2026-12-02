@@ -1,0 +1,21 @@
+# phase_14.md: Glass Pluck.
+[PRESET]
+NAME="Glass Pluck"
+TYPE=wavetable
+PACK=hyperpop
+CATEGORY=Pluck
+TAGS=glass, pluck, digital
+ROOT_HINT=C5
+
+[PARAMS]
+table=2
+position=0.7
+env.attack=0.001
+env.decay=0.25
+env.sustain=0
+env.release=0.3
+filter.type=1
+filter.cutoff=1500
+filter.envAmount=4.8
+filterEnv.decay=0.2
+filterEnv.sustain=0

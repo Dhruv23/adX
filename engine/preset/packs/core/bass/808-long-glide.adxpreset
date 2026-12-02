@@ -1,21 +1,27 @@
-# phase_13.md 4.3/4.4: 808 Long Glide.
+# phase_13.md 4.3/4.4: 808 Long Glide. Fitted to reference hits by tools/packs/fit_core.py.
 [PRESET]
 NAME="808 Long Glide"
 TYPE=va
 PACK=core
 CATEGORY=Bass/808
 TAGS=808, bass, glide, long
+ROOT_HINT=G1
 
 [PARAMS]
+level=0.35
 osc1.wave=0
-osc2.level=0
+osc2.wave=3
+osc2.octave=1
+osc2.fine=0
+osc2.level=0.18
 env.attack=0.002
-env.decay=1.8
-env.sustain=0.7
+env.decay=0.3515
+env.sustain=0.8
 env.release=0.2
-pitchEnv.amount=7
-pitchEnv.time=0.05
+pitchEnv.amount=21.3485
+pitchEnv.time=0.3
 voice.mode=2
 glide=0.12
 glide.mode=0
 filter.cutoff=20000
+filter.drive=1

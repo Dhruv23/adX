@@ -10,17 +10,17 @@ VERSION=1
 [LAYER synth]
 PRESET="core/808 Clap"
 KEYS=0..127
-GAIN=-1.30
+GAIN=-0.71
 
 [LAYER real]
 PRESET="core/Acoustic Clap"
 KEYS=0..127
-GAIN=-4.30
+GAIN=-3.71
 
 [LAYER snap]
 PRESET="core/Snap"
 KEYS=0..127
-GAIN=-7.30
+GAIN=-6.71
 
 [SEND room]
 LEVEL=-16

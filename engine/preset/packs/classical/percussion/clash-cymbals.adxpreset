@@ -1,0 +1,22 @@
+# phase_16.md: Clash Cymbals. Sustain.
+[PRESET]
+NAME="Clash Cymbals"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Cymbal
+TAGS=percussion, sustain, sampled
+ROOT_HINT=C4
+FALLBACK="classical/Clash Cymbals (Synth)"
+
+[PARAMS]
+gain=8.48
+env.attack=0.004
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 2/cymbal_crash2_mp1.wav" key=60 root=60 vel=0..65 gain=16.517859 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 2/cymbal_crash2_mp2.wav" key=60 root=60 vel=0..65 gain=14.660137 rr=1:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 2/cymbal_crash2_f1.wav" key=60 root=60 vel=66..99 gain=5.024096
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 2/cymbal_crash2_fff1.wav" key=60 root=60 vel=100..127 gain=-5.919755 rr=2:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Clash Cymbals 2/cymbal_crash2_fff2.wav" key=60 root=60 vel=100..127 gain=-6.559687 rr=2:1

@@ -1,0 +1,26 @@
+# phase_16.md: Wurlitzer.
+[RACK]
+NAME="Wurlitzer"
+PACK=classical
+CATEGORY=Keys/EP
+TAGS=wurlitzer, ep, reed
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER reed]
+TYPE=physical
+KEYS=0..127
+PARAM model=2
+PARAM modes.table=12
+PARAM exciter.hardness=0.6
+PARAM modes.decay=2
+PARAM modes.decayTilt=1
+PARAM env.release=2
+PARAM mod.1.source=5
+PARAM mod.1.dest=20
+PARAM mod.1.amount=0.4
+
+[CHAIN]
+SLOT Overdrive drive=6 tone=5000 level=-12
+SLOT Tremolo rate=5 depth=0.35
+SLOT ParametricEq output=5.47

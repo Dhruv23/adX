@@ -1,0 +1,208 @@
+# phase_16.md: Violin Solo. Keyswitches (C0 = 12): Vibrato 19, Spiccato 18, Pizzicato 14, Tremolo 15; C0 plays Vibrato.
+[PRESET]
+NAME="Violin Solo"
+TYPE=sampler
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, keyswitch, sampled
+ROOT_HINT=D#5
+FALLBACK="classical/Violin Solo (Synth)"
+
+[PARAMS]
+gain=-4.57
+env.attack=0.001
+env.release=0.8
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_p.wav" key=56..58 root=57 vel=0..127 gain=21 xfout=54..70 tune=-6.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_p.wav" key=68..70 root=69 vel=0..127 gain=21 xfout=54..70 tune=-9.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_p.wav" key=80..82 root=81 vel=0..127 gain=21 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_p.wav" key=92..94 root=93 vel=0..127 gain=21 xfout=54..70 tune=4.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_p.wav" key=59..61 root=60 vel=0..127 tune=-21.5 gain=21 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_p.wav" key=71..73 root=72 vel=0..127 gain=21 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_p.wav" key=83..85 root=84 vel=0..127 gain=21 xfout=54..70 tune=-7.5 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_p.wav" key=95..96 root=96 vel=0..127 gain=21 xfout=54..70 tune=-4.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_p.wav" key=62..65 root=64 vel=0..127 gain=21 xfout=54..70 tune=-8.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_p.wav" key=74..77 root=76 vel=0..127 gain=21 xfout=54..70 tune=-6.5 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_p.wav" key=86..89 root=88 vel=0..127 gain=21 xfout=54..70 tune=-11.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_p.wav" key=55 root=55 vel=0..127 gain=21 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_p.wav" key=66..67 root=67 vel=0..127 gain=21 xfout=54..70 tune=7.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_p.wav" key=78..79 root=79 vel=0..127 gain=21 xfout=54..70 tune=-9.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_p.wav" key=90..91 root=91 vel=0..127 gain=21 xfout=54..70 tune=-4.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_f.wav" key=56..58 root=57 vel=0..127 gain=6 xfin=55..71 tune=-4.5 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav" key=68..70 root=69 vel=0..127 gain=6 xfin=55..71 tune=-14.5 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_f.wav" key=80..82 root=81 vel=0..127 gain=6 xfin=55..71 tune=5.5 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_f.wav" key=92..94 root=93 vel=0..127 gain=6 xfin=55..71 tune=-8.5 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav" key=59..61 root=60 vel=0..127 gain=6 xfin=55..71 tune=14.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav" key=71..73 root=72 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_f.wav" key=83..85 root=84 vel=0..127 gain=6 xfin=55..71 tune=20.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_f.wav" key=95..96 root=96 vel=0..127 gain=6 xfin=55..71 tune=19.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav" key=62..65 root=64 vel=0..127 gain=6 xfin=55..71 tune=-3.5 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav" key=74..77 root=76 vel=0..127 gain=6 xfin=55..71 tune=-26.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_f.wav" key=86..89 root=88 vel=0..127 gain=6 xfin=55..71 tune=-17.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav" key=55 root=55 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav" key=66..67 root=67 vel=0..127 gain=6 xfin=55..71 tune=-11.0 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_f.wav" key=78..79 root=79 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_f.wav" key=90..91 root=91 vel=0..127 gain=6 xfin=55..71 tune=29.5 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A2_v1_rr1.wav" key=56..58 root=57 vel=0..62 gain=20 rr=1:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A3_v1_rr1.wav" key=68..70 root=69 vel=0..62 gain=20 rr=2:0 tune=-7.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A4_v1_rr1.wav" key=80..82 root=81 vel=0..62 gain=20 rr=3:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A5_v1_rr1.wav" key=92..94 root=93 vel=0..62 gain=20 rr=4:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C3_v1_rr1.wav" key=59..61 root=60 vel=0..62 gain=20 rr=5:0 tune=5.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C4_v1_rr1.wav" key=71..73 root=72 vel=0..62 gain=20 rr=6:0 tune=-4.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C5_v1_rr1.wav" key=83..85 root=84 vel=0..62 gain=20 rr=7:0 tune=7.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C6_v1_rr1.wav" key=95..96 root=96 vel=0..62 gain=20 rr=8:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E3_v1_rr1.wav" key=62..65 root=64 vel=0..62 gain=20 rr=9:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E4_v1_rr1.wav" key=74..77 root=76 vel=0..62 gain=20 rr=10:0 tune=-4.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E5_v1_rr1.wav" key=86..89 root=88 vel=0..62 gain=20 rr=11:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G2_v1_rr1.wav" key=55 root=55 vel=0..62 gain=20 rr=12:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G3_v1_rr1.wav" key=66..67 root=67 vel=0..62 gain=20 rr=13:0 tune=-8.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G4_v1_rr1.wav" key=78..79 root=79 vel=0..62 gain=20 rr=14:0 tune=-6.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G5_v1_rr1.wav" key=90..91 root=91 vel=0..62 gain=20 rr=15:0 tune=-6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A2_v2_rr1.wav" key=56..58 root=57 vel=63..127 gain=7 rr=16:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A3_v2_rr1.wav" key=68..70 root=69 vel=63..127 gain=7 rr=17:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A4_v2_rr1.wav" key=80..82 root=81 vel=63..127 gain=7 rr=18:0 tune=-9.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A5_v2_rr1.wav" key=92..94 root=93 vel=63..127 gain=7 rr=19:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C3_v2_rr1.wav" key=59..61 root=60 vel=63..127 gain=7 rr=20:0 tune=9.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C4_v2_rr1.wav" key=71..73 root=72 vel=63..127 gain=7 rr=21:0 tune=-4.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C5_v2_rr1.wav" key=83..85 root=84 vel=63..127 gain=7 rr=22:0 tune=-13.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C6_v2_rr1.wav" key=95..96 root=96 vel=63..127 gain=7 rr=23:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E3_v2_rr1.wav" key=62..65 root=64 vel=63..127 gain=7 rr=24:0 tune=-4.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E4_v2_rr1.wav" key=74..77 root=76 vel=63..127 gain=7 rr=25:0 tune=-4.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E5_v2_rr1.wav" key=86..89 root=88 vel=63..127 gain=7 rr=26:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G2_v2_rr1.wav" key=55 root=55 vel=63..127 gain=7 rr=27:0 tune=8.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G3_v2_rr1.wav" key=66..67 root=67 vel=63..127 gain=7 rr=28:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G4_v2_rr1.wav" key=78..79 root=79 vel=63..127 gain=7 rr=29:0 tune=-12.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G5_v2_rr1.wav" key=90..91 root=91 vel=63..127 gain=7 rr=30:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A2_v1_rr2.wav" key=56..58 root=57 vel=0..62 gain=20 rr=1:1 tune=-5.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A3_v1_rr2.wav" key=68..70 root=69 vel=0..62 gain=20 rr=2:1 tune=-4.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A4_v1_rr2.wav" key=80..82 root=81 vel=0..62 gain=20 rr=3:1 tune=-4.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A5_v1_rr2.wav" key=92..94 root=93 vel=0..62 gain=20 rr=4:1 tune=-14.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C3_v1_rr2.wav" key=59..61 root=60 vel=0..62 gain=20 rr=5:1 tune=3.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C4_v1_rr2.wav" key=71..73 root=72 vel=0..62 gain=20 rr=6:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C5_v1_rr2.wav" key=83..85 root=84 vel=0..62 gain=20 rr=7:1 tune=-16.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C6_v1_rr2.wav" key=95..96 root=96 vel=0..62 gain=20 rr=8:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E3_v1_rr2.wav" key=62..65 root=64 vel=0..62 gain=20 rr=9:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E4_v1_rr2.wav" key=74..77 root=76 vel=0..62 gain=20 rr=10:1 tune=-8.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E5_v1_rr2.wav" key=86..89 root=88 vel=0..62 gain=20 rr=11:1 tune=-3.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G2_v1_rr2.wav" key=55 root=55 vel=0..62 gain=20 rr=12:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G3_v1_rr2.wav" key=66..67 root=67 vel=0..62 gain=20 rr=13:1 tune=-6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G4_v1_rr2.wav" key=78..79 root=79 vel=0..62 gain=20 rr=14:1 tune=-6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G5_v1_rr2.wav" key=90..91 root=91 vel=0..62 gain=20 rr=15:1 tune=7.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A2_v2_rr2.wav" key=56..58 root=57 vel=63..127 gain=7 rr=16:1 tune=-5.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A3_v2_rr2.wav" key=68..70 root=69 vel=63..127 gain=7 rr=17:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A4_v2_rr2.wav" key=80..82 root=81 vel=63..127 gain=7 rr=18:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_A5_v2_rr2.wav" key=92..94 root=93 vel=63..127 gain=7 rr=19:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C3_v2_rr2.wav" key=59..61 root=60 vel=63..127 gain=7 rr=20:1 tune=6.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C4_v2_rr2.wav" key=71..73 root=72 vel=63..127 gain=7 rr=21:1 tune=-8.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C5_v2_rr2.wav" key=83..85 root=84 vel=63..127 gain=7 rr=22:1 tune=-4.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_C6_v2_rr2.wav" key=95..96 root=96 vel=63..127 gain=7 rr=23:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E3_v2_rr2.wav" key=62..65 root=64 vel=63..127 gain=7 rr=24:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E4_v2_rr2.wav" key=74..77 root=76 vel=63..127 gain=7 rr=25:1 tune=-4.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_E5_v2_rr2.wav" key=86..89 root=88 vel=63..127 gain=7 rr=26:1 tune=-7.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G2_v2_rr2.wav" key=55 root=55 vel=63..127 gain=7 rr=27:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G3_v2_rr2.wav" key=66..67 root=67 vel=63..127 gain=7 rr=28:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G4_v2_rr2.wav" key=78..79 root=79 vel=63..127 gain=7 rr=29:1 tune=3.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/spic/LLVln_spic_G5_v2_rr2.wav" key=90..91 root=91 vel=63..127 gain=7 rr=30:1 tune=3.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A3_p_RR1.wav" key=56..58 root=57 vel=0..62 gain=21 rr=1:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A4_p_RR1.wav" key=68..70 root=69 vel=0..62 gain=21 rr=2:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A5_p_RR1.wav" key=80..84 root=81 vel=0..62 gain=21 rr=3:0 tune=3.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_C4_p_RR1.wav" key=59..61 root=60 vel=0..62 gain=21 rr=4:0 tune=8.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_C5_p_RR1.wav" key=71..73 root=72 vel=0..62 gain=21 rr=5:0 tune=7.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_E4_p_RR1.wav" key=62..65 root=64 vel=0..62 gain=21 rr=6:0 tune=11.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_E5_p_RR1.wav" key=74..77 root=76 vel=0..62 gain=21 rr=7:0 tune=-4.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G3_p_RR1.wav" key=55 root=55 vel=0..62 gain=21 rr=8:0 tune=14.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G4_p_RR1.wav" key=66..67 root=67 vel=0..62 gain=21 rr=9:0 tune=16.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G5_p_RR1.wav" key=78..79 root=79 vel=0..62 gain=21 rr=10:0 tune=-5.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A3_f_RR1.wav" key=56..58 root=57 vel=63..127 gain=6 rr=11:0 tune=3.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A4_f_RR1.wav" key=68..70 root=69 vel=63..127 gain=6 rr=12:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A5_f_RR1.wav" key=80..84 root=81 vel=63..127 gain=6 rr=13:0 tune=4.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A6_f_RR1.wav" key=91..94 root=93 vel=0..127 gain=12 rr=14:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_C4_f_RR1.wav" key=59..61 root=60 vel=63..127 gain=6 rr=15:0 tune=15.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_C5_f_RR1.wav" key=71..75 root=72 vel=63..127 gain=6 rr=16:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_E4_f_RR1.wav" key=62..65 root=64 vel=63..127 gain=6 rr=17:0 tune=14.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_E5_f_RR1.wav" key=76 root=76 vel=63..127 gain=6 rr=18:0 tune=-6.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_E6_f_RR1.wav" key=85..90 root=88 vel=0..127 gain=12 rr=19:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G3_f_RR1.wav" key=55 root=55 vel=63..127 gain=6 rr=20:0 tune=13.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G4_f_RR1.wav" key=66..67 root=67 vel=63..127 gain=6 rr=21:0 tune=11.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G5_f_RR1.wav" key=77..79 root=79 vel=63..127 gain=6 rr=22:0 tune=-4.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A3_p_RR2.wav" key=56..58 root=57 vel=0..62 gain=21 rr=1:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A4_p_RR2.wav" key=68..70 root=69 vel=0..62 gain=21 rr=2:1 tune=3.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A5_p_RR2.wav" key=80..84 root=81 vel=0..62 gain=21 rr=3:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_C4_p_RR2.wav" key=59..61 root=60 vel=0..62 gain=21 rr=4:1 tune=7.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_C5_p_RR2.wav" key=71..75 root=72 vel=0..62 gain=21 rr=23:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_E4_p_RR2.wav" key=62..65 root=64 vel=0..62 gain=21 rr=6:1 tune=11.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_E5_p_RR2.wav" key=76..77 root=76 vel=0..62 gain=21 rr=24:0 tune=-4.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G4_p_RR2.wav" key=66..67 root=67 vel=0..62 gain=21 rr=9:1 tune=15.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G5_p_RR2.wav" key=78..79 root=79 vel=0..62 gain=21 rr=10:1 tune=-4.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A3_f_RR2.wav" key=56..58 root=57 vel=63..127 gain=6 rr=11:1 tune=4.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A4_f_RR2.wav" key=68..70 root=69 vel=63..127 gain=6 rr=12:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A5_f_RR2.wav" key=80..84 root=81 vel=63..127 gain=6 rr=13:1 tune=4.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_A6_f_RR2.wav" key=91..94 root=93 vel=0..127 gain=12 rr=14:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_C4_f_RR2.wav" key=59..61 root=60 vel=63..127 gain=6 rr=15:1 tune=12.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_C5_f_RR2.wav" key=71..75 root=72 vel=63..127 gain=6 rr=16:1 tune=4.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_C7_f.wav" key=95..96 root=96 vel=0..127 gain=12 rr=25:0 tune=32.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_E4_f_RR2.wav" key=62..65 root=64 vel=63..127 gain=6 rr=17:1 tune=11.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_E5_f_RR2.wav" key=76 root=76 vel=63..127 gain=6 rr=18:1 tune=-6.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_E6_f_RR2.wav" key=85..90 root=88 vel=0..127 gain=12 rr=19:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G3_f_RR2.wav" key=55 root=55 vel=0..127 gain=12 rr=26:0 tune=12.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G4_f_RR2.wav" key=66..67 root=67 vel=63..127 gain=6 rr=21:1 tune=12.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Pizz/LLVln_Pizz_G5_f_RR2.wav" key=77..79 root=79 vel=63..127 gain=6 rr=22:1 tune=-5.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_A2_v1_rr1.wav" key=56..58 root=57 vel=0..127 gain=20 xfout=54..70 tune=5.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_A3_v1_rr1.wav" key=68..70 root=69 vel=0..127 gain=20 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_A4_v1_rr1.wav" key=80..82 root=81 vel=0..127 gain=20 xfout=54..70 tune=-5.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_C3_v1_rr1.wav" key=59..61 root=60 vel=0..127 gain=20 xfout=54..70 tune=-4.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_C4_v1_rr1.wav" key=71..73 root=72 vel=0..127 gain=20 xfout=54..70 tune=11.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_C5_v1_rr1.wav" key=83..85 root=84 vel=0..127 gain=20 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_E3_v1_rr1.wav" key=62..65 root=64 vel=0..127 gain=20 xfout=54..70 tune=-12.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_E4_v1_rr1.wav" key=74..77 root=76 vel=0..127 gain=20 xfout=54..70 tune=-8.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_E5_v1_rr1.wav" key=86..89 root=88 vel=0..127 gain=20 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_G2_v1_rr1.wav" key=55 root=55 vel=0..127 gain=20 xfout=54..70 tune=-9.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_G3_v1_rr1.wav" key=66..67 root=67 vel=0..127 gain=20 xfout=54..70 tune=-4.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_G4_v1_rr1.wav" key=78..79 root=79 vel=0..127 gain=20 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_G5_v1_rr1.wav" key=90..93 root=91 vel=0..127 gain=20 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_A2_v2_rr1.wav" key=56..58 root=57 vel=0..127 gain=7 xfin=55..71 tune=23.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_A3_v2_rr1.wav" key=68..70 root=69 vel=0..127 gain=7 xfin=55..71 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_A4_v2_rr1.wav" key=80..82 root=81 vel=0..127 gain=7 xfin=55..71 tune=-11.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_C3_v2_rr1.wav" key=59..61 root=60 vel=0..127 gain=7 xfin=55..71 tune=31.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_C4_v2_rr1.wav" key=71..73 root=72 vel=0..127 gain=7 xfin=55..71 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_C5_v2_rr1.wav" key=83..85 root=84 vel=0..127 gain=7 xfin=55..71 tune=-5.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_C6_v2_rr1.wav" key=94..96 root=96 vel=0..127 gain=13 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_E3_v2_rr1.wav" key=62..65 root=64 vel=0..127 gain=7 xfin=55..71 tune=30.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_E4_v2_rr1.wav" key=74..77 root=76 vel=0..127 gain=7 xfin=55..71 tune=-5.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_E5_v2_rr1.wav" key=86..89 root=88 vel=0..127 gain=7 xfin=55..71 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_G2_v2_rr1.wav" key=55 root=55 vel=0..127 gain=7 xfin=55..71 tune=-3.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_G3_v2_rr1.wav" key=66..67 root=67 vel=0..127 gain=7 xfin=55..71 tune=5.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_G4_v2_rr1.wav" key=78..79 root=79 vel=0..127 gain=7 xfin=55..71 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Trem/LLVln_trem_G5_v2_rr1.wav" key=90..93 root=91 vel=0..127 gain=7 xfin=55..71 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_p.wav" key=56..58 root=57 vel=0..127 gain=21 xfout=54..70 tune=-6.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_p.wav" key=68..70 root=69 vel=0..127 gain=21 xfout=54..70 tune=-9.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_p.wav" key=80..82 root=81 vel=0..127 gain=21 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_p.wav" key=92..94 root=93 vel=0..127 gain=21 xfout=54..70 tune=4.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_p.wav" key=59..61 root=60 vel=0..127 tune=-21.5 gain=21 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_p.wav" key=71..73 root=72 vel=0..127 gain=21 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_p.wav" key=83..85 root=84 vel=0..127 gain=21 xfout=54..70 tune=-7.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_p.wav" key=95..96 root=96 vel=0..127 gain=21 xfout=54..70 tune=-4.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_p.wav" key=62..65 root=64 vel=0..127 gain=21 xfout=54..70 tune=-8.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_p.wav" key=74..77 root=76 vel=0..127 gain=21 xfout=54..70 tune=-6.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_p.wav" key=86..89 root=88 vel=0..127 gain=21 xfout=54..70 tune=-11.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_p.wav" key=55 root=55 vel=0..127 gain=21 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_p.wav" key=66..67 root=67 vel=0..127 gain=21 xfout=54..70 tune=7.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_p.wav" key=78..79 root=79 vel=0..127 gain=21 xfout=54..70 tune=-9.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_p.wav" key=90..91 root=91 vel=0..127 gain=21 xfout=54..70 tune=-4.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_f.wav" key=56..58 root=57 vel=0..127 gain=6 xfin=55..71 tune=-4.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav" key=68..70 root=69 vel=0..127 gain=6 xfin=55..71 tune=-14.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_f.wav" key=80..82 root=81 vel=0..127 gain=6 xfin=55..71 tune=5.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_f.wav" key=92..94 root=93 vel=0..127 gain=6 xfin=55..71 tune=-8.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav" key=59..61 root=60 vel=0..127 gain=6 xfin=55..71 tune=14.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav" key=71..73 root=72 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_f.wav" key=83..85 root=84 vel=0..127 gain=6 xfin=55..71 tune=20.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_f.wav" key=95..96 root=96 vel=0..127 gain=6 xfin=55..71 tune=19.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav" key=62..65 root=64 vel=0..127 gain=6 xfin=55..71 tune=-3.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav" key=74..77 root=76 vel=0..127 gain=6 xfin=55..71 tune=-26.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_f.wav" key=86..89 root=88 vel=0..127 gain=6 xfin=55..71 tune=-17.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav" key=55 root=55 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav" key=66..67 root=67 vel=0..127 gain=6 xfin=55..71 tune=-11.0 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_f.wav" key=78..79 root=79 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_f.wav" key=90..91 root=91 vel=0..127 gain=6 xfin=55..71 tune=29.5 sw=12..23:12

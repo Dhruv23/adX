@@ -18,7 +18,7 @@ from adx.panels.instrument.editors.common import tabbed
 from adx.panels.instrument.generic_editor import channel_target
 from adx.panels.params import ParamTarget
 from adx.session import Session
-from adx.theme.tokens import DARK
+from adx.theme.tokens import active
 
 #: Built-in banks; bank 4 is the channel's own .wav.
 BANKS = ("Classic", "Pulse", "Harmonic", "Formant", "User")
@@ -54,8 +54,8 @@ class TableView(QWidget):
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
         painter.setRenderHint(QPainter.RenderHint.Antialiasing)
-        painter.fillRect(self.rect(), QColor(DARK.raised))
-        painter.setPen(QColor(DARK.text_dim))
+        painter.fillRect(self.rect(), QColor(active().raised))
+        painter.setPen(QColor(active().text_dim))
         painter.drawText(
             QRectF(4, 2, 300, 14), Qt.AlignmentFlag.AlignLeft, f"{BANKS[min(self.bank, 4)]} table"
         )
@@ -84,7 +84,7 @@ class TableView(QWidget):
                     path.lineTo(point)
             chosen = frame == current
             painter.setPen(
-                QPen(QColor(DARK.accent if chosen else DARK.text_dim), 2 if chosen else 1)
+                QPen(QColor(active().accent if chosen else active().text_dim), 2 if chosen else 1)
             )
             painter.drawPath(path)
         painter.end()

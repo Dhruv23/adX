@@ -1,0 +1,13 @@
+# phase_19.md: Phonk Vocal. An effect-only rack.
+[RACK]
+NAME="Phonk Vocal"
+PACK=vocal
+CATEGORY=Chain/Vocal
+TAGS=vocal, phonk, pitched down
+VERSION=1
+
+[CHAIN]
+SLOT PitchShifter semitones=-5
+SLOT FormantFilter shift=3 set=1
+SLOT Tape wow.depth=0.3 flutter.depth=0.15 hiss=0.06 age=0.6 saturation=0.4
+SLOT Bitcrush bits=11 mix=0.3

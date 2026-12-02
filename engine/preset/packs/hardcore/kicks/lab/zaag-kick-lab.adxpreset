@@ -1,0 +1,30 @@
+# phase_15.md 4.1: Zaag Kick (Lab), Zaag Kick rendered per key E1..E2 by tools/packs/kick_lab.py; each tail is in tune by construction.
+[PRESET]
+NAME="Zaag Kick (Lab)"
+TYPE=sampler
+PACK=hardcore
+CATEGORY=Drums/Kick
+TAGS=kick, kick lab, raw
+ROOT_HINT=F1
+TEMPO_HINT=157
+FALLBACK="hardcore/Synth Kick"
+
+[PARAMS]
+env.attack=0
+env.release=0.01
+oneShot=1
+
+[ZONES]
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/028.wav" key=28 root=28
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/029.wav" key=29 root=29
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/030.wav" key=30 root=30
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/031.wav" key=31 root=31
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/032.wav" key=32 root=32
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/033.wav" key=33 root=33
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/034.wav" key=34 root=34
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/035.wav" key=35 root=35
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/036.wav" key=36 root=36
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/037.wav" key=37 root=37
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/038.wav" key=38 root=38
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/039.wav" key=39 root=39
+ZONE "lib://rendered/hardcore/Zaag Kick _Lab_/040.wav" key=40 root=40

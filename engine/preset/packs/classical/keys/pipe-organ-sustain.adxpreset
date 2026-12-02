@@ -1,0 +1,38 @@
+# phase_16.md: Pipe Organ Sustain. Sustain.
+[PRESET]
+NAME="Pipe Organ Sustain"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Organ
+TAGS=keys, sustain, sampled
+ROOT_HINT=F4
+FALLBACK="classical/Pipe Organ (Synth)"
+
+[PARAMS]
+gain=-3.74
+env.attack=0.004
+env.release=0.5
+velocity=0
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_C1.wav" key=36..37 root=36 vel=0..127 start=1986 tune=-8.5 gain=15.814443
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_D#1.wav" key=38..40 root=39 vel=0..127 start=1654 tune=-5.0 gain=13.057325
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_F#1.wav" key=41..43 root=42 vel=0..127 start=2014 tune=-4.5 gain=14.914921
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_A1.wav" key=44..46 root=45 vel=0..127 start=1864 gain=16.13165 tune=4.5
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_C2.wav" key=47..49 root=48 vel=0..127 start=2176 tune=-3.5 gain=15.283152
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_D#2.wav" key=50..52 root=51 vel=0..127 start=1955 gain=14.344521
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_F#2.wav" key=53..55 root=54 vel=0..127 start=2022 gain=14.579395
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_A2.wav" key=56..58 root=57 vel=0..127 start=1641 gain=15.762793
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_C3.wav" key=59..61 root=60 vel=0..127 start=2168 gain=12.591327
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_D#3.wav" key=62..64 root=63 vel=0..127 start=1700 gain=16.361221
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_F#3.wav" key=65..67 root=66 vel=0..127 start=1656 gain=13.761193
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_A3.wav" key=68..70 root=69 vel=0..127 start=1673 gain=16.228857
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_C4.wav" key=71..73 root=72 vel=0..127 start=1745 gain=15.319014
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_D#4.wav" key=74..76 root=75 vel=0..127 start=2028 gain=16.853462
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_F#4.wav" key=77..79 root=78 vel=0..127 start=1754 gain=15.108115
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_A4.wav" key=80..82 root=81 vel=0..127 start=1893 gain=16.597454
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_C5.wav" key=83..85 root=84 vel=0..127 start=1683 gain=15.574525
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_D#5.wav" key=86..88 root=87 vel=0..127 start=1920 gain=12.965525
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_F#5.wav" key=89..91 root=90 vel=0..127 start=1810 gain=14.507747
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_A5.wav" key=92..94 root=93 vel=0..127 start=1359 gain=16.290628
+ZONE "lib://vcsl/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_C6.wav" key=95..97 root=96 vel=0..127 start=1728 gain=16.358738 tune=4.0

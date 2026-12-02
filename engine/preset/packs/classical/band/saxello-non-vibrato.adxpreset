@@ -1,0 +1,33 @@
+# phase_16.md: Saxello Non-Vibrato. Non-Vibrato.
+[PRESET]
+NAME="Saxello Non-Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=band, non-vibrato, sampled
+ROOT_HINT=C5
+FALLBACK="classical/Saxello (Synth)"
+
+[PARAMS]
+gain=-6.93
+env.attack=0.004
+env.release=0.5
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_A#2_vl2_rr2.wav" key=58..60 root=58 vel=0..127 tune=-4.5 gain=10.326551 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_A#2_vl3_rr1.wav" key=58..60 root=58 vel=0..127 gain=7.354115 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_D3_vl2_rr2.wav" key=61..64 root=62 vel=0..127 gain=9.757663 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_D3_vl3_rr1.wav" key=61..64 root=62 vel=0..127 gain=10.346102 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_F#3_vl2_rr2.wav" key=65..68 root=66 vel=0..127 gain=10.992029 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_F#3_vl3_rr1.wav" key=65..68 root=66 vel=0..127 gain=10.099201 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_A#3_vl2_rr2.wav" key=69..72 root=70 vel=0..127 gain=18.051704 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_A#3_vl3_rr1.wav" key=69..72 root=70 vel=0..127 gain=8.843655 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_D4_vl2_rr2.wav" key=73..76 root=74 vel=0..127 gain=11.968981 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_D4_vl3_rr1.wav" key=73..76 root=74 vel=0..127 gain=4.576767 xfin=76..92 tune=-5.0
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_F#4_vl2_rr2.wav" key=77..80 root=78 vel=0..127 gain=16.9836 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_F#4_vl3_rr1.wav" key=77..80 root=78 vel=0..127 gain=8.689288 xfin=76..92
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_A#4_vl2_rr2.wav" key=81..85 root=82 vel=0..127 gain=19.137697 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_A#4_vl3_rr1.wav" key=81..85 root=82 vel=0..127 gain=6.824052 xfin=76..92 tune=-4.5
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_E5_vl2_rr2.wav" key=86..89 root=88 vel=0..127 gain=10.851855 xfout=75..91
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Non-Vibrato/BrettSaxello_SusNV_MainSpirit_E5_vl3_rr1.wav" key=86..89 root=88 vel=0..127 gain=5.897013 xfin=76..92 tune=-4.5

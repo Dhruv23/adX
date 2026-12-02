@@ -1,0 +1,34 @@
+# phase_17.md: Wurlitzer Dirty.
+[RACK]
+NAME="Wurlitzer Dirty"
+PACK=ambient
+CATEGORY=Keys/EP
+TAGS=wurlitzer, dirty, tape
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER reed]
+TYPE=physical
+KEYS=0..127
+PARAM model=2
+PARAM modes.table=12
+PARAM exciter.hardness=0.5
+PARAM modes.decay=2.5
+PARAM env.release=0.4
+PARAM mod.1.source=5
+PARAM mod.1.dest=20
+PARAM mod.1.amount=0.45
+
+[CHAIN]
+SLOT Overdrive drive=18 tone=5000 tightness=80 mode=1 level=-16
+SLOT Tremolo rate=5 depth=0.35
+SLOT Tape age=0.4 saturation=0.5
+SLOT ParametricEq output=-4.04
+
+[SEND room]
+LEVEL=-14
+SLOT Hall size=0.35 decay=0.8 predelay=8
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=10..30

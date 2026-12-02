@@ -1,0 +1,27 @@
+# phase_17.md: Glass Drone.
+[RACK]
+NAME="Glass Drone"
+PACK=ambient
+CATEGORY=FX/Texture
+TAGS=drone, glass, resonant
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER noise]
+TYPE=va
+KEYS=0..127
+GAIN=13.99
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM env.attack=2
+PARAM env.sustain=1
+PARAM env.release=3
+
+[CHAIN]
+SLOT Resonator voices=2 note1=0 note2=7 feedback=0.97 damping=0.2
+SLOT Filter type=1 cutoff=4000
+
+[SEND space]
+LEVEL=-6
+SLOT Hall size=1 decay=8

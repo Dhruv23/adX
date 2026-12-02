@@ -1,0 +1,25 @@
+# phase_16.md: Orchestral Bass Drum. Sustain.
+[PRESET]
+NAME="Orchestral Bass Drum"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, sustain, sampled
+ROOT_HINT=C4
+FALLBACK="classical/Orchestral Bass Drum (Synth)"
+
+[PARAMS]
+gain=-3.58
+env.attack=0.004
+env.release=2
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr1_Sum.wav" key=60 root=60 vel=0..54 gain=26.890228 rr=1:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr2_Sum.wav" key=60 root=60 vel=0..54 gain=28.387243 rr=1:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v3_rr1_Sum.wav" key=60 root=60 vel=55..83 gain=22.206598 rr=2:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v3_rr2_Sum.wav" key=60 root=60 vel=55..83 gain=23.787382 rr=2:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr1_Sum.wav" key=60 root=60 vel=84..106 gain=13.75485 rr=3:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr2_Sum.wav" key=60 root=60 vel=84..106 gain=14.652348 rr=3:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v7_rr1_Sum.wav" key=60 root=60 vel=107..127 gain=8.122035 rr=4:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v7_rr2_Sum.wav" key=60 root=60 vel=107..127 gain=7.655661 rr=4:1

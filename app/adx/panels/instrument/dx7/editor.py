@@ -33,7 +33,7 @@ from adx.panels.instrument.editors.fm import AlgorithmView
 from adx.panels.instrument.generic_editor import channel_target, generic_for
 from adx.panels.params import ParamTarget
 from adx.session import Session
-from adx.theme.tokens import DARK
+from adx.theme.tokens import active
 
 #: Set by the main window: (channel id, on) turns "Send to FM-1 while editing" on or off.
 LIVE_EDIT_HOOK: list[Callable[[int, bool], None]] = []
@@ -118,11 +118,11 @@ class CurveView(QWidget):
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
         painter.setRenderHint(QPainter.RenderHint.Antialiasing)
-        painter.fillRect(self.rect(), QColor(DARK.raised))
+        painter.fillRect(self.rect(), QColor(active().raised))
         w, h = self.width(), self.height()
         half = QRectF(4, 16, w / 2 - 8, h - 22)
         right = QRectF(w / 2 + 4, 16, w / 2 - 8, h - 22)
-        for points, colour in ((self.pitch, DARK.text_dim), (self.eg, DARK.accent)):
+        for points, colour in ((self.pitch, active().text_dim), (self.eg, active().accent)):
             if len(points) < 2:
                 continue
             end = max(p[0] for p in points) or 1.0
@@ -139,7 +139,7 @@ class CurveView(QWidget):
                     ),
                 )
         if self.scaling:
-            painter.setPen(QPen(QColor(DARK.roles["curve"]), 1.6))
+            painter.setPen(QPen(QColor(active().roles["curve"]), 1.6))
             mid = right.center().y()
             for a, b in pairwise(self.scaling):
                 painter.drawLine(
@@ -152,7 +152,7 @@ class CurveView(QWidget):
                         mid - b[1] / 24 * right.height() / 2,
                     ),
                 )
-        painter.setPen(QColor(DARK.text_dim))
+        painter.setPen(QColor(active().text_dim))
         painter.drawText(QRectF(4, 0, w / 2, 14), 0, f"OP{self.op} EG (pitch EG dim)")
         painter.drawText(QRectF(w / 2 + 4, 0, w / 2, 14), 0, f"OP{self.op} key scaling")
         painter.end()

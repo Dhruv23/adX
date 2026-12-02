@@ -1,0 +1,144 @@
+{
+  "bass/subwoofer-lullaby-bass.adxpreset": {
+    "level": -0.71
+  },
+  "brass/distant-brass-swell.adxrack": {
+    "horn": 1.82
+  },
+  "choir/frozen-choir.adxrack": {
+    "@trim": 12.94
+  },
+  "fx/field-hum.adxrack": {
+    "hum": -4.04
+  },
+  "fx/glass-drone.adxrack": {
+    "noise": 13.99
+  },
+  "fx/granular-cloud.adxrack": {
+    "grains": -2.32
+  },
+  "fx/rain-room.adxrack": {
+    "noise": 5.11
+  },
+  "fx/shimmer-bed.adxrack": {
+    "noise": 13.55
+  },
+  "fx/tape-hiss-bed.adxrack": {
+    "@trim": 10.6,
+    "tone": -8.0
+  },
+  "keys/aria-pan-echo.adxrack": {
+    "aftersound": -8.3,
+    "coupling": -18.3,
+    "pan": 5.7
+  },
+  "keys/bowed-vibes-synth.adxpreset": {
+    "level": -2.32
+  },
+  "keys/celesta-soft.adxrack": {
+    "celesta": -10.03
+  },
+  "keys/clav-funk.adxrack": {
+    "clav": 24.0
+  },
+  "keys/felt-piano.adxrack": {
+    "@trim": -4.41,
+    "felt": -30.0
+  },
+  "keys/giant-piano-sampled.adxrack": {
+    "piano": 1.1
+  },
+  "keys/glass-harmonica-synth.adxpreset": {
+    "level": 12.0
+  },
+  "keys/glass-harmonica.adxrack": {
+    "glass": 19.19
+  },
+  "keys/haggstrom-keys.adxrack": {
+    "ep": -6.11
+  },
+  "keys/handpan.adxrack": {
+    "pan": 1.8,
+    "spread": -7.2
+  },
+  "keys/jazz-organ.adxrack": {
+    "organ": -0.64
+  },
+  "keys/kalimba-sampled.adxpreset": {
+    "gain": 9.28
+  },
+  "keys/kalimba-tanzania.adxpreset": {
+    "gain": 2.92
+  },
+  "keys/mbira-synth.adxpreset": {
+    "level": -12.48
+  },
+  "keys/mbira.adxpreset": {
+    "gain": 5.79
+  },
+  "keys/music-box-tape.adxrack": {
+    "@trim": -9.52
+  },
+  "keys/muted-pan-drum.adxrack": {
+    "aftersound": -10.43,
+    "coupling": -20.43,
+    "pan": 3.57
+  },
+  "keys/rhodes-soft.adxrack": {
+    "bar": -17.93,
+    "tine": -5.93
+  },
+  "keys/steel-pan.adxrack": {
+    "aftersound": -8.54,
+    "coupling": -18.54,
+    "pan": 5.46
+  },
+  "keys/sweden-piano.adxrack": {},
+  "keys/tenor-pan-bright.adxrack": {
+    "aftersound": -12.77,
+    "coupling": -22.77,
+    "pan": 1.23
+  },
+  "keys/toy-piano.adxrack": {
+    "@trim": -6.88
+  },
+  "keys/wine-glasses.adxpreset": {
+    "gain": -1.76
+  },
+  "keys/wurlitzer-dirty.adxrack": {
+    "@trim": -4.04
+  },
+  "keys/wurlitzer.adxrack": {
+    "@trim": 4.36
+  },
+  "leads/moog-city-lead.adxrack": {
+    "saw": 7.36
+  },
+  "leads/prodigy-mono.adxrack": {
+    "saw": 7.29
+  },
+  "leads/wonky-lead.adxrack": {
+    "saw": 6.98
+  },
+  "pads/breath-flute-pad.adxrack": {
+    "flute": -5.37
+  },
+  "pads/dreiton-pad.adxrack": {
+    "@trim": -13.28
+  },
+  "pads/juno-pad.adxrack": {
+    "pad": -6.52
+  },
+  "pads/prophet-pad.adxrack": {
+    "pad": -6.56
+  },
+  "plucks/arp-glass.adxrack": {
+    "glass": 2.62
+  },
+  "plucks/old-synth-pluck.adxrack": {
+    "@trim": -5.81
+  },
+  "strings/tape-strings.adxrack": {
+    "@trim": -8.58
+  }
+}

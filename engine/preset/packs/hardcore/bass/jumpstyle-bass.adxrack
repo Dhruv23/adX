@@ -1,0 +1,23 @@
+# phase_15.md: Jumpstyle Bass.
+[RACK]
+NAME="Jumpstyle Bass"
+PACK=hardcore
+CATEGORY=Bass/Synth
+TAGS=jumpstyle, square, offbeat
+TEMPO_HINT=145
+ROOT_HINT=F2
+VERSION=1
+
+[LAYER bass]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=2
+PARAM osc1.octave=-1
+PARAM osc2.level=0
+PARAM env.decay=0.2
+PARAM env.sustain=0.4
+PARAM voice.mode=1
+
+[CHAIN]
+SLOT Overdrive drive=12 tone=3000 level=-14
+SLOT ParametricEq output=13.05

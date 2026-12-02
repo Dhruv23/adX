@@ -1,0 +1,38 @@
+# phase_16.md: Bassoon Vibrato. Vibrato.
+[PRESET]
+NAME="Bassoon Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, vibrato, sampled
+ROOT_HINT=F3
+FALLBACK="classical/Bassoon (Synth)"
+
+[PARAMS]
+gain=-5.80
+env.attack=0.001
+env.release=0.7
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_A1_v1_1.wav" key=44..46 root=45 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_A3_v1_1.wav" key=68..70 root=69 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C2_v1_1.wav" key=47..51 root=48 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C3_v1_1.wav" key=59..61 root=60 vel=0..127 gain=13 xfout=33..49
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C4_v1_1.wav" key=71..72 root=72 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_E3_v1_1.wav" key=62..65 root=64 vel=0..127 gain=13 xfout=33..49
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G1_v1_1.wav" key=36..43 root=43 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G2_v1_1.wav" key=52..55 root=55 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G3_v1_1.wav" key=66..67 root=67 vel=0..127 gain=12 xfout=54..70
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_A1_v2_1.wav" key=44..46 root=45 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_A2_v2_1.wav" key=56..58 root=57 vel=0..127 gain=8
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_A3_v2_1.wav" key=68..70 root=69 vel=0..127 gain=4 xfin=55..71 tune=4.0
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C2_v2_1.wav" key=47..51 root=48 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C3_v2_1.wav" key=59..61 root=60 vel=0..127 gain=8 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C3_v2_2.wav" key=59..61 root=60 vel=0..127 gain=3 xfin=76..92
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_C4_v2_1.wav" key=71..72 root=72 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_E3_v2_1.wav" key=62..65 root=64 vel=0..127 gain=8 xfin=34..50 xfout=75..91
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_E3_v2_2.wav" key=62..65 root=64 vel=0..127 gain=3 xfin=76..92
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G1_v2_1.wav" key=36..43 root=43 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G2_v2_1.wav" key=52..55 root=55 vel=0..127 gain=4 xfin=55..71
+ZONE "lib://vsco2ce/Woodwinds/Bassoon/vib/PSBassoon_G3_v2_1.wav" key=66..67 root=67 vel=0..127 gain=4 xfin=55..71

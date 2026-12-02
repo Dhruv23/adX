@@ -1,0 +1,22 @@
+# phase_18.md: Glass Shatter.
+[RACK]
+NAME="Glass Shatter"
+PACK=breakcore
+CATEGORY=FX/Impact
+TAGS=glass, shatter
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER glass]
+PRESET="ambient/Glass Harmonica (Synth)"
+KEYS=0..127
+PARAM exciter.hardness=1
+PARAM env.attack=0
+
+[CHAIN]
+SLOT Clipper mode=1 drive=14
+SLOT ParametricEq output=-14.87
+
+[SEND space]
+LEVEL=-6
+SLOT Hall size=0.9 decay=4

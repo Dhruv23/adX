@@ -7,7 +7,7 @@ from PySide6.QtCore import QRectF, Signal
 from PySide6.QtGui import QColor, QMouseEvent, QPainter, QPaintEvent
 from PySide6.QtWidgets import QWidget
 
-from adx.theme.tokens import DARK, Theme
+from adx.theme.tokens import Theme, active
 
 
 class Timeline(QWidget):
@@ -21,7 +21,7 @@ class Timeline(QWidget):
         self._window = (0.0, 1.0)
         self._playhead = -1.0
         self._grab: float | None = None
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self.setFixedHeight(12)
 
     def set_theme(self, theme: Theme) -> None:

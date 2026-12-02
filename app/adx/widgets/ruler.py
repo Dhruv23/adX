@@ -23,7 +23,7 @@ from PySide6.QtGui import (
 )
 from PySide6.QtWidgets import QInputDialog, QMenu, QWidget
 
-from adx.theme.tokens import DARK, Theme
+from adx.theme.tokens import DARK, Theme, active
 
 #: A flag is grabbed within this many pixels of its line.
 FLAG_PIXELS = 6.0
@@ -45,7 +45,7 @@ class Ruler(QWidget):
         self._numerator = 4
         self._denominator = 4
         self._playhead = -1.0
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self.markers_enabled = markers
         self._markers: list[tuple[int, int, str]] = []
         self._drag: tuple[int, str] | None = None

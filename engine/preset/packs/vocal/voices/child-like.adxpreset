@@ -1,0 +1,18 @@
+# phase_19.md: Child-like. Tuned for Kasane Teto; other banks may want gender or breathiness moved.
+[PRESET]
+NAME="Child-like"
+TYPE=voice
+PACK=vocal
+CATEGORY=Choir/Vocal
+TAGS=voice, utau, child-like
+ROOT_HINT=C4
+
+[PARAMS]
+level=-8.31
+gender=-45
+breathiness=50
+peakCompression=86
+vibrato.depth=25
+vibrato.rate=5.5
+vibrato.delay=0.3
+tuning=5

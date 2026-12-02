@@ -1,0 +1,33 @@
+# phase_14.md: Palm Mute Chug.
+[RACK]
+NAME="Palm Mute Chug"
+PACK=hyperpop
+CATEGORY=Guitar
+TAGS=palm mute, chug, distorted
+ROOT_HINT=E2
+VERSION=1
+
+[LAYER gtr]
+TYPE=physical
+KEYS=0..127
+PARAM model=0
+PARAM string.decay=3
+PARAM string.brightness=0.75
+PARAM exciter.position=0.2
+PARAM body.type=1
+PARAM body.mix=0.2
+PARAM mute=1
+
+[CHAIN]
+SLOT Overdrive drive=30 tone=3000 tightness=150 mode=1 level=-18
+SLOT Convolution ir="../irs/cab-4x12.wav" gain=0
+SLOT ParametricEq band1.type=1 band1.freq=400 band1.gain=-3 band2.type=1 band2.freq=2500 band2.gain=2
+SLOT ParametricEq output=-10.31
+
+[MACRO Mute]
+VALUE=0.5
+TARGET layer.gtr.mute range=0..1
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.drive range=12..40

@@ -1,0 +1,12 @@
+# phase_18.md: original breaks and their slicer kits, the break-import workflow, reese/neuro/sub basses, jungle textures, chains, odd-meter templates.
+[PACK]
+ID=breakcore
+NAME="Breakcore / Jungle / DnB"
+VERSION=1
+REQUIRES=adx>=0.1, core, classical, ambient
+LIBRARIES=vcsl
+LICENCE=CC0-1.0
+
+[ASSETS]
+ASSET "lib://vcsl/" licence=CC0-1.0 redistributable=yes credit="Versilian Studios"
+ASSET "lib://rendered/breakcore/" licence=CC0-1.0 redistributable=yes credit="adX (rendered)"

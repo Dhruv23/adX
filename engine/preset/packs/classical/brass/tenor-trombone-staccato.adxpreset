@@ -1,0 +1,71 @@
+# phase_16.md: Tenor Trombone Staccato. Staccato.
+[PRESET]
+NAME="Tenor Trombone Staccato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Brass
+TAGS=brass, staccato, sampled
+ROOT_HINT=C#3
+FALLBACK="classical/Tenor Trombone (Synth)"
+
+[PARAMS]
+gain=5.19
+env.attack=0.001
+env.release=3
+
+[ZONES]
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v1_rr1.wav" key=34..37 root=34 vel=0..30 gain=23 rr=1:0 tune=-7.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v1_rr1.wav" key=44..49 root=46 vel=0..30 gain=23 rr=2:0 tune=9.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v1_rr1.wav" key=56..59 root=58 vel=0..30 gain=23 rr=3:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v1_rr1.wav" key=60..63 root=62 vel=0..30 gain=23 rr=4:0 tune=-7.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v1_rr1.wav" key=38..43 root=41 vel=0..30 gain=23 rr=5:0 tune=4.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v1_rr1.wav" key=50..55 root=53 vel=0..30 gain=23 rr=6:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v1_rr1.wav" key=64..70 root=65 vel=0..30 gain=23 rr=7:0 tune=14.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v2_rr1.wav" key=34..37 root=34 vel=31..62 gain=16 rr=8:0 tune=11.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v2_rr1.wav" key=44..49 root=46 vel=31..62 gain=16 rr=9:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v2_rr1.wav" key=56..59 root=58 vel=31..62 gain=16 rr=10:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v2_rr1.wav" key=60..63 root=62 vel=31..62 gain=16 rr=11:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v2_rr1.wav" key=38..43 root=41 vel=31..62 gain=16 rr=12:0 tune=4.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v2_rr1.wav" key=50..55 root=53 vel=31..62 gain=16 rr=13:0 tune=-8.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v2_rr1.wav" key=64..70 root=65 vel=31..62 gain=16 rr=14:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v3_rr1.wav" key=34..37 root=34 vel=63..94 gain=10 rr=15:0 tune=19.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v3_rr1.wav" key=44..49 root=46 vel=63..94 gain=10 rr=16:0 tune=8.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v3_rr1.wav" key=56..59 root=58 vel=63..94 gain=10 rr=17:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v3_rr1.wav" key=60..63 root=62 vel=63..94 gain=10 rr=18:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v3_rr1.wav" key=38..43 root=41 vel=63..94 gain=10 rr=19:0 tune=5.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v3_rr1.wav" key=50..55 root=53 vel=63..94 gain=10 rr=20:0 tune=-8.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v3_rr1.wav" key=64..70 root=65 vel=63..94 gain=10 rr=21:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v4_rr1.wav" key=34..37 root=34 vel=95..127 gain=3 rr=22:0 tune=-3.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v4_rr1.wav" key=44..49 root=46 vel=95..127 gain=3 rr=23:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v4_rr1.wav" key=56..59 root=58 vel=95..127 gain=3 rr=24:0 tune=-4.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v4_rr1.wav" key=60..63 root=62 vel=95..127 gain=3 rr=25:0 tune=3.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v4_rr1.wav" key=38..43 root=41 vel=95..127 gain=3 rr=26:0 tune=-5.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v4_rr1.wav" key=50..55 root=53 vel=95..127 gain=3 rr=27:0 tune=10.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v4_rr1.wav" key=64..70 root=65 vel=95..127 gain=3 rr=28:0 tune=7.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v1_rr2.wav" key=34..37 root=34 vel=0..30 gain=23 rr=1:1 tune=12.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v1_rr2.wav" key=44..49 root=46 vel=0..30 gain=23 rr=2:1 tune=-13.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v1_rr2.wav" key=56..59 root=58 vel=0..41 gain=22 rr=29:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v1_rr2.wav" key=60..63 root=62 vel=0..30 gain=23 rr=4:1 tune=-5.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v1_rr2.wav" key=38..43 root=41 vel=0..30 gain=23 rr=5:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v1_rr2.wav" key=50..55 root=53 vel=0..30 gain=23 rr=6:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v1_rr2.wav" key=64..70 root=65 vel=0..30 gain=23 rr=7:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v2_rr2.wav" key=34..37 root=34 vel=31..62 gain=16 rr=8:1 tune=27.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v2_rr2.wav" key=44..49 root=46 vel=31..62 gain=16 rr=9:1 tune=6.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v2_rr2.wav" key=56..59 root=58 vel=42..83 gain=13 rr=30:0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v2_rr2.wav" key=60..63 root=62 vel=31..62 gain=16 rr=11:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v2_rr2.wav" key=38..43 root=41 vel=31..62 gain=16 rr=12:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v2_rr2.wav" key=50..55 root=53 vel=31..62 gain=16 rr=13:1 tune=-11.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v2_rr2.wav" key=64..70 root=65 vel=31..62 gain=16 rr=14:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v3_rr2.wav" key=34..37 root=34 vel=63..94 gain=10 rr=15:1 tune=-8.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v3_rr2.wav" key=44..49 root=46 vel=63..94 gain=10 rr=16:1 tune=5.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#2_v3_rr2.wav" key=56..59 root=58 vel=84..127 gain=4 rr=31:0 tune=-5.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v3_rr2.wav" key=60..63 root=62 vel=63..94 gain=10 rr=18:1 tune=4.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v3_rr2.wav" key=38..43 root=41 vel=63..94 gain=10 rr=19:1 tune=7.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v3_rr2.wav" key=50..55 root=53 vel=63..94 gain=10 rr=20:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v3_rr2.wav" key=64..70 root=65 vel=63..94 gain=10 rr=21:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v4_rr2.wav" key=34..37 root=34 vel=95..127 gain=3 rr=22:1 tune=26.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v4_rr2.wav" key=44..49 root=46 vel=95..127 gain=3 rr=23:1 tune=8.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_D3_v4_rr2.wav" key=60..63 root=62 vel=95..127 gain=3 rr=25:1 tune=-5.5
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F1_v4_rr2.wav" key=38..43 root=41 vel=95..127 gain=3 rr=26:1
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F2_v4_rr2.wav" key=50..55 root=53 vel=95..127 gain=3 rr=27:1 tune=-5.0
+ZONE "lib://vsco2ce/Brass/Tenor Trombone/stac/tenortbn_stac_F3_v4_rr2.wav" key=64..70 root=65 vel=95..127 gain=3 rr=28:1 tune=5.0

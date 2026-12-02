@@ -1,0 +1,15 @@
+# phase_18.md: Ride Bell.
+[PRESET]
+NAME="Ride Bell"
+TYPE=drumsynth
+PACK=breakcore
+CATEGORY=Drums/Cymbal
+TAGS=ride, bell
+ROOT_HINT=C2
+
+[PARAMS]
+level=2.39
+model=7
+decay=1.5
+tone=0.95
+noise=0.1

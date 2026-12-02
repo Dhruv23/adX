@@ -1,0 +1,42 @@
+# phase_14.md: Worlds Saw Chords.
+[RACK]
+NAME="Worlds Saw Chords"
+PACK=hyperpop
+CATEGORY=Lead
+TAGS=supersaw, chords, 90 bpm, warm
+TEMPO_HINT=90
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+GAIN=-2.33
+PARAM osc1.wave=1
+PARAM osc1.fine=-9
+PARAM osc2.wave=1
+PARAM osc2.fine=9
+PARAM osc2.level=1
+PARAM unison.voices=4
+PARAM unison.detune=14
+PARAM filter.type=0
+PARAM filter.cutoff=3200
+PARAM env.attack=0.015
+PARAM env.sustain=1
+PARAM env.release=0.6
+
+[CHAIN]
+SLOT Ensemble voices=4 mode=2 rate=0.5 depth=0.5
+SLOT VolumeShaper length=2 shape=0 depth=0.6
+
+[SEND space]
+LEVEL=-12
+SLOT Hall size=0.8 decay=3 predelay=20
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET layer.saw.filter.cutoff range=2000..16000 curve=exponential(0.4)
+
+[MACRO Detune]
+VALUE=0.5
+TARGET layer.saw.unison.detune range=12..60

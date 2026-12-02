@@ -1,0 +1,30 @@
+# phase_19.md: Yabujin Pad. ambient's Juno Pad, crushed.
+[RACK]
+NAME="Yabujin Pad"
+PACK=phonk
+CATEGORY=Pad
+TAGS=pad, yabujincore, crushed
+ROOT_HINT=C3
+VERSION=1
+
+[LAYER pad]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=1
+PARAM osc2.level=0
+PARAM sub.level=0.5
+PARAM unison.voices=2
+PARAM unison.detune=6
+PARAM filter.type=0
+PARAM filter.cutoff=1600
+PARAM env.attack=1.5
+PARAM env.sustain=1
+PARAM env.release=3
+
+[CHAIN]
+SLOT Bitcrush bits=10 mix=0.5
+SLOT ParametricEq output=-8.34
+
+[SEND space]
+LEVEL=-6
+SLOT Hall size=1 decay=6

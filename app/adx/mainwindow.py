@@ -17,7 +17,14 @@ from pathlib import Path
 
 from PySide6.QtCore import QByteArray, QEvent, QObject, QSettings, Qt, QTimer
 from PySide6.QtGui import QCloseEvent, QKeyEvent, QShowEvent
-from PySide6.QtWidgets import QApplication, QDialog, QFileDialog, QMainWindow, QMessageBox
+from PySide6.QtWidgets import (
+    QApplication,
+    QDialog,
+    QDockWidget,
+    QFileDialog,
+    QMainWindow,
+    QMessageBox,
+)
 
 from adx import __version__, engine_bridge, frame_clock
 from adx.actions import ActionRegistry
@@ -61,8 +68,9 @@ from adx.selection import Context, Kind, Selection
 from adx.session import Session
 from adx.shortcuts import Keymap
 from adx.text_layer import TextLayer
-from adx.theme.tokens import THEMES, Theme, stylesheet
+from adx.theme.tokens import THEMES, Theme, set_active, stylesheet
 from adx.transport_bar import TransportBar
+from adx.widgets.dock_title import DockTitleBar
 
 #: Bump when the dock layout changes shape, so an old saved layout is not restored
 #: into panels it does not describe. 2: Phase 6's panels. 3: the editors in the middle.
@@ -866,9 +874,12 @@ class MainWindow(QMainWindow):
     def set_theme(self, theme: Theme) -> None:
         """Switch theme: stylesheet, QML palettes and role colours. No geometry rebuilds."""
         self.theme = theme
+        set_active(theme)
         app = QApplication.instance()
         if isinstance(app, QApplication):
             app.setStyleSheet(stylesheet(theme))
+        self._dress_title_bars(theme)
+        self._retheme_painted(theme)
         self.piano_roll.apply_theme(theme)
         self.waveform.waveform.apply_theme(theme)
         for panel in (self.playlist, self.channel_rack, self.mixer, self.automation, self.history):
@@ -877,6 +888,30 @@ class MainWindow(QMainWindow):
             if isinstance(analyzer, AnalyzerPanel):
                 analyzer.apply_theme(theme)
         self.editor.apply_theme(theme)
+
+    def _dress_title_bars(self, theme: Theme) -> None:
+        """adX's own dock title bars for a designed theme; Qt's for a classic one."""
+        for dock in self.findChildren(QDockWidget):
+            bar = dock.titleBarWidget()
+            if theme.style.classic:
+                if isinstance(bar, DockTitleBar):
+                    # None puts Qt's own title bar back; the stubs do not allow it.
+                    dock.setTitleBarWidget(None)  # type: ignore[arg-type]
+                    bar.deleteLater()
+            elif isinstance(bar, DockTitleBar):
+                bar.apply_theme(theme)
+            elif bar is None:
+                dock.setTitleBarWidget(DockTitleBar(dock, theme))
+
+    def _retheme_painted(self, theme: Theme) -> None:
+        """Knobs, faders, meters and the editors that paint themselves: recolour and
+        repaint, wherever they are - docked, floating or in a dialog."""
+        for widget in QApplication.allWidgets():
+            if type(widget).__module__.startswith("adx.widgets."):
+                set_theme = getattr(widget, "set_theme", None)
+                if callable(set_theme):
+                    set_theme(theme)
+            widget.update()
 
     def show_quickstart(self) -> None:
         """Help > Quick start: how to get around and make a first track."""

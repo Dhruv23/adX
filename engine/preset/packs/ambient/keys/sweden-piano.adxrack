@@ -1,0 +1,19 @@
+# phase_17.md: Sweden Piano.
+[RACK]
+NAME="Sweden Piano"
+PACK=ambient
+CATEGORY=Keys/Piano
+TAGS=piano, soft, sparse
+TEMPO_HINT=70
+ROOT_HINT=C4
+FALLBACK="classical/Concert Grand (Synth)"
+VERSION=1
+
+[LAYER piano]
+PRESET="classical/Concert Grand"
+KEYS=0..127
+PARAM velocity=0.6
+
+[SEND space]
+LEVEL=-7
+SLOT Hall size=0.9 decay=4

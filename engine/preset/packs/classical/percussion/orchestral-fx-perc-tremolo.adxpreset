@@ -1,0 +1,23 @@
+# phase_16.md: Orchestral FX Perc Tremolo. Tremolo. One kit of the one-shots; castanets are the short clap fallback (gap).
+[PRESET]
+NAME="Orchestral FX Perc Tremolo"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, tremolo, sampled
+ROOT_HINT=C4
+FALLBACK="classical/Orchestral FX Perc (Synth)"
+
+[PARAMS]
+gain=7.41
+env.attack=0.004
+env.release=1
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Sleigh Bells/Sleighbells_Hit_rr1_Mid.wav" key=60 root=60 vel=0..127 gain=14.657267 rr=1:0
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Sleigh Bells/Sleighbells_Hit_rr2_Mid.wav" key=60 root=60 vel=0..127 gain=15.356814 rr=1:1
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Sleigh Bells/sleighbell1_shake1.wav" key=61 root=61 vel=0..127 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Sleigh Bells/sleighbell2_hit_loud.wav" key=62 root=62 vel=0..127 start=1856 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Sleigh Bells/sleighbell2_hit_2.wav" key=63 root=63 vel=0..127 gain=15
+ZONE "lib://vcsl/Idiophones/Struck Idiophones/Sleigh Bells/sleighbell2_shake1.wav" key=64 root=64 vel=0..127 gain=15

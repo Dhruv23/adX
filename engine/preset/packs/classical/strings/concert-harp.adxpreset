@@ -1,0 +1,61 @@
+# phase_16.md: Concert Harp. Sustain. Pluck: the keyswitch is its sustain key.
+[PRESET]
+NAME="Concert Harp"
+TYPE=sampler
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, sustain, sampled
+ROOT_HINT=E4
+FALLBACK="classical/Concert Harp (Synth)"
+
+[PARAMS]
+env.attack=0.004
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_E1_f1.wav" key=28..29 root=28 vel=0..127 start=453 tune=24.5 gain=11.205517
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_G1_mp1.wav" key=30..33 root=31 vel=0..127 tune=27.5 gain=33.79932 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_G1_f1.wav" key=30..33 root=31 vel=0..127 start=148 tune=22.5 gain=13.81652 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B1_mf1.wav" key=34..36 root=35 vel=0..127 start=420 tune=16.5 gain=21.199184 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B1_f1.wav" key=34..36 root=35 vel=0..127 start=909 tune=11.0 gain=8.877014 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D2_mf1.wav" key=37..39 root=38 vel=0..127 start=1241 tune=7.0 gain=18.75046 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D2_f1.wav" key=37..39 root=38 vel=0..127 start=1978 gain=3.889638 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F2_mf1.wav" key=40..43 root=41 vel=0..127 start=529 tune=7.5 gain=24.846014 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F2_f1.wav" key=40..43 root=41 vel=0..127 start=1959 tune=4.0 gain=12.582499 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_A2_mf1.wav" key=44..46 root=45 vel=0..127 tune=4.0 gain=16.505365 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_A2_f1.wav" key=44..46 root=45 vel=0..127 start=2228 gain=6.113995 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_C3_mf3.wav" key=47..50 root=48 vel=0..127 gain=19.63902 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_C3_f2.wav" key=47..50 root=48 vel=0..127 start=2298 gain=6.523776 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_E3_mf1.wav" key=51..53 root=52 vel=0..127 start=2011 tune=4.0 gain=19.761175 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_E3_f1.wav" key=51..53 root=52 vel=0..127 start=2221 gain=13.379737 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_G3_mf1.wav" key=54..57 root=55 vel=0..127 start=2805 tune=7.5 gain=14.065751 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_G3_f1.wav" key=54..57 root=55 vel=0..127 start=2625 tune=5.0 gain=8.294032 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B3_mf1.wav" key=58..60 root=59 vel=0..127 start=1341 tune=12.0 gain=13.853713 xfout=70..100
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B3_f1.wav" key=58..61 root=59 vel=0..127 start=856 tune=11.5 gain=10.783168 xfin=70..100
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D4_mf1.wav" key=61..63 root=62 vel=0..100 start=957 tune=12.5 gain=15.002996
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D4_f1.wav" key=62 root=62 vel=101..127 start=3744 tune=14.5 gain=9.539855
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F4_mf1.wav" key=64..67 root=65 vel=0..127 start=453 gain=14.545013 xfout=70..100
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F4_f1.wav" key=63..67 root=65 vel=0..127 start=676 gain=10.425879 xfin=70..100
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_A4_mf1.wav" key=68..70 root=69 vel=0..127 start=748 tune=10.0 gain=15.932846 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_A4_f1.wav" key=68..70 root=69 vel=0..127 start=755 tune=10.5 gain=11.111107 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_C5_mf1.wav" key=71..74 root=72 vel=0..127 start=953 tune=10.5 gain=13.282487 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_C5_f1.wav" key=71..74 root=72 vel=0..127 start=1003 tune=10.5 gain=8.665383 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_E5_mf1.wav" key=75..77 root=76 vel=0..127 start=921 tune=12.5 gain=9.562105 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_E5_f1.wav" key=75..77 root=76 vel=0..127 start=1445 tune=13.5 gain=6.291639 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_G5_mf1.wav" key=78..81 root=79 vel=0..127 start=769 tune=6.0 gain=13.809883 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_G5_f1.wav" key=78..81 root=79 vel=0..127 start=549 tune=7.5 gain=12.597898 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B5_mf1.wav" key=82..84 root=83 vel=0..127 start=788 tune=8.5 gain=10.839091 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B5_f1.wav" key=82..84 root=83 vel=0..127 start=727 tune=16.5 gain=15.437033 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D6_mf1.wav" key=85..87 root=86 vel=0..127 start=740 tune=6.5 gain=14.784993 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D6_f1.wav" key=85..87 root=86 vel=0..127 start=1774 tune=13.0 gain=9.05367 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F6_mf1.wav" key=88..91 root=89 vel=0..127 start=272 tune=6.0 gain=16.406055 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F6_f1.wav" key=88..91 root=89 vel=0..127 start=1059 gain=7.864209 xfin=0..8 tune=13.0
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_A6_mf1.wav" key=92..94 root=93 vel=0..127 start=1180 tune=19.0 gain=16.756119 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_A6_f1.wav" key=92..94 root=93 vel=0..127 start=696 tune=19.5 gain=11.901874 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B6_mf1.wav" key=95..96 root=95 vel=0..127 start=659 gain=17.981155 xfout=119..127 tune=10.0
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_B6_f1.wav" key=95..96 root=95 vel=0..127 start=1008 tune=10.0 gain=7.044163 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D7_p1.wav" key=97..99 root=98 vel=0..127 start=174 tune=-4 gain=33.26183 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_D7_f1.wav" key=97..99 root=98 vel=0..127 start=510 tune=8.5 gain=7.624314 xfin=0..8
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F7_p1.wav" key=100..102 root=101 vel=0..127 start=359 tune=3 gain=29.414673 xfout=119..127
+ZONE "lib://vcsl/Chordophones/Composite Chordophones/Concert Harp/KSHarp_F7_f1.wav" key=100..102 root=101 vel=0..127 start=1426 tune=30.0 gain=12.165235 xfin=0..8

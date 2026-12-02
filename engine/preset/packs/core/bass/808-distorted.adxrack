@@ -4,19 +4,20 @@ NAME="808 Distorted"
 PACK=core
 CATEGORY=Bass/808
 TAGS=808, bass, distorted
-ROOT_HINT=C1
+ROOT_HINT=G1
 VERSION=1
 
 [LAYER 808]
-PRESET="core/808 Clean"
+PRESET="core/808 Long Glide"
 KEYS=0..127
-GAIN=17.24
+GAIN=-1.56
 
 [CHAIN]
-SLOT Overdrive drive=20 tone=3500
-SLOT Clipper mode=0 drive=6
-SLOT ParametricEq band1.type=3 band1.freq=25
+SLOT Saturation model=0 drive=10
+SLOT Overdrive drive=30 tone=4500 tightness=40 mode=1 level=-16
+SLOT Clipper mode=0 drive=9
+SLOT ParametricEq band1.type=4 band1.freq=25 band2.type=1 band2.freq=180 band2.gain=3 output=-3.5
 
 [MACRO Drive]
 VALUE=0.5
-TARGET chain.1.drive range=6..30
+TARGET chain.2.drive range=12..42

@@ -1,0 +1,429 @@
+# phase_15.md 5: euphoric_150. A 150 BPM template from the hardcore pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 150
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Euphoric Kick/click]
+INSTRUMENT=drumsynth
+OUTPUT=insert.3
+POLYPHONY=16
+VOLUME=0.39810717
+PAN=0
+PARAM model=0
+PARAM click=1
+PARAM decay=0.01
+PARAM pitchDrop=0
+PARAM tone=0.8
+PARAM sub=0
+
+[CHANNEL Euphoric Kick/punch]
+INSTRUMENT=drumsynth
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=0.63095737
+PAN=0
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=30
+PARAM pitchTime=0.035
+PARAM decay=0.08
+PARAM tune=0
+PARAM click=0.6
+
+[CHANNEL Euphoric Kick/tail]
+INSTRUMENT=va
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM pitchEnv.amount=31
+PARAM pitchEnv.time=0.04
+PARAM env.attack=0.001
+PARAM env.decay=0.28
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHANNEL Euphoric Lead/saw]
+INSTRUMENT=va
+OUTPUT=insert.8
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.fine=0
+PARAM osc2.level=1
+PARAM unison.voices=8
+PARAM unison.detune=34
+PARAM unison.spread=0.9
+PARAM lfo1.sync=6
+PARAM mod.1.source=3
+PARAM mod.1.dest=10
+PARAM mod.1.amount=0.0875
+PARAM pitchEnv.amount=2
+PARAM pitchEnv.time=0.025
+PARAM filter.type=1
+PARAM filter.cutoff=12000
+PARAM env.attack=0.003
+PARAM env.decay=0.5
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=2
+PARAM glide=0.02
+
+[CHANNEL Euphoric Lead/air]
+INSTRUMENT=va
+OUTPUT=insert.9
+POLYPHONY=16
+VOLUME=0.35481343
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.wave=1
+PARAM osc2.fine=0
+PARAM osc2.level=1
+PARAM unison.voices=8
+PARAM unison.detune=34
+PARAM unison.spread=0.9
+PARAM lfo1.sync=6
+PARAM mod.1.source=3
+PARAM mod.1.dest=10
+PARAM mod.1.amount=0.0875
+PARAM pitchEnv.amount=2
+PARAM pitchEnv.time=0.025
+PARAM filter.type=1
+PARAM filter.cutoff=12000
+PARAM env.attack=0.003
+PARAM env.decay=0.5
+PARAM env.sustain=0.9
+PARAM env.release=0.3
+PARAM voice.mode=2
+PARAM glide=0.02
+PARAM osc1.octave=1
+PARAM osc2.octave=1
+
+[CHANNEL Euphoric Lead/noise]
+INSTRUMENT=va
+OUTPUT=insert.5
+POLYPHONY=16
+VOLUME=0.12589253
+PAN=0
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM filter.type=3
+PARAM filter.cutoff=3000
+PARAM filter.envAmount=2
+PARAM filterEnv.decay=0.2
+PARAM env.sustain=0.9
+PARAM env.decay=0.5
+PARAM env.release=0.3
+
+[PATTERN Euphoric Kick 1a]
+LENGTH=8:0:0
+NOTES "Euphoric Kick/click"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Euphoric Kick/punch"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Euphoric Kick/tail"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+
+[PATTERN Euphoric Lead 2a]
+LENGTH=8:0:0
+NOTES "Euphoric Lead/saw"
+  F4 0:0:0 0:0:3720 104
+  G#4 0:1:0 0:0:1800 104
+  A#4 0:1:1920 0:0:1800 104
+  C5 0:2:0 0:0:3720 104
+  A#4 0:3:0 0:0:1800 104
+  G#4 0:3:1920 0:0:1800 104
+  F4 1:0:0 0:0:3720 104
+  D#4 1:1:0 0:0:3720 104
+  F4 1:2:0 0:1:3720 104
+  F4 2:0:0 0:0:3720 104
+  G#4 2:1:0 0:0:1800 104
+  A#4 2:1:1920 0:0:1800 104
+  C5 2:2:0 0:0:3720 104
+  A#4 2:3:0 0:0:1800 104
+  G#4 2:3:1920 0:0:1800 104
+  F4 3:0:0 0:0:3720 104
+  D#4 3:1:0 0:0:3720 104
+  F4 3:2:0 0:1:3720 104
+  F4 4:0:0 0:0:3720 104
+  G#4 4:1:0 0:0:1800 104
+  A#4 4:1:1920 0:0:1800 104
+  C5 4:2:0 0:0:3720 104
+  A#4 4:3:0 0:0:1800 104
+  G#4 4:3:1920 0:0:1800 104
+  F4 5:0:0 0:0:3720 104
+  D#4 5:1:0 0:0:3720 104
+  F4 5:2:0 0:1:3720 104
+  F4 6:0:0 0:0:3720 104
+  G#4 6:1:0 0:0:1800 104
+  A#4 6:1:1920 0:0:1800 104
+  C5 6:2:0 0:0:3720 104
+  A#4 6:3:0 0:0:1800 104
+  G#4 6:3:1920 0:0:1800 104
+  F4 7:0:0 0:0:3720 104
+  D#4 7:1:0 0:0:3720 104
+  F4 7:2:0 0:1:3720 104
+NOTES "Euphoric Lead/air"
+  F4 0:0:0 0:0:3720 104
+  G#4 0:1:0 0:0:1800 104
+  A#4 0:1:1920 0:0:1800 104
+  C5 0:2:0 0:0:3720 104
+  A#4 0:3:0 0:0:1800 104
+  G#4 0:3:1920 0:0:1800 104
+  F4 1:0:0 0:0:3720 104
+  D#4 1:1:0 0:0:3720 104
+  F4 1:2:0 0:1:3720 104
+  F4 2:0:0 0:0:3720 104
+  G#4 2:1:0 0:0:1800 104
+  A#4 2:1:1920 0:0:1800 104
+  C5 2:2:0 0:0:3720 104
+  A#4 2:3:0 0:0:1800 104
+  G#4 2:3:1920 0:0:1800 104
+  F4 3:0:0 0:0:3720 104
+  D#4 3:1:0 0:0:3720 104
+  F4 3:2:0 0:1:3720 104
+  F4 4:0:0 0:0:3720 104
+  G#4 4:1:0 0:0:1800 104
+  A#4 4:1:1920 0:0:1800 104
+  C5 4:2:0 0:0:3720 104
+  A#4 4:3:0 0:0:1800 104
+  G#4 4:3:1920 0:0:1800 104
+  F4 5:0:0 0:0:3720 104
+  D#4 5:1:0 0:0:3720 104
+  F4 5:2:0 0:1:3720 104
+  F4 6:0:0 0:0:3720 104
+  G#4 6:1:0 0:0:1800 104
+  A#4 6:1:1920 0:0:1800 104
+  C5 6:2:0 0:0:3720 104
+  A#4 6:3:0 0:0:1800 104
+  G#4 6:3:1920 0:0:1800 104
+  F4 7:0:0 0:0:3720 104
+  D#4 7:1:0 0:0:3720 104
+  F4 7:2:0 0:1:3720 104
+NOTES "Euphoric Lead/noise"
+  F4 0:0:0 0:0:3720 104
+  G#4 0:1:0 0:0:1800 104
+  A#4 0:1:1920 0:0:1800 104
+  C5 0:2:0 0:0:3720 104
+  A#4 0:3:0 0:0:1800 104
+  G#4 0:3:1920 0:0:1800 104
+  F4 1:0:0 0:0:3720 104
+  D#4 1:1:0 0:0:3720 104
+  F4 1:2:0 0:1:3720 104
+  F4 2:0:0 0:0:3720 104
+  G#4 2:1:0 0:0:1800 104
+  A#4 2:1:1920 0:0:1800 104
+  C5 2:2:0 0:0:3720 104
+  A#4 2:3:0 0:0:1800 104
+  G#4 2:3:1920 0:0:1800 104
+  F4 3:0:0 0:0:3720 104
+  D#4 3:1:0 0:0:3720 104
+  F4 3:2:0 0:1:3720 104
+  F4 4:0:0 0:0:3720 104
+  G#4 4:1:0 0:0:1800 104
+  A#4 4:1:1920 0:0:1800 104
+  C5 4:2:0 0:0:3720 104
+  A#4 4:3:0 0:0:1800 104
+  G#4 4:3:1920 0:0:1800 104
+  F4 5:0:0 0:0:3720 104
+  D#4 5:1:0 0:0:3720 104
+  F4 5:2:0 0:1:3720 104
+  F4 6:0:0 0:0:3720 104
+  G#4 6:1:0 0:0:1800 104
+  A#4 6:1:1920 0:0:1800 104
+  C5 6:2:0 0:0:3720 104
+  A#4 6:3:0 0:0:1800 104
+  G#4 6:3:1920 0:0:1800 104
+  F4 7:0:0 0:0:3720 104
+  D#4 7:1:0 0:0:3720 104
+  F4 7:2:0 0:1:3720 104
+
+[PLAYLIST]
+TRACK 1 name="Euphoric Kick 1a"
+  PATTERN "Euphoric Kick 1a" 0:0:0
+TRACK 2 name="Euphoric Lead 2a"
+  PATTERN "Euphoric Lead 2a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Euphoric Kick"
+  SLOT 1 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 2 Clipper mode=0 drive=10
+  SLOT 3 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
+  SLOT 4 Overdrive drive=12 tone=6000 tightness=60 mode=1 level=-18
+  SLOT 5 ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+  SLOT 6 OTT depth=0.2
+  SLOT 7 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 8 Limiter ceiling=-0.5
+  SLOT 9 ParametricEq output=16.42
+INSERT 3 name="Euphoric Kick/click"
+  SLOT 10 ParametricEq band1.type=4 band1.freq=1000 band1.q=0.9
+INSERT 4 name="Euphoric Kick/punch"
+  SLOT 11 ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+INSERT 5 name="Euphoric Lead"
+  SLOT 12 ParametricEq band1.type=4 band1.freq=120
+  SLOT 13 OTT depth=0.3
+  SLOT 14 ParametricEq output=2.22
+  SEND 1 insert.6 level=0.31622776
+  SEND 2 insert.7 level=0.19952625
+INSERT 6 name="Euphoric Lead/reverb"
+  SLOT 15 Hall size=0.8 decay=3
+  SLOT 16 VolumeShaper length=2 shape=0 depth=0.9
+INSERT 7 name="Euphoric Lead/delay"
+  SLOT 17 Delay sync=7 feedback=0.35
+  SLOT 18 VolumeShaper length=2 shape=0 depth=0.9
+INSERT 8 name="Euphoric Lead/saw"
+  SLOT 19 Compressor threshold=-16 ratio=4 attack=3 release=60
+  SLOT 20 Clipper mode=0 drive=4
+INSERT 9 name="Euphoric Lead/air"
+  SLOT 21 Compressor threshold=-16 ratio=4 attack=3 release=60
+  SLOT 22 Clipper mode=0 drive=4
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.2
+ROUTE insert.4 -> insert.2
+ROUTE insert.5 -> insert.1
+ROUTE insert.6 -> insert.1
+ROUTE insert.7 -> insert.1
+ROUTE insert.8 -> insert.5
+ROUTE insert.9 -> insert.5
+
+[MACRO Euphoric Kick/Pitch]
+VALUE=0.5
+TARGET channel."Euphoric Kick/tail".pitchEnv.amount range=18.6..40.3
+
+[MACRO Euphoric Kick/Decay]
+VALUE=0.5
+TARGET channel."Euphoric Kick/tail".env.decay range=0.14..0.448
+
+[MACRO Euphoric Kick/Punch]
+VALUE=0.5
+TARGET channel."Euphoric Kick/tail".pitchEnv.time range=0.02..0.08
+
+[MACRO Euphoric Kick/Drive]
+VALUE=0.5
+TARGET insert.2.slot.2.drive range=4..18
+TARGET insert.2.slot.4.drive range=6..20
+
+[MACRO Euphoric Kick/Tone]
+VALUE=0.5
+TARGET insert.2.slot.3.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO Euphoric Kick/Body]
+VALUE=0.5
+TARGET insert.2.slot.5.band2.gain range=-6..6
+
+[MACRO Euphoric Lead/Brightness]
+VALUE=0.5
+TARGET channel."Euphoric Lead/saw".filter.cutoff range=2000..16000 curve=exponential(0.4)
+TARGET channel."Euphoric Lead/air".filter.cutoff range=2000..16000 curve=exponential(0.4)
+
+[MACRO Euphoric Lead/Detune]
+VALUE=0.5
+TARGET channel."Euphoric Lead/saw".unison.detune range=15..60
+TARGET channel."Euphoric Lead/air".unison.detune range=15..60

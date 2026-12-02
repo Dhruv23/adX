@@ -1,0 +1,7 @@
+# phase_19.md: Voice-instrument settings, vocal stacks and vocal chains; no voicebank is shipped.
+[PACK]
+ID=vocal
+NAME="Vocal"
+VERSION=1
+REQUIRES=adx>=0.1, core
+LICENCE=CC0-1.0

@@ -1,0 +1,12 @@
+# phase_15.md: Lead Bus. An effect-only rack.
+[RACK]
+NAME="Lead Bus"
+PACK=hardcore
+CATEGORY=Chain/Bus
+TAGS=lead, bus
+VERSION=1
+
+[CHAIN]
+SLOT OTT depth=0.25
+SLOT Clipper mode=0 drive=2
+SLOT ParametricEq band1.type=4 band1.freq=120

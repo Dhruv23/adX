@@ -1,0 +1,19 @@
+# phase_17.md: Breath Flute Pad.
+[RACK]
+NAME="Breath Flute Pad"
+PACK=ambient
+CATEGORY=Pad
+TAGS=flute, breath, shimmer
+ROOT_HINT=C5
+FALLBACK="classical/Flute (Synth)"
+VERSION=1
+
+[LAYER flute]
+PRESET="classical/Flute Non-Vibrato"
+KEYS=0..127
+GAIN=-5.37
+PARAM env.attack=0.4
+
+[SEND space]
+LEVEL=-6
+SLOT Hall size=0.9 decay=5 shimmer=0.15 shimmerInterval=1

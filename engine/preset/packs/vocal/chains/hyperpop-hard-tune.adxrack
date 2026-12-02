@@ -1,0 +1,13 @@
+# phase_19.md: Hyperpop Hard Tune. hyperpop's Hard Tune with a softer clip, for Voice.
+[RACK]
+NAME="Hyperpop Hard Tune"
+PACK=vocal
+CATEGORY=Chain/Vocal
+TAGS=vocal, hard tune, voice
+VERSION=1
+
+[CHAIN]
+SLOT PitchCorrect scale=1 retune=0 formant=1
+SLOT Compressor threshold=-18 ratio=4
+SLOT ParametricEq band1.type=3 band1.freq=12000 band1.gain=3
+SLOT Clipper mode=0 drive=1.5

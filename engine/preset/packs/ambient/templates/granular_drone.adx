@@ -1,0 +1,75 @@
+# phase_17.md 5: granular_drone. A 60 BPM template from the ambient pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 60
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Granular Cloud/grains]
+INSTRUMENT=granular
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=0.7655966
+PAN=0
+PARAM source=2
+PARAM size=220
+PARAM density=25
+PARAM spray=0.3
+PARAM pitchJitter=20
+PARAM env.attack=1.5
+PARAM env.sustain=1
+PARAM env.release=3
+PARAM level=0
+
+[CHANNEL Glass Drone/noise]
+INSTRUMENT=va
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=5.0061054
+PAN=0
+PARAM osc1.level=0
+PARAM osc2.level=0
+PARAM noise.level=1
+PARAM env.attack=2
+PARAM env.sustain=1
+PARAM env.release=3
+
+[PATTERN Granular Cloud 1a]
+LENGTH=8:0:0
+NOTES "Granular Cloud/grains"
+  C3 0:0:0 7:3:3720 104
+  G3 0:0:0 7:3:3720 104
+
+[PATTERN Glass Drone 2a]
+LENGTH=8:0:0
+NOTES "Glass Drone/noise"
+  C3 0:0:0 7:3:3720 104
+
+[PLAYLIST]
+TRACK 1 name="Granular Cloud 1a"
+  PATTERN "Granular Cloud 1a" 0:0:0
+TRACK 2 name="Glass Drone 2a"
+  PATTERN "Glass Drone 2a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Granular Cloud"
+  SLOT 1 Filter type=1 cutoff=2500 resonance=0.1
+  SLOT 2 Ensemble voices=3 mode=0
+  SEND 1 insert.3 level=0.5011872
+INSERT 3 name="Granular Cloud/space"
+  SLOT 3 Hall size=1 decay=6
+INSERT 4 name="Glass Drone"
+  SLOT 4 Resonator voices=2 note1=0 note2=7 feedback=0.97 damping=0.2
+  SLOT 5 Filter type=1 cutoff=4000
+  SEND 2 insert.5 level=0.5011872
+INSERT 5 name="Glass Drone/space"
+  SLOT 6 Hall size=1 decay=8
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.1
+ROUTE insert.4 -> insert.1
+ROUTE insert.5 -> insert.1

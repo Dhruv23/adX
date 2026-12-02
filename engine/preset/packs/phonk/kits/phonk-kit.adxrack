@@ -1,0 +1,45 @@
+# phase_19.md: Phonk Kit.
+[RACK]
+NAME="Phonk Kit"
+PACK=phonk
+CATEGORY=Drums/Kit
+TAGS=kit, phonk
+TEMPO_HINT=130
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER kick]
+PRESET="core/808 Kick Long"
+KEYS=35..36
+PARAM keyTrack=0
+PARAM tune=-5
+
+[LAYER snare]
+PRESET="core/909 Snare"
+KEYS=37..38
+
+[LAYER clap]
+PRESET="core/808 Clap"
+KEYS=39..39
+
+[LAYER hat]
+PRESET="core/Trap Hat"
+KEYS=42..46
+
+[LAYER cowbell]
+PRESET="core/808 Cowbell"
+KEYS=56..56
+
+[LAYER cymbal]
+PRESET="core/808 Cymbal"
+KEYS=49..49
+
+[CHAIN]
+SLOT Bitcrush bits=12 mix=0.3
+SLOT Tape wow.depth=0.3 flutter.depth=0.15 hiss=0.06 age=0.6 saturation=0.4
+SLOT Compressor threshold=-12 ratio=4
+SLOT ParametricEq output=6.57
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.3.threshold range=-6..-24

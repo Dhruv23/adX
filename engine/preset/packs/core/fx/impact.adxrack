@@ -10,18 +10,18 @@ VERSION=1
 [LAYER drop]
 PRESET="core/Sub Drop"
 KEYS=0..127
-GAIN=1.30
+GAIN=-0.86
 
 [LAYER burst]
 PRESET="core/Shaker"
 KEYS=0..127
-GAIN=-4.70
+GAIN=-6.86
 PARAM decay=0.4
 
 [LAYER crash]
 PRESET="core/Crash"
 KEYS=0..127
-GAIN=-6.70
+GAIN=-8.86
 
 [SEND space]
 LEVEL=-6

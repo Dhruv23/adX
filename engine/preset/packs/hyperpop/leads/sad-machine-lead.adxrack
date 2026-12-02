@@ -1,0 +1,44 @@
+# phase_14.md: Sad Machine Lead.
+[RACK]
+NAME="Sad Machine Lead"
+PACK=hyperpop
+CATEGORY=Lead
+TAGS=square, wistful, long reverb
+TEMPO_HINT=90
+ROOT_HINT=C5
+VERSION=1
+
+[LAYER saw]
+TYPE=va
+KEYS=0..127
+GAIN=1.01
+PARAM osc1.wave=2
+PARAM osc2.wave=1
+PARAM osc2.octave=-1
+PARAM osc2.fine=0
+PARAM osc2.level=0.4
+PARAM sub.level=0.3
+PARAM filter.type=1
+PARAM filter.cutoff=4000
+PARAM env.attack=0.004
+PARAM env.decay=0.3
+PARAM env.sustain=0.75
+PARAM env.release=0.18
+PARAM lfo1.target=1
+PARAM lfo1.sync=6
+PARAM lfo1.delay=0.3
+PARAM lfo1.fade=0.2
+PARAM lfo1.depth=0.02
+PARAM voice.mode=2
+PARAM glide=0.03
+
+[CHAIN]
+SLOT Delay sync=5 feedback=0.35 pingPong=1 mix=0.25
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.9 decay=4 predelay=25
+
+[MACRO Vibrato]
+VALUE=0.5
+TARGET layer.saw.lfo1.depth range=0..0.06

@@ -14,6 +14,7 @@
 #include "bindings/Bindings.h"
 #include "bindings/ProjectHandle.h"
 #include "engine/graph/Scheduler.h"
+#include "engine/instruments/voice/VoiceRenderCache.h"
 #include "engine/render/OfflineRender.h"
 
 namespace py = pybind11;
@@ -40,6 +41,20 @@ py::dict toDict(const adx::render::RenderStats& stats) {
 } // namespace
 
 void registerRenderBindings(py::module_& m) {
+    // GIL: trivial - three counters under the cache's lock
+    m.def(
+        "voice_cache_stats",
+        []() {
+            const auto& cache = adx::instruments::VoiceRenderCache::global();
+            py::dict out;
+            out["entries"] = cache.entries();
+            out["bytes"] = cache.bytes();
+            out["renders"] = cache.rendersDone();
+            return out;
+        },
+        "The process-wide Voice render cache: entries held, sample bytes of finished "
+        "renders, renders done (a cache hit does not count). Nothing is evicted.");
+
     m.def(
         "render_offline",
         [](adx::bindings::ProjectHandle& project, const std::string& path, std::int64_t start,

@@ -1,0 +1,53 @@
+# phase_14.md: Hyper Kit Crushed. core's Hyper Kit, a semitone up and harder.
+[RACK]
+NAME="Hyper Kit Crushed"
+PACK=hyperpop
+CATEGORY=Drums/Kit
+TAGS=hyperpop, kit, crushed
+TEMPO_HINT=160
+ROOT_HINT=C2
+VERSION=1
+
+[LAYER kick]
+PRESET="core/909 Kick"
+KEYS=35..36
+PARAM tune=1
+
+[LAYER snare]
+PRESET="core/909 Snare"
+KEYS=37..38
+PARAM tune=1
+
+[LAYER clap]
+PRESET="core/808 Clap"
+KEYS=39..39
+
+[LAYER hat]
+PRESET="core/909 Hat"
+KEYS=42..46
+
+[LAYER tomlow]
+PRESET="core/808 Tom Low"
+KEYS=41..41
+
+[LAYER tommid]
+PRESET="core/808 Tom Mid"
+KEYS=45..48
+
+[LAYER tomhigh]
+PRESET="core/808 Tom High"
+KEYS=50..50
+
+[LAYER cymbal]
+PRESET="core/808 Cymbal"
+KEYS=49..49
+
+[CHAIN]
+SLOT Compressor threshold=-12 ratio=4 attack=10 release=80
+SLOT Clipper mode=1 drive=10 ceiling=-1
+SLOT OTT depth=0.3
+SLOT ParametricEq output=3.89
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.2.drive range=0..20

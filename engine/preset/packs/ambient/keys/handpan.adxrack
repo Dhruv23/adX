@@ -1,0 +1,33 @@
+# phase_17.md: Handpan. Two voices 3 cents apart.
+[RACK]
+NAME="Handpan"
+PACK=ambient
+CATEGORY=Keys/Mallet
+TAGS=handpan, hang
+ROOT_HINT=D4
+VERSION=1
+
+[LAYER pan]
+TYPE=physical
+KEYS=0..127
+GAIN=1.80
+PARAM model=2
+PARAM modes.table=9
+PARAM exciter.hardness=0.25
+PARAM modes.decay=2.5
+PARAM env.release=2
+
+[LAYER spread]
+TYPE=physical
+KEYS=0..127
+GAIN=-7.20
+PITCH=3
+PARAM model=2
+PARAM modes.table=9
+PARAM exciter.hardness=0.2
+PARAM modes.decay=2.5
+PARAM env.release=2
+
+[SEND space]
+LEVEL=-9
+SLOT Hall size=0.8 decay=3

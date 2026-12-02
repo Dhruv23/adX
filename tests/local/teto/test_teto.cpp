@@ -17,15 +17,7 @@
 namespace {
 
 std::filesystem::path tetoDir() {
-    const std::string dir = adx::tests::environment("ADX_TETO_DIR").value_or("");
-    if (dir.empty()) {
-        return {};
-    }
-    std::u8string u8;
-    for (const char c : dir) {
-        u8.push_back(static_cast<char8_t>(c));
-    }
-    return std::filesystem::path{u8};
+    return adx::tests::environmentPath(L"ADX_TETO_DIR");
 }
 
 #define REQUIRE_TETO()                                                                             \

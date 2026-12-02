@@ -1,0 +1,45 @@
+# phase_16.md: Timpani Sustain. Sustain.
+[PRESET]
+NAME="Timpani Sustain"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=percussion, sustain, sampled
+ROOT_HINT=G#2
+FALLBACK="classical/Timpani (Synth)"
+
+[PARAMS]
+gain=8.13
+env.attack=0.005
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani1_Hit_v1_rr1_Sum.wav" key=36..43 root=42 vel=0..80 gain=27 rr=1:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani2_Hit_v1_rr1_Sum.wav" key=44..47 root=46 vel=0..60 gain=23 rr=2:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani3_Hit_v1_rr1_Sum.wav" key=48..50 root=49 vel=0..60 gain=23 rr=3:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani4_Hit_v1_rr1_Sum.wav" key=51..52 root=52 vel=0..60 gain=23 rr=4:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani5_Hit_v1_rr1_Sum.wav" key=53..60 root=54 vel=0..60 gain=23 rr=5:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani1_Hit_v3_rr1_Sum.wav" key=36..43 root=42 vel=81..127 gain=17 rr=6:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani2_Hit_v3_rr1_Sum.wav" key=44..47 root=46 vel=61..110 gain=10 rr=7:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani3_Hit_v3_rr1_Sum.wav" key=48..50 root=49 vel=61..110 gain=10 rr=8:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani4_Hit_v3_rr1_Sum.wav" key=51..52 root=52 vel=61..110 gain=10 rr=9:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani5_Hit_v3_rr1_Sum.wav" key=53..60 root=54 vel=61..110 gain=10 rr=10:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani2_Hit_v4_rr1_Sum.wav" key=44..47 root=46 vel=111..127 gain=2 rr=11:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani3_Hit_v4_rr1_Sum.wav" key=48..50 root=49 vel=111..127 gain=2 rr=12:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani4_Hit_v4_rr1_Sum.wav" key=51..52 root=52 vel=111..127 gain=2 rr=13:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani5_Hit_v4_rr1_Sum.wav" key=53..60 root=54 vel=111..127 gain=2 rr=14:0
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani1_Hit_v1_rr2_Sum.wav" key=36..43 root=42 vel=0..80 gain=27 rr=1:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani2_Hit_v1_rr2_Sum.wav" key=44..47 root=46 vel=0..60 gain=23 rr=2:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani3_Hit_v1_rr2_Sum.wav" key=48..50 root=49 vel=0..60 gain=23 rr=3:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani4_Hit_v1_rr2_Sum.wav" key=51..52 root=52 vel=0..60 gain=23 rr=4:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani5_Hit_v1_rr2_Sum.wav" key=53..60 root=54 vel=0..60 gain=23 rr=5:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani1_Hit_v3_rr2_Sum.wav" key=36..43 root=42 vel=81..127 gain=12 rr=6:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani2_Hit_v3_rr2_Sum.wav" key=44..47 root=46 vel=61..110 gain=10 rr=7:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani3_Hit_v3_rr2_Sum.wav" key=48..50 root=49 vel=61..110 gain=10 rr=8:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani4_Hit_v3_rr2_Sum.wav" key=51..52 root=52 vel=61..110 gain=10 rr=9:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani5_Hit_v3_rr2_Sum.wav" key=53..60 root=54 vel=61..110 gain=10 rr=10:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani2_Hit_v4_rr2_Sum.wav" key=44..47 root=46 vel=111..127 gain=2 rr=11:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani3_Hit_v4_rr2_Sum.wav" key=48..50 root=49 vel=111..127 gain=2 rr=12:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani4_Hit_v4_rr2_Sum.wav" key=51..52 root=52 vel=111..127 gain=2 rr=13:1
+ZONE "lib://vsco2ce/Percussion/Timpani/Timpani5_Hit_v4_rr2_Sum.wav" key=53..60 root=54 vel=111..127 gain=2 rr=14:1

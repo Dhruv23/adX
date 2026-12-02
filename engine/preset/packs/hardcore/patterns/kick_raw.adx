@@ -1,0 +1,24 @@
+# phase_15.md: kick_raw. Paste it onto a kit channel; the keys are General MIDI's.
+[PROJECT]
+ADX_VERSION=2
+
+[TEMPO]
+0:0:0 157
+
+[CHANNEL Drums]
+INSTRUMENT=drumsynth
+PARAM model=5
+OUTPUT=insert.1
+
+[PATTERN kick_raw]
+LENGTH=1:0:0
+NOTES Drums
+  C2 0:0:0 0:0:480 100
+  C2 0:1:0 0:0:480 100
+  C2 0:2:0 0:0:480 100
+  C2 0:3:0 0:0:480 100
+  D#2 0:1:0 0:0:480 100
+  D#2 0:3:0 0:0:480 100
+
+[MIXER]
+INSERT 1 name="Master"

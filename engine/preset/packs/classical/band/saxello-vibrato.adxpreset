@@ -1,0 +1,25 @@
+# phase_16.md: Saxello Vibrato. Vibrato.
+[PRESET]
+NAME="Saxello Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=band, vibrato, sampled
+ROOT_HINT=B4
+FALLBACK="classical/Saxello (Synth)"
+
+[PARAMS]
+gain=-8.38
+env.attack=0.004
+env.release=0.5
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Vibrato/BrettSaxello_SusVB_MainSpirit_A#2_vl2_rr1.wav" key=58..60 root=58 vel=0..127 gain=9.133215
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Vibrato/BrettSaxello_SusVB_MainSpirit_D3_vl2_rr1.wav" key=61..64 root=62 vel=0..127 gain=9.325023
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Vibrato/BrettSaxello_SusVB_MainSpirit_F#3_vl2_rr1.wav" key=65..68 root=66 vel=0..127 gain=9.11635
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Vibrato/BrettSaxello_SusVB_MainSpirit_A#3_vl2_rr1.wav" key=69..72 root=70 vel=0..127 gain=12.558017
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Vibrato/BrettSaxello_SusVB_MainSpirit_D4_vl2_rr1.wav" key=73..76 root=74 vel=0..127 tune=3.5 gain=7.284307
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Vibrato/BrettSaxello_SusVB_MainSpirit_F#4_vl2_rr1.wav" key=77..80 root=78 vel=0..127 gain=7.695181
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Vibrato/BrettSaxello_SusVB_MainSpirit_A#4_vl2_rr1.wav" key=81..84 root=82 vel=0..127 tune=9.0 gain=11.351061
+ZONE "lib://vcsl/Aerophones/Reed Aerophones/Saxello/Vibrato/BrettSaxello_SusVB_MainSpirit_D#5_vl2_rr1.wav" key=85..89 root=87 vel=0..127 tune=4.5 gain=9.237326

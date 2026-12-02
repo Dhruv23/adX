@@ -1,0 +1,39 @@
+# phase_16.md: Marching Tenors. Sustain.
+[PRESET]
+NAME="Marching Tenors"
+TYPE=sampler
+PACK=classical
+CATEGORY=Drums/Perc
+TAGS=band, sustain, sampled
+ROOT_HINT=E4
+FALLBACK="classical/Marching Tenors (Synth)"
+
+[PARAMS]
+gain=6.49
+env.attack=0.004
+env.release=10
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/TomH_rimFLS_rr2_Mid.wav" key=60 root=60 vel=0..127 start=268 gain=15.604926 rr=1:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/TomH_rimFLS_rr4_Mid.wav" key=60 root=60 vel=0..127 start=257 gain=14.434475 rr=1:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/TomH_rimS_v2_rr1_Mid.wav" key=61 root=61 vel=0..83 start=239 gain=24.167154 rr=2:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/TomH_rimS_v2_rr2_Mid.wav" key=61 root=61 vel=0..83 start=240 gain=24.535156 rr=2:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/TomH_rimS_v4_rr2_Mid.wav" key=61 root=61 vel=84..127 start=232 gain=11.277393 rr=3:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/TomH_rimS_v4_rr1_Mid.wav" key=61 root=61 vel=84..127 start=235 gain=9.975709 rr=3:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_HitM_v2_rr1_Mid.wav" key=62 root=62 vel=0..65 start=293 gain=21.04791 rr=4:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_HitM_v2_rr2_Mid.wav" key=62 root=62 vel=0..65 start=293 gain=20.53808 rr=4:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_HitM_v3_rr1_Mid.wav" key=62 root=62 vel=66..99 start=281 gain=14.775702 rr=5:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_HitM_v3_rr2_Mid.wav" key=62 root=62 vel=66..99 start=283 gain=14.653155 rr=5:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_HitM_v4_rr2_Mid.wav" key=62 root=62 vel=100..127 start=249 gain=12.482748 rr=6:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_HitM_v4_rr1_Mid.wav" key=62 root=62 vel=100..127 start=259 gain=11.082364 rr=6:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_RollM_v1_rr1_Mid.wav" key=63 root=63 vel=0..127 start=360 gain=27.97774 xfout=75..91
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_RollM_v2_rr1_Mid.wav" key=63 root=63 vel=0..127 start=235 gain=12.302376 xfin=76..92
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v2_rr1_Mid.wav" key=64 root=64 vel=0..65 start=263 gain=22.326454 rr=7:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v2_rr2_Mid.wav" key=64 root=64 vel=0..65 start=262 gain=21.257912 rr=7:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v3_rr1_Mid.wav" key=64 root=64 vel=66..99 start=265 gain=14.417788 rr=8:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v3_rr2_Mid.wav" key=64 root=64 vel=66..99 start=266 gain=14.67586 rr=8:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v4_rr2_Mid.wav" key=64 root=64 vel=100..127 start=236 gain=11.893602 rr=9:0
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v4_rr1_Mid.wav" key=64 root=64 vel=100..127 start=241 gain=11.215968 rr=9:1
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Stick/TomH_RollS_v1_rr1_Mid.wav" key=65 root=65 vel=0..127 start=247 gain=32.113045 xfout=75..91
+ZONE "lib://vcsl/Membranophones/Struck Membranophones/Tom 1/Stick/TomH_RollS_v2_rr1_Mid.wav" key=65 root=65 vel=0..127 start=254 gain=11.777259 xfin=76..92

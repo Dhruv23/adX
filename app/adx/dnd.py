@@ -19,6 +19,10 @@ from __future__ import annotations
 import json
 from dataclasses import asdict, dataclass
 from pathlib import Path
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from adx.engine_bridge import Project
 
 from PySide6.QtCore import QByteArray, QMimeData
 
@@ -190,10 +194,11 @@ def perform(session: Session, payload: Payload, target: Target) -> str:
             with session.group(f"Add {name}"):
                 session.build_and_execute("AddChannelNew", name, "additive", 0, "")
                 channel = int(project.channels_info()[-1]["id"])
-                session.call(project.apply_preset, channel, payload.path)
+                _apply_preset(session, project, channel, payload.path)
             return "apply_preset"
         assert isinstance(target, ChannelTarget)
-        session.call(project.apply_preset, target.channel, payload.path)
+        with session.group(f"Apply {Path(payload.path).stem}"):
+            _apply_preset(session, project, target.channel, payload.path)
         return "apply_preset"
     if isinstance(payload, PatternRef):
         assert isinstance(target, PlaylistTarget)
@@ -223,3 +228,11 @@ def _channel_name(session: Session, source: str) -> str:
     while name in taken:
         name, n = f"{stem}_{n}", n + 1
     return name
+
+
+def _apply_preset(session: Session, project: Project, channel: int, path: str) -> None:
+    """A preset onto a channel; a Voice preset gets the default voicebank in the same
+    step (adx.voicebank), or stays silent with its one diagnostic."""
+    from adx import voicebank
+
+    session.call(voicebank.apply_preset, project, channel, path, session.build_and_execute)

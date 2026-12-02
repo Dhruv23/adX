@@ -16,7 +16,8 @@ from PySide6.QtGui import (
 )
 from PySide6.QtWidgets import QWidget
 
-from adx.theme.tokens import DARK, Theme
+from adx.theme.tokens import Theme, active
+from adx.widgets.faces import paint_fader
 
 MIN_DB, MAX_DB = -60.0, 6.0
 
@@ -44,7 +45,7 @@ class Fader(QWidget):
     def __init__(self, gain: float = 1.0, parent: QWidget | None = None) -> None:
         super().__init__(parent)
         self._position = gain_to_position(gain)
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self.setMinimumSize(24, 100)
 
     @property
@@ -65,16 +66,9 @@ class Fader(QWidget):
 
     def paintEvent(self, event: QPaintEvent) -> None:  # noqa: N802 - Qt's name
         painter = QPainter(self)
-        theme = self._theme
         travel = self.height() - 12
-        cx = self.width() / 2
-        painter.fillRect(QRectF(cx - 2, 6, 4, travel), QColor(theme.raised))
         unity = 6 + (1.0 - gain_to_position(1.0)) * travel
-        painter.fillRect(QRectF(cx - 8, unity, 16, 1), QColor(theme.text_dim))
-        y = 6 + (1.0 - self._position) * travel
-        painter.setBrush(QColor(theme.accent))
-        painter.setPen(Qt.PenStyle.NoPen)
-        painter.drawRoundedRect(QRectF(cx - 9, y - 5, 18, 10), 3, 3)
+        paint_fader(painter, self._theme, self.width() / 2, 6, travel, self._position, unity)
         painter.end()
 
     def mousePressEvent(self, event: QMouseEvent) -> None:  # noqa: N802 - Qt's name
@@ -127,7 +121,7 @@ class ValueFader(QWidget):
         self.formatter = formatter
         self._value = value
         self._dragging = False
-        self._theme: Theme = DARK
+        self._theme: Theme = active()
         self.setMinimumSize(40, 96)
         self.set_value(value)
 
@@ -161,14 +155,9 @@ class ValueFader(QWidget):
         painter = QPainter(self)
         theme = self._theme
         top, travel = self._travel()
-        cx = self.width() / 2
-        painter.fillRect(QRectF(cx - 2, top, 4, travel), QColor(theme.raised))
         span = self.maximum - self.minimum
         fraction = 0.0 if span <= 0 else (self._value - self.minimum) / span
-        y = top + (1.0 - fraction) * travel
-        painter.setBrush(QColor(theme.accent))
-        painter.setPen(Qt.PenStyle.NoPen)
-        painter.drawRoundedRect(QRectF(cx - 9, y - 4, 18, 8), 3, 3)
+        paint_fader(painter, theme, self.width() / 2, top, travel, fraction)
         painter.setPen(QColor(theme.text_dim))
         painter.drawText(
             QRectF(0, self.height() - 26, self.width(), 13),

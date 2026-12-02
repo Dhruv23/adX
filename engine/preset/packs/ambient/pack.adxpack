@@ -1,0 +1,11 @@
+# phase_17.md: steel pans, mallets, soft pianos, Wurlitzer, analog pads and leads, textures, space and tape chains.
+[PACK]
+ID=ambient
+NAME="Ambient"
+VERSION=1
+REQUIRES=adx>=0.1, core, classical, c418
+LIBRARIES=vcsl
+LICENCE=CC0-1.0
+
+[ASSETS]
+ASSET "lib://vcsl/" licence=CC0-1.0 redistributable=yes credit="Versilian Studios"

@@ -1,0 +1,19 @@
+# phase_18.md: Jungle Snare.
+[RACK]
+NAME="Jungle Snare"
+PACK=breakcore
+CATEGORY=Drums/Snare
+TAGS=snare, jungle
+ROOT_HINT=D2
+FALLBACK="core/909 Snare"
+VERSION=1
+
+[LAYER snare]
+PRESET="core/Acoustic Snare"
+KEYS=0..127
+PARAM tune=400
+PARAM env.release=0.08
+
+[CHAIN]
+SLOT Compressor threshold=-18 ratio=4 attack=2
+SLOT ParametricEq output=12.29

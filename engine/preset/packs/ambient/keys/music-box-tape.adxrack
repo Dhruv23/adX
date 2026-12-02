@@ -1,0 +1,25 @@
+# phase_17.md: Music Box Tape.
+[RACK]
+NAME="Music Box Tape"
+PACK=ambient
+CATEGORY=Keys/Mallet
+TAGS=music box, tape
+ROOT_HINT=C6
+VERSION=1
+
+[LAYER box]
+TYPE=physical
+KEYS=0..127
+PARAM model=2
+PARAM modes.table=1
+PARAM exciter.hardness=0.95
+PARAM modes.decay=1.5
+PARAM env.release=1
+
+[CHAIN]
+SLOT Tape age=0.3 wow.depth=0.2 flutter.depth=0.1
+SLOT ParametricEq output=-9.52
+
+[SEND room]
+LEVEL=-14
+SLOT Hall size=0.35 decay=0.8 predelay=8

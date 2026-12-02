@@ -1,0 +1,24 @@
+# phase_17.md: Frozen Choir. Turn Vowel (the freeze) up to hold the chord.
+[RACK]
+NAME="Frozen Choir"
+PACK=ambient
+CATEGORY=Choir/Vocal
+TAGS=choir, frozen, spectral
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER choir]
+PRESET="classical/Synth Choir (Synth)"
+KEYS=0..127
+
+[CHAIN]
+SLOT SpectralFreeze freeze=0 gain=0 mix=0.5
+SLOT ParametricEq output=12.94
+
+[SEND space]
+LEVEL=-8
+SLOT Hall size=0.9 decay=6
+
+[MACRO Vowel]
+VALUE=0.5
+TARGET chain.1.freeze range=0..1

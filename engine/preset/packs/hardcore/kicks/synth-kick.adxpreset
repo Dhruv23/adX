@@ -1,0 +1,20 @@
+# phase_15.md: Synth Kick. The Lab presets' fallback where their renders are missing.
+[PRESET]
+NAME="Synth Kick"
+TYPE=drumsynth
+PACK=hardcore
+CATEGORY=Drums/Kick
+TAGS=kick, hardstyle, synthesized
+ROOT_HINT=F1
+
+[PARAMS]
+level=5.32
+model=0
+character=1
+tune=5
+pitchDrop=31
+pitchTime=0.04
+decay=0.35
+click=0.7
+drive=18
+keyTrack=1

@@ -1,0 +1,195 @@
+# phase_16.md: Contrabass Solo. Keyswitches (C0 = 12): Vibrato 19, Non-Vibrato 17, Spiccato 18, Pizzicato 14, Tremolo 15; C0 plays Vibrato.
+[PRESET]
+NAME="Contrabass Solo"
+TYPE=sampler
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, keyswitch, sampled
+ROOT_HINT=F2
+FALLBACK="classical/Contrabass Solo (Synth)"
+
+[PARAMS]
+gain=-3.06
+env.attack=0.001
+env.release=0.8
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A#0_v1_rr1.wav" key=33..34 root=34 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A1_v1_rr1.wav" key=45..46 root=45 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_B2_v1_rr1.wav" key=58..60 root=59 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C#2_v1_rr1.wav" key=47..50 root=49 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C1_v1_rr1.wav" key=35..36 root=36 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_D1_v1_rr1.wav" key=37..38 root=38 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E1_v1_rr1.wav" key=39..40 root=40 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E2_v1_rr1.wav" key=51..53 root=52 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#0_v1_rr1.wav" key=24..30 root=30 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#1_v1_rr1.wav" key=41..42 root=42 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#1_v1_rr1.wav" key=43..44 root=44 vel=0..127 gain=18 xfout=54..70 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#2_v1_rr1.wav" key=54..57 root=56 vel=0..127 gain=18 xfout=54..70 tune=-3.5 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G0_v1_rr1.wav" key=31..32 root=31 vel=0..127 gain=18 xfout=54..70 tune=4.5 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A#0_v3_rr1.wav" key=33..34 root=34 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A1_v3_rr1.wav" key=45..46 root=45 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_B2_v3_rr1.wav" key=58..60 root=59 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C#2_v3_rr1.wav" key=47..50 root=49 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C1_v3_rr1.wav" key=35..36 root=36 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_D1_v3_rr1.wav" key=37..38 root=38 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E1_v3_rr1.wav" key=39..40 root=40 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E2_v3_rr1.wav" key=51..53 root=52 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#0_v3_rr1.wav" key=24..30 root=30 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#1_v3_rr1.wav" key=41..42 root=42 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#1_v3_rr1.wav" key=43..44 root=44 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#2_v3_rr1.wav" key=54..57 root=56 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G0_v3_rr1.wav" key=31..32 root=31 vel=0..127 gain=6 xfin=55..71 sw=12..23:19
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v1_rr1.wav" key=33..34 root=34 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A1_v1_rr1.wav" key=45..46 root=45 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_B2_v1_rr1.wav" key=58..60 root=59 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C#2_v1_rr1.wav" key=47..50 root=49 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v1_rr1.wav" key=35..36 root=36 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_D1_v1_rr1.wav" key=37..38 root=38 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E0_v1_rr1.wav" key=24..28 root=28 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav" key=39..40 root=40 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E2_v1_rr1.wav" key=51..53 root=52 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_F#0_v1_rr1.wav" key=29..30 root=30 vel=0..127 gain=20 xfout=54..70 tune=8.0 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_F#1_v1_rr1.wav" key=41..42 root=42 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G#1_v1_rr1.wav" key=43..44 root=44 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G#2_v1_rr1.wav" key=54..57 root=56 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G0_v1_rr1.wav" key=31..32 root=31 vel=0..127 gain=20 xfout=54..70 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v3_rr1.wav" key=33..34 root=34 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A1_v3_rr1.wav" key=45..46 root=45 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_B2_v3_rr1.wav" key=58..60 root=59 vel=0..127 gain=5 xfin=55..71 tune=7.5 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C#2_v3_rr1.wav" key=47..50 root=49 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v3_rr1.wav" key=35..36 root=36 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_D1_v3_rr1.wav" key=37..38 root=38 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E0_v3_rr1.wav" key=24..28 root=28 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v3_rr1.wav" key=39..40 root=40 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E2_v3_rr1.wav" key=51..53 root=52 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_F#0_v3_rr1.wav" key=29..30 root=30 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_F#1_v3_rr1.wav" key=41..42 root=42 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G#1_v3_rr1.wav" key=43..44 root=44 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G#2_v3_rr1.wav" key=54..57 root=56 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G0_v3_rr1.wav" key=31..32 root=31 vel=0..127 gain=5 xfin=55..71 sw=12..23:17
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_A#0_v1_rr1.wav" key=33..34 root=34 vel=0..62 gain=22 rr=1:0 tune=-15.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_A1_v1_rr1.wav" key=45..46 root=45 vel=0..127 gain=14 rr=2:0 tune=-28.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_B2_v1_rr1.wav" key=58..60 root=59 vel=0..127 gain=14 rr=3:0 tune=-12.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_C#2_v1_rr1.wav" key=47..50 root=49 vel=0..127 gain=14 rr=4:0 tune=-20.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_C1_v1_rr1.wav" key=35..36 root=36 vel=0..62 gain=22 rr=5:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_D1_v1_rr1.wav" key=37..38 root=38 vel=0..62 gain=22 rr=6:0 tune=-8.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_E0_v1_rr1.wav" key=24..28 root=28 vel=0..62 gain=22 rr=7:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v1_rr1.wav" key=39..40 root=40 vel=0..62 gain=22 rr=8:0 tune=3.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_E2_v1_rr1.wav" key=51..53 root=52 vel=0..127 gain=14 rr=9:0 tune=-18.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_F#0_v1_rr1.wav" key=29..30 root=30 vel=0..62 gain=22 rr=10:0 tune=22.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_F#1_v1_rr1.wav" key=41..42 root=42 vel=0..127 gain=14 rr=11:0 tune=9.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_G#1_v1_rr1.wav" key=43..44 root=44 vel=0..127 gain=14 rr=12:0 tune=-9.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_G#2_v1_rr1.wav" key=54..57 root=56 vel=0..127 gain=14 rr=13:0 tune=11.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_G0_v1_rr1.wav" key=31..32 root=31 vel=0..62 gain=22 rr=14:0 tune=37.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_A#0_v3_rr1.wav" key=33..34 root=34 vel=63..127 gain=5 rr=15:0 tune=-10.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_C1_v3_rr1.wav" key=35..36 root=36 vel=63..127 gain=5 rr=16:0 tune=-6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_D1_v3_rr1.wav" key=37..38 root=38 vel=63..127 gain=5 rr=17:0 tune=8.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_E0_v3_rr1.wav" key=24..28 root=28 vel=63..127 gain=5 rr=18:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v3_rr1.wav" key=39..40 root=40 vel=63..127 gain=5 rr=19:0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_F#0_v3_rr1.wav" key=29..30 root=30 vel=63..127 gain=5 rr=20:0 tune=5.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_G0_v3_rr1.wav" key=31..32 root=31 vel=63..127 gain=5 rr=21:0 tune=-14.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_A#0_v1_rr2.wav" key=33..34 root=34 vel=0..62 gain=22 rr=1:1 tune=-19.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_A1_v1_rr2.wav" key=45..46 root=45 vel=0..127 gain=14 rr=2:1 tune=-6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_B2_v1_rr2.wav" key=58..60 root=59 vel=0..127 gain=14 rr=3:1 tune=-6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_C#2_v1_rr2.wav" key=47..50 root=49 vel=0..127 gain=14 rr=4:1 tune=-19.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_C1_v1_rr2.wav" key=35..36 root=36 vel=0..62 gain=22 rr=5:1 tune=-9.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_D1_v1_rr2.wav" key=37..38 root=38 vel=0..62 gain=22 rr=6:1 tune=-6.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_E0_v1_rr2.wav" key=24..28 root=28 vel=0..62 gain=22 rr=7:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v1_rr2.wav" key=39..40 root=40 vel=0..62 gain=22 rr=8:1 tune=-5.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_E2_v1_rr2.wav" key=51..53 root=52 vel=0..127 gain=14 rr=9:1 tune=-22.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_F#0_v1_rr2.wav" key=29..30 root=30 vel=0..62 gain=22 rr=10:1 tune=6.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_F#1_v1_rr2.wav" key=41..42 root=42 vel=0..127 gain=14 rr=11:1 tune=7.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_G#1_v1_rr2.wav" key=43..44 root=44 vel=0..127 gain=14 rr=12:1 tune=-12.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_G#2_v1_rr2.wav" key=54..57 root=56 vel=0..127 gain=14 rr=13:1 tune=-5.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_G0_v1_rr2.wav" key=31..32 root=31 vel=0..62 gain=22 rr=14:1 tune=19.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_A#0_v3_rr2.wav" key=33..34 root=34 vel=63..127 gain=5 rr=15:1 tune=-4.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_C1_v3_rr2.wav" key=35..36 root=36 vel=63..127 gain=5 rr=16:1 tune=-8.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_D1_v3_rr2.wav" key=37..38 root=38 vel=63..127 gain=5 rr=17:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_E0_v3_rr2.wav" key=24..28 root=28 vel=63..127 gain=5 rr=18:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v3_rr2.wav" key=39..40 root=40 vel=63..127 gain=5 rr=19:1 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_F#0_v3_rr2.wav" key=29..30 root=30 vel=63..127 gain=5 rr=20:1 tune=7.5 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Spic/BKCtbss_Spic_G0_v3_rr2.wav" key=31..32 root=31 vel=63..127 gain=5 rr=21:1 tune=-16.0 sw=12..23:18
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v1_rr1.wav" key=33..34 root=34 vel=0..62 gain=24 rr=1:0 tune=-4.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav" key=45..46 root=45 vel=0..127 gain=15 rr=2:0 tune=-17.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr1.wav" key=58..60 root=59 vel=0..127 gain=15 rr=3:0 tune=11.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr1.wav" key=47..50 root=49 vel=0..127 gain=15 rr=4:0 tune=-4.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav" key=35..36 root=36 vel=0..62 gain=24 rr=5:0 tune=-8.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr1.wav" key=37..38 root=38 vel=0..127 gain=15 rr=6:0 tune=-8.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr1.wav" key=24..28 root=28 vel=0..62 gain=24 rr=7:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav" key=39..40 root=40 vel=0..62 gain=24 rr=8:0 tune=10.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr1.wav" key=51..53 root=52 vel=0..127 gain=15 rr=9:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v1_rr1.wav" key=29..30 root=30 vel=0..62 gain=24 rr=10:0 tune=8.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr1.wav" key=41..42 root=42 vel=0..127 gain=15 rr=11:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#1_v1_rr1.wav" key=43..44 root=44 vel=0..127 gain=15 rr=12:0 tune=-3.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#2_v1_rr1.wav" key=54..57 root=56 vel=0..127 gain=15 rr=13:0 tune=8.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr1.wav" key=31..32 root=31 vel=0..62 gain=24 rr=14:0 tune=7.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v3_rr1.wav" key=33..34 root=34 vel=63..127 gain=5 rr=15:0 tune=-6.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav" key=35..36 root=36 vel=63..127 gain=5 rr=16:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr1.wav" key=24..28 root=28 vel=63..127 gain=5 rr=17:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr1.wav" key=39..40 root=40 vel=63..127 gain=5 rr=18:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v3_rr1.wav" key=29..30 root=30 vel=63..127 gain=5 rr=19:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav" key=31..32 root=31 vel=63..127 gain=5 rr=20:0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v1_rr2.wav" key=33..34 root=34 vel=0..62 gain=24 rr=1:1 tune=-5.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr2.wav" key=45..46 root=45 vel=0..127 gain=15 rr=2:1 tune=-29.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr2.wav" key=58..60 root=59 vel=0..127 gain=15 rr=3:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr2.wav" key=47..50 root=49 vel=0..127 gain=15 rr=4:1 tune=-9.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr2.wav" key=35..36 root=36 vel=0..62 gain=24 rr=5:1 tune=-10.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr2.wav" key=37..38 root=38 vel=0..127 gain=15 rr=6:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr2.wav" key=24..28 root=28 vel=0..62 gain=24 rr=7:1 tune=5.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr2.wav" key=39..40 root=40 vel=0..62 gain=24 rr=8:1 tune=-8.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr2.wav" key=51..53 root=52 vel=0..127 gain=15 rr=9:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v1_rr2.wav" key=29..30 root=30 vel=0..62 gain=24 rr=10:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr2.wav" key=41..42 root=42 vel=0..127 gain=15 rr=11:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#1_v1_rr2.wav" key=43..44 root=44 vel=0..127 gain=15 rr=12:1 tune=-4.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#2_v1_rr2.wav" key=54..57 root=56 vel=0..127 gain=15 rr=13:1 tune=21.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr2.wav" key=31..32 root=31 vel=0..62 gain=24 rr=14:1 tune=7.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v3_rr2.wav" key=33..34 root=34 vel=63..127 gain=5 rr=15:1 tune=-9.5 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr2.wav" key=35..36 root=36 vel=63..127 gain=5 rr=16:1 tune=-4.0 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr2.wav" key=24..28 root=28 vel=63..127 gain=5 rr=17:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr2.wav" key=39..40 root=40 vel=63..127 gain=5 rr=18:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v3_rr2.wav" key=29..30 root=30 vel=63..127 gain=5 rr=19:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr2.wav" key=31..32 root=31 vel=63..127 gain=5 rr=20:1 sw=12..23:14
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_B2_v1_rr1.wav" key=58..60 root=59 vel=0..127 gain=18 xfout=54..70 tune=12.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_C1_v1_rr1.wav" key=34..37 root=36 vel=0..127 gain=18 xfout=54..70 tune=-12.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E0_v1_rr1.wav" key=24..29 root=28 vel=0..127 gain=18 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E1_v1_rr1.wav" key=38..41 root=40 vel=0..127 gain=18 xfout=54..70 tune=16.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E2_v1_rr1.wav" key=48..53 root=52 vel=0..127 gain=18 xfout=54..70 tune=30.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G#1_v1_rr1.wav" key=42..47 root=44 vel=0..127 gain=18 xfout=54..70 tune=-13.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G#2_v1_rr1.wav" key=54..57 root=56 vel=0..127 gain=18 xfout=54..70 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G0_v1_rr1.wav" key=30..33 root=31 vel=0..127 gain=18 xfout=54..70 tune=26.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_B2_v2_rr1.wav" key=58..60 root=59 vel=0..127 gain=6 xfin=55..71 tune=-14.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_C1_v2_rr1.wav" key=34..37 root=36 vel=0..127 gain=6 xfin=55..71 tune=20.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E0_v2_rr1.wav" key=24..29 root=28 vel=0..127 gain=6 xfin=55..71 tune=7.0 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E1_v2_rr1.wav" key=38..41 root=40 vel=0..127 gain=6 xfin=55..71 tune=7.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E2_v2_rr1.wav" key=48..53 root=52 vel=0..127 gain=6 xfin=55..71 tune=16.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G#1_v2_rr1.wav" key=42..47 root=44 vel=0..127 gain=6 xfin=55..71 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G#2_v2_rr1.wav" key=54..57 root=56 vel=0..127 gain=6 xfin=55..71 tune=12.5 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/Trem/BKCtbss_Trem_G0_v2_rr1.wav" key=30..33 root=31 vel=0..127 gain=6 xfin=55..71 sw=12..23:15
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A#0_v1_rr1.wav" key=33..34 root=34 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A1_v1_rr1.wav" key=45..46 root=45 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_B2_v1_rr1.wav" key=58..60 root=59 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C#2_v1_rr1.wav" key=47..50 root=49 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C1_v1_rr1.wav" key=35..36 root=36 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_D1_v1_rr1.wav" key=37..38 root=38 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E1_v1_rr1.wav" key=39..40 root=40 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E2_v1_rr1.wav" key=51..53 root=52 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#0_v1_rr1.wav" key=24..30 root=30 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#1_v1_rr1.wav" key=41..42 root=42 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#1_v1_rr1.wav" key=43..44 root=44 vel=0..127 gain=18 xfout=54..70 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#2_v1_rr1.wav" key=54..57 root=56 vel=0..127 gain=18 xfout=54..70 tune=-3.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G0_v1_rr1.wav" key=31..32 root=31 vel=0..127 gain=18 xfout=54..70 tune=4.5 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A#0_v3_rr1.wav" key=33..34 root=34 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A1_v3_rr1.wav" key=45..46 root=45 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_B2_v3_rr1.wav" key=58..60 root=59 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C#2_v3_rr1.wav" key=47..50 root=49 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C1_v3_rr1.wav" key=35..36 root=36 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_D1_v3_rr1.wav" key=37..38 root=38 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E1_v3_rr1.wav" key=39..40 root=40 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E2_v3_rr1.wav" key=51..53 root=52 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#0_v3_rr1.wav" key=24..30 root=30 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#1_v3_rr1.wav" key=41..42 root=42 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#1_v3_rr1.wav" key=43..44 root=44 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#2_v3_rr1.wav" key=54..57 root=56 vel=0..127 gain=6 xfin=55..71 sw=12..23:12
+ZONE "lib://vsco2ce/Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G0_v3_rr1.wav" key=31..32 root=31 vel=0..127 gain=6 xfin=55..71 sw=12..23:12

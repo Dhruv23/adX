@@ -1,0 +1,17 @@
+# phase_16.md: Folk Harp (Synth). The fallback.
+[PRESET]
+NAME="Folk Harp (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, synthesized
+ROOT_HINT=F#4
+
+[PARAMS]
+level=1.04
+model=0
+string.brightness=0.75
+string.decay=3
+exciter.hardness=0.5
+body.type=0
+body.mix=0

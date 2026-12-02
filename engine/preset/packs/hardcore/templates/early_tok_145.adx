@@ -1,0 +1,271 @@
+# phase_15.md 5: early_tok_145. A 145 BPM template from the hardcore pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 145
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Tok Kick/click]
+INSTRUMENT=drumsynth
+OUTPUT=insert.3
+POLYPHONY=16
+VOLUME=0.7943282
+PAN=0
+PARAM model=0
+PARAM click=1
+PARAM decay=0.01
+PARAM pitchDrop=0
+PARAM tone=0.95
+PARAM sub=0
+
+[CHANNEL Tok Kick/punch]
+INSTRUMENT=drumsynth
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=0.63095737
+PAN=0
+PARAM model=0
+PARAM character=1
+PARAM pitchDrop=34
+PARAM pitchTime=0.03
+PARAM decay=0.09
+PARAM tune=0
+PARAM click=0.6
+
+[CHANNEL Tok Kick/tail]
+INSTRUMENT=va
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=0
+PARAM osc2.level=0
+PARAM pitchEnv.amount=28
+PARAM pitchEnv.time=0.035
+PARAM env.attack=0.001
+PARAM env.decay=0.16
+PARAM env.sustain=0
+PARAM env.release=0.04
+PARAM filter.type=1
+PARAM filter.cutoff=20000
+
+[CHANNEL Reverse Bass/saw]
+INSTRUMENT=va
+OUTPUT=insert.5
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.level=0
+PARAM env.attack=0.001
+PARAM env.decay=0.18
+PARAM env.sustain=0
+PARAM env.release=0.05
+
+[PATTERN Tok Kick 1a]
+LENGTH=8:0:0
+NOTES "Tok Kick/click"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Tok Kick/punch"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+NOTES "Tok Kick/tail"
+  F1 0:0:0 0:0:840 104
+  F1 0:1:0 0:0:840 104
+  F1 0:2:0 0:0:840 104
+  F1 0:3:0 0:0:840 104
+  F1 1:0:0 0:0:840 104
+  F1 1:1:0 0:0:840 104
+  F1 1:2:0 0:0:840 104
+  F1 1:3:0 0:0:840 104
+  F1 2:0:0 0:0:840 104
+  F1 2:1:0 0:0:840 104
+  F1 2:2:0 0:0:840 104
+  F1 2:3:0 0:0:840 104
+  F1 3:0:0 0:0:840 104
+  F1 3:1:0 0:0:840 104
+  F1 3:2:0 0:0:840 104
+  F1 3:3:0 0:0:840 104
+  F1 4:0:0 0:0:840 104
+  F1 4:1:0 0:0:840 104
+  F1 4:2:0 0:0:840 104
+  F1 4:3:0 0:0:840 104
+  F1 5:0:0 0:0:840 104
+  F1 5:1:0 0:0:840 104
+  F1 5:2:0 0:0:840 104
+  F1 5:3:0 0:0:840 104
+  F1 6:0:0 0:0:840 104
+  F1 6:1:0 0:0:840 104
+  F1 6:2:0 0:0:840 104
+  F1 6:3:0 0:0:840 104
+  F1 7:0:0 0:0:840 104
+  F1 7:1:0 0:0:840 104
+  F1 7:2:0 0:0:840 104
+  F1 7:3:0 0:0:840 104
+
+[PATTERN Reverse Bass 2a]
+LENGTH=8:0:0
+NOTES "Reverse Bass/saw"
+  F2 0:0:1920 0:0:840 104
+  F2 0:1:1920 0:0:840 104
+  F2 0:2:1920 0:0:840 104
+  F2 0:3:1920 0:0:840 104
+  F2 1:0:1920 0:0:840 104
+  F2 1:1:1920 0:0:840 104
+  F2 1:2:1920 0:0:840 104
+  F2 1:3:1920 0:0:840 104
+  F2 2:0:1920 0:0:840 104
+  F2 2:1:1920 0:0:840 104
+  F2 2:2:1920 0:0:840 104
+  F2 2:3:1920 0:0:840 104
+  F2 3:0:1920 0:0:840 104
+  F2 3:1:1920 0:0:840 104
+  F2 3:2:1920 0:0:840 104
+  F2 3:3:1920 0:0:840 104
+  F2 4:0:1920 0:0:840 104
+  F2 4:1:1920 0:0:840 104
+  F2 4:2:1920 0:0:840 104
+  F2 4:3:1920 0:0:840 104
+  F2 5:0:1920 0:0:840 104
+  F2 5:1:1920 0:0:840 104
+  F2 5:2:1920 0:0:840 104
+  F2 5:3:1920 0:0:840 104
+  F2 6:0:1920 0:0:840 104
+  F2 6:1:1920 0:0:840 104
+  F2 6:2:1920 0:0:840 104
+  F2 6:3:1920 0:0:840 104
+  F2 7:0:1920 0:0:840 104
+  F2 7:1:1920 0:0:840 104
+  F2 7:2:1920 0:0:840 104
+  F2 7:3:1920 0:0:840 104
+
+[PLAYLIST]
+TRACK 1 name="Tok Kick 1a"
+  PATTERN "Tok Kick 1a" 0:0:0
+TRACK 2 name="Reverse Bass 2a"
+  PATTERN "Reverse Bass 2a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Tok Kick"
+  SLOT 1 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 2 Clipper mode=0 drive=10
+  SLOT 3 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=1200 band2.gain=6 band2.q=1
+  SLOT 4 Overdrive drive=10 tone=6000 tightness=60 mode=1 level=-18
+  SLOT 5 ParametricEq band1.type=3 band1.freq=8000 band1.gain=-3 band2.type=2 band2.freq=60 band2.gain=0
+  SLOT 6 OTT depth=0.2
+  SLOT 7 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 8 Limiter ceiling=-0.5
+  SLOT 9 ParametricEq output=19.94
+INSERT 3 name="Tok Kick/click"
+  SLOT 10 ParametricEq band1.type=4 band1.freq=1000 band1.q=0.9
+INSERT 4 name="Tok Kick/punch"
+  SLOT 11 ParametricEq band1.type=4 band1.freq=90 band1.q=0.9
+INSERT 5 name="Reverse Bass"
+  SLOT 12 ParametricEq band1.type=4 band1.freq=80 band2.type=1 band2.freq=700 band2.gain=8
+  SLOT 13 Clipper mode=1 drive=10
+  SLOT 14 Shaper drive=6 knot3=-0.2 knot5=0.2
+  SLOT 15 StereoImager width=1.3 lowWidth=0 crossover=150
+  SLOT 16 ParametricEq output=-2.52
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.2
+ROUTE insert.4 -> insert.2
+ROUTE insert.5 -> insert.1
+
+[MACRO Tok Kick/Pitch]
+VALUE=0.5
+TARGET channel."Tok Kick/tail".pitchEnv.amount range=16.8..36.4
+
+[MACRO Tok Kick/Decay]
+VALUE=0.5
+TARGET channel."Tok Kick/tail".env.decay range=0.06..0.192
+
+[MACRO Tok Kick/Punch]
+VALUE=0.5
+TARGET channel."Tok Kick/tail".pitchEnv.time range=0.0175..0.07
+
+[MACRO Tok Kick/Drive]
+VALUE=0.5
+TARGET insert.2.slot.2.drive range=4..16
+TARGET insert.2.slot.4.drive range=4..18
+
+[MACRO Tok Kick/Tone]
+VALUE=0.5
+TARGET insert.2.slot.3.band2.freq range=400..1400 curve=exponential(0.5)
+
+[MACRO Tok Kick/Body]
+VALUE=0.5
+TARGET insert.2.slot.5.band2.gain range=-6..6
+
+[MACRO Reverse Bass/Drive]
+VALUE=0.5
+TARGET insert.5.slot.13.drive range=0..20
+
+[MACRO Reverse Bass/Decay]
+VALUE=0.5
+TARGET channel."Reverse Bass/saw".env.decay range=0.08..0.4

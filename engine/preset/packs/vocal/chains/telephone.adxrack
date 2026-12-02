@@ -1,0 +1,12 @@
+# phase_19.md: Telephone. An effect-only rack.
+[RACK]
+NAME="Telephone"
+PACK=vocal
+CATEGORY=Chain/Vocal
+TAGS=vocal, telephone
+VERSION=1
+
+[CHAIN]
+SLOT ParametricEq band1.type=4 band1.freq=500 band2.type=5 band2.freq=3400
+SLOT Clipper mode=0 drive=8
+SLOT Bitcrush bits=8 rate=8000

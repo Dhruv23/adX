@@ -78,6 +78,16 @@ class TransportBar(QToolBar):
             self.loop_action,
         ):
             self.addAction(action)
+        # Named so the designed themes can light play and record (theme/qss.py).
+        for action, name in (
+            (self.play_action, "transport-play"),
+            (self.stop_action, "transport-stop"),
+            (self.record_action, "transport-rec"),
+            (self.loop_action, "transport-loop"),
+        ):
+            widget = self.widgetForAction(action)
+            if widget is not None:
+                widget.setObjectName(name)
         self.addSeparator()
         self.tempo = QDoubleSpinBox()
         self.tempo.setRange(1.0, 999.0)

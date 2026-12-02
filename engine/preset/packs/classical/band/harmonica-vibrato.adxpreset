@@ -1,0 +1,36 @@
+# phase_16.md: Harmonica Vibrato. Vibrato.
+[PRESET]
+NAME="Harmonica Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=band, vibrato, sampled
+ROOT_HINT=F5
+FALLBACK="classical/Harmonica (Synth)"
+
+[PARAMS]
+gain=-3.61
+env.attack=0.004
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_C3.wav" key=60..62 root=60 vel=0..127 tune=7.0 gain=6.683441 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_E3.wav" key=63..65 root=64 vel=0..127 gain=5.012055 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_G3.wav" key=66..69 root=67 vel=0..127 gain=4.50989 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_C4.wav" key=70..74 root=72 vel=0..127 gain=4.168285 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_E4.wav" key=75..77 root=76 vel=0..127 start=6 gain=6.322042 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_G4.wav" key=78..81 root=79 vel=0..127 gain=8.300912 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_C5.wav" key=82..86 root=84 vel=0..127 start=61 gain=6.608128 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_E5.wav" key=87..89 root=88 vel=0..127 gain=3.734681 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_G5.wav" key=90..93 root=91 vel=0..127 gain=5.496405 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Sustains/Vib/Hohner-Special20_Vib_C6.wav" key=94..97 root=96 vel=0..127 gain=2.642989 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Releases/Vib/Hohner-Special20_Vib_rel_C3.wav" key=60..62 root=60 vel=0..127 tune=-14 gain=1.638394 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Releases/Vib/Hohner-Special20_Vib_rel_E3.wav" key=63..65 root=64 vel=0..127 tune=-3 gain=-1.593008 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Releases/Vib/Hohner-Special20_Vib_rel_G3.wav" key=66..69 root=67 vel=0..127 tune=-8 gain=5.844534 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Releases/Vib/Hohner-Special20_Vib_rel_C4.wav" key=70..74 root=72 vel=0..127 gain=-5.17606 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Releases/Vib/Hohner-Special20_Vib_rel_E4.wav" key=75..77 root=76 vel=0..127 tune=-7 gain=5.811513 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Releases/Vib/Hohner-Special20_Vib_rel_G4.wav" key=78..81 root=79 vel=0..127 tune=-5 gain=7.890146 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Releases/Vib/Hohner-Special20_Vib_rel_C5.wav" key=82..86 root=84 vel=0..127 tune=1 gain=-4.291182 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Releases/Vib/Hohner-Special20_Vib_rel_E5.wav" key=87..89 root=88 vel=0..127 tune=1 gain=-5.081663 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Releases/Vib/Hohner-Special20_Vib_rel_G5.wav" key=90..93 root=91 vel=0..127 tune=-8 gain=5.724896 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Special20-C/Releases/Vib/Hohner-Special20_Vib_rel_C6.wav" key=94..97 root=96 vel=0..127 tune=4 gain=3.912012 trigger=release xfin=0..8

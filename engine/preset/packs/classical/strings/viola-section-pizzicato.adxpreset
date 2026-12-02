@@ -1,0 +1,62 @@
+# phase_16.md: Viola Section Pizzicato. Pizzicato.
+[PRESET]
+NAME="Viola Section Pizzicato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Strings
+TAGS=strings, pizzicato, sampled
+ROOT_HINT=F#4
+FALLBACK="classical/Viola Section (Synth)"
+
+[PARAMS]
+gain=1.15
+env.attack=0.001
+env.release=4
+
+[ZONES]
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_A3_v1_rr1.wav" key=67..70 root=69 vel=0..62 gain=20 rr=1:0 tune=-17.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr1.wav" key=57..60 root=59 vel=0..62 gain=20 rr=2:0 tune=3.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_B4_v1_rr1.wav" key=81..84 root=83 vel=0..62 gain=20 rr=3:0 tune=4.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_C2_v1_rr1.wav" key=48..49 root=48 vel=0..62 gain=20 rr=4:0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_C4_v1_rr1.wav" key=71..73 root=72 vel=0..62 gain=20 rr=5:0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_D3_v1_rr1.wav" key=61..63 root=62 vel=0..62 gain=20 rr=6:0 tune=-9.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_D5_v1_rr1.wav" key=85..86 root=86 vel=0..127 gain=13 rr=7:0 tune=15.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_E2_v1_rr1.wav" key=50..53 root=52 vel=0..62 gain=20 rr=8:0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_E4_v1_rr1.wav" key=74..77 root=76 vel=0..62 gain=20 rr=9:0 tune=-4.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_F3_v1_rr1.wav" key=64..66 root=65 vel=0..62 gain=20 rr=10:0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_G2_v1_rr1.wav" key=54..56 root=55 vel=0..62 gain=20 rr=11:0 tune=4.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_G4_v1_rr1.wav" key=78..80 root=79 vel=0..62 gain=20 rr=12:0 tune=6.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_A3_v2_rr1.wav" key=67..70 root=69 vel=63..127 gain=7 rr=13:0 tune=-8.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_B2_v2_rr1.wav" key=57..60 root=59 vel=63..127 gain=7 rr=14:0 tune=21.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_B4_v2_rr1.wav" key=81..84 root=83 vel=63..127 gain=7 rr=15:0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_C2_v2_rr1.wav" key=48..49 root=48 vel=63..127 gain=7 rr=16:0 tune=7.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_C4_v2_rr1.wav" key=71..73 root=72 vel=63..127 gain=7 rr=17:0 tune=-9.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_D3_v2_rr1.wav" key=61..63 root=62 vel=63..127 gain=7 rr=18:0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_E2_v2_rr1.wav" key=50..53 root=52 vel=63..127 gain=7 rr=19:0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_E4_v2_rr1.wav" key=74..77 root=76 vel=63..127 gain=7 rr=20:0 tune=-5.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_F3_v2_rr1.wav" key=64..66 root=65 vel=63..127 gain=7 rr=21:0 tune=12.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_G2_v2_rr1.wav" key=54..56 root=55 vel=63..127 gain=7 rr=22:0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_G4_v2_rr1.wav" key=78..80 root=79 vel=63..127 gain=7 rr=23:0 tune=-16.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_A3_v1_rr2.wav" key=67..70 root=69 vel=0..62 gain=20 rr=1:1 tune=4.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr2.wav" key=57..60 root=59 vel=0..62 gain=20 rr=2:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_B4_v1_rr2.wav" key=81..84 root=83 vel=0..62 gain=20 rr=3:1 tune=-11.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_C2_v1_rr2.wav" key=48..49 root=48 vel=0..62 gain=20 rr=4:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_C4_v1_rr2.wav" key=71..73 root=72 vel=0..62 gain=20 rr=5:1 tune=12.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_D3_v1_rr2.wav" key=61..63 root=62 vel=0..62 gain=20 rr=6:1 tune=-4.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_D5_v1_rr2.wav" key=85..86 root=86 vel=0..127 gain=13 rr=7:1 tune=26.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_E2_v1_rr2.wav" key=50..53 root=52 vel=0..62 gain=20 rr=8:1 tune=5.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_E4_v1_rr2.wav" key=74..77 root=76 vel=0..62 gain=20 rr=9:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_F3_v1_rr2.wav" key=64..66 root=65 vel=0..62 gain=20 rr=10:1 tune=15.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_G2_v1_rr2.wav" key=54..56 root=55 vel=0..62 gain=20 rr=11:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_G4_v1_rr2.wav" key=78..80 root=79 vel=0..62 gain=20 rr=12:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_A3_v2_rr2.wav" key=67..70 root=69 vel=63..127 gain=7 rr=13:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_B2_v2_rr2.wav" key=57..60 root=59 vel=63..127 gain=7 rr=14:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_B4_v2_rr2.wav" key=81..84 root=83 vel=63..127 gain=7 rr=15:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_C2_v2_rr2.wav" key=48..49 root=48 vel=63..127 gain=7 rr=16:1 tune=4.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_C4_v2_rr2.wav" key=71..73 root=72 vel=63..127 gain=7 rr=17:1 tune=-6.0
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_D3_v2_rr2.wav" key=61..63 root=62 vel=63..127 gain=7 rr=18:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_E2_v2_rr2.wav" key=50..53 root=52 vel=63..127 gain=7 rr=19:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_E4_v2_rr2.wav" key=74..77 root=76 vel=63..127 gain=7 rr=20:1 tune=9.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_F3_v2_rr2.wav" key=64..66 root=65 vel=63..127 gain=7 rr=21:1
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_G2_v2_rr2.wav" key=54..56 root=55 vel=63..127 gain=7 rr=22:1 tune=-5.5
+ZONE "lib://vsco2ce/Strings/Viola Section/pizz/ViolaEns_pizz_G4_v2_rr2.wav" key=78..80 root=79 vel=63..127 gain=7 rr=23:1 tune=-23.5

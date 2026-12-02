@@ -7,10 +7,20 @@ TAGS=909, kick, hard
 VERSION=1
 
 [LAYER kick]
-PRESET="core/909 Kick"
+PRESET="core/909 Kick Hard Body"
 KEYS=0..127
-GAIN=-10.47
+GAIN=2.70
 
 [CHAIN]
-SLOT Clipper mode=0 drive=9
-SLOT ParametricEq band1.type=1 band1.freq=60 band1.gain=3
+SLOT ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=6 band2.q=0.9
+SLOT Overdrive drive=16 tone=7000 tightness=60 mode=1 level=-14
+SLOT ParametricEq band1.type=1 band1.freq=60 band1.gain=3 band2.type=6 band2.freq=2600 band2.q=4
+SLOT Clipper mode=1 drive=8 ceiling=-1
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.2.drive range=6..30
+
+[MACRO Punch]
+VALUE=0.5
+TARGET layer.kick.click range=0.3..1

@@ -1,0 +1,29 @@
+# phase_14.md: Download Sweep.
+[RACK]
+NAME="Download Sweep"
+PACK=hyperpop
+CATEGORY=FX/Riser
+TAGS=sweep, download, frequency shift
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER sweep]
+TYPE=va
+KEYS=0..127
+GAIN=-8.74
+PARAM osc1.wave=1
+PARAM noise.level=0.3
+PARAM pitchEnv.amount=-24
+PARAM pitchEnv.time=2
+PARAM pitchEnv.curve=1
+PARAM env.attack=0.5
+PARAM env.sustain=1
+PARAM env.release=0.5
+
+[CHAIN]
+SLOT FrequencyShifter shift=150 spread=40
+SLOT Filter type=3 cutoff=400
+
+[SEND space]
+LEVEL=-10
+SLOT Hall size=0.7 decay=2.5

@@ -1,0 +1,17 @@
+# phase_16.md: Harpsichord Flemish (Synth). The fallback.
+[PRESET]
+NAME="Harpsichord Flemish (Synth)"
+TYPE=physical
+PACK=classical
+CATEGORY=Keys/Piano
+TAGS=keys, synthesized
+ROOT_HINT=B3
+
+[PARAMS]
+level=-1.16
+model=0
+string.brightness=0.95
+string.decay=2.5
+exciter.hardness=0.9
+body.type=0
+body.mix=0

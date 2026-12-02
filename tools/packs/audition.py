@@ -7,14 +7,13 @@ four-voice chord, kicks a four-on-the-floor bar that moves its root, and so on. 
 writes the render as a WAV, a spectrum PNG and a JSON with integrated LUFS (the engine's
 BS.1770-4 meter), true peak (4x oversampled) and whether the loudness sits within
 taxonomy.LOUDNESS_WINDOW of the category's target. The browser plays the cached WAV on
-click without loading the preset. Default output: %LOCALAPPDATA%/adX/audition/<pack>/.
+click without loading the preset. Default output: <adx.paths.cache_dir()>/audition/<pack>/.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
-import os
 import re
 import struct
 import sys
@@ -30,7 +29,7 @@ sys.path.insert(0, str(REPO / "app"))
 
 from adx import engine_bridge, taxonomy  # noqa: E402
 
-TPB = 960  # ticks per beat
+TPB = 3840  # ticks per beat (PPQ, docs/adx-format-v2.md)
 NOTE_NAMES = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 
 
@@ -92,7 +91,9 @@ PHRASES: dict[str, tuple[list[Hit], float, bool]] = {
     "Drums/Cymbal": ([Hit(0, 0, 4, 110)], 8, False),
     "Drums/Perc": ([Hit(i * 0.75, 0, 0.25, 100) for i in range(10)], 8, False),
     "Drums/Kit": (_kit(), 8, True),
-    "Drums/Break": (_kit(), 8, True),
+    # Each slice in turn from the root, two bars of sixteenths: a break's slices sit
+    # from C3 up, not on the GM kit's keys.
+    "Drums/Break": ([Hit(i * 0.25, i % 16, 0.25, 105) for i in range(32)], 8, False),
     "Bass": (_bass(), 8, False),
     "Lead": (_melody(), 8, False),
     "Pluck": (_arpeggio(), 8, False),
@@ -178,17 +179,20 @@ def with_notes(prepared: Prepared, notes: str, bars: int, tempo: float | None = 
     )
 
 
-def prepare(path: Path, packs: list[str]) -> Prepared:
-    """The preset (instrument or effect) or rack in a project of its own."""
-    project, meta = _applied(path, packs)
+def prepare(path: Path, packs: list[str], voicebank: str | None = None) -> Prepared:
+    """The preset (instrument or effect) or rack in a project of its own. `voicebank`
+    goes on every Voice channel; without one a Voice sound is silent (ADX3008)."""
+    project, meta = _applied(path, packs, voicebank)
     return Prepared(
         text=project, channels=re.findall(r"^\[CHANNEL (.+)\]$", project, re.MULTILINE), meta=meta
     )
 
 
-def build_project(path: Path, packs: list[str]) -> tuple[engine_bridge.Project, dict[str, Any]]:
+def build_project(
+    path: Path, packs: list[str], voicebank: str | None = None
+) -> tuple[engine_bridge.Project, dict[str, Any]]:
     """The audition project: the preset or rack on fresh channels, the phrase on them."""
-    prepared = prepare(path, packs)
+    prepared = prepare(path, packs, voicebank)
     meta = prepared.meta
     hits, beats, absolute = phrase_for(meta["category"])
     top = taxonomy.category(meta["category"]).top
@@ -200,7 +204,7 @@ def build_project(path: Path, packs: list[str]) -> tuple[engine_bridge.Project, 
     return loaded, meta
 
 
-def _applied(path: Path, packs: list[str]) -> tuple[str, dict[str, Any]]:
+def _applied(path: Path, packs: list[str], voicebank: str | None) -> tuple[str, dict[str, Any]]:
     text = read_text(path)
     meta = {
         "name": header_value(text, "NAME") or path.stem,
@@ -233,6 +237,13 @@ def _applied(path: Path, packs: list[str]) -> tuple[str, dict[str, Any]]:
         else:
             diagnostics = project.apply_preset(1, str(path))
         meta["diagnostics"] = [dict(d) for d in diagnostics]
+    if voicebank:
+        for info in project.channels_info():
+            if str(info.get("instrument", "")).lower() == "voice":
+                project.apply(
+                    engine_bridge.commands.build("SetVoicebank", int(info["id"]), voicebank)
+                )
+        meta["diagnostics"] = [d for d in meta["diagnostics"] if d.get("code") != "ADX3008"]
     current = project.dumps()
     if path.suffix == ".adxrack" and effect:
         insert = int(result["insert"])
@@ -331,19 +342,25 @@ def spectrum_png(audio: np.ndarray, rate: int, path: Path) -> None:
 
 
 def default_out() -> Path:
-    local = os.environ.get("LOCALAPPDATA")
-    return (Path(local) if local else Path.home() / ".cache") / "adX" / "audition"
+    from adx import paths
+
+    return paths.cache_dir() / "audition"
 
 
 def safe(name: str) -> str:
     return re.sub(r"[^A-Za-z0-9._ -]+", "_", name).strip() or "untitled"
 
 
-def audition(path: Path, out: Path | None = None, packs: list[str] | None = None) -> dict[str, Any]:
+def audition(
+    path: Path,
+    out: Path | None = None,
+    packs: list[str] | None = None,
+    voicebank: str | None = None,
+) -> dict[str, Any]:
     """Render, measure and cache one preset or rack. The JSON's fields, returned."""
     out = out or default_out()
     packs = packs or [str(REPO / "engine" / "preset" / "packs")]
-    project, meta = build_project(path, packs)
+    project, meta = build_project(path, packs, voicebank)
     folder = out / safe(meta["pack"] or "user")
     stem = safe(meta["name"])
     wav = folder / f"{stem}.wav"

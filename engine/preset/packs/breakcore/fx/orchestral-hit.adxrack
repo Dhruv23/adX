@@ -1,0 +1,29 @@
+# phase_18.md: Orchestral Hit.
+[RACK]
+NAME="Orchestral Hit"
+PACK=breakcore
+CATEGORY=FX/Impact
+TAGS=orchestral hit, stab
+ROOT_HINT=C4
+FALLBACK="classical/Trumpet (Synth)"
+VERSION=1
+
+[LAYER brass]
+PRESET="classical/Trumpet Staccato"
+KEYS=0..127
+GAIN=0.93
+
+[LAYER strings]
+PRESET="classical/Violin Section Spiccato"
+KEYS=0..127
+GAIN=0.93
+
+[LAYER low]
+PRESET="classical/Tenor Trombone Staccato"
+KEYS=0..127
+GAIN=0.93
+PITCH=-1200
+
+[SEND space]
+LEVEL=-6
+SLOT Hall size=0.9 decay=2.5

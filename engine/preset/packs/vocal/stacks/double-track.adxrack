@@ -1,0 +1,23 @@
+# phase_19.md: Double Track. Two takes: +-6 cents, 12 ms apart, panned 25 either way.
+[RACK]
+NAME="Double Track"
+PACK=vocal
+CATEGORY=Choir/Vocal
+TAGS=voice, double
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER a]
+PRESET="vocal/Natural"
+KEYS=0..127
+GAIN=-2.57
+PAN=-0.25
+PITCH=-6
+
+[LAYER b]
+PRESET="vocal/Natural"
+KEYS=0..127
+GAIN=-2.57
+PAN=0.25
+PITCH=6
+SLOT Delay timeMs=12 feedback=0 pingPong=0 dry=0 level=1

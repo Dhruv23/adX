@@ -1,0 +1,21 @@
+# phase_14.md: Hard Tune. Set key and scale on the first slot to the project's key.
+[RACK]
+NAME="Hard Tune"
+PACK=hyperpop
+CATEGORY=Chain/Vocal
+TAGS=vocal, hard tune, hyperpop
+VERSION=1
+
+[CHAIN]
+SLOT PitchCorrect scale=1 retune=0 humanize=0 formant=1
+SLOT Compressor threshold=-18 ratio=4 attack=5 release=80
+SLOT ParametricEq band1.type=3 band1.freq=12000 band1.gain=3
+SLOT Clipper mode=0 drive=3 ceiling=-1
+
+[MACRO Amount]
+VALUE=0.5
+TARGET chain.1.retune range=60..0
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.4.drive range=0..12

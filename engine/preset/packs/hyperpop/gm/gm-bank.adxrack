@@ -1,0 +1,26 @@
+# phase_14.md: GM Bank. Program 81 (Square Lead); change program to A/B any GM sound.
+[RACK]
+NAME="GM Bank"
+PACK=hyperpop
+CATEGORY=Keys/EP
+TAGS=gm, nostalgia, general midi
+TEMPO_HINT=90
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER gm]
+TYPE=gm
+KEYS=0..127
+PARAM program=80
+
+[CHAIN]
+SLOT Bitcrush bits=12 rate=22050
+SLOT ParametricEq output=-1.87
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET chain.1.rate range=11025..44100 curve=exponential(0.5)
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.bits range=16..6

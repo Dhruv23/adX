@@ -106,6 +106,9 @@ private:
     /// The last keyswitch pressed; 255 until one is, which selects each group's
     /// lowest switch key.
     std::uint8_t m_switch{255};
+    /// The lowest switch key any zone uses, found at each note-on: the articulation
+    /// before a switch is pressed.
+    std::uint8_t m_lowestSwitch{255};
 };
 
 } // namespace adx::instruments

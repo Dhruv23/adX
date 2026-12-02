@@ -1,0 +1,29 @@
+# phase_14.md: GM Square Lead.
+[RACK]
+NAME="GM Square Lead"
+PACK=hyperpop
+CATEGORY=Lead
+TAGS=gm, nostalgia, console, worlds
+TEMPO_HINT=90
+ROOT_HINT=C4
+VERSION=1
+
+[LAYER voice]
+TYPE=va
+KEYS=0..127
+PARAM osc1.wave=2
+PARAM osc2.level=0
+PARAM env.sustain=0.8
+PARAM env.release=0.1
+
+[CHAIN]
+SLOT Bitcrush bits=12 rate=22050
+SLOT ParametricEq output=-2.06
+
+[MACRO Brightness]
+VALUE=0.5
+TARGET chain.1.rate range=11025..44100 curve=exponential(0.5)
+
+[MACRO Drive]
+VALUE=0.5
+TARGET chain.1.bits range=16..6

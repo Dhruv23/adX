@@ -1,0 +1,14 @@
+# phase_19.md: Memphis Vocal Chop. An effect-only rack.
+[RACK]
+NAME="Memphis Vocal Chop"
+PACK=phonk
+CATEGORY=Chain/Vocal
+TAGS=vocal, chop, memphis
+VERSION=1
+
+[CHAIN]
+SLOT PitchShifter semitones=-3
+SLOT Bitcrush bits=11 mix=0.4
+SLOT Tape wow.depth=0.3 flutter.depth=0.15 hiss=0.06 age=0.6 saturation=0.4
+SLOT ParametricEq band1.type=4 band1.freq=300 band2.type=5 band2.freq=4000
+SLOT Delay sync=6 feedback=0.3 mix=0.25

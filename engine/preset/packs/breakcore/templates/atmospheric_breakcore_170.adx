@@ -1,0 +1,230 @@
+# phase_18.md 5: atmospheric_breakcore_170. A 170 BPM template from the breakcore pack.
+[PROJECT]
+ADX_VERSION=2
+TUNING=440
+
+[TEMPO]
+0:0:0 170
+
+[METER]
+0:0:0 4/4
+
+[CHANNEL Gospel Crash/break]
+INSTRUMENT=slicer
+OUTPUT=insert.2
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM choke=1
+PARAM oneShot=1
+PARAM env.release=0.01
+PARAM tune=0
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=48 root=48 end=1280
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=49 root=49 start=1280 end=11008
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=50 root=50 start=11008 end=21504
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=51 root=51 start=21504 end=32256
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=52 root=52 start=32256 end=39168
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=53 root=53 start=39168 end=42752
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=54 root=54 start=42752 end=53248
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=55 root=55 start=53248 end=63744
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=56 root=56 start=63744 end=74496
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=57 root=57 start=74496 end=79104
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=58 root=58 start=79104 end=84992
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=59 root=59 start=84992 end=90368
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=60 root=60 start=90368 end=95488
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=61 root=61 start=95488 end=106240
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=62 root=62 start=106240 end=116992
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=63 root=63 start=116992 end=123904
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=64 root=64 start=123904 end=127488
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=65 root=65 start=127488 end=138240
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=66 root=66 start=138240 end=149248
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=67 root=67 start=149248 end=159232
+ZONE "lib://rendered/breakcore/gospel-crash.wav" key=68 root=68 start=159232 end=169412
+
+[CHANNEL Atmospheric Breakcore Pad/pad]
+INSTRUMENT=va
+OUTPUT=insert.4
+POLYPHONY=16
+VOLUME=1
+PAN=0
+PARAM osc1.wave=1
+PARAM osc2.level=0
+PARAM sub.level=0.5
+PARAM unison.voices=2
+PARAM unison.detune=6
+PARAM filter.type=0
+PARAM filter.cutoff=1600
+PARAM env.attack=1.5
+PARAM env.sustain=1
+PARAM env.release=3
+
+[PATTERN Gospel Crash 1a]
+LENGTH=8:0:0
+NOTES "Gospel Crash/break"
+  C3 0:0:0 0:0:840 104
+  C3 0:0:960 0:0:840 104
+  C3 0:0:1920 0:0:840 104
+  C3 0:0:2880 0:0:840 104
+  C3 0:1:0 0:0:840 104
+  C3 0:1:960 0:0:840 104
+  C3 0:1:1920 0:0:840 104
+  C3 0:1:2880 0:0:840 104
+  D3 0:2:0 0:0:840 104
+  D#3 0:2:1920 0:0:840 104
+  E3 0:3:0 0:0:840 104
+  E3 0:3:960 0:0:840 104
+  E3 0:3:1920 0:0:840 104
+  E3 0:3:2880 0:0:840 104
+  C3 1:0:0 0:0:840 104
+  C3 1:0:960 0:0:840 104
+  C3 1:0:1920 0:0:840 104
+  C3 1:0:2880 0:0:840 104
+  C3 1:1:0 0:0:840 104
+  C3 1:1:960 0:0:840 104
+  C3 1:1:1920 0:0:840 104
+  C3 1:1:2880 0:0:840 104
+  D3 1:2:0 0:0:840 104
+  D#3 1:2:1920 0:0:840 104
+  E3 1:3:0 0:0:840 104
+  E3 1:3:960 0:0:840 104
+  E3 1:3:1920 0:0:840 104
+  E3 1:3:2880 0:0:840 104
+  C3 2:0:0 0:0:840 104
+  C3 2:0:960 0:0:840 104
+  C3 2:0:1920 0:0:840 104
+  C3 2:0:2880 0:0:840 104
+  C3 2:1:0 0:0:840 104
+  C3 2:1:960 0:0:840 104
+  C3 2:1:1920 0:0:840 104
+  C3 2:1:2880 0:0:840 104
+  D3 2:2:0 0:0:840 104
+  D#3 2:2:1920 0:0:840 104
+  E3 2:3:0 0:0:840 104
+  E3 2:3:960 0:0:840 104
+  E3 2:3:1920 0:0:840 104
+  E3 2:3:2880 0:0:840 104
+  C3 3:0:0 0:0:840 104
+  C3 3:0:960 0:0:840 104
+  C3 3:0:1920 0:0:840 104
+  C3 3:0:2880 0:0:840 104
+  C3 3:1:0 0:0:840 104
+  C3 3:1:960 0:0:840 104
+  C3 3:1:1920 0:0:840 104
+  C3 3:1:2880 0:0:840 104
+  D3 3:2:0 0:0:840 104
+  D#3 3:2:1920 0:0:840 104
+  E3 3:3:0 0:0:840 104
+  E3 3:3:960 0:0:840 104
+  E3 3:3:1920 0:0:840 104
+  E3 3:3:2880 0:0:840 104
+  C3 4:0:0 0:0:840 104
+  C3 4:0:960 0:0:840 104
+  C3 4:0:1920 0:0:840 104
+  C3 4:0:2880 0:0:840 104
+  C3 4:1:0 0:0:840 104
+  C3 4:1:960 0:0:840 104
+  C3 4:1:1920 0:0:840 104
+  C3 4:1:2880 0:0:840 104
+  D3 4:2:0 0:0:840 104
+  D#3 4:2:1920 0:0:840 104
+  E3 4:3:0 0:0:840 104
+  E3 4:3:960 0:0:840 104
+  E3 4:3:1920 0:0:840 104
+  E3 4:3:2880 0:0:840 104
+  C3 5:0:0 0:0:840 104
+  C3 5:0:960 0:0:840 104
+  C3 5:0:1920 0:0:840 104
+  C3 5:0:2880 0:0:840 104
+  C3 5:1:0 0:0:840 104
+  C3 5:1:960 0:0:840 104
+  C3 5:1:1920 0:0:840 104
+  C3 5:1:2880 0:0:840 104
+  D3 5:2:0 0:0:840 104
+  D#3 5:2:1920 0:0:840 104
+  E3 5:3:0 0:0:840 104
+  E3 5:3:960 0:0:840 104
+  E3 5:3:1920 0:0:840 104
+  E3 5:3:2880 0:0:840 104
+  C3 6:0:0 0:0:840 104
+  C3 6:0:960 0:0:840 104
+  C3 6:0:1920 0:0:840 104
+  C3 6:0:2880 0:0:840 104
+  C3 6:1:0 0:0:840 104
+  C3 6:1:960 0:0:840 104
+  C3 6:1:1920 0:0:840 104
+  C3 6:1:2880 0:0:840 104
+  D3 6:2:0 0:0:840 104
+  D#3 6:2:1920 0:0:840 104
+  E3 6:3:0 0:0:840 104
+  E3 6:3:960 0:0:840 104
+  E3 6:3:1920 0:0:840 104
+  E3 6:3:2880 0:0:840 104
+  C3 7:0:0 0:0:840 104
+  C3 7:0:960 0:0:840 104
+  C3 7:0:1920 0:0:840 104
+  C3 7:0:2880 0:0:840 104
+  C3 7:1:0 0:0:840 104
+  C3 7:1:960 0:0:840 104
+  C3 7:1:1920 0:0:840 104
+  C3 7:1:2880 0:0:840 104
+  D3 7:2:0 0:0:840 104
+  D#3 7:2:1920 0:0:840 104
+  E3 7:3:0 0:0:840 104
+  E3 7:3:960 0:0:840 104
+  E3 7:3:1920 0:0:840 104
+  E3 7:3:2880 0:0:840 104
+
+[PATTERN Atmospheric Breakcore Pad 2a]
+LENGTH=8:0:0
+NOTES "Atmospheric Breakcore Pad/pad"
+  C3 0:0:0 3:3:3720 104
+  D#3 0:0:0 3:3:3720 104
+  G3 0:0:0 3:3:3720 104
+  A#3 0:0:0 3:3:3720 104
+  C3 4:0:0 3:3:3720 104
+  D#3 4:0:0 3:3:3720 104
+  G3 4:0:0 3:3:3720 104
+  A#3 4:0:0 3:3:3720 104
+
+[PLAYLIST]
+TRACK 1 name="Gospel Crash 1a"
+  PATTERN "Gospel Crash 1a" 0:0:0
+TRACK 2 name="Atmospheric Breakcore Pad 2a"
+  PATTERN "Atmospheric Breakcore Pad 2a" 0:0:0
+
+[MIXER]
+INSERT 1 name="Master"
+INSERT 2 name="Gospel Crash"
+  SLOT 1 Compressor threshold=-18 ratio=6 attack=2 release=60
+  SLOT 2 Saturation model=1 drive=6
+  SLOT 3 Clipper mode=0 drive=3 ceiling=-1
+  SLOT 4 ParametricEq output=-3.51
+  SEND 1 insert.3 level=0.12589253
+INSERT 3 name="Gospel Crash/room"
+  SLOT 5 Hall size=0.4 decay=0.8 predelay=6
+INSERT 4 name="Atmospheric Breakcore Pad"
+  SLOT 6 Tape age=0.4 wow.depth=0.3
+  SLOT 7 ParametricEq output=-13.73
+  SEND 2 insert.5 level=0.63095737
+INSERT 5 name="Atmospheric Breakcore Pad/space"
+  SLOT 8 Hall size=1 decay=7 shimmer=0.3 shimmerInterval=1
+ROUTE insert.2 -> insert.1
+ROUTE insert.3 -> insert.1
+ROUTE insert.4 -> insert.1
+ROUTE insert.5 -> insert.1
+
+[MACRO Gospel Crash/Pitch]
+VALUE=0.5
+TARGET channel."Gospel Crash/break".tune range=-1200..1200
+
+[MACRO Gospel Crash/Decay]
+VALUE=0.5
+TARGET channel."Gospel Crash/break".env.release range=0.005..0.4 curve=exponential(0.4)
+
+[MACRO Gospel Crash/Drive]
+VALUE=0.5
+TARGET insert.2.slot.3.drive range=0..18
+
+[MACRO Gospel Crash/Space]
+VALUE=0.5
+TARGET insert.2.send.1.level range=-40..-4

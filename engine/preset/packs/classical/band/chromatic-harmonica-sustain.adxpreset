@@ -1,0 +1,42 @@
+# phase_16.md: Chromatic Harmonica Sustain. Sustain.
+[PRESET]
+NAME="Chromatic Harmonica Sustain"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=band, sustain, sampled
+ROOT_HINT=B4
+FALLBACK="classical/Chromatic Harmonica (Synth)"
+
+[PARAMS]
+gain=-5.77
+env.attack=0.004
+xfade.source=1
+
+[ZONES]
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _C2.wav" key=48..50 root=48 vel=0..127 gain=2.05455 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _E2.wav" key=51..53 root=52 vel=0..127 gain=6.192994 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _G2.wav" key=54..57 root=55 vel=0..127 tune=-5.5 gain=6.435344 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _C3.wav" key=58..62 root=60 vel=0..127 gain=7.608488 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _E3.wav" key=63..65 root=64 vel=0..127 gain=4.290834 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _G3.wav" key=66..69 root=67 vel=0..127 gain=5.303144 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _C4.wav" key=70..74 root=72 vel=0..127 gain=3.088584 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _E4.wav" key=75..77 root=76 vel=0..127 gain=7.983352 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _G4.wav" key=78..81 root=79 vel=0..127 start=167 gain=2.653258 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _C5.wav" key=82..86 root=84 vel=0..127 gain=5.396118 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _E5.wav" key=87..89 root=88 vel=0..127 gain=6.78543 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _G5.wav" key=90..93 root=91 vel=0..127 gain=7.347265 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Sustains/Normal/Hohner-Super64_Normal _C6.wav" key=94..97 root=96 vel=0..127 gain=1.651734 xfout=119..127
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_C2.wav" key=48..50 root=48 vel=0..127 tune=-12 gain=-8.745363 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_E2.wav" key=51..53 root=52 vel=0..127 tune=-23 gain=-10.086424 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_G2.wav" key=54..57 root=55 vel=0..127 tune=-25 gain=-7.198257 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_C3.wav" key=58..62 root=60 vel=0..127 tune=-14 gain=-3.621373 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_E3.wav" key=63..65 root=64 vel=0..127 tune=-8 gain=-11.026255 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_G3.wav" key=66..69 root=67 vel=0..127 tune=-3 gain=-15.195632 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_C4.wav" key=70..74 root=72 vel=0..127 tune=-6 gain=-7.418909 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_E4.wav" key=75..77 root=76 vel=0..127 tune=-4 gain=-5.045847 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_G4.wav" key=78..81 root=79 vel=0..127 tune=-2 gain=-10.801915 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_C5.wav" key=82..86 root=84 vel=0..127 tune=-5 gain=-14.100892 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_E5.wav" key=87..89 root=88 vel=0..127 gain=-11.331924 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_G5.wav" key=90..93 root=91 vel=0..127 tune=-59 gain=-5.321724 trigger=release xfin=0..8
+ZONE "lib://vcsl/Aerophones/Free Aerophones/Harmonica-Hohner-Super64/Releases/Normal/Hohner-Super64_Normal _rel_C6.wav" key=94..97 root=96 vel=0..127 tune=-3 gain=-6.741646 trigger=release xfin=0..8
