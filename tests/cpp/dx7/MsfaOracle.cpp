@@ -61,7 +61,7 @@ std::vector<std::int32_t> msfaRender(double sampleRate, const std::uint8_t* patc
                 int ix = -1;
                 int n = current;
                 for (int i = 0; i < kNotes; i++) {
-                    if (!active[n].keydown) {
+                    if (!active[static_cast<std::size_t>(n)].keydown) {
                         current = (n + 1) % kNotes;
                         ix = n;
                         break;
@@ -70,11 +70,12 @@ std::vector<std::int32_t> msfaRender(double sampleRate, const std::uint8_t* patc
                 }
                 if (ix >= 0) {
                     lfo.keydown();
-                    active[ix].midiNote = e.note;
-                    active[ix].keydown = true;
-                    active[ix].sustained = sustain;
-                    active[ix].live = true;
-                    active[ix].note->init(unpacked.data(), e.note, e.velocity);
+                    auto& voice = active[static_cast<std::size_t>(ix)];
+                    voice.midiNote = e.note;
+                    voice.keydown = true;
+                    voice.sustained = sustain;
+                    voice.live = true;
+                    voice.note->init(unpacked.data(), e.note, e.velocity);
                 }
                 break;
             }

@@ -32,7 +32,8 @@ std::optional<std::array<std::uint8_t, 7>> encodeParamChange(const ParamChange& 
         0xF0,
         0x43,
         static_cast<std::uint8_t>(0x10 | (change.channel & 0x0F)),
-        static_cast<std::uint8_t>((group << 2) | ((number >> 7) & 3)),
+        static_cast<std::uint8_t>((static_cast<std::uint32_t>(group) << 2U) |
+                                  ((number >> 7U) & 3U)),
         static_cast<std::uint8_t>(number & 0x7F),
         static_cast<std::uint8_t>(change.value & 0x7F),
         0xF7};

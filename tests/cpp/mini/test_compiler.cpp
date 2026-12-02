@@ -78,7 +78,7 @@ std::string tidalBjorklund(int k, int n) {
         if (a.first > b.first) {
             // right: the first b.first of a absorb b.
             std::vector<std::string> joined;
-            joined.reserve(b.first);
+            joined.reserve(static_cast<std::size_t>(b.first));
             for (int i = 0; i < b.first; ++i) {
                 joined.push_back(a.second[static_cast<std::size_t>(i)] +
                                  b.second[static_cast<std::size_t>(i)]);
@@ -90,7 +90,7 @@ std::string tidalBjorklund(int k, int n) {
         } else {
             // left: every a absorbs one of b.
             std::vector<std::string> joined;
-            joined.reserve(a.first);
+            joined.reserve(static_cast<std::size_t>(a.first));
             for (int i = 0; i < a.first; ++i) {
                 joined.push_back(a.second[static_cast<std::size_t>(i)] +
                                  b.second[static_cast<std::size_t>(i)]);
