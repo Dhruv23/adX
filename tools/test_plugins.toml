@@ -18,11 +18,11 @@ bundles = ["Dexed.vst3", "Dexed.clap"]
 [[plugin]]
 name = "Airwindows Consolidated"
 # The project publishes one rolling Windows build; the date and commit are its version.
-version = "2026-11-08-316a048"
+version = "2026-11-28-317df39"
 license = "MIT"
 role = "effect"
-url = "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/AirwindowsConsolidated-2026-11-08-316a048-Windows.zip"
-sha256 = "ece84aff193b1d436fd46ad6c3047d276dc43ddf048e63684bd012b5daedd4a0"
+url = "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/AirwindowsConsolidated-2026-11-28-317df39-Windows.zip"
+sha256 = "24f0e63857a18613f55057614daeb9d8fd4d8620261c6a90e6ee065703a7deca"
 bundles = ["Airwindows Consolidated.vst3", "Airwindows Consolidated.clap"]
 
 [[plugin]]
