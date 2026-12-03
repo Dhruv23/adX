@@ -41,7 +41,11 @@ double levelDb(const std::vector<float>& x, std::size_t from, std::size_t to, do
     for (std::size_t i = from; i < to; ++i) {
         const auto t = static_cast<double>(i - from);
         const double w = 0.5 - (0.5 * std::cos(2.0 * std::numbers::pi * t / n));
-        sum += std::polar(static_cast<double>(x[i]) * w, -2.0 * std::numbers::pi * hz * t / kRate);
+        // Not std::polar: its magnitude must be non-negative, and libc++ gives NaN for a
+        // negative sample where MSVC let it through.
+        const double phase = -2.0 * std::numbers::pi * hz * t / kRate;
+        sum +=
+            static_cast<double>(x[i]) * w * std::complex<double>(std::cos(phase), std::sin(phase));
     }
     return 20.0 * std::log10((std::abs(sum) / n) + 1e-12);
 }

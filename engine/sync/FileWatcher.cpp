@@ -6,6 +6,10 @@
 #include <string>
 #include <system_error>
 
+#if defined(__APPLE__)
+#    include <pthread/qos.h>
+#endif
+
 #if defined(_WIN32)
 #    ifndef WIN32_LEAN_AND_MEAN
 #        define WIN32_LEAN_AND_MEAN
@@ -186,6 +190,11 @@ FileWatcher::~FileWatcher() {
 }
 
 void FileWatcher::run() {
+#    if defined(__APPLE__)
+    // At the default QoS macOS coalesces timers, and a 50 ms poll that runs past the
+    // debounce splits one burst of writes into several reloads.
+    pthread_set_qos_class_self_np(QOS_CLASS_USER_INITIATED, 0);
+#    endif
     while (!m_stop.load(std::memory_order_acquire)) {
         std::this_thread::sleep_for(std::chrono::milliseconds{50});
         std::error_code error;

@@ -42,6 +42,11 @@ public:
     /// Audio thread only. Never allocates, never blocks, never fails.
     ADX_RT_HOT void write(const Frame& frame) noexcept {
         const std::uint64_t cursor = m_writeCursor.load(std::memory_order_relaxed);
+        // The cursor's last increment is visible before this slot's new contents: a
+        // reader that sees the overwrite also sees that the old frame is gone. A release
+        // RMW alone orders only what came before it, not this later store (x86 never
+        // reorders the two; ARM does). A compiler barrier on x86.
+        std::atomic_thread_fence(std::memory_order_release);
         m_buffer[cursor & kMask] = frame;
         m_writeCursor.fetch_add(1, std::memory_order_release);
     }
@@ -92,7 +97,10 @@ public:
         }
         // The writer may have lapped the oldest of them during the copy: those are lost
         // too, and the rest move down, so `out` always holds [first + lost, + count).
-        const std::uint64_t after = m_writeCursor.load(std::memory_order_acquire);
+        // The fence keeps the copy above before this second look at the cursor; an
+        // acquire load alone would only order what comes after it (the seqlock rule).
+        std::atomic_thread_fence(std::memory_order_acquire);
+        const std::uint64_t after = m_writeCursor.load(std::memory_order_relaxed);
         if (after > kSafe && first < after - kSafe) {
             const auto overtaken =
                 static_cast<std::size_t>(std::min<std::uint64_t>(after - kSafe - first, count));

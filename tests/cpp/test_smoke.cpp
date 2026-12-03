@@ -9,6 +9,7 @@
 
 #include <charconv>
 #include <optional>
+#include <string>
 #include <string_view>
 #include <system_error>
 
@@ -124,4 +125,11 @@ TEST_CASE("charconv_floating_parse", "[core]") {
     const std::string_view third = "0.333333343";
     CHECK(adx::core::fromChars(third.data(), third.data() + third.size(), f).ec == std::errc{});
     CHECK(f == 0.333333343F);
+    // A number early in a long document: the JSON parser passes the document's end as
+    // `last`. The fallback once refused anything with more than 128 bytes after it.
+    const std::string doc = "20000," + std::string(300, ' ') + "\"tail\": 1}";
+    r = parse(doc, v);
+    CHECK(r.ec == std::errc{});
+    CHECK(v == 20000.0);
+    CHECK(*r.ptr == ',');
 }

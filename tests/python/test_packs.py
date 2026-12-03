@@ -114,6 +114,11 @@ def test_pack_songs_load(song: pathlib.Path) -> None:
     assert project.channels()
 
 
+def _system_gm_bank() -> pathlib.Path:
+    """The Windows GS bank the gm instrument plays (Sf2Parser.cpp systemGmBank)."""
+    return pathlib.Path(os.environ.get("SYSTEMROOT", "C:/Windows")) / "System32/drivers/gm.dls"
+
+
 def _libraries(sound: pathlib.Path) -> set[str]:
     """Every lib://<name>/ the sound reads, its own zones or a preset it layers (sampler or
     slicer alike)."""
@@ -139,6 +144,8 @@ def test_pack_loudness_window(sound: pathlib.Path) -> None:
     text = sound.read_text("utf-8")
     if "TYPE=voice" in text or sound.parent.name == "stacks":
         pytest.skip("a Voice sound is silent without the user's voicebank (phase_19.md 6)")
+    if "TYPE=gm" in text.splitlines() and not _system_gm_bank().is_file():
+        pytest.skip("a GM layer plays the Windows GS bank, which this machine does not have")
     needed = _libraries(sound)
     folders = [LIBRARIES[n].folder if n in LIBRARIES else n for n in needed]
     if folders and not all((store_root() / f).is_dir() for f in folders):

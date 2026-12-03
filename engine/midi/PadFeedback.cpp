@@ -4,6 +4,10 @@
 #include <algorithm>
 #include <chrono>
 
+#if defined(__APPLE__)
+#    include <pthread/qos.h>
+#endif
+
 namespace adx::midi {
 
 PadFeedback::PadFeedback(PadProfile profile, LookOf look, Send send, double hz)
@@ -97,6 +101,11 @@ void PadFeedback::tick() {
 }
 
 void PadFeedback::run() {
+#if defined(__APPLE__)
+    // At the default QoS macOS coalesces this thread's timers, and a 33 ms sleep can
+    // run long enough to halve the light rate. The pad is what the performer watches.
+    pthread_set_qos_class_self_np(QOS_CLASS_USER_INTERACTIVE, 0);
+#endif
     using Clock = std::chrono::steady_clock;
     const auto step =
         std::chrono::duration_cast<Clock::duration>(std::chrono::duration<double>(1.0 / m_hz));

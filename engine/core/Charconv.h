@@ -54,10 +54,21 @@ std::from_chars_result floatFromChars(const char* first, const char* last, Float
         value = (*first == '-') ? Float{-0.0} : Float{0.0};
         return {digits + 1, std::errc{}};
     }
-    // A number longer than this is not one adX writes or reads; refuse rather than
-    // truncate it into a different value.
+    // Copy only the number itself: callers such as the JSON parser pass the end of the
+    // whole document as `last`. A number longer than the buffer is not one adX writes
+    // or reads; refuse rather than truncate it into a different value.
+    const auto inNumber = [](char c) {
+        return (c >= '0' && c <= '9') || c == '.' || c == '-' || c == '+' || c == 'e' || c == 'E' ||
+               c == 'i' || c == 'I' || c == 'n' || c == 'N' || c == 'f' || c == 'F' || c == 'a' ||
+               c == 'A' || c == 't' || c == 'T' || c == 'y' || c == 'Y' || c == '(' || c == ')' ||
+               c == '_';
+    };
+    const char* span = first;
+    while (span != last && inNumber(*span)) {
+        ++span;
+    }
     std::array<char, 128> copy{};
-    const auto length = static_cast<std::size_t>(last - first);
+    const auto length = static_cast<std::size_t>(span - first);
     if (length >= copy.size()) {
         return fail();
     }

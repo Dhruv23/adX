@@ -11,6 +11,7 @@
 #include <chrono>
 #include <cstdlib>
 #include <filesystem>
+#include <fstream>
 #include <map>
 #include <memory>
 #include <string>
@@ -19,6 +20,7 @@
 #include "engine/core/Environment.h"
 #include "engine/format/adx/Parser.h"
 #include "engine/format/audio/LibraryPaths.h"
+#include "engine/format/soundfont/SoundFont.h"
 #include "engine/preset/PresetLibrary.h"
 #include "engine/preset/Rack.h"
 #include "engine/project/Project.h"
@@ -129,6 +131,21 @@ RackRender render(const fs::path& path, const adx::preset::PresetLibrary& librar
                       .seconds = took.count()};
 }
 
+/// Whether a rack has a layer of the `gm` instrument.
+bool usesGmBank(const fs::path& rack) {
+    std::ifstream in(rack, std::ios::binary);
+    std::string line;
+    while (std::getline(in, line)) {
+        if (!line.empty() && line.back() == '\r') {
+            line.pop_back();
+    }
+    if (line == "TYPE=gm") {
+        return true;
+    }
+}
+return false;
+}
+
 /// Points the library store at an empty folder for the test's length.
 class EmptyStore {
 public:
@@ -159,6 +176,9 @@ TEST_CASE("golden_pack_racks", "[render][golden][preset]") {
     adx::preset::PresetLibrary library;
     library.scan(packs, diagnostics);
     std::map<std::string, std::string> actual;
+    const bool noSystemGmBank = adx::format::soundfont::systemGmBank().empty();
+    const std::map<std::string, std::string> committed =
+        adx::tests::readHashes(adx::tests::goldenDirectory() / "racks.txt");
     for (const auto& entry : fs::recursive_directory_iterator(packs)) {
         if (entry.path().extension() != ".adxrack") {
             continue;
@@ -169,19 +189,26 @@ TEST_CASE("golden_pack_racks", "[render][golden][preset]") {
             continue;
         }
         INFO(entry.path().string());
-        const RackRender rendered = render(entry.path(), library);
-        if (rendered.hash.empty()) {
-            continue; // a chain: no layers to play
-        }
-        CHECK(rendered.violations == 0);
-        const std::string& hash = rendered.hash;
         std::string key = "rack/" + entry.path().parent_path().parent_path().filename().string() +
                           "/" + entry.path().stem().string();
         if (entry.path().parent_path().parent_path() == packs) {
             key = "rack/" + entry.path().parent_path().filename().string() + "/" +
                   entry.path().stem().string();
         }
-        actual[key] = hash;
+        // A GM layer plays the Windows GS bank, and its golden is that bank's. Where
+        // there is none (macOS, Linux) it renders silence; keep the committed hash.
+        if (noSystemGmBank && usesGmBank(entry.path())) {
+            if (const auto found = committed.find(key); found != committed.end()) {
+                actual[key] = found->second;
+            }
+            continue;
+        }
+        const RackRender rendered = render(entry.path(), library);
+        if (rendered.hash.empty()) {
+            continue; // a chain: no layers to play
+        }
+        CHECK(rendered.violations == 0);
+        actual[key] = rendered.hash;
     }
     CHECK(actual.size() >= 15);
     adx::tests::checkGolden(adx::tests::goldenDirectory() / "racks.txt", kHeader, actual);
