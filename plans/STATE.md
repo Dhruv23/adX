@@ -130,7 +130,7 @@ work — moving scope between phases is still a change to FINAL_PLAN.md first
 | 18 — Breakcore / Jungle / DnB | M | Built 2026-11-21 (local); human gate pending |
 | 19 — Phonk + Vocal | M | Built 2026-11-21 (local); human gate pending (needs a voicebank) |
 | 20 — macOS on Apple Silicon | L | In progress 2026-12-01: tranche 1 written, Windows green, no Mac build yet (phase_20.md §10) |
-| 20.5 — FM-1 instrument, builder, `adx.fm1` | XL | Built 2026-12-02 (local; phase_20.5.md §6); CI pending (P20.5-0); hardware half pending |
+| 20.5 — FM-1 instrument, builder, `adx.fm1` | XL | Built 2026-12-02; CI green 2026-12-03 on f79aae3 (run 47141499421, all five jobs incl. macOS); hardware half pending |
 | Final review | — | Not started - after Phase 19; every deferred hardware half, then every Done phase re-checked |
 
 ---
@@ -1538,7 +1538,7 @@ quit cleanly`.
   without their go-ahead per §4.11.
   The audio return's latency is measured only through a loopback stand-in. Fixed when:
   a manifest source exists to fetch, and the final review pings a real return.
-- **P20.5-0** · Phase 20.5 built and green locally 2026-12-02; not pushed, so no CI run
+- **P20.5-0** · FIXED 2026-12-03: CI run 47141499421 on f79aae3 green, all five jobs. Was: Phase 20.5 built and green locally 2026-12-02; not pushed, so no CI run
   yet. Fixed when: a CI run on the 20.5 work is green.
 - **P20.5-1** · `tests/scenarios/test_fm1.py` run in one process: an access violation in
   `engine_bridge.dx7_read` while the 6th-7th `VirtualFm1` fixture is built (the test
