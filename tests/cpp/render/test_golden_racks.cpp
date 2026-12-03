@@ -138,12 +138,12 @@ bool usesGmBank(const fs::path& rack) {
     while (std::getline(in, line)) {
         if (!line.empty() && line.back() == '\r') {
             line.pop_back();
+        }
+        if (line == "TYPE=gm") {
+            return true;
+        }
     }
-    if (line == "TYPE=gm") {
-        return true;
-    }
-}
-return false;
+    return false;
 }
 
 /// Points the library store at an empty folder for the test's length.

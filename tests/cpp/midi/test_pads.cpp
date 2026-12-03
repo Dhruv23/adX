@@ -2,8 +2,10 @@
 // pad_velocity_to_gain, pad_feedback_thread, and pads launching through the engine.
 #include <catch2/catch_test_macros.hpp>
 
+#include <algorithm>
 #include <atomic>
 #include <chrono>
+#include <cmath>
 #include <filesystem>
 #include <fstream>
 #include <mutex>
@@ -183,6 +185,20 @@ TEST_CASE("pad_feedback_thread", "[pads]") {
     std::mutex lock;
     std::vector<std::vector<std::uint8_t>> sent;
     std::thread::id sender;
+    // What a 33 ms sleep costs on this machine: a shared CI VM (the Mac runners) can
+    // overshoot every one, and then no sleeping thread reaches 30 a second.
+    double sleepMs = 0.0;
+    {
+        const auto from = std::chrono::steady_clock::now();
+        for (int i = 0; i < 6; ++i) {
+            std::this_thread::sleep_for(std::chrono::microseconds(33333));
+        }
+        sleepMs = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - from)
+                      .count() /
+                  6.0;
+    }
+    const auto least =
+        static_cast<std::uint64_t>(std::min(26.0, std::floor(0.8 * 1000.0 / sleepMs)));
     {
         adx::midi::PadFeedback const feedback{parse.profile,
                                               [&](std::uint32_t c, std::uint32_t r) {
@@ -207,8 +223,8 @@ TEST_CASE("pad_feedback_thread", "[pads]") {
         playing.store(3);
         std::this_thread::sleep_for(std::chrono::milliseconds(500));
         const std::uint64_t ticks = feedback.ticks();
-        INFO(ticks << " ticks in one second");
-        CHECK(ticks >= 26);
+        INFO(ticks << " ticks in one second; a 33 ms sleep took " << sleepMs << " ms here");
+        CHECK(ticks >= least);
         CHECK(ticks <= 34);
         CHECK(feedback.shown(3, 0) == PadLook::Playing);
         CHECK(feedback.shown(2, 0) == PadLook::Stopped);

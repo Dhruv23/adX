@@ -73,14 +73,22 @@ TEST_CASE("watcher_debounces", "[sync][watcher]") {
     FileWatcher watcher(file, std::chrono::milliseconds(150));
     REQUIRE(watcher.watching());
     int reloads = 0;
+    // A gap between writes longer than the debounce ends a burst; a stalled CI VM (the
+    // Mac runners) can make one, and then the next write is a burst of its own.
+    int bursts = 1;
+    auto last = std::chrono::steady_clock::now();
     for (int i = 0; i < 50; ++i) {
         writeFile(file, std::to_string(i));
+        const auto now = std::chrono::steady_clock::now();
+        bursts += (now - last > std::chrono::milliseconds(150)) ? 1 : 0;
+        last = now;
         reloads += watcher.poll() ? 1 : 0;
         std::this_thread::sleep_for(std::chrono::milliseconds(4));
     }
     reloads += reloadsWithin(watcher, std::chrono::milliseconds(800));
+    INFO(bursts << " bursts");
     CHECK(watcher.events() >= 1);
     CHECK(reloads >= 1);
-    CHECK(reloads <= 2);
+    CHECK(reloads <= bursts + 1);
     std::filesystem::remove_all(dir);
 }

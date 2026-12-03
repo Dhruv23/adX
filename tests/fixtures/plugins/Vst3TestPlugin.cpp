@@ -365,6 +365,18 @@ SMTG_EXPORT_SYMBOL bool ExitDll() {
     return true;
 }
 
+#if defined(__APPLE__)
+// The Mac loader's entry points (module_mac.mm); the bundle reference is not needed.
+SMTG_EXPORT_SYMBOL bool bundleEntry(void* /*bundle*/) {
+    adxtest::misbehaveAtLoad();
+    return true;
+}
+
+SMTG_EXPORT_SYMBOL bool bundleExit() {
+    return true;
+}
+#endif
+
 SMTG_EXPORT_SYMBOL St::IPluginFactory* PLUGIN_API GetPluginFactory() {
     return &factory();
 }

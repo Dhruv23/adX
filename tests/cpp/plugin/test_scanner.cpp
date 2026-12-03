@@ -30,7 +30,7 @@ TEST_CASE("scanner_finds_both_formats", "[plugin][scanner]") {
     const fs::path dir = fx::freshDirectory("scanner-find");
     fs::create_directories(dir / "sub" / "Bundle.vst3" / "Contents" / "x86_64-win");
     fs::copy_file(fx::clapPath(), dir / "sub" / "One.clap");
-    fs::copy_file(fx::vst3Path(), dir / "Two.vst3");
+    fs::copy(fx::vst3Path(), dir / "Two.vst3", fs::copy_options::recursive); // a Mac bundle too
     const std::vector<Candidate> found = findPlugins({dir.string()});
     REQUIRE(found.size() == 3);
     // Two .vst3 (a file and a bundle directory, not descended into) and one .clap.

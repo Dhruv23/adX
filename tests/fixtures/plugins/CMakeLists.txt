@@ -27,4 +27,12 @@ endforeach()
 # A name each: one directory, and their import libraries and debug databases must not
 # collide. The tests find them by target path.
 set_target_properties(adx_test_plugin_clap PROPERTIES OUTPUT_NAME adx_test_plugin SUFFIX ".clap")
-set_target_properties(adx_test_plugin_vst3 PROPERTIES OUTPUT_NAME adx_test_plugin_vst3 SUFFIX ".vst3")
+if(APPLE)
+    # A Mac VST3 is a bundle: the SDK's loader opens it with CFBundle and calls its
+    # bundleEntry. The binary is Contents/MacOS/adx_test_plugin_vst3.
+    set_target_properties(adx_test_plugin_vst3 PROPERTIES
+        OUTPUT_NAME adx_test_plugin_vst3 BUNDLE TRUE BUNDLE_EXTENSION vst3)
+else()
+    set_target_properties(adx_test_plugin_vst3 PROPERTIES
+        OUTPUT_NAME adx_test_plugin_vst3 SUFFIX ".vst3")
+endif()

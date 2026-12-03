@@ -26,7 +26,17 @@ std::string clapPath() {
 }
 
 std::string vst3Path() {
+#if defined(__APPLE__)
+    // The target file is the bundle's binary; the plugin is the bundle,
+    // <name>.vst3/Contents/MacOS/<name>.
+    return std::filesystem::path(ADX_TEST_PLUGIN_VST3)
+        .parent_path()
+        .parent_path()
+        .parent_path()
+        .string();
+#else
     return ADX_TEST_PLUGIN_VST3;
+#endif
 }
 
 std::string freshDirectory(const std::string& name) {
