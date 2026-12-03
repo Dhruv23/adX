@@ -497,7 +497,11 @@ std::string_view WasapiExclusiveBackend::name() const noexcept {
 std::span<const DeviceInfo> WasapiExclusiveBackend::enumerate() {
     return m_devices;
 }
-Error WasapiExclusiveBackend::open(const StreamConfig&, RenderCallback, void*) {
+Error WasapiExclusiveBackend::open(const StreamConfig&, RenderCallback callback, void*) {
+    // Same order as the Windows path: a bad config is reported as one everywhere.
+    if (callback == nullptr) {
+        return failure(Error::Code::InvalidConfig, "a render callback is required");
+    }
     return failure(Error::Code::NoDevice, "WASAPI exclusive mode is Windows-only");
 }
 Error WasapiExclusiveBackend::start() {

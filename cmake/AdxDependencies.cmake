@@ -23,6 +23,13 @@ set(FETCHCONTENT_BASE_DIR "${CMAKE_SOURCE_DIR}/.deps/${adx_build_tree_name}" CAC
 
 include(FetchContent)
 
+# Our own targets get -ffp-contract=off from AdxWarnings; third-party code needs it
+# too, or clang on arm64 fuses its multiply-adds and the bit-exact comparisons against
+# upstream (msfa, the golden racks) drift. MSVC already gets /fp:precise.
+if(NOT MSVC)
+    add_compile_options(-ffp-contract=off)
+endif()
+
 # FetchContent with pinned tags, not vcpkg: iteration one proved FetchContent
 # resolves every dependency this project needs, and vcpkg would add a toolchain
 # bootstrap plus a manifest to maintain for zero gain on one target platform.
