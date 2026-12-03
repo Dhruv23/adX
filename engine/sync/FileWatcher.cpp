@@ -211,6 +211,7 @@ void FileWatcher::run() {
             m_platform->size = size;
             touched();
         }
+        m_lastCheckNs.store(nowNs(), std::memory_order_release);
     }
 }
 
@@ -226,7 +227,9 @@ bool FileWatcher::poll() {
     if (generation == m_reported) {
         return false;
     }
-    const std::int64_t quietNs = nowNs() - m_lastEventNs.load(std::memory_order_acquire);
+    const std::int64_t checked = m_lastCheckNs.load(std::memory_order_acquire);
+    const std::int64_t quietNs =
+        (checked < 0 ? nowNs() : checked) - m_lastEventNs.load(std::memory_order_acquire);
     if (quietNs < std::chrono::duration_cast<std::chrono::nanoseconds>(m_debounce).count()) {
         return false;
     }

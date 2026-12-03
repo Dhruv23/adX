@@ -70,6 +70,9 @@ private:
     std::atomic<std::uint64_t> m_generation{0};
     /// steady_clock nanoseconds of the latest such event.
     std::atomic<std::int64_t> m_lastEventNs{0};
+    /// Where the file is polled (not Windows): when the last look at it finished. Quiet
+    /// counts only up to there, so a stalled poll thread is not taken for a quiet file.
+    std::atomic<std::int64_t> m_lastCheckNs{-1};
     /// The generation poll() last reported. Main thread only.
     std::uint64_t m_reported{0};
 };

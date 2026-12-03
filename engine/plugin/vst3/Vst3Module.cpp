@@ -4,8 +4,11 @@
 #include <algorithm>
 #include <array>
 #include <atomic>
+#include <cstdint>
 #include <cstring>
 #include <mutex>
+#include <string>
+#include <string_view>
 #include <vector>
 
 #include "engine/plugin/Bridge/EditorWindow.h"
@@ -42,6 +45,28 @@ namespace {
 
 namespace st = Steinberg;
 namespace vst = Steinberg::Vst;
+
+/// A class id as one string on every platform. The SDK's TUID is COM-ordered on Windows
+/// (its first three fields little-endian) and plain elsewhere, so the same plugin's raw
+/// bytes print differently. Projects and caches hold the Windows form, so a Mac reorders
+/// its bytes into it.
+std::string portableId(const VST3::UID& id) {
+#if SMTG_OS_WINDOWS
+    return id.toString(false);
+#else
+    static constexpr std::array<std::size_t, 16> kOrder{3, 2, 1,  0,  5,  4,  7,  6,
+                                                        8, 9, 10, 11, 12, 13, 14, 15};
+    std::string out;
+    out.reserve(32);
+    for (const std::size_t i : kOrder) {
+        static constexpr std::string_view kHex = "0123456789ABCDEF";
+        const auto byte = static_cast<std::uint8_t>(id.data()[i]);
+        out += kHex[byte >> 4U];
+        out += kHex[byte & 0xFU];
+    }
+    return out;
+#endif
+}
 
 // The editor's native window kind (phase_20.md 4.6).
 #if defined(__APPLE__)
@@ -383,7 +408,7 @@ public:
     PluginDescriptor describe() override {
         PluginDescriptor d;
         d.id.format = PluginFormat::Vst3;
-        d.id.uid = m_info.ID().toString(false);
+        d.id.uid = portableId(m_info.ID());
         d.id.path = m_path;
         d.id.name = m_info.name();
         d.id.version = m_info.version();
@@ -639,7 +664,7 @@ public:
                 continue;
             }
             std::string why;
-            auto instance = create(info.ID().toString(false), why);
+            auto instance = create(portableId(info.ID()), why);
             if (!instance) {
                 error += (error.empty() ? "" : "; ") + why;
                 continue;
@@ -657,7 +682,7 @@ public:
 
     std::unique_ptr<Instance> create(const std::string& uid, std::string& error) override {
         for (const auto& info : m_module->getFactory().classInfos()) {
-            if (info.category() == kVstAudioEffectClass && info.ID().toString(false) == uid) {
+            if (info.category() == kVstAudioEffectClass && portableId(info.ID()) == uid) {
                 auto instance = std::make_unique<Vst3Instance>(m_module, info, m_path);
                 if (!instance->create(error)) {
                     return nullptr;
