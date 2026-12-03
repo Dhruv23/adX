@@ -1,0 +1,14 @@
+{
+ "bell": "17c909ed93234ab4",
+ "drawn": "74126fd14b8e605d",
+ "fixed": "224ff4b8baa2f0ba",
+ "noise_out": "8b160a7f69f2bcac",
+ "one_sine": "e5ccf036e203d760",
+ "pulse_out": "4232798d0a76fe81",
+ "self_fb": "9c0e9649a7d0e3b8",
+ "sine_by_saw": "fc1308074f5d1ed6",
+ "square_out": "a94e1a23538b8706",
+ "three_carriers": "aff362d5cdfc15f4",
+ "triangle_out": "3c652a793de2e7ed",
+ "two_stack": "817f60b27e9f686e"
+}

@@ -212,6 +212,9 @@ class MainWindow(QMainWindow):
         self.live_midi = LiveMidi(self.engine, s, sel, self.status)
         # Phase 11.5: the M-Vave FM-1.
         self.fm1 = Fm1Manager(self.engine, self.live_midi, s, self.status, self)
+        from adx.scripting import fm1 as fm1_script
+
+        fm1_script.attach_manager(self.fm1)
         from adx.panels.instrument.dx7 import editor as dx7_editor
 
         dx7_editor.LIVE_EDIT_HOOK[:] = [

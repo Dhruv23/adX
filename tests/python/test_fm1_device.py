@@ -80,6 +80,18 @@ def test_fm1_identity() -> None:
     # No reply (or the query echoed back): V15, which the user can change.
     assert identity.parse_reply(identity.IDENTITY_QUERY) is None
     assert identity.fallback_generation(None) == 15
+    # A real FM-1 on stock firmware (2026-12-01) answers with no model string.
+    stock = bytes.fromhex(
+        "f0 00 32 45 58 01 00 00 23 4d 5a 44 79 05 26 4c 1a" + " 00" * 20 + " 20 06 f7"
+    )
+    found = identity.parse_reply(stock)
+    assert found is not None
+    assert found.model == identity.STOCK_MODEL
+    assert found.generation == 15
+    assert found.raw == stock
+    assert not found.emulated
+    assert identity.fallback_generation(found) == 15
+    assert identity.parse_reply(stock[:4] + bytes([0]) + stock[5:]) is None
     assert not identity.parse_reply(identity.reply_for("FM-1_016")).emulated  # type: ignore[union-attr]
     assert identity.parse_reply(identity.reply_for("FM-1_016", emulated=True)).emulated  # type: ignore[union-attr]
     assert identity.is_fm1_port("FM-1 Midi 1")

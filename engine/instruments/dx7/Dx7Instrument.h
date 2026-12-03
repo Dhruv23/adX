@@ -23,6 +23,7 @@
 #include "engine/graph/nodes/ChannelNode.h"
 #include "engine/instruments/dx7/Dx7Engine.h"
 #include "engine/instruments/dx7/Dx7Params.h"
+#include "engine/instruments/midiout/NoteForward.h"
 
 namespace adx::dx7 {
 
@@ -92,6 +93,7 @@ private:
     float m_panLeft{1.0F};
     float m_panRight{1.0F};
     std::uint64_t m_droppedEvents{0};
+    instruments::NoteForward m_forward;
 };
 
 } // namespace adx::dx7

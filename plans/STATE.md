@@ -130,6 +130,7 @@ work — moving scope between phases is still a change to FINAL_PLAN.md first
 | 18 — Breakcore / Jungle / DnB | M | Built 2026-11-21 (local); human gate pending |
 | 19 — Phonk + Vocal | M | Built 2026-11-21 (local); human gate pending (needs a voicebank) |
 | 20 — macOS on Apple Silicon | L | In progress 2026-12-01: tranche 1 written, Windows green, no Mac build yet (phase_20.md §10) |
+| 20.5 — FM-1 instrument, builder, `adx.fm1` | XL | Built 2026-12-02 (local; phase_20.5.md §6); CI pending (P20.5-0); hardware half pending |
 | Final review | — | Not started - after Phase 19; every deferred hardware half, then every Done phase re-checked |
 
 ---
@@ -1520,8 +1521,34 @@ quit cleanly`.
   confirms or corrects both.
 - **P11.5-4** · Not built from §3's manifest: `tools/fetch_fm1_firmware_catalog.py`
   (no machine-readable Hub list to fetch) and the optional fm1-emu oracle (not tried).
+- **P11.5-5** · Found 2026-12-01 on a real FM-1 running stock firmware: its identity reply
+  (`F0 00 32 45 58 01 00 00 23 4D 5A 44 79 05 26 4C 1A 00..00 20 06 F7`) carries no
+  `FM-1_0NN` model string, so `identity.parse_reply` returned None and the device read
+  as silent. Fixed the same day: such a reply is now `STOCK_MODEL`, read as V15 (that
+  device was V15: key velocity works, the V16 key LEDs do not answer), and the V15
+  profile is picked at once; the raw reply shows in the panel. Still open: whether V14
+  or V16 stock answer in the same nameless form, and which bytes carry the version.
+- **P11.5-6** · Hands-on checks on the same V15 device, 2026-12-01 (`tools/fm1_checks.py`):
+  DX7 dump request (single and bank): no answer. Single-voice SysEx: **accepted**, sound
+  and name change. Voice parameter change (op 1 coarse, group 0): **ignored**. Function
+  parameter change, mono on (group 2, #64): **works**. Glide (#65/#67): **no effect**.
+  FX CCs 0-23 on channel 2: CC 10 a clear change, CC 12 distinct; the rest similar to 12,
+  not yet told apart. So on stock V15 a voice edit means resending the whole voice
+  (163 bytes). The owner plans custom firmware for what stock lacks; no flash happens
+  without their go-ahead per §4.11.
   The audio return's latency is measured only through a loopback stand-in. Fixed when:
   a manifest source exists to fetch, and the final review pings a real return.
+- **P20.5-0** · Phase 20.5 built and green locally 2026-12-02; not pushed, so no CI run
+  yet. Fixed when: a CI run on the 20.5 work is green.
+- **P20.5-1** · `tests/scenarios/test_fm1.py` run in one process: an access violation in
+  `engine_bridge.dx7_read` while the 6th-7th `VirtualFm1` fixture is built (the test
+  process, not the app), with or without the 20.5 tests; every scenario passes run on
+  its own except `test_fm1_capture_sequencer`, whose transport stays at 0 s. Seen while
+  two hung `perf_*_driver.py` processes from a timed-out perf run were still alive.
+  Fixed when: the file passes in one process with no stray drivers, or the crash is
+  traced.
+- **P20.5-2** · Hardware half of 20.5 (final review): live edit on the real V15, a
+  builder patch judged by ear, every FX CC named with `fm1_checks.py fx1 <cc>`.
 
 ---
 

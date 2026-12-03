@@ -46,3 +46,12 @@ REVERB_DAMPING=90
 REVERB_PREDELAY=91
 REVERB_WIDTH=92
 REVERB_MIX=93
+
+; Open firmware: assumed like stock until checked on a device.
+[CAPS]
+PARAM_CHANGE=0
+GLIDE=0
+MONO=1
+WAVEFORMS=sine
+FREE_ROUTING=0
+MAX_OPS=6

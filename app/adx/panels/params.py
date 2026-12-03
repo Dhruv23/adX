@@ -76,6 +76,7 @@ _SYNC = ["Free", "1/32", "1/16T", "1/16", "1/8T", "1/8", "1/4T", "1/4", "1/2", "
 #: Names for one type's choices where its leaf name means something else elsewhere
 #: ("mode" is the Clipper's curve but the Ensemble's voicing). Looked up first.
 TYPE_ENUMS: dict[str, list[str]] = {
+    "fmx.wave": ["Sine", "Saw", "Square", "Triangle", "Pulse", "Noise", "Drawn"],
     "Clipper.mode": ["Soft", "Hard", "Sine fold", "Foldback", "Asym tube"],
     "Filter.type": [
         "Ladder",

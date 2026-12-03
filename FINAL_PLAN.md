@@ -1010,6 +1010,7 @@ of sync with each other and with the code.
 | [18 — Breakcore / Jungle / DnB](plans/phase_18.md) | Built 2026-11-21 (local); human gate pending | |
 | [19 — Phonk + Vocal](plans/phase_19.md) | Built 2026-11-21 (local); human gate pending | |
 | [20 — macOS on Apple Silicon](plans/phase_20.md) | Planned 2026-11-27 | M1+ only, macOS 14.4+. |
+| [20.5 — FM-1 instrument, builder, `adx.fm1`](plans/phase_20.5.md) | Built 2026-12-02 (local); CI and hardware half pending | Stock V15 FM-1; whole-voice live edit, fmx engine. |
 | Final review (§7) | Not started | After Phase 19: every deferred hardware half run on real hardware, then every Done phase re-checked. List in `plans/STATE.md`. |
 
 ### Honest assessment of scale

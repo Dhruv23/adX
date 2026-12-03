@@ -8,9 +8,11 @@ owns its ports, drains SysEx at frame rate and hands each message to whoever it 
   flasher, identity replies here, everything else to the monitor (last 100).
 - **Getting patches off it**, in order: a dump request (waits two seconds, the answer
   cached per firmware), then "press Bank Export", then a `.syx` file.
-- **Live edit.** While on, the edited dx7 channel's voice is diffed every tick and each
-  changed byte is sent as a DX7 parameter change (LiveEdit's rate limit); choosing a
-  different channel sends its whole voice.
+- **Live edit.** While on, the edited dx7 channel's voice is read every tick. Firmware
+  whose profile has PARAM_CHANGE gets each changed byte as a DX7 parameter change
+  (LiveEdit's rate limit); stock firmware ignores those, so it gets the whole voice,
+  coalesced (live.VoiceSender, phase_20.5.md 4.1). Mono, and glide where the profile
+  has it, go out as function parameter changes.
 """
 
 from __future__ import annotations
@@ -28,6 +30,7 @@ from adx.hardware import dx7
 from adx.hardware.fm1 import identity, ota, profile
 from adx.hardware.fm1.device import Fm1Device, LiveEdit, VelocityWatch
 from adx.hardware.fm1.flasher import Flasher
+from adx.hardware.fm1.live import FN_MONO, FN_PORTA_MODE, FN_PORTA_TIME, VoiceSender
 from adx.hardware.fm1.recovery import DeviceState, classify
 from adx.live_midi import LiveMidi
 from adx.session import Session
@@ -85,7 +88,7 @@ class Fm1Manager(QObject):
         self.flasher: Flasher | None = None
         self.waiting_for_export = False
         self.live_channel: int | None = None
-        self.live_edit: LiveEdit | None = None
+        self.live_edit: LiveEdit | VoiceSender | None = None
         self.velocity = VelocityWatch()
         #: The audio return's measured latency, by sample rate.
         self.latency: dict[int, int] = {}
@@ -179,6 +182,10 @@ class Fm1Manager(QObject):
         if self.snapshot_on_connect:
             self.device.send_snapshot()
         self.point_part_channels()
+        self.point_dx7_outputs()
+        if self.live_channel is not None:
+            # The profile decides per-parameter or whole-voice live edit.
+            self.set_live_edit(self.live_channel)
         self.changed.emit()
 
     def check_take(self, pattern: str, channel: int) -> bool | None:
@@ -273,6 +280,27 @@ class Fm1Manager(QObject):
             for cid, name, value in changes:
                 self.session.build_and_execute("SetChannelParam", cid, name, value)
 
+    def point_dx7_outputs(self) -> list[int]:
+        """Every dx7 channel playing on the FM-1 (out.port set, phase_20.5.md 4.2) sends
+        to its port as it is now: a slot can change when the device reconnects. The
+        channels changed, in one undo step (none when all were right)."""
+        project = self.session.project
+        slot = float(self.port_slot())
+        if project is None or slot < 0:
+            return []
+        changed = [
+            int(c["id"])
+            for c in project.channels_info()
+            if c["instrument"] == "dx7"
+            and (held := {str(p[0]): float(p[1]) for p in c["params"]}).get("out.port", -1.0) >= 0
+            and held["out.port"] != slot
+        ]
+        if changed:
+            with self.session.group("Point FM-1 instrument channels"):
+                for cid in changed:
+                    self.session.build_and_execute("SetChannelParam", cid, "out.port", slot)
+        return changed
+
     def ping(self, engine: Engine | None = None, frames: int = 48000) -> int | None:
         """The audio return's latency in samples: a ping out, its onset timed in the input
         (the recording-offset measurement, Calibration). ``engine`` is a loopback engine in
@@ -325,7 +353,9 @@ class Fm1Manager(QObject):
             if self.flasher is not None:
                 self.flasher.on_sysex(port, message)
             self.identity = answered
-            chosen = profile.for_model(answered.model)
+            chosen = profile.for_model(
+                f"FM-1_0{answered.generation}" if answered.raw else answered.model
+            )
             if chosen is not None and (self.profile is None or self.profile is not chosen):
                 self.use_profile(chosen)
             self.changed.emit()
@@ -363,7 +393,12 @@ class Fm1Manager(QObject):
     def set_live_edit(self, channel: int | None) -> None:
         """Follow the dx7 channel ``channel`` (None: stop)."""
         self.live_channel = channel
-        self.live_edit = LiveEdit(self.send_sysex) if channel is not None else None
+        self.live_edit = None
+        if channel is not None:
+            per_param = self.profile is not None and self.profile.caps.param_change
+            self.live_edit = (
+                LiveEdit(self.send_sysex) if per_param else VoiceSender(self.send_sysex)
+            )
         self._last_voice = None
 
     def _follow_edits(self) -> None:
@@ -373,6 +408,12 @@ class Fm1Manager(QObject):
             voice = dx7.channel_voice(self.session, self.live_channel)
         except (StopIteration, RuntimeError):
             return
+        if isinstance(self.live_edit, VoiceSender):
+            self._follow_functions(self.live_edit)
+            self.live_edit.set_voice(voice)
+            self.live_edit.tick()
+            self._last_voice = voice
+            return
         if self._last_voice is None:
             self.device.send_voice(voice, dx7.name_of(voice))
         else:
@@ -381,6 +422,37 @@ class Fm1Manager(QObject):
                     self.live_edit.change(param, new)
         self.live_edit.flush()
         self._last_voice = voice
+
+    def _follow_functions(self, sender: VoiceSender) -> None:
+        caps = self.profile.caps if self.profile is not None else None
+        project = self.session.project
+        if caps is None or project is None or self.live_channel is None:
+            return
+        info = next((c for c in project.channels_info() if int(c["id"]) == self.live_channel), None)
+        if info is None:
+            return
+        held = {str(p[0]): float(p[1]) for p in info["params"]}
+        if caps.mono:
+            sender.set_function(FN_MONO, int(held.get("mono", 0.0)))
+        if caps.glide:
+            sender.set_function(FN_PORTA_MODE, int(held.get("porta.mode", 0.0)))
+            sender.set_function(FN_PORTA_TIME, int(held.get("porta.time", 0.0)))
+
+    def push_voice(self) -> bool:
+        """Send the live channel's whole voice now (the editor's Push, adx.fm1.push())."""
+        if self.device is None or self.live_channel is None:
+            return False
+        try:
+            voice = dx7.channel_voice(self.session, self.live_channel)
+        except (StopIteration, RuntimeError):
+            return False
+        if isinstance(self.live_edit, VoiceSender):
+            self.live_edit.set_voice(voice, resend=True)
+            self.live_edit.tick(force=True)
+        else:
+            self.device.send_voice(voice, dx7.name_of(voice))
+        self._last_voice = voice
+        return True
 
     # --- firmware -------------------------------------------------------------------------
 

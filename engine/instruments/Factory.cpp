@@ -8,6 +8,7 @@
 #include "engine/instruments/drumsynth/DrumSynth.h"
 #include "engine/instruments/dx7/Dx7Instrument.h"
 #include "engine/instruments/fm/FmInstrument.h"
+#include "engine/instruments/fmx/FmxInstrument.h"
 #include "engine/instruments/gm/GmSetup.h"
 #include "engine/instruments/granular/GranularInstrument.h"
 #include "engine/instruments/midiout/MidiOutInstrument.h"
@@ -61,6 +62,9 @@ std::shared_ptr<graph::ChannelNode> makeInstrument(std::string_view type, std::u
     }
     if (type == "fm") {
         return std::make_shared<FmInstrument>(channelId, maxPolyphony, stealMode);
+    }
+    if (type == "fmx") {
+        return std::make_shared<FmxInstrument>(channelId, maxPolyphony, stealMode);
     }
     if (type == "dx7") {
         return std::make_shared<dx7::Dx7Instrument>(channelId, maxPolyphony, stealMode);

@@ -32,7 +32,7 @@ from __future__ import annotations
 import contextlib
 from collections.abc import Callable, Iterator
 from contextlib import contextmanager
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 import numpy as np
 from PySide6.QtCore import QObject, QTimer, SignalInstance
@@ -40,6 +40,9 @@ from PySide6.QtCore import QObject, QTimer, SignalInstance
 from adx import engine_bridge
 from adx.engine_bridge import PPQ, Engine, Native, Project
 from adx.session import Session
+
+if TYPE_CHECKING:
+    from adx.scripting.fm1 import Fm1
 
 __all__ = [
     "ChannelRef",
@@ -625,3 +628,18 @@ def off_bar(callback: Callable[[int], object]) -> None:
     clock = _bar_clock()
     if callback in clock.callbacks:
         clock.callbacks.remove(callback)
+
+
+_fm1: Fm1 | None = None
+
+
+def __getattr__(name: str) -> Fm1:
+    """``adx.fm1`` (phase_20.5.md 4.6), made on first use: its module imports this one."""
+    global _fm1
+    if name == "fm1":
+        if _fm1 is None:
+            from adx.scripting.fm1 import Fm1
+
+            _fm1 = Fm1()
+        return _fm1
+    raise AttributeError(name)

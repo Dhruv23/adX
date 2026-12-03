@@ -38,9 +38,11 @@ EDITORS: dict[str, Factory] = {
 
 
 def _dx7(session: Session, channel: int) -> QWidget:
-    from adx.panels.instrument.dx7.editor import dx7_editor
+    # Phase 20.5: every dx7 channel gets the FM-1 instrument editor (the dx7 overview's
+    # pictures, operator strips, effects, presets and the builder).
+    from adx.panels.instrument.fm1.editor import fm1_editor
 
-    return dx7_editor(session, channel)
+    return fm1_editor(session, channel)
 
 
 EDITORS["dx7"] = _dx7

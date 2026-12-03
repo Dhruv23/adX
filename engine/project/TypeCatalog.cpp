@@ -25,6 +25,7 @@
 #include "engine/instruments/drumsynth/DrumSynthParams.h"
 #include "engine/instruments/dx7/Dx7ParamTable.h"
 #include "engine/instruments/fm/FmParams.h"
+#include "engine/instruments/fmx/FmxParams.h"
 #include "engine/instruments/gm/GmInstrument.h"
 #include "engine/instruments/granular/GranularParams.h"
 #include "engine/instruments/midiout/MidiOutInstrument.h"
@@ -55,6 +56,8 @@ constexpr auto kInstruments = std::to_array<TypeInfo>({
      "grains of a sample or a tone: density, size, spray, jitter, spread"},
     {"fm", TypeKind::Instrument, instruments::kFmParams,
      "six operators, the DX7's 32 algorithms, feedback, ratio or fixed frequency"},
+    {"fmx", TypeKind::Instrument, instruments::kFmxParams,
+     "free FM: eight operators, any waveform, any routing (the FM-1 builder's free mode)"},
     {"dx7", TypeKind::Instrument, dx7::kDx7Params,
      "the FM-1's engine: a port of msfa, every DX7 voice parameter editable (FM-1 rate)"},
     {"midiout", TypeKind::Instrument, instruments::kMidiOutParams,

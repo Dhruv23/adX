@@ -111,6 +111,12 @@ class _Port:
             self.handle = None
 
 
+#: The identity reply a real stock V15 sent (2026-12-01): no model string in it.
+STOCK_REPLY = bytes.fromhex(
+    "f0 00 32 45 58 01 00 00 23 4d 5a 44 79 05 26 4c 1a" + " 00" * 20 + " 20 06 f7"
+)
+
+
 @dataclass
 class VirtualFm1:
     model: str = "FM-1_016"
@@ -123,6 +129,9 @@ class VirtualFm1:
     disconnect_at: int | None = None
     bad_checksum_at: int | None = None
     ota_block: int = 256
+    #: Behave as the stock V15 measured on 2026-12-01 (STATE P11.5-6): a nameless
+    #: identity reply, voice parameter changes ignored, mono applied, glide ignored.
+    stock: bool = False
 
     def __post_init__(self) -> None:
         self.lock = threading.Lock()
@@ -137,6 +146,8 @@ class VirtualFm1:
         self.leds: dict[int, bool] = {}
         self.bend_ranges: dict[int, int] = {}
         self.param_changes = 0
+        self.voice_sends = 0
+        self.functions: dict[int, int] = {}
         self._rpn: dict[int, tuple[int, int]] = {}
         self._clock = 0
         self._running = False
@@ -226,7 +237,10 @@ class VirtualFm1:
 
     def _sysex(self, m: bytes) -> None:
         if identity.is_query(m):
-            self.send(identity.reply_for(self.model, emulated=True))
+            if self.stock:
+                self.send(STOCK_REPLY)
+            else:
+                self.send(identity.reply_for(self.model, emulated=True))
             return
         if m == ota.ENTER_UPGRADE:
             threading.Thread(target=self._ota, daemon=True).start()
@@ -235,7 +249,17 @@ class VirtualFm1:
         if reply is not None:
             self._ota_reply(*reply)
             return
+        if len(m) == 7 and m[1] == 0x43 and (m[2] & 0xF0) == 0x10 and (m[3] >> 2) == 2:
+            number = ((m[3] & 0x03) << 7) | m[4]
+            if not self.stock or number == 64:  # stock V15: mono works, glide does not
+                with self.lock:
+                    self.functions[number] = m[5]
+            return
         change = engine_bridge.dx7_decode_param_change(m)
+        if change is not None and self.stock:
+            with self.lock:
+                self.param_changes += 1  # received, and ignored, as stock V15 does
+            return
         if change is not None:
             param, value, _ch = change
             with self.lock:
@@ -258,6 +282,7 @@ class VirtualFm1:
                     self.bank = read["voices"]
                 else:
                     self.edit = read["voices"][0]
+                    self.voice_sends += 1
 
     def _tick(self) -> None:
         if not self._running:
@@ -338,10 +363,11 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--model", default="FM-1_016")
     parser.add_argument("--answers-dump", action="store_true")
+    parser.add_argument("--stock", action="store_true", help="behave as the measured stock V15")
     parser.add_argument("--seconds", type=float, default=60.0)
     parser.add_argument("--bank-export-after", type=float, default=-1.0)
     args = parser.parse_args()
-    device = VirtualFm1(model=args.model, answers_dump=args.answers_dump)
+    device = VirtualFm1(model=args.model, answers_dump=args.answers_dump, stock=args.stock)
     print(f"virtual FM-1 ({args.model}) on {device.port_name}", flush=True)
     start = time.monotonic()
     exported = False

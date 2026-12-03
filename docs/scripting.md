@@ -177,6 +177,7 @@ assert "INSERT 1 name=\"Master\"" in q.text()
 ## 8. Examples
 
 `app/adx/scripting/examples/` holds scripts that are documentation and tests at once:
-`build_a_riff.py`, `live_drums.py`, `mixer_bus.py`, `transpose.py`. Each runs against
+`build_a_riff.py`, `live_drums.py`, `mixer_bus.py`, `transpose.py`, and for the FM-1
+`fm1_voice.py` and `fm1_builder.py` (`adx.fm1`, documented in docs/fm1.md). Each runs against
 an open project, does its work in one undo group, and asserts what it documents. To run
 one in the console: `exec(open(path).read())`.

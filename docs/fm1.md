@@ -64,10 +64,105 @@ at the project rate as Dexed does.
 
 ## Editing on the device
 
-Tick **Send to FM-1 while editing** in a dx7 channel's editor. Every change you make is then
-sent to the FM-1 as a DX7 parameter change, at most 50 a second per parameter, always ending
-on the final value. The device plays the patch as you edit it. Turning the setting on sends
-the whole voice first.
+Tick **Send to FM-1** in a dx7 channel's editor (or run `adx.fm1.live()`). Every change you
+make then plays on the FM-1 as you make it.
+
+Stock firmware ignores DX7 single-parameter changes. This was measured on a V15 on
+2026-12-01. It does take a whole voice, so adX resends the whole 163-byte voice, about 30
+times a second while a knob moves, and always ends on the final state. A note you hold
+restarts with each send; that is the firmware, not adX. Mono goes to the device as a DX7
+function change. Glide does nothing on stock firmware, so its knob is greyed out. A
+firmware whose profile says `PARAM_CHANGE=1` gets single-parameter changes instead,
+without the restarts.
+
+The device never reports its own state: no dump answer, no knob moves. adX's copy is the
+master, and the next send overwrites anything changed on the device itself.
+
+## The FM-1 instrument
+
+Every dx7 channel opens in the FM-1 editor. It has these tabs:
+
+- **Overview** maps to the FM-1's own controls:
+  - OP1-6 are the six operator strips: on/off, level, coarse, fine, detune, fixed,
+    velocity, rate scaling and amp mod.
+  - The Algorithm dial is the diagram. Click an operator in it to edit that operator's
+    envelope.
+  - ENV and PIT are the envelope you drag. Drag a point up or down for its level, and
+    left or right for its rate.
+  - LFO, Mono/Poly and Glide are on the bottom row.
+  - Oct- and Oct+ are the track's transpose.
+- **Effects** has one knob per effect CC. A knob shows its confirmed name from the
+  profile's `[FX_NAMES]`, or "FX n" until a naming session confirms it. Its values are
+  adX's: they are sent when the device connects, and **Send all** sends them again.
+- **Presets** is the FM-1 library (`<data>/presets/FM-1`). From it you can:
+  - load and save presets;
+  - import and export `.syx`;
+  - morph between two presets;
+  - randomize, with locks per section.
+
+  Each of these is one undo step. A preset keeps the voice, mono and the effects.
+- **Builder** is covered below.
+- **All parameters** is every dx7 parameter, with automation and MIDI learn.
+
+## Building a patch from scratch
+
+Draw oscillators and arrows in the **Builder** tab:
+
+- Each box is an oscillator: sine, saw, square, triangle, pulse, noise or a drawn wave.
+- Right-drag (or Shift-drag) from one box to another to make the first modulate the
+  second. Drag a box onto itself for feedback, or onto OUT to hear it.
+
+**Compile to FM-1** (device mode) turns the drawing into the nearest DX7 voice. Every FM-1
+operator is a sine, so:
+
+- a saw becomes one operator with self-feedback;
+- a square or triangle becomes its odd partials side by side;
+- a pulse or a drawn wave becomes its strongest partials;
+- the wiring is matched against the DX7's 32 algorithms.
+
+The report, and the box and arrow outlines, show which parts are **exact**, which are
+**approximated** (and with what), and which were **dropped** (and why). Nothing is
+approximated without being reported.
+
+**Play free (fmx)** plays the drawing exactly as drawn, on adX's own `fmx` engine:
+
+- eight operators;
+- band-limited waves;
+- any routing, loops included.
+
+It makes a channel named "<channel> (free)". It plays in adX only until a firmware's
+profile says `FREE_ROUTING=1`.
+
+## Scripting
+
+`adx.fm1` in the console does everything the editor does:
+
+```python
+fm1 = adx.fm1
+fm1.voice.algorithm = 5
+fm1.voice.op[3].ratio = 2.0
+fm1.voice.op[3].env.level = [99, 80, 60, 0]
+fm1.fx[10] = 64
+fm1.mono = True
+fm1.save("My Bass"); fm1.load("bank.syx#5")
+fm1.morph("Bass A", "Bass B", 0.3)
+fm1.randomize(0.2, lock=["algorithm", "op1"])
+g = fm1.build()
+g.osc("A", "sine").osc("B", "saw", ratio=2).mod("B", "A", depth=40).out("A")
+print(g.compile().report()); g.play("device"); g.play("free")
+```
+
+A call that needs something the firmware lacks, such as `fm1.glide = 40` on stock
+firmware, raises an error that names the missing capability. See
+`app/adx/scripting/examples/fm1_*.py`.
+
+## Capabilities and custom firmware
+
+Each `.adxdevice` profile has a `[CAPS]` section: `PARAM_CHANGE`, `GLIDE`, `MONO`,
+`WAVEFORMS`, `FREE_ROUTING` and `MAX_OPS`. The shipped profiles all describe stock
+firmware. A custom firmware needs only a new profile, matched by its identity reply; the
+editor, the builder and `adx.fm1` all read the flags. adX never flashes firmware without
+the owner's go-ahead (see Firmware below).
 
 ## Parts, effects and clock
 

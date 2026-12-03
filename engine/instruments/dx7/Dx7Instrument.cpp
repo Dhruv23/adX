@@ -1,6 +1,7 @@
 #include "engine/instruments/dx7/Dx7Instrument.h"
 
 #include "engine/dsp/Math.h"
+#include "engine/midi/LiveOutputs.h"
 
 #include <algorithm>
 #include <cmath>
@@ -207,6 +208,12 @@ bool Dx7Instrument::renderWhole(const graph::ProcessContext& context, std::span<
         }
     }
     m_ratio = m_mode == 0 ? 1.0 : kFm1Rate / m_hostRate;
+    // The notes to the FM-1 as well, when the channel points at its port.
+    m_forward.process(
+        context.events, midi::liveOutputs().blockFrame.load(std::memory_order_acquire),
+        static_cast<int>(std::lround(param(context, Dx7Param::OutPort, 0))),
+        static_cast<int>(std::lround(param(context, Dx7Param::OutChannel, 0))) - 1, releaseAll);
+    const bool local = param(context, Dx7Param::OutLocal, 0) >= 0.5F;
     if (releaseAll) {
         m_engines[m_mode].releaseAll(Dx7Engine::kAllSources);
         m_pendingCount = 0;
@@ -270,7 +277,7 @@ bool Dx7Instrument::renderWhole(const graph::ProcessContext& context, std::span<
         while (need >= m_produced) {
             renderBlock(context, f);
         }
-        const float s = sampleAt(host) * m_gain;
+        const float s = local ? sampleAt(host) * m_gain : 0.0F;
         left[f] = s * m_panLeft;
         right[f] = s * m_panRight;
     }

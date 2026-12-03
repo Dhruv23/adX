@@ -47,6 +47,11 @@ enum class Dx7Param : std::uint32_t {
     CtlAftertouch,
     CtlBend,
     CtlSustain,
+    /// Phase 20.5: the channel's notes also go to MIDI output slot `out.port` (-1: off)
+    /// on `out.channel`; `out.local` 0 silences adX's own engine (the FM-1 plays alone).
+    OutPort,
+    OutChannel,
+    OutLocal,
     Count,
 };
 

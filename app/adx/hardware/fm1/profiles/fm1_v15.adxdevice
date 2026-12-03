@@ -44,3 +44,13 @@ REVERB_DAMPING=20
 REVERB_PREDELAY=21
 REVERB_WIDTH=22
 REVERB_MIX=23
+
+; What stock firmware accepts, measured on a V15 on 2026-12-01 (STATE P11.5-6):
+; whole voices yes, voice parameter changes no, mono yes, glide no.
+[CAPS]
+PARAM_CHANGE=0
+GLIDE=0
+MONO=1
+WAVEFORMS=sine
+FREE_ROUTING=0
+MAX_OPS=6

@@ -96,7 +96,10 @@ class HardwarePanel(DockPanel):
         where = f" on {m.port_in}" if m.port_in else ""
         self.state.setText(f"{m.state.value}{where}")
         if m.identity is not None:
-            self.model.setText(m.identity.model)
+            text = m.identity.model
+            if m.identity.raw:
+                text += f" - reply {m.identity.raw.hex(' ')}"
+            self.model.setText(text)
         elif m.port_in:
             self.model.setText("no identity reply (assumed V15; choose the profile below)")
         else:

@@ -4,7 +4,10 @@ panel's controls, the outcome read back from the app and from the emulated devic
 
     scenario fm1_import_bank             Bank Export -> librarian -> dx7 channel -> plays
                                          -> edited -> saved -> reopened -> exported
-    scenario fm1_live_edit               editor changes arrive as DX7 parameter changes
+    scenario fm1_live_edit               editor changes arrive as whole voices (stock firmware)
+    scenario fm1_stock_v15_editor        a stock V15 (nameless identity): the FM-1 editor
+                                         and adx.fm1 drive it with whole voices; mono goes
+                                         as a function change; the builder compiles to it
     scenario fm1_firmware_install_emulated   catalog -> verify -> typed confirm -> served
                                          -> done -> identity re-read; and interrupted
 
@@ -175,7 +178,9 @@ def test_fm1_live_edit(device: virtual_fm1.VirtualFm1, evidence: pathlib.Path) -
         while device.edit != voice and time.monotonic() < deadline:
             time.sleep(0.1)
         assert device.edit == voice, "the whole voice was not sent"
-        before = device.param_changes
+        # Stock firmware ignores parameter changes (STATE P11.5-6), so every profile
+        # without PARAM_CHANGE gets whole voices (phase_20.5.md 4.1).
+        before = device.voice_sends
         rng = random.Random(4)
         edits = {}
         for _ in range(12):
@@ -200,8 +205,73 @@ def test_fm1_live_edit(device: virtual_fm1.VirtualFm1, evidence: pathlib.Path) -
         deadline = time.monotonic() + 10
         while device.edit != expected and time.monotonic() < deadline:
             time.sleep(0.1)
-        assert device.param_changes > before, "no parameter changes arrived"
+        assert device.voice_sends > before, "no whole-voice sends arrived"
         assert device.edit == expected
+
+
+def test_fm1_stock_v15_editor(evidence: pathlib.Path) -> None:
+    stock = virtual_fm1.VirtualFm1(model="FM-1_015", stock=True)
+    try:
+        with launch(evidence) as app:
+            until(app, CONNECTED)
+            assert app.script("result = window.fm1.profile.match_model") == "FM-1_015"
+            assert app.script("result = window.fm1.identity.raw != b''")
+            # adx.fm1 makes the FM-1 channel, goes live, and edits it.
+            cid = app.script(
+                "from adx.scripting import api as adx\n"
+                "fm1 = adx.fm1\n"
+                "fm1.voice.algorithm = 5\n"
+                "fm1.live(True)\n"
+                "result = fm1.channel_id"
+            )
+            until(
+                app,
+                "result = window.fm1.live_edit is not None and not window.fm1.live_edit.pending",
+            )
+            app.script(
+                "from adx.scripting import api as adx\n"
+                "adx.fm1.voice.op[1].env.rate[1] = 33\n"
+                "adx.fm1.voice.op[2].ratio = 3.0\n"
+                "adx.fm1.mono = True"
+            )
+            expected = app.script(
+                f"from adx.hardware import dx7\nresult = dx7.channel_voice(window.session, {cid})"
+            )
+            deadline = time.monotonic() + 10
+            while stock.edit != expected and time.monotonic() < deadline:
+                time.sleep(0.1)
+            assert stock.edit == expected, "the edited voice did not reach the device"
+            assert stock.voice_sends >= 2
+            assert stock.functions.get(64) == 1, "mono was not sent as a function change"
+            # The editor opens on the channel, and its builder compiles to the device.
+            app.script(
+                "from adx.panels.instrument.fm1.editor import fm1_editor\n"
+                f"window._fm1_test_editor = fm1_editor(window.session, {cid})\n"
+                "result = window._fm1_test_editor.builder.play_device().algorithm"
+            )
+            compiled = app.script(
+                f"from adx.hardware import dx7\nresult = dx7.channel_voice(window.session, {cid})"
+            )
+            deadline = time.monotonic() + 10
+            while stock.edit != compiled and time.monotonic() < deadline:
+                time.sleep(0.1)
+            assert stock.edit == compiled, "the builder's voice did not reach the device"
+            # Play on FM-1: the track's notes go to the device, adX's engine is silent.
+            app.script("window._fm1_test_editor.overview.play_on.setCurrentText('FM-1')")
+            assert (
+                app.script(
+                    "from adx.panels.instrument.fm1.editor import play_on_of\n"
+                    "result = play_on_of(window._fm1_test_editor.overview.values())"
+                )
+                == "FM-1"
+            )
+            app.script(f"window.engine.audition({cid}, 64, 100, 0.3)")
+            deadline = time.monotonic() + 10
+            while not any(n[1] == 64 for n in stock.notes) and time.monotonic() < deadline:
+                time.sleep(0.1)
+            assert any(n[1] == 64 and n[2] > 0 for n in stock.notes), "no note reached the FM-1"
+    finally:
+        stock.close()
 
 
 def write_catalog(cache: pathlib.Path, image: bytes) -> pathlib.Path:
@@ -437,7 +507,9 @@ def test_fm1_keys_launch_and_light(
         app.open(project)
         until(app, CONNECTED)
         app.script("window.fm1_keys_as_pads(True)")
-        until(app, "result = bool(window.fm1.port_in) and window.fm1.port_in in window.pads.attached")
+        until(
+            app, "result = bool(window.fm1.port_in) and window.fm1.port_in in window.pads.attached"
+        )
         app.trigger("transport.play")
         device.play([(48, 110)])  # Lead, scene 1
         until(app, "result = window.engine.clip_state(0, 0) == 'playing'", timeout=10)

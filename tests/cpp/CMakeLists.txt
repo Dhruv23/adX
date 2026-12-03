@@ -26,6 +26,7 @@ adx_add_cpp_test(adx_tests
         instruments/test_wavetable_extra.cpp
         instruments/test_drum_hats.cpp
         instruments/test_va.cpp
+        instruments/test_fmx.cpp
         instruments/test_voice.cpp
         instruments/VoicebankFixture.cpp
         ${CMAKE_CURRENT_SOURCE_DIR}/../local/teto/test_teto.cpp
