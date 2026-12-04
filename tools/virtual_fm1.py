@@ -91,11 +91,19 @@ def available() -> bool:
     return True
 
 
+#: Every callback ever handed to the driver. teVirtualMIDI calls it from its own thread
+#: and can still be inside it (or about to enter it) when virtualMIDIClosePort returns;
+#: a thunk freed then is a jump into freed memory, which surfaced fixtures later as an
+#: access violation in unrelated code (STATE P20.5-1). They are a few bytes each.
+_CALLBACKS: list[object] = []
+
+
 class _Port:
     def __init__(self, name: str, on_data: object) -> None:
         self.dll = _driver()
         self.name = name
         self._cb = _CALLBACK(on_data)  # kept: the driver calls it from its own thread
+        _CALLBACKS.append(self._cb)
         self.handle = self.dll.virtualMIDICreatePortEx2(name, self._cb, 0, 65535, _FLAGS)
         if not self.handle:
             raise VirtualMidiError(f"could not create the virtual port {name!r}")
@@ -164,9 +172,12 @@ class VirtualFm1:
         self._port = _Port(name, self._on_data)
 
     def close(self) -> None:
-        if self._port is not None:
-            self._port.close()
-            self._port = None
+        # Taken under the lock, so a deferred close and the fixture's never close one
+        # port twice.
+        with self.lock:
+            port, self._port = self._port, None
+        if port is not None:
+            port.close()
 
     @property
     def port_name(self) -> str:
@@ -333,7 +344,9 @@ class VirtualFm1:
         nxt = request.address + len(data)
         if self.disconnect_at is not None and nxt >= self.disconnect_at:
             self.ota_state = "disconnected"
-            self.close()
+            # Not from here: this runs on the driver's callback thread, and closing a
+            # port from inside its own callback corrupted the heap (STATE P20.5-1).
+            threading.Thread(target=self.close, daemon=True).start()
             return
         if nxt >= self._ota_size_hint() or len(data) < request.length:
             self.send(ota.encode_request(ota.ReadRequest(1, ota.COMPLETE_ADDRESS, 0)))

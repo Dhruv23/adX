@@ -417,8 +417,11 @@ def test_fm1_capture_sequencer(device: virtual_fm1.VirtualFm1, evidence: pathlib
             "window.selection.select(Kind.CHANNELS, [cid])\nwindow.live_midi.follow()\n"
             "window.fm1_follows(True)"
         )
+        # Arming MIDI record starts the transport itself (record/toolbar.py); play is a
+        # toggle, so pressing it as well stopped it again at 0 s (STATE P20.5-1).
         app.click("record_midi")
-        app.trigger("transport.play")
+        if not app.state()["transport"]["playing"]:
+            app.trigger("transport.play")
         app.wait_for("transport.position_seconds", predicate="gt", value=8.2, timeout=20)
         app.trigger("transport.stop")
         app.click("record_midi")

@@ -1540,7 +1540,11 @@ quit cleanly`.
   a manifest source exists to fetch, and the final review pings a real return.
 - **P20.5-0** · FIXED 2026-12-03: CI run 47141499421 on f79aae3 green, all five jobs. Was: Phase 20.5 built and green locally 2026-12-02; not pushed, so no CI run
   yet. Fixed when: a CI run on the 20.5 work is green.
-- **P20.5-1** · `tests/scenarios/test_fm1.py` run in one process: an access violation in
+- **P20.5-1** · FIXED 2026-12-03: all 9 FM-1 scenarios pass in one process. Two bugs in the
+  virtual FM-1 (callback thunks freed while teVirtualMIDI could still call them; a port
+  closed from inside its own callback), and capture_sequencer pressed play after arming
+  MIDI record, which already starts the transport (play toggled it off). Was:
+  `tests/scenarios/test_fm1.py` run in one process: an access violation in
   `engine_bridge.dx7_read` while the 6th-7th `VirtualFm1` fixture is built (the test
   process, not the app), with or without the 20.5 tests; every scenario passes run on
   its own except `test_fm1_capture_sequencer`, whose transport stays at 0 s. Seen while
