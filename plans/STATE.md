@@ -129,9 +129,10 @@ work — moving scope between phases is still a change to FINAL_PLAN.md first
 | 17 — Ambient | M | Built 2026-11-21 (local); human gate pending |
 | 18 — Breakcore / Jungle / DnB | M | Built 2026-11-21 (local); human gate pending |
 | 19 — Phonk + Vocal | M | Built 2026-11-21 (local); human gate pending (needs a voicebank) |
-| 20 — macOS on Apple Silicon | L | In progress 2026-12-01: tranche 1 written, Windows green, no Mac build yet (phase_20.md §10) |
-| 20.5 — FM-1 instrument, builder, `adx.fm1` | XL | Built 2026-12-02; CI green 2026-12-03 on f79aae3 (run 47141499421, all five jobs incl. macOS); hardware half pending |
-| Final review | — | Not started - after Phase 19; every deferred hardware half, then every Done phase re-checked |
+| 20 — macOS on Apple Silicon | L | In progress: the Mac build compiles and both Mac CI jobs pass (2026-12-03); the rest of phase_20.md §10 is scheduled in Phase 21 workstream A |
+| 20.5 — FM-1 instrument, builder, `adx.fm1` | XL | Built 2026-12-02; CI green 2026-12-03 on f79aae3 (run 47141499421, all five jobs incl. macOS), P20.5-1 fixed in d1704f3; hardware half pending |
+| 21 — Close the code debt | XL | Planned 2026-12-03 ([phase_21.md](phase_21.md)); leaves only hardware halves and listening gates open |
+| Final review | — | Not started - after Phase 21; every deferred hardware half, then every Done phase re-checked |
 
 ---
 
@@ -1553,6 +1554,11 @@ quit cleanly`.
   traced.
 - **P20.5-2** · Hardware half of 20.5 (final review): live edit on the real V15, a
   builder patch judged by ear, every FX CC named with `fm1_checks.py fx1 <cc>`.
+- **P20.5-3** · `test_edit_undo_save_and_theme` stalled for over 4 minutes inside Qt's
+  `setStyleSheet` on the Windows Release CI runner (about 6 s locally). Worked around in
+  96c33ef by switching three themes instead of six (both title-bar styles still covered);
+  the cause is unknown and may come back. Fixed when: the stall is traced and fixed and the
+  six-theme test is restored (phase_21.md §3 C4).
 
 ---
 
@@ -2007,7 +2013,27 @@ cleanly. Not run this session: the Debug `[.slow]` suite.
 
 ---
 
-## [ ] Final review — after Phase 19
+## [ ] Phase 21 — Close the code debt · XL
+
+| | |
+|---|---|
+| **Plan** | [phase_21.md](phase_21.md) |
+| **Entry** | Phases 14–19 committed (ebc139f); Phase 20.5 green |
+| **Done when** | [phase_21.md](phase_21.md) §6: every open issue left is a hardware half or the owner's listening gate (phase_21.md §2) |
+| **Status** | Planned 2026-12-03 |
+| **Completed** | — |
+
+**Inherits (to close):** Phase 20's remaining §10 work; P19-3, P19-4, P19-5, P18-1, P16-1,
+P15-2, P13-1 (build the second chain; the pick stays the owner's), P12-1, P11-9, P11-10,
+P11-11, P11-15, P11.6-1, P11.5-1, P11.5-2, P11.5-4, P10.5-3, P20.5-3.
+
+**Stays open after it (by design):** P8-1, P9-1, P9-4, P11, P11.5, P11.5-3, P11.5-5,
+P11.5-6 (FX naming), P20.5-2, Phase 20's real-Mac and trackpad boxes; P12-2, P13-1's pick,
+P14-1, P15-1, P16-2, P17-1, P18-2, P19-2.
+
+---
+
+## [ ] Final review — after Phase 21
 
 | | |
 |---|---|

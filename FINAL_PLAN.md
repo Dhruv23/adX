@@ -825,8 +825,15 @@ ad-hoc signed `.app`/`.dmg`, and a Mac CI job with BlackHole. Windows stays the
 reference: its golden hashes don't change, and the Mac has its own set plus a
 band-level cross-check. Doesn't depend on the final review.
 
-### Final review — after Phase 19
-Every phase marked Done is reviewed once more, after Phase 19 is done. First, every hardware
+### Phase 21 — Close the code debt · XL · [plan](plans/phase_21.md)
+Added 2026-12-03. Closes every open issue that code, tests, assets or CI can close:
+finishes Phase 20's Mac work, export latency, phase seeding and tempo-exact recording,
+idle helper CPU, the CI stalls, audio cells and session drag, the break drop target,
+deterministic docks, the shortcut audit, Iowa MIS, a Dexed cross-check. Afterwards
+only hardware halves and the owner's listening gates remain.
+
+### Final review — after Phase 21
+Every phase marked Done is reviewed once more, after Phase 21 is done. First, every hardware
 half deferred under §9's hardware rule is run on real hardware, in the order STATE.md
 lists them. Then every Done phase is checked against its own definition of done on the
 finished tree. A hardware half that fails, or a box that no longer holds, reopens as an
@@ -1011,7 +1018,8 @@ of sync with each other and with the code.
 | [19 — Phonk + Vocal](plans/phase_19.md) | Built 2026-11-21 (local); human gate pending | |
 | [20 — macOS on Apple Silicon](plans/phase_20.md) | Planned 2026-11-27 | M1+ only, macOS 14.4+. |
 | [20.5 — FM-1 instrument, builder, `adx.fm1`](plans/phase_20.5.md) | Built 2026-12-02 (local); CI and hardware half pending | Stock V15 FM-1; whole-voice live edit, fmx engine. |
-| Final review (§7) | Not started | After Phase 19: every deferred hardware half run on real hardware, then every Done phase re-checked. List in `plans/STATE.md`. |
+| [21 — Close the code debt](plans/phase_21.md) | Planned 2026-12-03 | Every code-fixable open issue; leaves hardware halves and listening gates. |
+| Final review (§7) | Not started | After Phase 21: every deferred hardware half run on real hardware, then every Done phase re-checked. List in `plans/STATE.md`. |
 
 ### Honest assessment of scale
 
