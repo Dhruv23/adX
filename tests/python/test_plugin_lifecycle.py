@@ -157,6 +157,7 @@ def test_headless_render_with_plugins(clap_fixture: pathlib.Path, tmp_path: path
     env["ADX_PLUGIN_CACHE"] = str(tmp_path / "cache.json")
     # No display at all: the CLI must not need Qt to host a plugin.
     env.pop("QT_QPA_PLATFORM", None)
+    env.pop("QT_QUICK_BACKEND", None)
     result = subprocess.run(
         [sys.executable, "-m", "adx", "render", str(source), "-o", str(out), "--format", "wav32f"],
         capture_output=True,

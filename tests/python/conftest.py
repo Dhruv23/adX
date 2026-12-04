@@ -13,6 +13,10 @@ import pytest
 # Widget and Qt Quick tests run without a display unless a test asks for the GPU (and
 # runs itself in a subprocess). Set before PySide6 creates the application.
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+# And Qt Quick's own software renderer there. Without a GPU (the CI runners) the default
+# is Direct3D's WARP rasterizer on the GUI thread, where a theme change re-rendering every
+# Quick panel nine times over stalled for minutes (test_edit_undo_save_and_theme).
+os.environ.setdefault("QT_QUICK_BACKEND", "software")
 # The plugin host's scan cache: one of the suite's own, never the user's (phase_9.md 4.2).
 os.environ.setdefault(
     "ADX_PLUGIN_CACHE",

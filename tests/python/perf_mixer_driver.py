@@ -28,6 +28,7 @@ import tempfile
 import time
 
 os.environ.pop("QT_QPA_PLATFORM", None)
+os.environ.pop("QT_QUICK_BACKEND", None)
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 from PySide6.QtCore import QSettings, Qt, QTimer

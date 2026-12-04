@@ -30,6 +30,7 @@ import sys
 import time
 
 os.environ.pop("QT_QPA_PLATFORM", None)
+os.environ.pop("QT_QUICK_BACKEND", None)
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 from PySide6.QtCore import Qt, QTimer
@@ -45,6 +46,7 @@ def main(frames: int) -> int:
     # conftest (imported for roll_text) defaults the suite to the offscreen platform;
     # this measures the real one.
     os.environ.pop("QT_QPA_PLATFORM", None)
+    os.environ.pop("QT_QUICK_BACKEND", None)
     app = QApplication(sys.argv[:1])
     engine_bridge.load_quick_plugin()
     from adx.panels.piano_roll.panel import PianoRollPanel
