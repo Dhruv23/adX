@@ -11,6 +11,7 @@
 // snapshot.
 #pragma once
 
+#include <bit>
 #include <cstdint>
 #include <span>
 #include <string_view>
@@ -54,6 +55,10 @@ struct ScheduledEvent {
     /// NoteId twice; without this the two placements' note-offs would release each
     /// other's voices - iteration one's §3.3.4 defect, in a different costume.
     std::uint32_t instance{0};
+    /// Param and PitchGlide: the value. NoteOn: the voice's seed as bits (seedValue),
+    /// from the note itself (noteSeed), never its placement or ids: a recorded
+    /// performance places new items, splits shared patterns and is reloaded with new
+    /// ids, and still starts its oscillators where the live one did (P11-10).
     float value{0.0F};
     EventKind kind{EventKind::NoteOn};
     std::uint8_t pitch{0};
@@ -63,6 +68,32 @@ struct ScheduledEvent {
 };
 
 static_assert(std::is_trivially_copyable_v<ScheduledEvent>);
+
+/// A note's seed from what it is: its pattern-local start, pitch and length (a
+/// mini-notation note: its index in the cycle and pitch). Two identical notes share
+/// one, which is harmless: they are one sound.
+[[nodiscard]] constexpr std::uint32_t noteSeed(std::int64_t start, std::uint8_t pitch,
+                                               std::int64_t length) noexcept {
+    std::uint32_t h = 2166136261U;
+    const auto mix = [&h](std::uint64_t v) {
+        for (int i = 0; i < 8; ++i) {
+            h = (h ^ static_cast<std::uint32_t>(v & 0xFFU)) * 16777619U;
+            v >>= 8U;
+        }
+    };
+    mix(static_cast<std::uint64_t>(start));
+    mix(pitch);
+    mix(static_cast<std::uint64_t>(length));
+    return h == 0 ? 1U : h;
+}
+
+/// A NoteOn's seed, carried in `value` so the event stays 32 bytes.
+[[nodiscard]] constexpr float seedValue(std::uint32_t seed) noexcept {
+    return std::bit_cast<float>(seed);
+}
+[[nodiscard]] constexpr std::uint32_t seedOf(float value) noexcept {
+    return std::bit_cast<std::uint32_t>(value);
+}
 
 /// A note-on's velocity scaled by a clip's gain: a session cell's, a pad press's, or a
 /// placement's (PatternRef::gain). One function for all three, so a performance and the

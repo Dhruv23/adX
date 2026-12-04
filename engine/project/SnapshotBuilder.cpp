@@ -145,13 +145,15 @@ void appendMiniEvents(std::vector<ScheduledEvent>& out, const MiniNotationSource
         const std::uint32_t noteId =
             kMiniNoteIdBit | ((static_cast<std::uint32_t>(realized.cycle) & 0x3FFFU) << 16U) |
             (realized.index & 0xFFFFU);
-        out.push_back(ScheduledEvent{.tick = on,
-                                     .endTick = off,
-                                     .noteId = noteId,
-                                     .instance = instance,
-                                     .kind = EventKind::NoteOn,
-                                     .pitch = realized.note.pitch,
-                                     .velocity = scaledVelocity(realized.note.velocity, gain)});
+        out.push_back(
+            ScheduledEvent{.tick = on,
+                           .endTick = off,
+                           .noteId = noteId,
+                           .instance = instance,
+                           .value = seedValue(noteSeed(realized.index, realized.note.pitch, 0)),
+                           .kind = EventKind::NoteOn,
+                           .pitch = realized.note.pitch,
+                           .velocity = scaledVelocity(realized.note.velocity, gain)});
         out.push_back(ScheduledEvent{.tick = off,
                                      .endTick = off,
                                      .noteId = noteId,
@@ -643,14 +645,16 @@ SnapshotBuilder::flatten(const std::vector<Placement>& placements, const Channel
             }
             const std::int64_t on = window.place(note.start.value);
             const std::int64_t off = window.place(localEnd);
-            events->events.push_back(ScheduledEvent{.tick = on,
-                                                    .endTick = off,
-                                                    .noteId = note.id.value,
-                                                    .instance = item.id.value,
-                                                    .kind = EventKind::NoteOn,
-                                                    .pitch = note.pitch,
-                                                    .velocity = scaledVelocity(note.velocity, gain),
-                                                    .part = note.part});
+            events->events.push_back(ScheduledEvent{
+                .tick = on,
+                .endTick = off,
+                .noteId = note.id.value,
+                .instance = item.id.value,
+                .value = seedValue(noteSeed(note.start.value, note.pitch, note.length.value)),
+                .kind = EventKind::NoteOn,
+                .pitch = note.pitch,
+                .velocity = scaledVelocity(note.velocity, gain),
+                .part = note.part});
             events->events.push_back(ScheduledEvent{.tick = off,
                                                     .endTick = off,
                                                     .noteId = note.id.value,

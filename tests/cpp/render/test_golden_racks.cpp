@@ -58,6 +58,7 @@ struct RackRender {
     std::string hash;
     std::uint64_t violations{0};
     double seconds{0.0}; // wall clock the render took
+    std::vector<float> samples;
 };
 
 /// The rack at `path` playing the phrase, looped `bars` long at `bpm`, for `frames`.
@@ -128,7 +129,8 @@ RackRender render(const fs::path& path, const adx::preset::PresetLibrary& librar
     CHECK(std::ranges::any_of(out, [](float s) { return s != 0.0F; }));
     return RackRender{.hash = adx::render::hashSamples(out).hex(),
                       .violations = stats.violations,
-                      .seconds = took.count()};
+                      .seconds = took.count(),
+                      .samples = out};
 }
 
 /// Whether a rack has a layer of the `gm` instrument.
@@ -208,6 +210,7 @@ TEST_CASE("golden_pack_racks", "[render][golden][preset]") {
             continue; // a chain: no layers to play
         }
         CHECK(rendered.violations == 0);
+        adx::tests::noteBands(key, rendered.samples);
         actual[key] = rendered.hash;
     }
     CHECK(actual.size() >= 15);
@@ -360,7 +363,8 @@ RackRender renderParts(const std::vector<Part>& parts, const adx::preset::Preset
     CHECK(std::ranges::any_of(out, [](float s) { return s != 0.0F; }));
     return RackRender{.hash = adx::render::hashSamples(out).hex(),
                       .violations = stats.violations,
-                      .seconds = took.count()};
+                      .seconds = took.count(),
+                      .samples = out};
 }
 
 /// The share of a 256-frame block `parts` take, rendered `seconds` on one thread.

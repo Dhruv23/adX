@@ -5,6 +5,12 @@
 // they were before the phase's first commit. Every hash in them must still be the
 // hash committed now, and the golden tests beside this one check that the committed
 // hashes are what each configuration renders.
+//
+// Phase 21 (P11-10) moved nine of them on purpose: drumsynth, granular and the
+// sidechain_duck corpus file seed their start phase from the note now, not its
+// placement. A control build with the new plumbing and the old seed rendered every
+// golden bit for bit, so the seed is all that changed; the baseline carries the
+// new hashes (phase_21.md §9).
 
 #include <catch2/catch_test_macros.hpp>
 

@@ -58,9 +58,11 @@ std::string renderHash(const std::filesystem::path& path) {
     options.frames =
         static_cast<std::uint64_t>(std::min<std::int64_t>(natural, std::int64_t{48000} * 10));
     adx::render::RenderStats stats;
-    static_cast<void>(adx::render::renderOffline(project, options, stats));
+    const std::vector<float> out = adx::render::renderOffline(project, options, stats);
     REQUIRE(stats.error.empty());
     CHECK(stats.peak > 0.0F);
+    adx::tests::noteBands(std::filesystem::relative(path, adx::tests::repoRoot()).generic_string(),
+                          out);
     return stats.hash.hex();
 }
 

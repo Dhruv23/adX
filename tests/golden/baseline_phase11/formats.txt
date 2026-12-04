@@ -48,11 +48,11 @@ tests/golden/routing_sends.adx:flac24 e515dcf0eec9828bf21a9959d8a24a26
 tests/golden/routing_sends.adx:wav16 77c9ca1da43fd4b4139f9f054b6a7342
 tests/golden/routing_sends.adx:wav24 e515dcf0eec9828bf21a9959d8a24a26
 tests/golden/routing_sends.adx:wav32f 80c09ddc8f7cdfc47c13233762825626
-tests/golden/sidechain_duck.adx:flac16 32e9f671588e775a9012b6de9209f320
-tests/golden/sidechain_duck.adx:flac24 e6e3f458870d82775b8ffa93edb36498
-tests/golden/sidechain_duck.adx:wav16 32e9f671588e775a9012b6de9209f320
-tests/golden/sidechain_duck.adx:wav24 e6e3f458870d82775b8ffa93edb36498
-tests/golden/sidechain_duck.adx:wav32f 53836ceae4e2cb6342c624ae21be9973
+tests/golden/sidechain_duck.adx:flac16 9441f2b0b252acabaa509667ebbe0a81
+tests/golden/sidechain_duck.adx:flac24 61241cdf87c576681e25779de360df5a
+tests/golden/sidechain_duck.adx:wav16 9441f2b0b252acabaa509667ebbe0a81
+tests/golden/sidechain_duck.adx:wav24 61241cdf87c576681e25779de360df5a
+tests/golden/sidechain_duck.adx:wav32f 8a00cca813c63fff06664e7970a83ad4
 tests/golden/single_tone.adx:flac16 e1cc5c5a7da85a4cd7ce935df9ff6f3c
 tests/golden/single_tone.adx:flac24 8ee182f108c9f6ec26866447fd45be2a
 tests/golden/single_tone.adx:wav16 e1cc5c5a7da85a4cd7ce935df9ff6f3c

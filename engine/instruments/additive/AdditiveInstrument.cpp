@@ -74,7 +74,8 @@ using P = AdditiveParam;
     // From the voice's identity, never from a clock: the same note in the same
     // project makes the same noise offline and realtime (phase_3.md §4.10).
     std::uint32_t h = 2166136261U;
-    for (const std::uint32_t part : {voice.key.channelId, voice.key.noteId, voice.key.instance}) {
+    for (const std::uint32_t part :
+         {voice.key.channelId, voice.seed != 0 ? voice.seed : voice.key.noteId}) {
         h = (h ^ part) * 16777619U;
     }
     return h == 0 ? 1U : h;

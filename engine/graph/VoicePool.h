@@ -54,6 +54,9 @@ struct Voice {
     std::uint8_t pitch{0};
     std::uint8_t velocity{0};
     std::uint32_t timeSource{0};
+    /// What an instrument seeds its start phase and noise from, with the key's channel
+    /// and note: project::noteSeed of the note (P11-10), 0 for a live note.
+    std::uint32_t seed{0};
     /// The pool clock, in samples, when the note started. Age for stealing is this, a
     /// sample count - never wall-clock time, which would make steals differ between an
     /// offline render and its realtime capture (phase_3.md §4.10 condition 7).

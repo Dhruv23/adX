@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <array>
+#include <bit>
 #include <cmath>
 
 #include "engine/graph/nodes/Gain.h"
@@ -126,6 +127,7 @@ void ChannelNode::apply(const BlockEvent& event, const VoiceRender& render) noex
         voice->pitch = event.pitch;
         voice->velocity = event.velocity;
         voice->timeSource = event.timeSource;
+        voice->seed = std::bit_cast<std::uint32_t>(event.value);
         voice->endTick = event.endTick;
         // Age to the sample, not the block, so two notes in one block still have an
         // order for the stealer to use.

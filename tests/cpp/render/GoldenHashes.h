@@ -6,6 +6,7 @@
 
 #include <filesystem>
 #include <map>
+#include <span>
 #include <string>
 #include <string_view>
 
@@ -20,5 +21,10 @@ namespace adx::tests {
 /// `file` holds nothing `actual` lacks (a removed entry is a change too).
 void checkGolden(const std::filesystem::path& file, std::string_view header,
                  const std::map<std::string, std::string>& actual);
+
+/// Under ADX_GOLDEN_BANDS=<file>, appends `name centroid_hz loudness_lu` for a stereo
+/// interleaved render: the band-level check a deliberate re-baseline is held to
+/// (phase_21.md §3 B2, tools/golden_bands.py). Does nothing otherwise.
+void noteBands(std::string_view name, std::span<const float> interleaved);
 
 } // namespace adx::tests

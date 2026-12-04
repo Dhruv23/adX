@@ -11,6 +11,7 @@
 #include <algorithm>
 #include <map>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
@@ -41,13 +42,15 @@ adx::tests::InstrumentRun playPhrase(std::string_view type, std::vector<float> p
         kPhraseFrames, std::move(params));
 }
 
-std::string hashOf(const std::vector<float>& left, const std::vector<float>& right) {
+std::string hashOf(std::string_view name, const std::vector<float>& left,
+                   const std::vector<float>& right) {
     std::vector<float> interleaved;
     interleaved.reserve(left.size() * 2);
     for (std::size_t i = 0; i < left.size(); ++i) {
         interleaved.push_back(left[i]);
         interleaved.push_back(right[i]);
     }
+    adx::tests::noteBands(name, interleaved);
     return adx::render::hashSamples(interleaved).hex();
 }
 
@@ -73,7 +76,8 @@ TEST_CASE("golden_all_instruments", "[render][golden]") {
         CHECK(run.violations == 0);
         // midiout sends MIDI and makes no sound of its own: its hash pins the silence.
         CHECK((audible(run.left) || std::string_view(type.name) == "midiout"));
-        actual["instrument/" + std::string(type.name)] = hashOf(run.left, run.right);
+        const std::string key = "instrument/" + std::string(type.name);
+        actual[key] = hashOf(key, run.left, run.right);
     }
 
     adx::format::DiagnosticList diagnostics;
@@ -92,7 +96,8 @@ TEST_CASE("golden_all_instruments", "[render][golden]") {
         }
         const adx::tests::InstrumentRun run = playPhrase(preset.type, std::move(params));
         CHECK(audible(run.left));
-        actual["preset/" + preset.pack + "/" + preset.name] = hashOf(run.left, run.right);
+        const std::string key = "preset/" + preset.pack + "/" + preset.name;
+        actual[key] = hashOf(key, run.left, run.right);
     }
 
     // Names with spaces would break the file's two-column lines.
@@ -140,8 +145,9 @@ TEST_CASE("golden_all_effects", "[render][golden]") {
             const adx::tests::EffectRun run =
                 adx::tests::runEffect(*node, in, params, 64, {}, &key);
             CHECK(run.violations == 0);
-            actual["effect/" + std::string(type.name) + "/" + std::string(setting)] =
-                hashOf(run.out.left, run.out.right);
+            const std::string name =
+                "effect/" + std::string(type.name) + "/" + std::string(setting);
+            actual[name] = hashOf(name, run.out.left, run.out.right);
         }
     }
     adx::tests::checkGolden(adx::tests::goldenDirectory() / "effects.txt", kHeader, actual);

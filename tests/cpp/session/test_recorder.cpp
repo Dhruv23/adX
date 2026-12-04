@@ -274,3 +274,35 @@ TEST_CASE("performance_record_one_command", "[session][recorder]") {
     }
     CHECK(items == 0);
 }
+
+TEST_CASE("phase_seed_follows_source", "[session][recorder][gate]") {
+    // P11-10: a VA and a DrumSynth note start their oscillators from the note itself, so
+    // the same notes render the same samples whatever the pattern, item and note ids
+    // around them - the ids a recording or a reload hands out anew.
+    const std::string channels = "[PROJECT]\nADX_VERSION=2\n\n[TEMPO]\n0:0:0 120\n"
+                                 "\n[CHANNEL Lead]\nINSTRUMENT=va\nOUTPUT=insert.1\n"
+                                 "\n[CHANNEL Drum]\nINSTRUMENT=drumsynth\nOUTPUT=insert.1\n";
+    const std::string notes = "NOTES Lead\n  C4 0:0:0 0:2:0 100\n  G4 0:2:0 0:1:0 90\n"
+                              "NOTES Drum\n  C3 0:0:0 0:0:480 120\n  D3 0:1:0 0:0:480 110\n";
+    const std::string tail = "\n[MIXER]\nINSERT 1 name=\"Master\"\n";
+    const std::string plain = channels + "\n[PATTERN A]\nLENGTH=1:0:0\n" + notes +
+                              "\n[PLAYLIST]\nTRACK 1 name=\"T\"\n  PATTERN A 0:0:0\n" + tail;
+    // Two empty patterns first and other placements first, so every id moves.
+    const std::string shifted =
+        channels + "\n[PATTERN E1]\nLENGTH=1:0:0\n\n[PATTERN E2]\nLENGTH=1:0:0\n" +
+        "\n[PATTERN A]\nLENGTH=1:0:0\n" + notes +
+        "\n[PLAYLIST]\nTRACK 1 name=\"T\"\n  PATTERN E1 4:0:0\n  PATTERN E2 6:0:0\n"
+        "  PATTERN A 0:0:0\n" +
+        tail;
+    const auto a = adx::tests::loadText(plain);
+    const auto b = adx::tests::loadText(shifted);
+    const std::vector<float> first = renderArrangement(a->project, kBar);
+    const std::vector<float> second = renderArrangement(b->project, kBar);
+    REQUIRE(first.size() == second.size());
+    float peak = 0.0F;
+    for (const float s : first) {
+        peak = std::max(peak, std::abs(s));
+    }
+    CHECK(peak > 0.01F);
+    CHECK(first == second);
+}
