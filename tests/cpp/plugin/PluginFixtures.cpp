@@ -156,6 +156,8 @@ std::vector<float> renderPlugin(const project::Project& project, std::uint64_t f
     render::OfflineRenderOptions options;
     options.frames = frames;
     options.blockFrames = block;
+    // The graph's own alignment is under test: keep PDC's preroll in the render.
+    options.compensateLatency = false;
     render::RenderStats stats;
     std::vector<float> out = render::renderOffline(project, options, stats);
     REQUIRE(stats.error.empty());

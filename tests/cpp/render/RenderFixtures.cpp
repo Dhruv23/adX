@@ -214,6 +214,8 @@ std::vector<float> renderFrames(const project::Project& project, std::uint32_t b
     options.sampleRate = sampleRate;
     options.blockFrames = blockFrames;
     options.frames = frames;
+    // Compared with captureRealtime, which hears the PDC preroll too.
+    options.compensateLatency = false;
     std::vector<float> out = render::renderOffline(project, options, stats);
     INFO(stats.error);
     REQUIRE(stats.error.empty());

@@ -46,6 +46,11 @@ struct OfflineRenderOptions {
     /// Helper threads (EngineOptions::renderWorkers): negative for the default. The
     /// output does not depend on it.
     std::int32_t renderWorkers{-1};
+    /// Trim the graph's latency (plugin delay compensation's preroll) from the head of
+    /// the render, rendering that much more at the tail, so the file starts on the
+    /// timeline whatever the graph's latency (P19-4). Off only for a test comparing an
+    /// offline render with a realtime capture, which hears the latency too.
+    bool compensateLatency{true};
 };
 
 struct RenderStats {

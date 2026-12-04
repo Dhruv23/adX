@@ -108,6 +108,14 @@ OfflineSession::OfflineSession(const project::Project& project, const OfflineRen
     s.engine->play();
     static_cast<void>(s.engine->start());
     s.violationsBefore = rt::ViolationLog::instance().count();
+    // Everything is delayed by the slowest path's latency so the paths line up: the
+    // first `latency` frames are the preroll, before the timeline's first sample.
+    if (options.compensateLatency) {
+        const std::uint32_t latency = s.engine->latencySamples();
+        if (latency > 0) {
+            static_cast<void>(s.backend->renderFrames(latency));
+        }
+    }
 }
 
 OfflineSession::~OfflineSession() {

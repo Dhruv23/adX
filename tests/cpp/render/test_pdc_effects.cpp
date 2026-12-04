@@ -61,6 +61,8 @@ adx::project::Project parallelLimiterProject(bool muteLimited, bool muteDry) {
 std::vector<float> render(const adx::project::Project& project) {
     adx::render::OfflineRenderOptions options;
     options.frames = 48000;
+    // The graph's own alignment is under test: keep PDC's preroll in the render.
+    options.compensateLatency = false;
     adx::render::RenderStats stats;
     std::vector<float> out = adx::render::renderOffline(project, options, stats);
     REQUIRE(stats.error.empty());

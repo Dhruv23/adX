@@ -11,6 +11,11 @@
 // placement. A control build with the new plumbing and the old seed rendered every
 // golden bit for bit, so the seed is all that changed; the baseline carries the
 // new hashes (phase_21.md §9).
+//
+// Then 42 more for P19-4: an export trims the graph's PDC latency from its head, so
+// every corpus file with a lookahead limiter or a Voice now starts on the timeline
+// rather than late by the latency. Same samples, moved earlier; the baseline carries
+// the new hashes.
 
 #include <catch2/catch_test_macros.hpp>
 

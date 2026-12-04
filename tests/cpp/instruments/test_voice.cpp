@@ -298,3 +298,52 @@ TEST_CASE("voice_offline_equals_realtime", "[voice][render]") {
     CHECK(adx::render::hashSamples(offline) == adx::render::hashSamples(realtime.samples));
     CHECK(realtime.violations == 0);
 }
+
+TEST_CASE("export_starts_on_timeline", "[voice][render][export]") {
+    // P19-4: Voice declares a 0.4 s preroll, so PDC delays every other path to match.
+    // An export trims that latency from its head: a synth note on a beat lands on that
+    // beat's sample, and so does the sung note beside it.
+    const std::int64_t beat = 2 * adx::core::kPpq; // 1 s at 120 bpm
+    adx::project::Project project =
+        adx::tests::toneProject({{.start = beat, .length = adx::core::kPpq, .pitch = 63}}, 120.0);
+    project.resources.baseDirectory = adx::tests::syntheticVoicebank().parent_path().string();
+    adx::project::Channel& voice = project.channels.front();
+    adx::project::Channel tone = voice;
+    voice.instrument.type = "voice";
+    voice.instrument.voicebank = adx::tests::syntheticVoicebank().filename().string();
+    adx::project::NoteClip& clip = project.patterns.front().noteClips.front();
+    adx::project::NoteExtras extras;
+    extras.note = clip.notes.front().id;
+    extras.lyric = "あ";
+    static_cast<void>(clip.setExtras(extras));
+    tone.id = adx::core::ChannelId{voice.id.value + 100};
+    tone.name = "Tone";
+    project.channels.push_back(tone);
+    adx::project::NoteClip toneClip{.channel = tone.id, .notes = clip.notes, .extras = {}};
+    toneClip.notes.front().id = adx::core::NoteId{clip.notes.front().id.value + 100};
+    project.patterns.front().noteClips.push_back(toneClip);
+
+    // Each alone, so their onsets can be told apart.
+    const auto alone = [&project](std::size_t keep) {
+        adx::project::Project solo = project;
+        solo.patterns.front().noteClips.erase(solo.patterns.front().noteClips.begin() +
+                                              static_cast<std::ptrdiff_t>(1 - keep));
+        adx::render::OfflineRenderOptions options;
+        options.frames = std::uint64_t{48000} * 3;
+        adx::render::RenderStats stats;
+        std::vector<float> out = adx::render::renderOffline(solo, options, stats);
+        REQUIRE(stats.error.empty());
+        CHECK(stats.latencySamples == 19200);
+        return out;
+    };
+    const std::vector<float> sung = alone(0);
+    const std::vector<float> synth = alone(1);
+    const std::size_t synthAt = adx::tests::firstSoundFrom(synth, 0);
+    const std::size_t sungAt = adx::tests::firstSoundFrom(sung, 0);
+    INFO("synth " << synthAt << ", voice " << sungAt);
+    CHECK(synthAt == 48000); // on the beat to the sample
+    // The voice starts its consonant up to its preutterance early; its sound is on the
+    // beat's side of the old 0.4 s lateness.
+    CHECK(sungAt + 19200 > 48000);
+    CHECK(sungAt < 48000 + 2400);
+}
