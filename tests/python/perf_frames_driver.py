@@ -56,7 +56,7 @@ def main(frames: int) -> int:
     panel = PianoRollPanel(window)
     window.addDockWidget(Qt.DockWidgetArea.RightDockWidgetArea, panel)
     window.resize(1600, 1000)
-    os.environ.setdefault("ADX_SCREEN", "secondary")
+    os.environ.setdefault("ADX_SCREEN", "ASUS")
     place_on_screen(window)
     window.show()
     panel.set_project(project)

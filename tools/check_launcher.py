@@ -37,7 +37,7 @@ def main() -> int:
         return 1
     report = Path(tempfile.mkdtemp()) / "adx_smoke.json"
     env = dict(os.environ, ADX_SMOKE=str(report))
-    env.setdefault("ADX_SCREEN", "secondary")
+    env.setdefault("ADX_SCREEN", "ASUS")
     env.setdefault("ADX_BEHIND", "1")
     if sys.platform == "win32":
         started = subprocess.run(

@@ -167,7 +167,7 @@ class Driver:
         environment["ADX_CONTROL_FILE"] = str(control_file)
         environment.setdefault("ADX_NO_QUICKSTART", "1")
         # Off the monitor the user is working on (adx/screens.py).
-        environment.setdefault("ADX_SCREEN", "secondary")
+        environment.setdefault("ADX_SCREEN", "ASUS")
         if not os.environ.get("GITHUB_ACTIONS"):
             # Behind the user's windows on their machine; a CI runner has no user.
             environment.setdefault("ADX_BEHIND", "1")

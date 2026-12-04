@@ -1,11 +1,11 @@
 """Which monitor the main window opens on, for runs that set ``ADX_SCREEN``.
 
 Tests that open a real window (the scenarios, check_launcher, bench_ui, the GPU perf
-drivers) set ``ADX_SCREEN=secondary`` so the app stays off the monitor the user is
+drivers) set ``ADX_SCREEN=ASUS`` so the app stays off the monitor the user is
 working on. :func:`keep_windows_on_screen` extends that to every window the app shows
 later: plugin editors and dialogs (menus, tooltips and floating docks follow on their
-own). Values: ``secondary`` (the first screen that is not the primary; the primary when
-there is only one), or a screen index as Qt lists them. Unset, the window opens wherever
+own). Values: a monitor name (``ASUS``), ``secondary``, or a screen index; see
+:func:`requested_screen`. Unset, the window opens wherever
 Qt and the saved layout put it.
 
 ``ADX_BEHIND=1`` (also set by the test driver) sends those windows to the bottom of the
@@ -28,20 +28,38 @@ from PySide6.QtWidgets import QApplication, QWidget
 __all__ = ["behind_requested", "keep_windows_on_screen", "place_on_screen", "requested_screen"]
 
 
+def _named(screen: QScreen) -> str:
+    return f"{screen.name()} {screen.model()} {screen.manufacturer()}".lower()
+
+
+def _usable(screen: QScreen) -> bool:
+    """Landscape and not a virtual display driver's screen."""
+    size = screen.geometry()
+    return size.width() >= size.height() and "vdd" not in _named(screen)
+
+
 def requested_screen() -> QScreen | None:
-    """The screen ``ADX_SCREEN`` names, or None when it is unset."""
+    """The screen ``ADX_SCREEN`` names, or None when it is unset.
+
+    ``secondary``: the first landscape, non-virtual screen that is not the primary.
+    A screen index picks that screen. Any other value matches the screen's name,
+    model or manufacturer (``ASUS``); with no match it falls back to ``secondary``.
+    The primary is used only when nothing else qualifies (a CI runner's one screen).
+    """
     wanted = os.environ.get("ADX_SCREEN", "").strip().lower()
     if not wanted:
         return None
     screens = QGuiApplication.screens()
     primary = QGuiApplication.primaryScreen()
-    if wanted == "secondary":
-        others = [s for s in screens if s is not primary]
-        return others[0] if others else primary
-    try:
-        return screens[int(wanted)]
-    except (ValueError, IndexError):
-        return primary
+    if wanted.isdigit():
+        index = int(wanted)
+        return screens[index] if index < len(screens) else primary
+    if wanted != "secondary":
+        match = next((s for s in screens if wanted in _named(s)), None)
+        if match is not None:
+            return match
+    others = [s for s in screens if s is not primary and _usable(s)]
+    return others[0] if others else primary
 
 
 def place_on_screen(window: QWidget) -> None:
