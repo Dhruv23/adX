@@ -79,6 +79,24 @@ bool TempoMap::removeMeter(Ticks at) {
     return true;
 }
 
+void TempoMap::setRate(RateEvent event) {
+    const auto at = std::ranges::lower_bound(m_rates, event.anchor, {}, &RateEvent::anchor);
+    if (at != m_rates.end() && at->anchor == event.anchor) {
+        *at = event;
+    } else {
+        m_rates.insert(at, event);
+    }
+}
+
+bool TempoMap::removeRate(std::int64_t anchor) {
+    const auto at = std::ranges::lower_bound(m_rates, anchor, {}, &RateEvent::anchor);
+    if (at == m_rates.end() || at->anchor != anchor) {
+        return false;
+    }
+    m_rates.erase(at);
+    return true;
+}
+
 void TempoMap::rebuild() {
     m_cumSeconds.assign(m_tempo.size(), 0.0);
     computeCumulativeSeconds(m_tempo, m_cumSeconds);

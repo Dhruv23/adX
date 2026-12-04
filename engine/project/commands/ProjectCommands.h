@@ -64,6 +64,23 @@ private:
     core::TempoEvent m_previous;
 };
 
+/// Adds a rate change, or replaces the one at its anchor (P11-11).
+class SetRateEvent final : public Command {
+public:
+    explicit SetRateEvent(core::RateEvent event);
+
+    void apply(Project& project) override;
+    void revert(Project& project) override;
+    [[nodiscard]] std::string_view name() const noexcept override;
+    [[nodiscard]] CommandId kind() const noexcept override;
+    [[nodiscard]] DirtyMask dirty() const noexcept override;
+
+private:
+    core::RateEvent m_event;
+    bool m_hadPrevious{false};
+    core::RateEvent m_previous;
+};
+
 class RemoveTempoEvent final : public Command {
 public:
     explicit RemoveTempoEvent(core::Ticks at);

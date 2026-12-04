@@ -33,10 +33,9 @@ using PortOutputs =
 /// The source-timeline sample that output frame `frame` of this piece plays.
 [[nodiscard]] std::int64_t sampleOfFrame(const transport::TimeSource& time, std::int64_t start,
                                          std::uint32_t frame) noexcept {
-    if (time.rate() == 1.0) {
-        return start + frame;
-    }
-    return start + static_cast<std::int64_t>(static_cast<double>(frame) * time.rate());
+    // The source's own fixed-point arithmetic, offset to `start` - the same frame to
+    // sample mapping its events use (P11-11).
+    return time.sampleOfFrame(frame) + (start - time.positionSamples());
 }
 
 /// Writes one lane's values over the frames of [first, first + out.size()) it covers.
@@ -240,12 +239,6 @@ EventRange Scheduler::advance(SchedulerStats& stats, const transport::TimeSource
 
     // The window this piece covers on the source's own timeline. At rate 1 it is
     // exactly `frames`; otherwise the source moves frames * rate samples.
-    const std::int64_t start = time.positionSamples();
-    std::int64_t span = frames;
-    if (time.rate() != 1.0) {
-        span = static_cast<std::int64_t>(static_cast<double>(frames) * time.rate()) + 1;
-    }
-    const std::int64_t windowEnd = start + span;
 
     // Walk forward while events start before the window ends (§4.5 step 2), then stop;
     // the cursor persists to the next block (step 3).
@@ -254,7 +247,7 @@ EventRange Scheduler::advance(SchedulerStats& stats, const transport::TimeSource
     const auto size = static_cast<std::uint32_t>(track.events.size());
     while (index < size) {
         ++stats.eventComparisons;
-        if (time.samplesAt(core::Ticks{track.events[index].tick}) >= windowEnd) {
+        if (time.frameOfSample(time.samplesAt(core::Ticks{track.events[index].tick})) >= frames) {
             break;
         }
         ++index;
@@ -273,20 +266,18 @@ std::uint32_t Scheduler::fill(SchedulerStats& stats, const transport::TimeSource
                               std::uint32_t timeSource, const project::EventTrack& track,
                               EventRange range, std::span<BlockEvent> out,
                               std::uint32_t first) noexcept {
-    const std::int64_t start = time.positionSamples();
     const double rate = time.rate();
     std::uint32_t written = first;
     for (std::uint32_t i = range.begin; i < range.end && written < out.size(); ++i) {
         const project::ScheduledEvent& event = track.events[i];
         const std::int64_t at = time.samplesAt(core::Ticks{event.tick});
-        if (at < start) {
+        // The frame the source reaches the event's sample on: exact fixed-point
+        // arithmetic, so the frame is the same however the blocks fell (P11-11).
+        const std::int64_t offset = time.frameOfSample(at);
+        if (offset < 0) {
             // Cannot happen with a correctly positioned cursor; if it ever does, a late
             // event is dropped rather than played at a negative offset.
             continue;
-        }
-        std::int64_t offset = at - start;
-        if (rate != 1.0) {
-            offset = static_cast<std::int64_t>(static_cast<double>(offset) / rate);
         }
         BlockEvent& block = out[written];
         block.offset = static_cast<std::uint32_t>(offset);

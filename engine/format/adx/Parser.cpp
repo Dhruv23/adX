@@ -176,6 +176,7 @@ private:
 
     void parseMeter(Section& section);
     void parseTempo(Section& section);
+    void parseRate(Line& line, const std::vector<Token>& tokens);
     void parseProject(Section& section);
     void parseMixer(Section& section);
     void parseInsertChildren(core::InsertId insert, const BlockNode& node);
@@ -368,6 +369,10 @@ void V2Parser::parseTempo(Section& section) {
     for (const BlockNode& node : buildBlocks(lines(), section)) {
         Line& line = lines()[node.line];
         const std::vector<Token> tokens = tokenize(line, m_diag);
+        if (!tokens.empty() && tokens[0].text == "RATE") {
+            parseRate(line, tokens);
+            continue;
+        }
         if (tokens.size() < 2 || tokens.size() > 3) {
             m_diag.add(code::kWrongFieldCount, line.contentSpan(),
                        "a tempo line is a position, a bpm, and optionally 'ramp'");
@@ -395,6 +400,55 @@ void V2Parser::parseTempo(Section& section) {
         execute(std::make_unique<project::SetTempoEvent>(at, bpm, ramp));
         line.claimed = true;
     }
+}
+
+void V2Parser::parseRate(Line& line, const std::vector<Token>& tokens) {
+    // RATE <position> <rate> [anchor=<fixed>] [step=<fixed>] [sr=<hz>] (P11-11). A
+    // hand-written line has only the first two; a recorded one has the exact anchor.
+    if (tokens.size() < 3) {
+        m_diag.add(code::kWrongFieldCount, line.contentSpan(),
+                   "a rate line is 'RATE <position> <rate> [anchor=] [step=] [sr=]'");
+        return;
+    }
+    core::Ticks at;
+    double rate = 1.0;
+    if (!parsePosition(tokens[1].text, m_project.tempo, tokens[1].span, m_diag, at) ||
+        !parseDouble(tokens[2].text, tokens[2].span, m_diag, rate)) {
+        return;
+    }
+    if (!(rate > 0.0) || rate > 4.0) {
+        m_diag.add(code::kTempoOutOfRange, tokens[2].span, "a rate is above 0 and at most 4");
+        return;
+    }
+    core::RateEvent event{.anchor = 0, .step = core::rateStep(rate), .sampleRate = 48000};
+    bool anchored = false;
+    for (std::size_t i = 3; i < tokens.size(); ++i) {
+        const Token& token = tokens[i];
+        std::int64_t value = 0;
+        if (token.kind != TokenKind::KeyValue ||
+            !parseInt64(token.value, token.span, m_diag, value)) {
+            m_diag.add(code::kUnknownInlineKey, token.span,
+                       "expected anchor=, step= or sr=, got '" + token.text + "'");
+            continue;
+        }
+        const std::string& key = token.text;
+        if (key == "anchor") {
+            event.anchor = value;
+            anchored = true;
+        } else if (key == "step" && value > 0) {
+            event.step = value;
+        } else if (key == "sr" && value > 0 && value <= 768000) {
+            event.sampleRate = static_cast<std::uint32_t>(value);
+        } else {
+            m_diag.add(code::kUnknownInlineKey, token.span,
+                       "expected anchor=, step= or sr=, got '" + token.text + "'");
+        }
+    }
+    if (!anchored) {
+        event.anchor = m_project.tempo.toSamples(at, event.sampleRate).value * core::kRateOne;
+    }
+    execute(std::make_unique<project::SetRateEvent>(event));
+    line.claimed = true;
 }
 
 void V2Parser::parseProject(Section& section) {

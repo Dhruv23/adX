@@ -215,36 +215,27 @@ TEST_CASE("performance_record_roundtrip", "[session][recorder][gate]") {
 }
 
 TEST_CASE("performance_record_roundtrip_with_nudges", "[session][recorder][gate]") {
-    // Three nudges: the recording writes them as tempo events. Rounding differs between
-    // a rate and a tempo, so every onset is compared, not every sample: each within a
-    // sample of where it was heard.
+    // Three nudges (P11-11): the recording writes them as rate events at the exact
+    // fixed-point position the live arrangement changed rate at, and positions are
+    // integer arithmetic, so the reopened arrangement renders bit for bit what was heard.
     const std::uint64_t frames = kBar * 60;
     Performed const p = perform(true, frames);
     CHECK(p.summary.tempoEvents >= 6);
-    const auto reopened = adx::tests::loadText(adx::format::write(p.loaded->project));
+    const std::string text = adx::format::write(p.loaded->project);
+    CHECK(text.find("RATE ") != std::string::npos);
+    const auto reopened = adx::tests::loadText(text);
     const std::vector<float> again = renderArrangement(reopened->project, frames);
-    const auto onsets = [](const std::vector<float>& out) {
-        std::vector<std::size_t> found;
-        bool was = false;
-        for (std::size_t f = 0; f < out.size() / 2; ++f) {
-            const bool now = out[f * 2] != 0.0F;
-            if (now && !was) {
-                found.push_back(f);
-            }
-            was = now;
+    REQUIRE(again.size() == p.live.size());
+    std::size_t differing = 0;
+    std::size_t first = again.size();
+    for (std::size_t i = 0; i < again.size(); ++i) {
+        if (again[i] != p.live[i]) {
+            ++differing;
+            first = std::min(first, i);
         }
-        return found;
-    };
-    const std::vector<std::size_t> heard = onsets(p.live);
-    const std::vector<std::size_t> played = onsets(again);
-    REQUIRE(heard.size() > 40);
-    CHECK(played.size() == heard.size());
-    std::size_t worst = 0;
-    for (std::size_t i = 0; i < std::min(heard.size(), played.size()); ++i) {
-        worst = std::max(worst, heard[i] > played[i] ? heard[i] - played[i] : played[i] - heard[i]);
     }
-    INFO("worst onset difference " << worst << " frames");
-    CHECK(worst <= 1);
+    INFO(differing << " samples differ, the first at frame " << first / 2);
+    CHECK(differing == 0);
 }
 
 TEST_CASE("performance_record_is_ordinary", "[session][recorder]") {

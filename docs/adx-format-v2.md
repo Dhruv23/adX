@@ -313,7 +313,21 @@ A duration is written in the same notation and means **the tick distance from
 
 ```ebnf
 tempo-line  = position , hspace , number , [ hspace , "ramp" ] ;
+rate-line   = "RATE" , hspace , position , hspace , number ,
+              [ hspace , "anchor=" , integer ] , [ hspace , "step=" , integer ] ,
+              [ hspace , "sr=" , integer ] ;
 ```
+
+A `RATE` line is a rate change a recorded performance played: a tempo nudge, a
+tap, a scene's tempo (Phase 21, P11-11). The arrangement plays at that rate from
+there until the next `RATE`, on top of the tempo map, which the recording leaves
+alone. Positions and rates are fixed point with 20 fraction bits: `anchor` is the
+exact position, in 1/1048576 sample units at `sr`, where the live rate changed,
+and `step` how far the playhead moves per output frame (1048576 is 1.0). The
+position and the rate written before them are for reading; `anchor` and `step`
+are what play, and they make the reopened arrangement render the same samples as
+the performance did. A hand-written `RATE 12:0:0 1.04` is anchored at that
+position's sample.
 
 `ramp` means the tempo travels linearly, in the tick domain, from this event to
 the next one's value. A ramp with no following event is held constant. Ramps are

@@ -98,6 +98,40 @@ bool SetTempoEvent::coalesceWith(const Command& next) {
     return true;
 }
 
+// --- SetRateEvent ------------------------------------------------------------
+
+SetRateEvent::SetRateEvent(core::RateEvent event) : m_event(event) {}
+
+void SetRateEvent::apply(Project& project) {
+    const auto rates = project.tempo.rateEvents();
+    const auto found = std::ranges::find(rates, m_event.anchor, &core::RateEvent::anchor);
+    m_hadPrevious = found != rates.end();
+    if (m_hadPrevious) {
+        m_previous = *found;
+    }
+    project.tempo.setRate(m_event);
+}
+
+void SetRateEvent::revert(Project& project) {
+    if (m_hadPrevious) {
+        project.tempo.setRate(m_previous);
+    } else {
+        static_cast<void>(project.tempo.removeRate(m_event.anchor));
+    }
+}
+
+std::string_view SetRateEvent::name() const noexcept {
+    return "Set rate";
+}
+
+CommandId SetRateEvent::kind() const noexcept {
+    return CommandId::kSetRateEvent;
+}
+
+DirtyMask SetRateEvent::dirty() const noexcept {
+    return dirty::kTempo;
+}
+
 // --- RemoveTempoEvent --------------------------------------------------------
 
 RemoveTempoEvent::RemoveTempoEvent(core::Ticks at) : m_at(at) {}

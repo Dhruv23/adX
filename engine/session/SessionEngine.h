@@ -168,6 +168,11 @@ private:
         std::int64_t fromSamples{0};
         double rate{1.0};
         bool valid{false};
+        /// The arrangement drives the grid: its exact fixed-point position at the
+        /// block's start, so a launch lands on the frame the arrangement's own events
+        /// would (P11-11).
+        bool exact{false};
+        std::int64_t fromFixed{0};
     };
 
     [[nodiscard]] Grid grid(const project::Snapshot& snapshot,
@@ -217,6 +222,9 @@ private:
     double m_sceneBpm{0.0};
     /// The master rate: the session clock's, and the arrangement's once set here.
     double m_rate{1.0};
+    /// This block's grid came from the arrangement, at this exact position.
+    bool m_blockExact{false};
+    std::int64_t m_blockFixed{0};
     std::atomic<double> m_publishedRate{1.0};
     /// A rate asked for (a nudge, a tap), applied at the next block.
     double m_pendingRate{0.0};

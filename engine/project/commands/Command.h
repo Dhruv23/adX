@@ -147,6 +147,9 @@ enum class CommandId : std::uint16_t {
     kSetMacros,
     kSetChannelNoteFilter,
     kInsertRack,
+
+    // Phase 21: a recorded performance's rate changes.
+    kSetRateEvent,
 };
 
 class Command {

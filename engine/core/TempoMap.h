@@ -37,6 +37,11 @@ public:
     /// Removes the tempo change at `at`. Refuses to remove the one at tick 0.
     bool removeTempo(Ticks at);
 
+    /// Inserts a rate change, or replaces the one at the same anchor.
+    void setRate(RateEvent event);
+    /// Removes the rate change at `anchor`. False when there is none.
+    bool removeRate(std::int64_t anchor);
+
     void setMeter(Ticks at, std::uint16_t numerator, std::uint16_t denominator);
     bool removeMeter(Ticks at);
 
@@ -46,10 +51,13 @@ public:
     [[nodiscard]] std::span<const MeterEvent> meterEvents() const noexcept {
         return m_meter;
     }
+    [[nodiscard]] std::span<const RateEvent> rateEvents() const noexcept {
+        return m_rates;
+    }
 
     /// The same map as a pair of borrowed spans. Valid until the next edit.
     [[nodiscard]] TempoView view() const noexcept {
-        return TempoView{.events = m_tempo, .cumSeconds = m_cumSeconds};
+        return TempoView{.events = m_tempo, .cumSeconds = m_cumSeconds, .rates = m_rates};
     }
 
     [[nodiscard]] double bpmAt(Ticks at) const noexcept;
@@ -70,7 +78,8 @@ public:
     [[nodiscard]] Ticks fromBarBeat(BarBeatTick position) const noexcept;
 
     [[nodiscard]] friend bool operator==(const TempoMap& lhs, const TempoMap& rhs) noexcept {
-        return lhs.m_tempo == rhs.m_tempo && lhs.m_meter == rhs.m_meter;
+        return lhs.m_tempo == rhs.m_tempo && lhs.m_meter == rhs.m_meter &&
+               lhs.m_rates == rhs.m_rates;
     }
 
 private:
@@ -81,6 +90,7 @@ private:
 
     std::vector<TempoEvent> m_tempo;
     std::vector<MeterEvent> m_meter;
+    std::vector<RateEvent> m_rates;
 
     /// Seconds elapsed at the start of tempo segment i.
     ///

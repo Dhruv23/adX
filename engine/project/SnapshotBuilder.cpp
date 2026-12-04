@@ -22,6 +22,7 @@ namespace adx::project {
 struct SnapshotBuilder::TempoBlock {
     std::vector<core::TempoEvent> events;
     std::vector<double> cumSeconds;
+    std::vector<core::RateEvent> rates;
 };
 
 struct SnapshotBuilder::ChannelEvents {
@@ -793,6 +794,7 @@ SnapshotBuildResult SnapshotBuilder::build(const Project& project, std::uint64_t
         const core::TempoView view = project.tempo.view();
         block->events.assign(view.events.begin(), view.events.end());
         block->cumSeconds.assign(view.cumSeconds.begin(), view.cumSeconds.end());
+        block->rates.assign(view.rates.begin(), view.rates.end());
         m_tempo = std::move(block);
     } else {
         m_stats.tempoReused = true;
@@ -933,7 +935,8 @@ SnapshotBuildResult SnapshotBuilder::build(const Project& project, std::uint64_t
     snapshot.revision = revision;
     snapshot.sampleRate = m_sampleRate;
     snapshot.tuningCents = tuningCents(project.meta.tuning);
-    snapshot.tempo = core::TempoView{.events = m_tempo->events, .cumSeconds = m_tempo->cumSeconds};
+    snapshot.tempo = core::TempoView{
+        .events = m_tempo->events, .cumSeconds = m_tempo->cumSeconds, .rates = m_tempo->rates};
     snapshot.eventTracks = storage->tracks;
     snapshot.cursors = storage->cursors;
     snapshot.trackChannels = storage->trackChannels;

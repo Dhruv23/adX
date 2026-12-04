@@ -69,6 +69,10 @@ public:
     /// clip launched `k` frames into a block starts its source at -k, so its tick 0
     /// lands on that exact frame (phase_11.md §4.3).
     void requestSeekSamples(std::int64_t at) noexcept;
+    /// A seek to an exact fixed-point position (core::kRateOne per sample): what lets a
+    /// clip launched under a nudged rate keep the arrangement's sub-sample phase, so
+    /// its notes land where the arrangement's would (P11-11).
+    void requestSeekFixed(std::int64_t at) noexcept;
     void requestState(PlayState state) noexcept;
     void requestLoop(LoopRegion loop) noexcept;
     /// 1.0 is normal speed. Unused until Phase 11's tempo nudge; present now because
@@ -109,7 +113,33 @@ public:
         return m_loop;
     }
     [[nodiscard]] double rate() const noexcept {
-        return m_rate;
+        return static_cast<double>(m_step) / static_cast<double>(core::kRateOne);
+    }
+    /// The exact rate: the fixed-point step per output frame (core::kRateOne is 1.0).
+    [[nodiscard]] std::int64_t step() const noexcept {
+        return m_step;
+    }
+    /// The exact position, fixed point: samples * core::kRateOne plus the fraction.
+    [[nodiscard]] std::int64_t positionFixed() const noexcept {
+        return (m_positionSamples * core::kRateOne) + m_fraction;
+    }
+    /// The source-timeline sample output frame `frame` of this block plays.
+    [[nodiscard]] std::int64_t sampleOfFrame(std::uint32_t frame) const noexcept {
+        if (m_step == core::kRateOne) {
+            return m_positionSamples + frame;
+        }
+        return (positionFixed() + (static_cast<std::int64_t>(frame) * m_step)) >>
+               core::kRateFractionBits;
+    }
+    /// The first output frame of this block at which the source has reached `sample`:
+    /// negative when it already has. One formula for every caller, so an event, a
+    /// launch and a boundary agree on the frame to the sample whatever the rate.
+    [[nodiscard]] std::int64_t frameOfSample(std::int64_t sample) const noexcept {
+        if (m_step == core::kRateOne) {
+            return sample - m_positionSamples;
+        }
+        const std::int64_t distance = (sample * core::kRateOne) - positionFixed();
+        return distance > 0 ? (distance + m_step - 1) / m_step : -((-distance) / m_step);
     }
     [[nodiscard]] std::uint32_t sampleRate() const noexcept {
         return m_sampleRate;
@@ -168,17 +198,24 @@ public:
 private:
     void recomputeLoopSamples() noexcept;
     void recomputeNextTempoChange() noexcept;
+    /// After a jump: the rate the tempo view's rate events give here, if it has any.
+    void seatRate() noexcept;
+    /// The anchor of the next rate event, scaled to this source's sample rate.
+    [[nodiscard]] std::int64_t rateAnchor(std::size_t index) const noexcept;
 
     core::TempoView m_tempo;
     std::uint32_t m_sampleRate{48000};
 
     std::int64_t m_positionSamples{0};
-    /// Sub-sample remainder, for rates other than 1.0. At rate 1.0 it stays exactly
-    /// zero, which is what keeps the normal path bit-exact.
-    double m_fractionalSample{0.0};
+    /// Sub-sample remainder in [0, core::kRateOne), for rates other than 1.0. Integer,
+    /// so where the source is after N frames does not depend on the block sizes that
+    /// made them up (P11-11). At rate 1.0 it never changes.
+    std::int64_t m_fraction{0};
     PlayState m_state{PlayState::Stopped};
     LoopRegion m_loop;
-    double m_rate{1.0};
+    std::int64_t m_step{core::kRateOne};
+    /// The next rate event of the tempo view's, by index; size() when none is ahead.
+    std::size_t m_nextRate{0};
 
     std::int64_t m_loopStartSamples{0};
     std::int64_t m_loopEndSamples{0};
@@ -194,12 +231,14 @@ private:
     core::Ticks m_pendingSeek;
     std::int64_t m_pendingSeekSamples{0};
     bool m_pendingSeekIsSamples{false};
+    std::int64_t m_pendingSeekFixed{0};
+    bool m_pendingSeekIsFixed{false};
     bool m_hasPendingState{false};
     PlayState m_pendingState{PlayState::Stopped};
     bool m_hasPendingLoop{false};
     LoopRegion m_pendingLoop;
     bool m_hasPendingRate{false};
-    double m_pendingRate{1.0};
+    std::int64_t m_pendingStep{core::kRateOne};
 
     bool m_wasRolling{false};
 

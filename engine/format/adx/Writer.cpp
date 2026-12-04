@@ -170,6 +170,19 @@ void writeTempoSections(Emitter& emitter, const Project& project) {
         }
         emitter.line(text);
     }
+    // A recorded performance's rate changes: the position and rate are for reading;
+    // anchor, step and sr are what plays (P11-11).
+    for (const core::RateEvent& event : project.tempo.rateEvents()) {
+        const std::int64_t samples = event.anchor >> core::kRateFractionBits;
+        const core::Ticks at =
+            event.sampleRate == 0 ? core::Ticks{0}
+                                  : project.tempo.toTicks(core::Samples{samples}, event.sampleRate);
+        emitter.line(
+            "RATE " + formatPosition(at, project.tempo) + ' ' +
+            formatDouble(static_cast<double>(event.step) / static_cast<double>(core::kRateOne)) +
+            " anchor=" + std::to_string(event.anchor) + " step=" + std::to_string(event.step) +
+            " sr=" + std::to_string(event.sampleRate));
+    }
     emitResidue(emitter, project, "TEMPO", "");
 
     emitter.section("[METER]");

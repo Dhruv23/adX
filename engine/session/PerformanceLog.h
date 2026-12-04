@@ -10,6 +10,8 @@
 #include <cstdint>
 #include <type_traits>
 
+#include "engine/core/TempoMath.h"
+
 namespace adx::session {
 
 struct PerformanceEvent {
@@ -30,6 +32,12 @@ struct PerformanceEvent {
     std::int64_t length{0};
     float gain{1.0F};
     double rate{1.0};
+    /// Rate: the arrangement's exact fixed-point position when the rate took effect
+    /// (core::RateEvent's anchor), -1 when it was not rolling; the exact step; and the
+    /// sample rate both are in. What a recording needs to replay it bit for bit.
+    std::int64_t anchor{-1};
+    std::int64_t step{core::kRateOne};
+    std::uint32_t sampleRate{48000};
 };
 
 static_assert(std::is_trivially_copyable_v<PerformanceEvent>);

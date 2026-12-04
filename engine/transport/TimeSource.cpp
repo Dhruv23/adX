@@ -26,7 +26,7 @@ constexpr std::int64_t kNoBoundary = std::numeric_limits<std::int64_t>::max();
             return false;
         }
     }
-    return true;
+    return std::ranges::equal(lhs.rates, rhs.rates);
 }
 
 } // namespace
@@ -40,10 +40,11 @@ void TimeSource::reset() noexcept {
     m_tempo = core::TempoView{.events = kDefaultTempoEvents, .cumSeconds = kDefaultCumSeconds};
     m_sampleRate = 48000;
     m_positionSamples = 0;
-    m_fractionalSample = 0.0;
+    m_fraction = 0;
     m_state = PlayState::Stopped;
     m_loop = LoopRegion{};
-    m_rate = 1.0;
+    m_step = core::kRateOne;
+    m_nextRate = 0;
     m_loopStartSamples = 0;
     m_loopEndSamples = 0;
     ++m_seekGeneration;
@@ -76,22 +77,32 @@ void TimeSource::bindTempo(core::TempoView tempo, std::uint32_t sampleRate) noex
     m_tempo = tempo;
     m_sampleRate = sampleRate;
     m_positionSamples = samplesAt(here);
-    m_fractionalSample = 0.0;
+    m_fraction = 0;
     ++m_seekGeneration;
     recomputeLoopSamples();
     recomputeNextTempoChange();
+    seatRate();
 }
 
 void TimeSource::requestSeek(core::Ticks at) noexcept {
     m_hasPendingSeek = true;
     m_pendingSeekIsSamples = false;
+    m_pendingSeekIsFixed = false;
     m_pendingSeek = at;
 }
 
 void TimeSource::requestSeekSamples(std::int64_t at) noexcept {
     m_hasPendingSeek = true;
     m_pendingSeekIsSamples = true;
+    m_pendingSeekIsFixed = false;
     m_pendingSeekSamples = at;
+}
+
+void TimeSource::requestSeekFixed(std::int64_t at) noexcept {
+    m_hasPendingSeek = true;
+    m_pendingSeekIsSamples = false;
+    m_pendingSeekIsFixed = true;
+    m_pendingSeekFixed = at;
 }
 
 void TimeSource::requestState(PlayState state) noexcept {
@@ -108,7 +119,7 @@ void TimeSource::requestRate(double rate) noexcept {
     // A rate of zero or below is a stop by another name, and a stop has its own
     // request. Clamped rather than rejected: this arrives from a UI knob.
     m_hasPendingRate = true;
-    m_pendingRate = rate > 0.0 ? rate : 1.0;
+    m_pendingStep = core::rateStep(rate > 0.0 ? rate : 1.0);
 }
 
 BlockTransition TimeSource::beginBlock() noexcept {
@@ -117,7 +128,7 @@ BlockTransition TimeSource::beginBlock() noexcept {
 
     if (m_hasPendingRate) {
         m_hasPendingRate = false;
-        m_rate = m_pendingRate;
+        m_step = m_pendingStep;
     }
     if (m_hasPendingLoop) {
         m_hasPendingLoop = false;
@@ -128,11 +139,18 @@ BlockTransition TimeSource::beginBlock() noexcept {
         m_hasPendingSeek = false;
         transition.seeked = true;
         transition.wasRollingBeforeSeek = isRolling(m_state);
-        m_positionSamples =
-            m_pendingSeekIsSamples ? m_pendingSeekSamples : samplesAt(m_pendingSeek);
-        m_fractionalSample = 0.0;
+        if (m_pendingSeekIsFixed) {
+            // Floor and remainder, for a negative position too.
+            m_positionSamples = m_pendingSeekFixed >> core::kRateFractionBits;
+            m_fraction = m_pendingSeekFixed - (m_positionSamples * core::kRateOne);
+        } else {
+            m_positionSamples =
+                m_pendingSeekIsSamples ? m_pendingSeekSamples : samplesAt(m_pendingSeek);
+            m_fraction = 0;
+        }
         ++m_seekGeneration;
         recomputeNextTempoChange();
+        seatRate();
     }
     if (m_hasPendingState) {
         m_hasPendingState = false;
@@ -158,16 +176,19 @@ std::uint32_t TimeSource::framesToNextBoundary(std::uint32_t frames) const noexc
     if (m_nextTempoChangeSamples > m_positionSamples && m_nextTempoChangeSamples < boundary) {
         boundary = m_nextTempoChangeSamples;
     }
-    if (boundary == kNoBoundary) {
-        return frames;
-    }
-
-    const std::int64_t distance = boundary - m_positionSamples;
-    std::int64_t needed = distance;
-    if (m_rate != 1.0) {
+    std::int64_t needed = std::numeric_limits<std::int64_t>::max();
+    if (boundary != kNoBoundary) {
         // Output frames until the source's own position reaches the boundary.
-        needed = static_cast<std::int64_t>(
-            std::ceil((static_cast<double>(distance) - m_fractionalSample) / m_rate));
+        needed = frameOfSample(boundary);
+    }
+    if (m_nextRate < m_tempo.rates.size()) {
+        // A recorded rate change takes effect on the frame the position reaches its
+        // anchor, exactly - the frame the live rate changed on.
+        const std::int64_t distance = rateAnchor(m_nextRate) - positionFixed();
+        needed = std::min(needed, distance > 0 ? (distance + m_step - 1) / m_step : 1);
+    }
+    if (needed == std::numeric_limits<std::int64_t>::max()) {
+        return frames;
     }
     needed = std::max<std::int64_t>(needed, 1);
     return std::cmp_less(needed, frames) ? static_cast<std::uint32_t>(needed) : frames;
@@ -179,13 +200,12 @@ bool TimeSource::advance(std::uint32_t frames) noexcept {
     }
 
     const std::int64_t before = m_positionSamples;
-    if (m_rate == 1.0) {
+    if (m_step == core::kRateOne) {
         m_positionSamples += frames;
     } else {
-        const double total = (static_cast<double>(frames) * m_rate) + m_fractionalSample;
-        const double whole = std::floor(total);
-        m_fractionalSample = total - whole;
-        m_positionSamples += static_cast<std::int64_t>(whole);
+        const std::int64_t total = m_fraction + (static_cast<std::int64_t>(frames) * m_step);
+        m_positionSamples += total >> core::kRateFractionBits;
+        m_fraction = total & (core::kRateOne - 1);
     }
 
     bool wrapped = false;
@@ -195,8 +215,14 @@ bool TimeSource::advance(std::uint32_t frames) noexcept {
         m_positionSamples = m_loopStartSamples + (m_positionSamples - m_loopEndSamples);
         wrapped = true;
         recomputeNextTempoChange();
+        seatRate();
     } else if (m_positionSamples >= m_nextTempoChangeSamples) {
         recomputeNextTempoChange();
+    }
+    while (!wrapped && m_nextRate < m_tempo.rates.size() &&
+           positionFixed() >= rateAnchor(m_nextRate)) {
+        m_step = m_tempo.rates[m_nextRate].step;
+        ++m_nextRate;
     }
     return wrapped;
 }
@@ -220,6 +246,32 @@ void TimeSource::recomputeLoopSamples() noexcept {
         m_loopEndSamples = 0;
     }
     ++m_loopGeneration;
+}
+
+std::int64_t TimeSource::rateAnchor(std::size_t index) const noexcept {
+    const core::RateEvent& event = m_tempo.rates[index];
+    if (event.sampleRate == m_sampleRate || event.sampleRate == 0) {
+        return event.anchor;
+    }
+    // Recorded at another rate: the same moment, to the nearest fixed-point unit.
+    return static_cast<std::int64_t>(
+        std::llround(static_cast<double>(event.anchor) * static_cast<double>(m_sampleRate) /
+                     static_cast<double>(event.sampleRate)));
+}
+
+void TimeSource::seatRate() noexcept {
+    const std::span<const core::RateEvent> rates = m_tempo.rates;
+    if (rates.empty()) {
+        m_nextRate = 0;
+        return;
+    }
+    const std::int64_t here = positionFixed();
+    std::size_t next = 0;
+    while (next < rates.size() && rateAnchor(next) <= here) {
+        ++next;
+    }
+    m_step = next == 0 ? core::kRateOne : rates[next - 1].step;
+    m_nextRate = next;
 }
 
 void TimeSource::recomputeNextTempoChange() noexcept {

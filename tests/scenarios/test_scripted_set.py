@@ -11,8 +11,7 @@ transport bar and taps. The performance is recorded, and the master captured.
 Passes when: no xrun; no glitch-detector finding on the capture; every light the
 controller received matches the clip state it shows, at every settled check; no launch
 refused; and the recorded performance, committed into the arrangement and rendered
-offline, plays what was heard - the same notes at the same samples (within a sample
-where a rate changed; phase_11.md §10).
+offline, plays what was heard - the same samples (P11-10, P11-11).
 
 ``ADX_SET_MINUTES`` shortens it for a trial run (default 20).
 """
@@ -61,15 +60,6 @@ e = window.engine
 result = {"counts": e.session_counts, "rate": e.session_rate, "presses": e.pad_presses,
           "feedback": e.pad_feedback, "recording": e.performance_recording}
 """
-
-
-def envelope(audio: np.ndarray, start: int, frames: int, window: int = 480) -> np.ndarray:
-    """RMS per 10 ms window from ``start``: what was heard, in a form the two renders
-    can agree on when a voice's start phase differs (a seeded oscillator's phase follows
-    its placement's id, and a recording places a new one)."""
-    mono = audio[start : start + frames].astype(np.float64).mean(axis=1)
-    usable = len(mono) // window * window
-    return np.asarray(np.sqrt((mono[:usable].reshape(-1, window) ** 2).mean(axis=1)))
 
 
 def first_sound(audio: np.ndarray, threshold: float = 1e-4) -> int:
@@ -188,21 +178,22 @@ def test_scripted_set(material: str, evidence: pathlib.Path) -> None:
     engine_bridge.render_to_file(reopened, str(rendered_path), tail_seconds=2.0)
     rendered, rendered_rate = read_wav(rendered_path)
     assert rendered_rate == rate
-    # Aligned on their first sound, the two follow one another window by window.
+    # Aligned on their first sound, the two are the same samples: phase seeding follows
+    # the note (P11-10) and rate changes replay at their exact positions (P11-11).
     a, b = first_sound(audio), first_sound(rendered)
     frames = min(len(audio) - a, len(rendered) - b) - rate  # the capture's last second out
     assert frames > rate * 30
-    heard, played = envelope(audio, a, frames), envelope(rendered, b, frames)
-    correlation = float(np.corrcoef(heard, played)[0, 1])
-    loud = heard > 0.01
-    level = float(np.median(np.abs(20 * np.log10((played[loud] + 1e-9) / (heard[loud] + 1e-9)))))
+    heard = audio[a : a + frames].astype(np.float64)
+    played = rendered[b : b + frames].astype(np.float64)
+    difference = np.abs(heard - played)
+    differing = int(np.count_nonzero(difference > 1e-6))
+    first = int(np.flatnonzero(difference.max(axis=1) > 1e-6)[0]) if differing else -1
     (evidence / "compare.txt").write_text(
-        f"correlation {correlation:.4f}, median level difference {level:.2f} dB, "
-        f"{frames / rate:.1f} s compared\n",
+        f"{differing} samples differ by more than 1e-6 (largest {float(difference.max()):.3g}),"
+        f" first at frame {first}; {frames / rate:.1f} s compared\n",
         encoding="utf-8",
     )
-    assert correlation > 0.95, correlation
-    assert level < 1.0, level
+    assert differing == 0, (evidence / "compare.txt").read_text(encoding="utf-8")
 
 
 def _ports() -> list[str]:

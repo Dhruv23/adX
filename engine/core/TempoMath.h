@@ -23,6 +23,32 @@
 
 namespace adx::core {
 
+/// A time source's position and rate are fixed point with this many fraction bits:
+/// a position is samples * kRateOne plus a fraction, and a rate is the step a source
+/// moves per output frame. Integer arithmetic, so where a source is after N frames does
+/// not depend on how those frames were split into blocks (P11-11).
+inline constexpr int kRateFractionBits = 20;
+inline constexpr std::int64_t kRateOne = std::int64_t{1} << kRateFractionBits;
+
+/// The step for a rate, as a source takes it. 1.0 is exactly kRateOne.
+[[nodiscard]] constexpr std::int64_t rateStep(double rate) noexcept {
+    const double scaled = rate * static_cast<double>(kRateOne);
+    const auto step = static_cast<std::int64_t>(scaled + (scaled >= 0.0 ? 0.5 : -0.5));
+    return step > 0 ? step : kRateOne;
+}
+
+/// A rate change a recorded performance played (P11-11). From the exact position
+/// `anchor` (fixed point, at `sampleRate`) the arrangement moves `step` per output
+/// frame, until the next one. Sample-anchored rather than tick-anchored, because the
+/// live rate changed at a block's first frame, which is a sample, not a tick.
+struct RateEvent {
+    std::int64_t anchor{0};
+    std::int64_t step{kRateOne};
+    std::uint32_t sampleRate{48000};
+
+    [[nodiscard]] friend bool operator==(const RateEvent&, const RateEvent&) noexcept = default;
+};
+
 /// A tempo change. `ramp` means the tempo travels linearly in the tick domain from
 /// here to the next event's bpm; without a next event a ramp is held constant,
 /// because there is nothing to ramp toward.
@@ -81,6 +107,8 @@ inline constexpr double kMaxBpm = 999.0;
 struct TempoView {
     std::span<const TempoEvent> events;
     std::span<const double> cumSeconds;
+    /// Sorted by anchor. Empty for anything but an arrangement that recorded rates.
+    std::span<const RateEvent> rates{};
 
     [[nodiscard]] bool valid() const noexcept {
         return !events.empty() && events.size() == cumSeconds.size();

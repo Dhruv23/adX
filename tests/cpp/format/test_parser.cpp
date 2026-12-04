@@ -7,6 +7,7 @@
 #include <variant>
 
 #include "engine/format/adx/Parser.h"
+#include "engine/format/adx/Writer.h"
 #include "engine/project/Project.h"
 #include "engine/project/Validate.h"
 #include "engine/project/commands/CommandStack.h"
@@ -273,4 +274,42 @@ TEST_CASE("a channel name with spaces works everywhere it appears", "[format][pa
     CHECK(loaded.project.patterns.front().noteClips.size() == 1);
     REQUIRE(loaded.project.patterns.front().autoClips.size() == 1);
     CHECK(loaded.project.patterns.front().autoClips.front().target.valid());
+}
+
+TEST_CASE("rate_events_round_trip", "[format][parser]") {
+    // P11-11: a recorded performance's rate changes are RATE lines in [TEMPO]. A
+    // hand-written one is anchored at its position's sample; a written one carries its
+    // exact anchor and step and reads back to the same event, with CRLF too.
+    Loaded hand;
+    loadInto(hand, "[PROJECT]\nADX_VERSION=2\n\n[TEMPO]\n0:0:0 120\nRATE 1:0:0 1.04\n"
+                   "RATE 2:0:0 1 anchor=201326592123 step=1048576 sr=48000\n");
+    reportErrors(hand.diagnostics);
+    REQUIRE_FALSE(hand.diagnostics.hasErrors());
+    CHECK(hand.diagnostics.all().empty()); // not even a warning about a key
+    const auto rates = hand.project.tempo.rateEvents();
+    REQUIRE(rates.size() == 2);
+    CHECK(rates[0].anchor == std::int64_t{96000} * adx::core::kRateOne);
+    CHECK(rates[0].step == adx::core::rateStep(1.04));
+    CHECK(rates[1].anchor == 201326592123);
+    CHECK(rates[1].step == adx::core::kRateOne);
+
+    std::string written = adx::format::write(hand.project);
+    CHECK(written.find("RATE ") != std::string::npos);
+    for (const bool crlf : {false, true}) {
+        std::string text = written;
+        if (crlf) {
+            std::string converted;
+            for (const char c : text) {
+                if (c == '\n') {
+                    converted += '\r';
+                }
+                converted += c;
+            }
+            text = converted;
+        }
+        Loaded again;
+        loadInto(again, text);
+        REQUIRE_FALSE(again.diagnostics.hasErrors());
+        CHECK(again.project.tempo == hand.project.tempo);
+    }
 }

@@ -86,54 +86,34 @@ std::vector<Placed> placementsOf(std::span<const PerformanceEvent> log, std::int
     return out;
 }
 
-/// The tempo events the rate changes make: from each change on, every tempo in the map
-/// times that rate. The map's own events inside a changed stretch are rewritten too.
-std::vector<core::TempoEvent> tempoOf(std::span<const PerformanceEvent> log,
-                                      const core::TempoMap& map) {
-    std::vector<std::pair<std::int64_t, double>> rates;
+/// The rate changes, as the arrangement replays them: at the exact fixed-point position
+/// and step the live arrangement changed at, so the recording plays the same samples
+/// (P11-11). The tempo map itself is left alone. A change made while the arrangement
+/// was not rolling has no exact position; it is anchored at its tick's sample.
+std::vector<core::RateEvent> ratesOf(std::span<const PerformanceEvent> log,
+                                     const core::TempoMap& map) {
+    std::vector<core::RateEvent> out;
     for (const PerformanceEvent& event : log) {
-        if (event.kind == PerformanceEvent::Kind::Rate) {
-            rates.emplace_back(event.tick, event.rate);
+        if (event.kind != PerformanceEvent::Kind::Rate) {
+            continue;
         }
+        const std::uint32_t rate = event.sampleRate == 0 ? 48000 : event.sampleRate;
+        const std::int64_t anchor =
+            event.anchor >= 0
+                ? event.anchor
+                : map.toSamples(core::Ticks{std::max<std::int64_t>(event.tick, 0)}, rate).value *
+                      core::kRateOne;
+        out.push_back(core::RateEvent{.anchor = anchor, .step = event.step, .sampleRate = rate});
     }
-    if (rates.empty()) {
-        return {};
-    }
-    std::ranges::stable_sort(rates, {}, &std::pair<std::int64_t, double>::first);
-    const auto rateAt = [&](std::int64_t tick) {
-        double rate = 1.0;
-        for (const auto& [at, value] : rates) {
-            if (at > tick) {
-                break;
-            }
-            rate = value;
-        }
-        return rate;
-    };
-    std::vector<core::TempoEvent> out;
-    for (const auto& [at, rate] : rates) {
-        const core::Ticks tick{std::max<std::int64_t>(at, 0)};
-        const core::TempoView view = map.view();
-        const bool ramp = view.events[view.segmentAt(tick)].ramp;
-        out.push_back(core::TempoEvent{.at = tick, .bpm = map.bpmAt(tick) * rate, .ramp = ramp});
-    }
-    for (const core::TempoEvent& event : map.view().events) {
-        const double rate = rateAt(event.at.value);
-        if (rate != 1.0) {
-            out.push_back(
-                core::TempoEvent{.at = event.at, .bpm = event.bpm * rate, .ramp = event.ramp});
-        }
-    }
-    std::ranges::stable_sort(out, {}, [](const core::TempoEvent& e) { return e.at.value; });
-    // One per tick: the rate change wins over the map's own event at the same tick.
-    std::vector<core::TempoEvent> unique;
-    for (const core::TempoEvent& event : out) {
-        if (unique.empty() || unique.back().at != event.at) {
+    std::ranges::stable_sort(out, {}, &core::RateEvent::anchor);
+    // One per anchor: the last change made there is the one that played.
+    std::vector<core::RateEvent> unique;
+    for (const core::RateEvent& event : out) {
+        if (!unique.empty() && unique.back().anchor == event.anchor) {
+            unique.back() = event;
+        } else {
             unique.push_back(event);
         }
-    }
-    for (core::TempoEvent& event : unique) {
-        event.bpm = std::clamp(event.bpm, core::kMinBpm, core::kMaxBpm);
     }
     return unique;
 }
@@ -166,8 +146,8 @@ PerformanceSummary PerformanceRecorder::commit(project::Project& project,
                                                std::int64_t end) const {
     PerformanceSummary summary;
     const std::vector<Placed> placed = placementsOf(m_events, end);
-    const std::vector<core::TempoEvent> tempo = tempoOf(m_events, project.tempo);
-    if (placed.empty() && tempo.empty()) {
+    const std::vector<core::RateEvent> rates = ratesOf(m_events, project.tempo);
+    if (placed.empty() && rates.empty()) {
         return summary;
     }
     stack.beginGroup("Record performance");
@@ -260,9 +240,8 @@ PerformanceSummary PerformanceRecorder::commit(project::Project& project,
         stack.execute(std::make_unique<project::AddPlaylistItem>(row->second, item), project);
         ++summary.items;
     }
-    for (const core::TempoEvent& event : tempo) {
-        stack.execute(std::make_unique<project::SetTempoEvent>(event.at, event.bpm, event.ramp),
-                      project);
+    for (const core::RateEvent& event : rates) {
+        stack.execute(std::make_unique<project::SetRateEvent>(event), project);
         ++summary.tempoEvents;
     }
     stack.endGroup();

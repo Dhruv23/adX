@@ -221,7 +221,15 @@ void SessionEngine::setRate(transport::TransportSet& transport, double rate,
     m_rate = rate;
     m_publishedRate.store(rate, std::memory_order_release);
     transport.arrangement().requestRate(rate);
-    log(PerformanceEvent{.kind = PerformanceEvent::Kind::Rate, .tick = tick, .rate = rate});
+    // Where the arrangement is as this block starts: the rate takes effect there, so
+    // that exact position is what a recording replays it at (P11-11).
+    const transport::TimeSource& arrangement = transport.arrangement();
+    log(PerformanceEvent{.kind = PerformanceEvent::Kind::Rate,
+                         .tick = tick,
+                         .rate = rate,
+                         .anchor = arrangement.rolling() ? arrangement.positionFixed() : -1,
+                         .step = core::rateStep(rate),
+                         .sampleRate = arrangement.sampleRate()});
 }
 
 SessionEngine::Grid SessionEngine::grid(const project::Snapshot& snapshot,
@@ -232,6 +240,8 @@ SessionEngine::Grid SessionEngine::grid(const project::Snapshot& snapshot,
     if (arrangement.rolling()) {
         out.fromSamples = arrangement.positionSamples();
         out.rate = arrangement.rate();
+        out.exact = true;
+        out.fromFixed = arrangement.positionFixed();
     } else if (m_clockRunning) {
         out.fromSamples = static_cast<std::int64_t>(std::floor(m_clock));
         out.rate = m_rate;
@@ -250,6 +260,14 @@ SessionEngine::Grid SessionEngine::grid(const project::Snapshot& snapshot,
 std::uint32_t SessionEngine::offsetOf(const project::Snapshot& snapshot, const Grid& grid,
                                       std::int64_t tick, std::uint32_t frames) noexcept {
     const std::int64_t at = snapshot.tempo.toSamples(core::Ticks{tick}, snapshot.sampleRate).value;
+    if (grid.exact) {
+        const std::int64_t step = core::rateStep(grid.rate);
+        const std::int64_t distance = (at * core::kRateOne) - grid.fromFixed;
+        const std::int64_t frame =
+            distance > 0 ? (distance + step - 1) / step : -((-distance) / step);
+        return static_cast<std::uint32_t>(
+            std::clamp<std::int64_t>(frame, 0, static_cast<std::int64_t>(frames) - 1));
+    }
     const double along =
         static_cast<double>(at - grid.fromSamples) / (grid.rate > 0.0 ? grid.rate : 1.0);
     const auto offset = static_cast<std::int64_t>(std::ceil(along));
@@ -294,7 +312,18 @@ void SessionEngine::start(const project::Snapshot& snapshot, transport::Transpor
             .start = core::Ticks{0}, .end = core::Ticks{runtime.length}, .enabled = true});
     }
     // Started `offset` frames before its tick `phase`, so that tick is that frame (§4.3).
-    time.requestSeekSamples(time.samplesAt(core::Ticks{phase}) - static_cast<std::int64_t>(offset));
+    if (m_blockExact) {
+        // Under the arrangement: the clip's position is the arrangement's, less a whole
+        // number of samples, sub-sample phase and all - so at any rate its notes land on
+        // the frames the recorded arrangement's will (P11-11).
+        const std::int64_t gridAt =
+            snapshot.tempo.toSamples(core::Ticks{tick}, snapshot.sampleRate).value;
+        time.requestSeekFixed(((time.samplesAt(core::Ticks{phase}) - gridAt) * core::kRateOne) +
+                              m_blockFixed);
+    } else {
+        time.requestSeekSamples(time.samplesAt(core::Ticks{phase}) -
+                                static_cast<std::int64_t>(offset));
+    }
     time.requestRate(masterRate(transport));
     time.requestState(transport::PlayState::Playing);
 
@@ -517,6 +546,8 @@ std::span<const graph::SessionLane> SessionEngine::beforeRender(const project::S
         m_clock = 0.0;
     }
     Grid g = grid(snapshot, transport, frames);
+    m_blockExact = g.valid && g.exact;
+    m_blockFixed = g.fromFixed;
     bool rateSet = false;
     // Rates first, so this block's grid and every clip run at the new one. A tap (a
     // negative bpm) and a nudge take over at once; a scene's tempo at its boundary.
