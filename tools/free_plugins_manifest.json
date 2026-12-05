@@ -1,0 +1,976 @@
+{
+  "version": 1,
+  "about": "Free stand-ins for FL Studio's plugins (phase_21.md G3, G4). fetch_free_plugins.py downloads, verifies and unpacks each 'url' plugin into %LOCALAPPDATA%/adX/Plugins/{VST2,VST3,CLAP}/<id>/ without running an installer. 'manual' plugins need an account or an interactive installer: the owner puts the file in %LOCALAPPDATA%/adX/Downloads once, the script checks its hash and that the plugin is installed. 'rolling' marks a URL its maker replaces on each release: re-pin it when it answers 404. Nothing is redistributed: adX ships to nobody.",
+  "plugins": [
+    {
+      "source": "url",
+      "id": "surge-xt",
+      "name": "Surge XT",
+      "aliases": [
+        "Surge XT Effects"
+      ],
+      "kind": "instrument",
+      "license": "GPL-3.0",
+      "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-pluginsonly.zip",
+      "sha256": "564e162c560af07ad4ed47fe1bfcd827cf97a575de30d06c48249aad2e7c35e6",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "*surge xt.vst3",
+          "*surge xt effects.vst3"
+        ],
+        "clap": [
+          "*surge xt.clap",
+          "*surge xt effects.clap"
+        ]
+      },
+      "replaces": [
+        "3x Osc",
+        "GMS",
+        "Toxic Biohazard",
+        "Sakura"
+      ],
+      "default_preset": "Init Saw (the factory init: one saw, filter open, like 3x Osc's default)"
+    },
+    {
+      "source": "url",
+      "id": "dexed",
+      "name": "Dexed",
+      "kind": "instrument",
+      "license": "GPL-3.0",
+      "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.0/Dexed-1.1.0-win.zip",
+      "sha256": "4773150a3dfa281d1caef583f493a41ed99ea95b054b5a3479780799ed6279cc",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "*dexed.vst3"
+        ],
+        "clap": [
+          "*dexed.clap"
+        ]
+      },
+      "replaces": [
+        "Fruity DX10",
+        "Sytrus"
+      ],
+      "default_preset": "INIT VOICE (a sine carrier, the DX10 default's plain FM starting point)"
+    },
+    {
+      "source": "url",
+      "id": "airwindows",
+      "name": "Airwindows Consolidated",
+      "kind": "effect",
+      "license": "MIT",
+      "url": "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/AirwindowsConsolidated-2026-12-02-51e04a4-Windows.zip",
+      "sha256": "313317a287a86308428a96837988f9e33001cc66ff2726c1164e1afbdeaa3229",
+      "archive": "zip",
+      "rolling": true,
+      "pick": {
+        "vst3": [
+          "*airwindows consolidated.vst3"
+        ],
+        "clap": [
+          "*airwindows consolidated.clap"
+        ]
+      },
+      "replaces": [
+        "Fruity Delay 3",
+        "Fruity Blood Overdrive",
+        "Fruity Fast Dist",
+        "Distructor",
+        "Fruity Chorus",
+        "Fruity Flanger",
+        "Fruity Phaser",
+        "Fruity Filter"
+      ],
+      "default_preset": "the plugin's first effect, as loaded (pick one per slot)",
+      "asset": "^AirwindowsConsolidated-.*-Windows\\.zip$"
+    },
+    {
+      "source": "url",
+      "id": "chowtape",
+      "name": "CHOWTapeModel",
+      "kind": "effect",
+      "license": "GPL-3.0",
+      "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Win-64bit-2.11.4.exe",
+      "sha256": "8ba6e91196067244837877d9ca4a8e4a1f5bfad60cf33fa699c8a5b41f1211bf",
+      "archive": "inno",
+      "pick": {
+        "vst3": [
+          "*/chowtapemodel.vst3"
+        ],
+        "clap": [
+          "*/chowtapemodel.clap"
+        ],
+        "vst2": [
+          "*vst_64/chowtapemodel.dll"
+        ]
+      },
+      "replaces": [
+        "Fruity Blood Overdrive",
+        "Distructor"
+      ],
+      "default_preset": "Default (the factory init: gentle saturation)"
+    },
+    {
+      "source": "url",
+      "id": "shortcircuit-xt",
+      "name": "Shortcircuit XT",
+      "kind": "instrument",
+      "license": "GPL-3.0",
+      "url": "https://github.com/surge-synthesizer/shortcircuit-xt/releases/download/Nightly/shortcircuit-xt-win64-2026-12-03-24f9b06.zip",
+      "sha256": "0aa4d594c9ab21f3be78682050228bfc7b03fe0936fbab32becba7ef0cac48dc",
+      "archive": "zip",
+      "rolling": true,
+      "pick": {
+        "vst3": [
+          "*/shortcircuit xt.vst3"
+        ],
+        "clap": [
+          "*/shortcircuit xt.clap"
+        ]
+      },
+      "replaces": [
+        "Fruity Slicer",
+        "Slicex",
+        "Sampler"
+      ],
+      "default_preset": "empty multi (the init state; a sample or loop is dropped in by the user)",
+      "sound_check": "none: the init state has no sample to play",
+      "asset": "^shortcircuit-xt-win64-.*\\.zip$"
+    },
+    {
+      "source": "url",
+      "id": "juicysfplugin",
+      "name": "juicysfplugin",
+      "kind": "instrument",
+      "license": "GPL-3.0",
+      "url": "https://github.com/Birch-san/juicysfplugin/releases/download/3.1.0/juicysfplugin-3.1.0-win-x64.zip",
+      "sha256": "21a706090d0a72511756dfd65d6a3c0711257c94b707679346e04d182dc178a0",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "win_x64/vst3/juicysfplugin.vst3"
+        ],
+        "vst2": [
+          "win_x64/vst2/*.dll"
+        ]
+      },
+      "replaces": [
+        "Fruity Soundfont Player"
+      ],
+      "default_preset": "no soundfont loaded (the init state; the user loads an .sf2)",
+      "sound_check": "none: silent until an .sf2 is loaded"
+    },
+    {
+      "source": "url",
+      "id": "juicysfplugin-x86",
+      "name": "juicysfplugin",
+      "kind": "instrument",
+      "license": "GPL-3.0",
+      "url": "https://github.com/Birch-san/juicysfplugin/releases/download/3.0.0.win32/juicysfplugin-3.0.0-x86.zip",
+      "sha256": "8ddca9d776ec3bf16452d7b1982b47b4047e2f7fbe0e9aa4b7d51595deebb77c",
+      "archive": "zip",
+      "bits": "x86",
+      "pick": {
+        "vst2": [
+          "win_x86/vst2/*.dll"
+        ]
+      },
+      "replaces": [
+        "Fruity Soundfont Player"
+      ],
+      "default_preset": "as juicysfplugin; kept as the real-world 32-bit VST2 check for G2",
+      "sound_check": "none: silent until an .sf2 is loaded"
+    },
+    {
+      "source": "url",
+      "id": "argotlunar",
+      "name": "Argotlunar",
+      "kind": "effect",
+      "license": "GPL-2.0",
+      "url": "https://github.com/studiorack/argotlunar/releases/download/v2.0.6/argotlunar-win.zip",
+      "sha256": "5584fce92ea5247265cde4a6283395ba7de4fcf20999fa4ea46ae816b66b6bfb",
+      "archive": "zip",
+      "pick": {
+        "vst2": [
+          "argotlunar.dll"
+        ]
+      },
+      "replaces": [
+        "Fruity Granulizer"
+      ],
+      "default_preset": "the default (a real-time granulator on its input: Granulizer's grain stream)"
+    },
+    {
+      "source": "url",
+      "id": "ripplerx",
+      "name": "RipplerX",
+      "kind": "instrument",
+      "license": "GPL-3.0",
+      "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.20/ripplerx-win-v1.5.20.zip",
+      "sha256": "92c77095c8f0881a1763307cea3aae7a1ffad23a1aae800e6f51aa056998bda3",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "*/vst3/ripplerx.vst3"
+        ]
+      },
+      "replaces": [
+        "Plucked!",
+        "Sakura"
+      ],
+      "default_preset": "Init (the plugin's default: a mallet into a string resonator, like Plucked!)"
+    },
+    {
+      "source": "url",
+      "id": "octasine",
+      "name": "OctaSine",
+      "aliases": [
+        "OctaSine v0.9"
+      ],
+      "kind": "instrument",
+      "license": "AGPL-3.0",
+      "url": "https://github.com/greatest-ape/OctaSine/releases/download/v0.9.1/OctaSine-v0.9.1-Windows.zip",
+      "sha256": "7ac928ddfe8f54a26c4264b95d3f1c4ccd047db106694bf5c722748662cb2d5f",
+      "archive": "zip",
+      "pick": {
+        "clap": [
+          "octasine/clap/*.clap"
+        ],
+        "vst2": [
+          "octasine/vst2/*.dll"
+        ]
+      },
+      "replaces": [
+        "Sytrus",
+        "Autogun"
+      ],
+      "default_preset": "the init patch (one sine operator: Sytrus' default starting tone)"
+    },
+    {
+      "source": "url",
+      "id": "ob-xf",
+      "name": "OB-Xf",
+      "kind": "instrument",
+      "license": "GPL-3.0",
+      "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.zip",
+      "sha256": "149fda0649daf8a3aa0851801f92515f0dbf6203acf33c0edc7d3c445e80b1e7",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "*/ob-xf.vst3"
+        ],
+        "clap": [
+          "*/ob-xf.clap"
+        ]
+      },
+      "replaces": [
+        "PoiZone",
+        "Sawer"
+      ],
+      "default_preset": "Init (one saw through the 2-pole filter, PoiZone's default shape)"
+    },
+    {
+      "source": "url",
+      "id": "jc303",
+      "name": "JC303",
+      "kind": "instrument",
+      "license": "GPL-3.0",
+      "url": "https://github.com/midilab/jc303/releases/download/v0.14.1/jc303-0.14.1-windows_x64-plugins.zip",
+      "sha256": "0ce97c9b099b8d5cb9e16a7f04e8d8014c55e0b7793b66b9b6b9396eb1bacfb7",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "*/vst3/jc303.vst3"
+        ],
+        "clap": [
+          "*/clap/jc303.clap"
+        ]
+      },
+      "replaces": [
+        "Transistor Bass"
+      ],
+      "default_preset": "the plugin's default (a 303 saw, as Transistor Bass starts)"
+    },
+    {
+      "source": "url",
+      "id": "dragonfly",
+      "name": "Dragonfly Hall Reverb",
+      "aliases": [
+        "Dragonfly Room Reverb",
+        "Dragonfly Plate Reverb",
+        "Dragonfly Early Reflections"
+      ],
+      "kind": "effect",
+      "license": "GPL-3.0",
+      "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-win64.zip",
+      "sha256": "ca5f35f9dcd9a33f06490d3c92f04061a1a798cb81257d5ca5851bdda0824c66",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "*/dragonfly*.vst3"
+        ],
+        "clap": [
+          "*/dragonfly*.clap"
+        ],
+        "vst2": [
+          "*/dragonfly*-vst.dll"
+        ]
+      },
+      "replaces": [
+        "Fruity Reeverb 2"
+      ],
+      "default_preset": "the Hall's default (a medium hall, as Reeverb 2 opens)"
+    },
+    {
+      "source": "url",
+      "id": "dragonfly-x86",
+      "name": "Dragonfly Hall Reverb",
+      "kind": "effect",
+      "license": "GPL-3.0",
+      "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-win32.zip",
+      "sha256": "3a19fb89c7418528cee40b10285aed43c922aae25a9b3f8a801b84546cecf046",
+      "archive": "zip",
+      "bits": "x86",
+      "pick": {
+        "vst2": [
+          "*/dragonflyhallreverb-vst.dll"
+        ]
+      },
+      "replaces": [
+        "Fruity Reeverb 2"
+      ],
+      "default_preset": "as Dragonfly; the 32-bit build, a second real-world check for G2"
+    },
+    {
+      "source": "url",
+      "id": "tal-noisemaker",
+      "name": "TAL-NoiseMaker",
+      "kind": "instrument",
+      "license": "freeware",
+      "url": "https://tal-software.com/downloads/plugins/install_TAL-NoiseMaker.zip",
+      "sha256": "1d49eaa631efe9ff4eb22bae48a62da1582bfd7ea0eb9d59fedc95b85d35c7d5",
+      "archive": "zip",
+      "rolling": true,
+      "pick": {
+        "vst3": [
+          "tal-noisemaker.vst3"
+        ],
+        "clap": [
+          "tal-noisemaker.clap"
+        ],
+        "vst2": [
+          "tal-noisemaker-64.dll"
+        ]
+      },
+      "replaces": [
+        "MiniSynth",
+        "SimSynth",
+        "PoiZone",
+        "Sawer"
+      ],
+      "default_preset": "Init (the factory init: one saw, like MiniSynth/SimSynth's default)"
+    },
+    {
+      "source": "url",
+      "id": "tal-vocoder",
+      "name": "TAL-Vocoder",
+      "aliases": [
+        "TAL-Vocoder-2"
+      ],
+      "kind": "effect",
+      "license": "freeware",
+      "url": "https://tal-software.com/downloads/plugins/install_TAL-Vocoder-2.zip",
+      "sha256": "27a280f13a9d92dda277d4b66748b9234849e85ef5df72e3c87bab315e3acdd5",
+      "archive": "zip",
+      "rolling": true,
+      "pick": {
+        "vst3": [
+          "tal-vocoder-2.vst3"
+        ],
+        "clap": [
+          "tal-vocoder-2.clap"
+        ],
+        "vst2": [
+          "tal-vocoder-2-64.dll"
+        ]
+      },
+      "replaces": [
+        "Vocodex"
+      ],
+      "default_preset": "the default (its internal carrier synth, so it sounds without a sidechain)"
+    },
+    {
+      "source": "url",
+      "id": "tal-chorus-lx",
+      "name": "TAL-Chorus-LX",
+      "kind": "effect",
+      "license": "freeware",
+      "url": "https://tal-software.com/downloads/plugins/install_TAL-Chorus-LX.zip",
+      "sha256": "5ab8f7f1c7a61e312a778b0478f0ab0dcede1ebd49aa67bde184307ae7afdbaa",
+      "archive": "zip",
+      "rolling": true,
+      "pick": {
+        "vst3": [
+          "tal-chorus-lx.vst3"
+        ],
+        "clap": [
+          "tal-chorus-lx.clap"
+        ],
+        "vst2": [
+          "tal-chorus-lx-64.dll"
+        ]
+      },
+      "replaces": [
+        "Vintage Chorus",
+        "Fruity Chorus"
+      ],
+      "default_preset": "Chorus I (the Juno's first button, Vintage Chorus' default mode)"
+    },
+    {
+      "source": "url",
+      "id": "tdr-nova",
+      "name": "TDR Nova",
+      "kind": "effect",
+      "license": "freeware",
+      "url": "https://www.tokyodawn.net/labs/Nova/2.2.3/TDR%20Nova%20(no%20installer).zip",
+      "sha256": "9bb52d042bd95dd85456da66316347a00d865d9d3f6652333e1a2bc195cb8907",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "*/vst3/x64/tdr nova.vst3"
+        ],
+        "vst2": [
+          "*/vst2/x64/tdr nova.dll"
+        ]
+      },
+      "replaces": [
+        "Parametric EQ 2",
+        "Fruity Parametric EQ"
+      ],
+      "default_preset": "Default (flat, every band off: Parametric EQ 2's default)"
+    },
+    {
+      "source": "url",
+      "id": "tdr-kotelnikov",
+      "name": "TDR Kotelnikov",
+      "kind": "effect",
+      "license": "freeware",
+      "url": "https://www.tokyodawn.net/labs/Kotelnikov/1.6.7/TDR%20Kotelnikov%20(no%20installer).zip",
+      "sha256": "dfc2d3ad466352ab9efe63841f6051b33097e717ed822e3ff5e9321276bf18f4",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "*/vst3/x64/tdr kotelnikov.vst3"
+        ],
+        "vst2": [
+          "*/vst2/x64/tdr kotelnikov.dll"
+        ]
+      },
+      "replaces": [
+        "Fruity Limiter",
+        "Maximus",
+        "Fruity Compressor"
+      ],
+      "default_preset": "Default (transparent bus compression, the Limiter's COMP page at default)"
+    },
+    {
+      "source": "url",
+      "id": "loudmax",
+      "name": "LoudMax",
+      "kind": "effect",
+      "license": "freeware",
+      "url": "https://www.dropbox.com/scl/fi/awgr2jne5rcfhkllzi3h2/LoudMax_v1_47_WIN_VST3.zip?rlkey=ag0u3ha99bmhvwlhi3rsawgjs&dl=1",
+      "file": "LoudMax_v1_47_WIN_VST3.zip",
+      "sha256": "0c5804abb4d3b2a31eb72d7e5e3d5f2912318b122b83c828aab11b4c03e21b62",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "loudmax.vst3"
+        ]
+      },
+      "replaces": [
+        "Fruity Limiter",
+        "Maximus"
+      ],
+      "default_preset": "threshold 0 dB, output 0 dB: a pass-through brickwall like Fruity Limiter's default"
+    },
+    {
+      "source": "url",
+      "id": "xfer-ott",
+      "name": "OTT",
+      "kind": "effect",
+      "license": "freeware",
+      "url": "https://xferrecords.com/product_downloads/25/freeware",
+      "file": "Install_Xfer_OTT_137.exe",
+      "sha256": "d4e1d3f62a1db904d3ab5c776ddcbb39ac74469e5ca3ed723e3dcef89ebcefeb",
+      "archive": "nsis",
+      "pick": {
+        "vst3": [
+          "*/ott.vst3"
+        ],
+        "vst2": [
+          "*/ott_x64.dll"
+        ]
+      },
+      "replaces": [
+        "Soundgoodizer"
+      ],
+      "default_preset": "Default (depth 100%: Soundgoodizer's A mode is OTT-style compression)"
+    },
+    {
+      "source": "url",
+      "id": "graillon",
+      "name": "Graillon 3",
+      "aliases": [
+        "Auburn Sounds Graillon 3"
+      ],
+      "kind": "effect",
+      "license": "freeware",
+      "url": "https://www.auburnsounds.com/downloads/Graillon-FREE-3.2.zip",
+      "sha256": "d9ed254bd6ac89d5c5e670383dec2cb1acf43a72c62ebf2e4401d039ff6bda18",
+      "archive": "zip+nsis",
+      "pick": {
+        "vst3": [
+          "*/auburn sounds graillon 3.vst3"
+        ],
+        "clap": [
+          "*/auburn sounds graillon 3.clap"
+        ]
+      },
+      "replaces": [
+        "NewTone",
+        "Pitcher"
+      ],
+      "default_preset": "the default (pitch correction on, no shift: Pitcher's default)"
+    },
+    {
+      "source": "url",
+      "id": "sitala",
+      "name": "Sitala",
+      "kind": "instrument",
+      "license": "GPL-3.0",
+      "url": "https://www.decomposer.de/releases/Sitala-2.1.3-Setup.msi",
+      "sha256": "c35e4d57c3ec9631b585c77de85d85a30fe788f408224bc44117cb2be1b1a1da",
+      "archive": "msi",
+      "pick": {
+        "vst3": [
+          "*/sitala.vst3"
+        ],
+        "vst2": [
+          "*/sitala.dll"
+        ]
+      },
+      "replaces": [
+        "FPC",
+        "Sampler",
+        "Audio Clip"
+      ],
+      "default_preset": "the default kit (Sitala ships with one: FPC's default kit)"
+    },
+    {
+      "source": "url",
+      "id": "ignite-anvil",
+      "name": "The Anvil",
+      "aliases": [
+        "Anvil"
+      ],
+      "kind": "effect",
+      "license": "freeware",
+      "url": "https://static.kvraudio.com/files/1546/ignite_amps_the_anvil_3_0_0_win.zip",
+      "sha256": "90f2c5c7b752668ad7674bae27860df70acb22b643e46e3cfd18d270284f5b42",
+      "archive": "zip",
+      "pick": {
+        "vst3": [
+          "64 bit/vst3/anvil.vst3"
+        ],
+        "vst2": [
+          "64 bit/vst/anvil.dll"
+        ]
+      },
+      "replaces": [
+        "Hardcore"
+      ],
+      "default_preset": "the default (a high-gain amp, Hardcore's default chain)"
+    },
+    {
+      "source": "url",
+      "id": "ignite-ts999",
+      "name": "TS-999",
+      "kind": "effect",
+      "license": "freeware",
+      "url": "https://static.kvraudio.com/files/1546/ignite_amps_ts-999_1_5_2_win.zip",
+      "sha256": "36732a8495764a949e4be2e5d83d6ab44f96639072dfc75b75beb46db1b7252b",
+      "archive": "zip",
+      "pick": {
+        "vst2": [
+          "64 bit/ts-999.dll"
+        ]
+      },
+      "replaces": [
+        "Hardcore"
+      ],
+      "default_preset": "the default (a tube-screamer drive, Hardcore's first pedal)"
+    },
+    {
+      "source": "manual",
+      "id": "vital",
+      "name": "Vital",
+      "kind": "instrument",
+      "license": "GPL-3.0 source; free tier (account)",
+      "download_page": "https://vital.audio/",
+      "file": "VitalInstaller.exe",
+      "sha256": "5bf1b8c7b08ca55d9b023b9bdbb7bd112606015d8c6f31dddda3b11dd70c6ed7",
+      "install": "installer",
+      "formats": {
+        "clap": "%COMMONPROGRAMFILES%/CLAP/Vital.clap",
+        "vst3": "%COMMONPROGRAMFILES%/VST3/Vital.vst3",
+        "vst2": "%PROGRAMFILES%/Steinberg/VstPlugins/Vital.dll"
+      },
+      "replaces": [
+        "Harmless",
+        "Morphine",
+        "Ogun",
+        "Kepler",
+        "Kepler Exo",
+        "Autogun",
+        "Harmor"
+      ],
+      "default_preset": "Init (Vital's init: one saw wavetable oscillator, like Harmor/Kepler's init)"
+    },
+    {
+      "source": "manual",
+      "id": "splice-instrument",
+      "name": "Splice INSTRUMENT",
+      "kind": "instrument",
+      "license": "freeware (Splice account)",
+      "download_page": "https://splice.com/instrument/download",
+      "file": "splice.exe",
+      "sha256": "5f818c0f5d096284635163c34a12c1e64bc04e4541ab892cdce54ab46e347026",
+      "install": "app",
+      "formats": {
+        "vst3": "%COMMONPROGRAMFILES%/VST3/Splice/Splice INSTRUMENT.vst3"
+      },
+      "replaces": [
+        "FLEX",
+        "FL Keys"
+      ],
+      "default_preset": "Soft Piano (the former LABS Soft Piano; closest to FL Keys' default grand)",
+      "sound_check": "none: the init state has no preset loaded until signed in",
+      "swap": "Spitfire LABS was discontinued 2026-10-31; its presets moved here (\u00a79)"
+    },
+    {
+      "source": "manual",
+      "id": "decent-sampler",
+      "name": "DecentSampler",
+      "aliases": [
+        "Decent Sampler"
+      ],
+      "kind": "instrument",
+      "license": "freeware (email)",
+      "download_page": "https://decentsamples.com/product/decent-sampler-plugin/",
+      "file": "Decent_Sampler-1.46.0-Windows.zip",
+      "sha256": "b11b1e78b2f918f7a00335ca678ec9bc906ec097ec64d0d232deed3eb01c5649",
+      "install": "installer",
+      "formats": {
+        "vst3": "%COMMONPROGRAMFILES%/VST3/DecentSampler.vst3"
+      },
+      "replaces": [
+        "FLEX",
+        "DirectWave"
+      ],
+      "default_preset": "no library (the init state; a .dspreset is loaded by the user)",
+      "sound_check": "none: silent until a library is loaded"
+    },
+    {
+      "source": "manual",
+      "id": "kilohearts-essentials",
+      "name": "Kilohearts Essentials",
+      "kind": "effect",
+      "license": "freeware (Kilohearts account)",
+      "download_page": "https://kilohearts.com/products/kilohearts_essentials",
+      "file": "Kilohearts Installer [beYrk3jOCvLHZlPknKBk].exe",
+      "sha256": "8f4c7b2bfaf8b6668f4cbb3585da6460fa622bbb0c195d49f03e5cba8263ec46",
+      "install": "app",
+      "formats": {
+        "vst3": "%COMMONPROGRAMFILES%/VST3/Kilohearts/kHs Trance Gate.vst3"
+      },
+      "members": {
+        "kHs Trance Gate": [
+          "Gross Beat"
+        ],
+        "kHs Tape Stop": [
+          "Gross Beat"
+        ],
+        "kHs Chorus": [
+          "Fruity Chorus"
+        ],
+        "kHs Flanger": [
+          "Fruity Flanger"
+        ],
+        "kHs Phaser": [
+          "Fruity Phaser"
+        ],
+        "kHs Filter": [
+          "Fruity Filter",
+          "Love Philter"
+        ],
+        "kHs Ladder Filter": [
+          "Love Philter"
+        ],
+        "kHs Formant Filter": [
+          "Fruity Vocal Formant"
+        ],
+        "kHs Delay": [
+          "Fruity Delay 3"
+        ],
+        "kHs Reverb": [
+          "Fruity Reeverb 2"
+        ],
+        "kHs Distortion": [
+          "Fruity Fast Dist"
+        ],
+        "kHs Bitcrush": [
+          "Fruity Squeeze"
+        ],
+        "kHs Compressor": [
+          "Fruity Compressor"
+        ],
+        "kHs Limiter": [
+          "Fruity Limiter"
+        ],
+        "kHs 3-Band EQ": [
+          "Fruity 3 Band EQ"
+        ],
+        "kHs Stereo": [
+          "Fruity Stereo Shaper"
+        ],
+        "kHs Haas": [
+          "Fruity Stereo Enhancer"
+        ],
+        "kHs Pitch Shifter": [
+          "Pitch Shifter"
+        ],
+        "kHs Ring Mod": [
+          "Fruity Ring Mod"
+        ],
+        "kHs Gain": [
+          "Fruity Balance"
+        ]
+      },
+      "replaces": [
+        "Gross Beat",
+        "Love Philter"
+      ],
+      "default_preset": "each plugin's init state"
+    },
+    {
+      "source": "manual",
+      "id": "ozone-imager",
+      "name": "Ozone Imager 2",
+      "kind": "effect",
+      "license": "freeware (iZotope account, serial)",
+      "download_page": "https://www.izotope.com/en/products/ozone-imager.html",
+      "file": "iZotope_Ozone_Imager_2_v2_3_0.exe",
+      "sha256": "97f9d11e2400bcd343b61604e8d49a78c3320f69f7c8223f6e415107410b4206",
+      "install": "installer",
+      "formats": {
+        "vst3": "%COMMONPROGRAMFILES%/VST3/iZotope/Ozone Imager 2.vst3",
+        "vst2": "%PROGRAMFILES%/Steinberg/VstPlugins/Ozone Imager 2.dll"
+      },
+      "replaces": [
+        "Fruity Stereo Shaper",
+        "Fruity Stereo Enhancer"
+      ],
+      "default_preset": "the init state (width 0: a pass-through, like Stereo Shaper's default)"
+    },
+    {
+      "source": "manual",
+      "id": "geonkick",
+      "name": "Geonkick",
+      "kind": "instrument",
+      "license": "GPL-3.0",
+      "download_page": "https://github.com/quamplex/geonkick/releases/tag/v3.9.1",
+      "file": "GeonkickWindowsInstaller-v3.9.1-x86_64_basic.exe",
+      "sha256": "ef1b4e0a90a5dc0892d02d3f4acb776d61b98f4d33e3e8ea74db89514b6f3846",
+      "install": "installer",
+      "formats": {
+        "vst3": "%COMMONPROGRAMFILES%/VST3/Geonkick.vst3"
+      },
+      "replaces": [
+        "Fruity Kick",
+        "Drumaxx"
+      ],
+      "default_preset": "the default kick (a sine with a pitch sweep: Fruity Kick's default)",
+      "note": "no account: its Inno Setup 6.4 installer is newer than innoextract reads, so it runs once by hand",
+      "swap": "Punch BD is paid (Rob Papen) and Drumatic 3 is no longer hosted (\u00a79)"
+    },
+    {
+      "source": "manual",
+      "id": "ample-bass-p-lite",
+      "name": "Ample Bass P Lite",
+      "aliases": [
+        "ABPL4",
+        "ABPL II"
+      ],
+      "kind": "instrument",
+      "license": "freeware (shop account)",
+      "download_page": "https://www.bestservice.com/en/ample_bass_p_lite_abpl4.html",
+      "file": "",
+      "sha256": "",
+      "install": "installer",
+      "pending": true,
+      "formats": {
+        "vst3": "%COMMONPROGRAMFILES%/VST3/ABPL4.vst3"
+      },
+      "replaces": [
+        "BooBass"
+      ],
+      "default_preset": "the default P-bass patch (BooBass' only instrument)"
+    }
+  ],
+  "fl_rows": {
+    "3x Osc": [
+      "surge-xt"
+    ],
+    "FLEX": [
+      "splice-instrument",
+      "decent-sampler"
+    ],
+    "FPC": [
+      "sitala"
+    ],
+    "Fruity DX10": [
+      "dexed"
+    ],
+    "Sampler / Audio Clip": [
+      "sitala",
+      "shortcircuit-xt"
+    ],
+    "Fruity Slicer": [
+      "shortcircuit-xt"
+    ],
+    "Fruity Kick": [
+      "geonkick"
+    ],
+    "BooBass": [
+      "ample-bass-p-lite"
+    ],
+    "FL Keys": [
+      "splice-instrument"
+    ],
+    "MiniSynth / SimSynth": [
+      "tal-noisemaker"
+    ],
+    "Fruity Soundfont Player": [
+      "juicysfplugin"
+    ],
+    "Fruity Granulizer": [
+      "argotlunar"
+    ],
+    "Plucked!": [
+      "ripplerx"
+    ],
+    "Sytrus": [
+      "octasine",
+      "dexed"
+    ],
+    "DirectWave": [
+      "decent-sampler",
+      "shortcircuit-xt"
+    ],
+    "Slicex": [
+      "shortcircuit-xt"
+    ],
+    "Drumaxx": [
+      "geonkick"
+    ],
+    "GMS": [
+      "surge-xt"
+    ],
+    "PoiZone, Sawer": [
+      "ob-xf",
+      "tal-noisemaker"
+    ],
+    "Toxic Biohazard": [
+      "surge-xt"
+    ],
+    "Sakura": [
+      "ripplerx",
+      "surge-xt"
+    ],
+    "Transistor Bass": [
+      "jc303"
+    ],
+    "Harmless": [
+      "vital"
+    ],
+    "Morphine, Ogun": [
+      "vital"
+    ],
+    "Kepler / Kepler Exo": [
+      "vital"
+    ],
+    "Autogun": [
+      "vital",
+      "octasine"
+    ],
+    "Vocodex": [
+      "tal-vocoder"
+    ],
+    "Gross Beat": [
+      "kilohearts-essentials"
+    ],
+    "NewTone / Pitcher": [
+      "graillon"
+    ],
+    "Hardcore": [
+      "ignite-anvil",
+      "ignite-ts999"
+    ],
+    "Harmor": [
+      "vital"
+    ],
+    "Fruity Reeverb 2": [
+      "dragonfly"
+    ],
+    "Fruity Delay 3": [
+      "airwindows",
+      "kilohearts-essentials"
+    ],
+    "Parametric EQ 2": [
+      "tdr-nova"
+    ],
+    "Fruity Limiter / Maximus": [
+      "loudmax",
+      "tdr-kotelnikov"
+    ],
+    "Soundgoodizer": [
+      "xfer-ott"
+    ],
+    "Fruity chorus, flanger, phaser, filters": [
+      "kilohearts-essentials",
+      "airwindows"
+    ],
+    "Blood Overdrive, Distructor, Fast Dist": [
+      "airwindows",
+      "chowtape"
+    ],
+    "Love Philter": [
+      "kilohearts-essentials"
+    ],
+    "Stereo Shaper / Enhancer": [
+      "ozone-imager"
+    ],
+    "Vintage Chorus": [
+      "tal-chorus-lx"
+    ],
+    "Patcher, Layer, MIDI Out": [
+      "adx:racks, layers and MIDI out (Phases 4, 9)"
+    ],
+    "Edison, Wave Candy, Spectroman": [
+      "adx:audio editor and analysers (Phases 8, 10)"
+    ]
+  }
+}

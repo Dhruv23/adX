@@ -16,6 +16,7 @@ from PySide6.QtCore import QObject, QRunnable, Qt, QThreadPool, Signal
 from PySide6.QtWidgets import (
     QHBoxLayout,
     QLabel,
+    QLineEdit,
     QPushButton,
     QTabWidget,
     QTreeWidget,
@@ -24,6 +25,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
+from adx import fl_standins
 from adx.engine_bridge import Plugins
 from adx.panels.base import DockPanel
 from adx.selection import Kind, Selection
@@ -93,10 +95,17 @@ class PluginBrowserPanel(DockPanel):
         self.status.setWordWrap(True)
         layout.addWidget(self.status)
 
+        self.search = QLineEdit()
+        self.search.setObjectName("plugins.search")
+        self.search.setPlaceholderText("Search by name, maker, or the FL Studio plugin it replaces")
+        self.search.setClearButtonEnabled(True)
+        self.search.textChanged.connect(lambda _text: self.refresh())
+        layout.addWidget(self.search)
+
         self.tabs = QTabWidget()
         self.plugins = QTreeWidget()
         self.plugins.setObjectName("plugins.list")
-        self.plugins.setHeaderLabels(["Plugin", "Vendor", "Format"])
+        self.plugins.setHeaderLabels(["Plugin", "Vendor", "Format", "Stands in for"])
         self.plugins.currentItemChanged.connect(self._show_details)
         self.plugins.itemDoubleClicked.connect(lambda _item, _column: self.use_selected())
         self.tabs.addTab(self.plugins, "Installed")
@@ -157,18 +166,31 @@ class PluginBrowserPanel(DockPanel):
 
     def refresh(self) -> None:
         self.plugins.clear()
+        query = self.search.text()
         listing = sorted(Plugins.listing(), key=lambda p: (str(p["name"]).lower(), p["format"]))
+        shown = [p for p in listing if fl_standins.matches(p, query)]
         groups: dict[str, QTreeWidgetItem] = {}
-        for plugin in listing:
-            group = "Instruments" if plugin["instrument"] else "Effects"
-            if group not in groups:
-                groups[group] = QTreeWidgetItem([group])
+        # The FL Studio stand-ins first (phase_21.md G4), then everything else.
+        order = ["FL Studio stand-ins", "Instruments", "Effects"]
+        for plugin in shown:
+            names = fl_standins.fl_names(plugin)
+            kind = "Instruments" if plugin["instrument"] else "Effects"
+            for group in (["FL Studio stand-ins"] if names else []) + [kind]:
+                if group not in groups:
+                    groups[group] = QTreeWidgetItem([group])
+                item = QTreeWidgetItem(
+                    [
+                        fl_standins.label(plugin) if group == order[0] else str(plugin["name"]),
+                        str(plugin["vendor"]),
+                        str(plugin["format"]).upper(),
+                        ", ".join(names),
+                    ]
+                )
+                item.setData(0, PLUGIN_ROLE, plugin)
+                groups[group].addChild(item)
+        for group in order:
+            if group in groups:
                 self.plugins.addTopLevelItem(groups[group])
-            item = QTreeWidgetItem(
-                [str(plugin["name"]), str(plugin["vendor"]), str(plugin["format"]).upper()]
-            )
-            item.setData(0, PLUGIN_ROLE, plugin)
-            groups[group].addChild(item)
         self.plugins.expandAll()
         self.failed.clear()
         failures = [r for r in Plugins.scan_results() if not r["ok"]]
@@ -177,7 +199,8 @@ class PluginBrowserPanel(DockPanel):
             item.setData(0, PLUGIN_ROLE, result)
             self.failed.addTopLevelItem(item)
         self.tabs.setTabText(1, f"Failed ({len(failures)})" if failures else "Failed")
-        self.status.setText(f"{len(listing)} plugin(s), {len(failures)} failed.")
+        found = f"{len(shown)} of {len(listing)}" if query.strip() else f"{len(listing)}"
+        self.status.setText(f"{found} plugin(s), {len(failures)} failed.")
 
     def selected_plugin(self) -> dict[str, Any] | None:
         item = self.plugins.currentItem()
