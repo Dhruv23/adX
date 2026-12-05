@@ -399,7 +399,9 @@
       "replaces": [
         "Vocodex"
       ],
-      "default_preset": "the default (its internal carrier synth, so it sounds without a sidechain)"
+      "default_preset": "the default (its internal carrier synth, so it sounds without a sidechain)",
+      "sound_check": "none: a vocoder speaks only with a modulator on its sidechain; a lone tone gives silence",
+      "state_compare": "strip-midimap: its <midimap><map param=...> holds a different garbage number on every save (measured 2026-12-05, three saves); everything else is compared"
     },
     {
       "source": "url",
@@ -567,7 +569,9 @@
         "Sampler",
         "Audio Clip"
       ],
-      "default_preset": "the default kit (Sitala ships with one: FPC's default kit)"
+      "default_preset": "the default kit (Sitala ships with one: FPC's default kit)",
+      "sound_check": "none: the init kit is empty until samples are dropped on its pads",
+      "state_compare": "settled: its first restore adds ~100 bytes of fields the init state lacks, then it is byte-stable; the second and third saves are compared"
     },
     {
       "source": "url",
@@ -637,7 +641,8 @@
         "Autogun",
         "Harmor"
       ],
-      "default_preset": "Init (Vital's init: one saw wavetable oscillator, like Harmor/Kepler's init)"
+      "default_preset": "Init (Vital's init: one saw wavetable oscillator, like Harmor/Kepler's init)",
+      "state_compare": "json-without-samples: Vital regenerates its 'White Noise' wavetable samples at random on every load (measured 2026-12-05); every setting is compared"
     },
     {
       "source": "manual",
@@ -763,7 +768,8 @@
         "Gross Beat",
         "Love Philter"
       ],
-      "default_preset": "each plugin's init state"
+      "default_preset": "each plugin's init state",
+      "state_compare": "zip-members: the state is a zip whose header carries the save time; its state.json is compared"
     },
     {
       "source": "manual",

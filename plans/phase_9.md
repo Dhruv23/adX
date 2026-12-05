@@ -407,7 +407,8 @@ assumes a global position, sync is contained rather than invasive.
 
 | Thing | Owner |
 |---|---|
-| AU, LV2, VST2 | not planned; FINAL_PLAN §5.6 names VST3 and CLAP only |
+| VST2, 32-bit plugins, AU | Phase 21 G (G1 VST2, G2 32-bit child, G5 AU), added to FINAL_PLAN §5.6 by the owner's 2026-12-04 change of direction |
+| LV2 | not planned: FL Studio does not load it either |
 | adX as a plugin | **never** — FINAL_PLAN §1 non-goal ("never a VST/AU/CLAP guest") |
 | Pad-controller mapping with LED feedback | Phase 11 (§5.11) — MIDI learn and device I/O land here; the *performance* mapping is Phase 11 |
 | Analysis, visualizers | Phase 10 |

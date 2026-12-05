@@ -42,6 +42,8 @@ def _key(path: str) -> str:
 
 #: Where the built-in preset packs live, beside the engine's sources.
 PACKS = Path(__file__).resolve().parents[4] / "engine" / "preset" / "packs"
+#: The built-in packs' group: frozen, collapsed, last (phase_21.md G6).
+FROZEN_PACKS = "adX packs (frozen)"
 
 
 class BrowserPanel(DockPanel):
@@ -126,12 +128,23 @@ class BrowserPanel(DockPanel):
         )
         return (
             Entry("Samples & projects", "folder", self._root, children=folder_entries(self._root)),
-            Entry("Sounds", "folder", children=sound_entries(presets, racks)),
-            Entry("Presets", "folder", children=preset_entries(presets, self.tag.currentText())),
             Entry("Patterns", "folder", children=patterns),
             Entry("Effects", "folder", children=effect_entries(effects)),
-            Entry("Plugins", "folder", children=(Entry("Plugins arrive in Phase 9", "note"),)),
             Entry("Favorites", "folder", children=favorites),
+            # adX stopped making sounds (phase_21.md G6): the packs stay loadable, for old
+            # projects, under one collapsed group; the plugins panel holds the stand-ins.
+            Entry(
+                FROZEN_PACKS,
+                "folder",
+                children=(
+                    Entry("Sounds", "folder", children=sound_entries(presets, racks)),
+                    Entry(
+                        "Presets",
+                        "folder",
+                        children=preset_entries(presets, self.tag.currentText()),
+                    ),
+                ),
+            ),
         )
 
     def refresh(self) -> None:

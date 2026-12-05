@@ -31,7 +31,7 @@ from adx.actions import ActionRegistry
 from adx.autosave import Autosave
 from adx.delivery import Delivery
 from adx.edit_ops import EditOps
-from adx.engine_bridge import PPQ, Engine, Project
+from adx.engine_bridge import PPQ, Engine, Plugins, Project
 from adx.frame_clock import FrameClock
 from adx.hardware.fm1.manager import Fm1Manager
 from adx.live_midi import LiveMidi
@@ -333,7 +333,12 @@ class MainWindow(QMainWindow):
         """A fresh project: one channel, one empty pattern."""
         if not self._may_discard():
             return
-        project, _diagnostics = Project.loads(NEW_PROJECT)
+        from adx import fl_standins
+
+        # The first channel starts on the 3x Osc stand-in when it is installed (G4).
+        stand_in = fl_standins.new_project_instrument(Plugins.listing())
+        text = NEW_PROJECT.replace("[CHANNEL Lead]\n", "[CHANNEL Lead]\n" + stand_in)
+        project, _diagnostics = Project.loads(text)
         self._adopt(project, None)
 
     def open_generated(self, text: str, title: str) -> bool:
@@ -375,7 +380,20 @@ class MainWindow(QMainWindow):
                 f"{first['line']}: {first['message']}"
             )
         self._adopt(project, path)
+        self.report_missing_plugins(project)
         return True
+
+    def report_missing_plugins(self, project: Project) -> list[dict[str, str]]:
+        """Tell the owner which of the project's plugins are not installed, with a fetch
+        button for the free stand-ins (phase_21.md G4). The project keeps their state."""
+        from adx import missing_plugins
+
+        gone = missing_plugins.missing(project)
+        if gone:
+            self.missing_dialog = missing_plugins.MissingPluginsDialog(gone, self)
+            self.missing_dialog.show()
+            self.status(f"{len(gone)} plugin(s) in this project are not installed")
+        return gone
 
     def save(self) -> bool:
         """Save in place (asking for a name the first time)."""

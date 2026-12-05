@@ -82,7 +82,9 @@ class PluginBrowserPanel(DockPanel):
         buttons = QHBoxLayout()
         self.scan_button = QPushButton("Scan")
         self.scan_button.setObjectName("plugins.scan")
-        self.scan_button.setToolTip("Scan the CLAP, VST3 and VST2 folders for new or changed plugins")
+        self.scan_button.setToolTip(
+            "Scan the CLAP, VST3 and VST2 folders for new or changed plugins"
+        )
         self.scan_button.clicked.connect(lambda: self.scan(False))
         self.rescan_button = QPushButton("Rescan all")
         self.rescan_button.setObjectName("plugins.rescan_all")

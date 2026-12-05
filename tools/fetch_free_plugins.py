@@ -97,7 +97,9 @@ def latest_asset(plugin: dict) -> None:
     parts = plugin["url"].split("/")
     repo, tag = f"{parts[3]}/{parts[4]}", parts[7]
     api = f"https://api.github.com/repos/{repo}/releases/tags/{tag}"
-    with urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": "adx"}), timeout=60) as r:
+    with urllib.request.urlopen(
+        urllib.request.Request(api, headers={"User-Agent": "adx"}), timeout=60
+    ) as r:
         assets = json.load(r)["assets"]
     for asset in assets:
         if re.match(plugin["asset"], asset["name"]):
@@ -114,7 +116,9 @@ def fetched(plugin: dict, pin: bool) -> Path:
         name = plugin["url"].split("?")[0].rsplit("/", 1)[1]
         if not (downloads() / name).exists():
             try:
-                urllib.request.urlopen(urllib.request.Request(plugin["url"], method="HEAD"), timeout=60)
+                urllib.request.urlopen(
+                    urllib.request.Request(plugin["url"], method="HEAD"), timeout=60
+                )
             except urllib.error.HTTPError:
                 latest_asset(plugin)
                 pin = True
@@ -123,7 +127,9 @@ def fetched(plugin: dict, pin: bool) -> Path:
     want = plugin.get("sha256", "")
     if not target.exists() or (want and sha256(target) != want):
         if plugin["source"] != "url":
-            raise RuntimeError(f"download {name} from {plugin.get('download_page')} into {downloads()}")
+            raise RuntimeError(
+                f"download {name} from {plugin.get('download_page')} into {downloads()}"
+            )
         try:
             download(plugin["url"], target)
         except urllib.error.URLError as error:
@@ -155,7 +161,7 @@ def innoextract() -> Path:
 
 def seven_zip() -> Path:
     """7-Zip reads NSIS installers. Not fetched: it is a common tool, and the owner has it."""
-    for base in (os.environ.get("ProgramFiles", ""), os.environ.get("ProgramW6432", "")):
+    for base in (os.environ.get("PROGRAMFILES", ""), os.environ.get("PROGRAMW6432", "")):
         candidate = Path(base) / "7-Zip" / "7z.exe"
         if base and candidate.exists():
             return candidate
@@ -283,14 +289,18 @@ def main() -> int:
             print(json.dumps(rows, indent=1))
         else:
             for row in rows:
-                state = ", ".join(f"{k}:{'ok' if v else 'MISSING'}" for k, v in row["present"].items())
+                state = ", ".join(
+                    f"{k}:{'ok' if v else 'MISSING'}" for k, v in row["present"].items()
+                )
                 print(f"{row['id']:<24} {row['source']:<9} {state}")
         return 0 if all(all(r["present"].values()) for r in rows) else 1
     failed = 0
     for plugin in chosen:
         try:
             if plugin.get("pending"):
-                print(f"{plugin['id']}: waiting on the owner's download ({plugin['download_page']})")
+                print(
+                    f"{plugin['id']}: waiting on the owner's download ({plugin['download_page']})"
+                )
                 continue
             if plugin["source"] == "installed":
                 ok = present(plugin)

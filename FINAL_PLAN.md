@@ -378,6 +378,8 @@ collect-and-save.
 
 ### 5.6 Plugins & I/O
 VST3 host (scan, sandbox, parameter automation, state save/load) · CLAP host ·
+VST2 host, 64- and 32-bit (a 32-bit sandbox child) · AU on macOS (Phase 21 G5) ·
+the folders FL Studio scans, and free stand-ins for FL Studio's plugins (Phase 21 G) ·
 ASIO/WASAPI with device + buffer selection and a latency readout · MIDI input
 with device routing, channel filtering, and MIDI learn · MIDI file import
 (ported) and export · MIDI clock/MTC sync.

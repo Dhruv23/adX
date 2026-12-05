@@ -1717,7 +1717,7 @@ work. `check_launcher.py`: 27 panels, played and quit cleanly.
   Quick renders nothing without a vsync, so this is most likely the display, not adX.
   Unmeasured this phase. Fixed when: both pass with the monitor on (Final review if
   not before).
-- **P12-2** · The bowed cello demo does not read as a cello (the user's notes). Carried
+- **P12-2** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Not passed. Was: The bowed cello demo does not read as a cello (the user's notes). Carried
   to Phase 16 (Classical), which builds the solo strings and tunes `physical`'s bow by
   ear. Fixed when: the user hears it as a bowed cello.
 - **P12-3** · The 808 cowbell is "not an 808 and not quite a cowbell". Carried to Phase 13,
@@ -1809,7 +1809,7 @@ rules/plans` clean; pytest -n auto green except the GPU pair (P12-1, hung again)
 
 **Open issues for Phase 14:**
 
-- **P13-1** · Hyper Kit and Lo-Fi Kit sit at -14.8 LUFS against Drums/Kit's -10 (window 2
+- **P13-1** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Not passed. Was: Hyper Kit and Lo-Fi Kit sit at -14.8 LUFS against Drums/Kit's -10 (window 2
   LU). Their chains end on a -1 dB-ceilinged clipper: 17-24 dB more gain reached only -12.4,
   by driving the clipper. Left at the level the gate approved; `pack_loudness_window` marks
   them xfail. Fixed when: the user picks - accept them quieter, or a chain change (e.g. the
@@ -1842,7 +1842,7 @@ engine), `test_pack_hyperpop.py`; C++ `pack_hyperpop_cpu`, `packs_no_alloc`, rac
 
 **Open issues for Phase 15:**
 
-- **P14-1** · The gate (phase_14.md §7) and its listening log are the user's. Asked of
+- **P14-1** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Not passed. Was: The gate (phase_14.md §7) and its listening log are the user's. Asked of
   them: two more references each for glaive, underscores and Tiffany Day (the three given
   cover Ninajirachi/Porter Robinson). The key read of "Fuck My Computer" has no confidence
   (the official video's intro); its excerpts are still at matched loudness.
@@ -1869,9 +1869,9 @@ dive, screech, ducked returns); `pack_hardcore_cpu`. Happy Hardcore Piano is Sal
 
 **Open issues for Phase 16:**
 
-- **P15-1** · The gate, the hoover pick (Juno A, Juno B or both) and the listening log are
+- **P15-1** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Not passed. Was: The gate, the hoover pick (Juno A, Juno B or both) and the listening log are
   the user's.
-- **P15-2** · Raw Kick's Lab render reads 5.2 cents sharp at G1 only (the other keys within
+- **P15-2** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** adX no longer makes its own sounds; "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Was: Raw Kick's Lab render reads 5.2 cents sharp at G1 only (the other keys within
   the limit); `kick_lab_per_key_tuning` marks it xfail. Fixed when: within the limit at
   every key.
 
@@ -1898,10 +1898,10 @@ triggers, seating, memory budget, licence gate). **Listening session:**
 
 **Open issues for Phase 17:**
 
-- **P16-1** · Iowa MIS is not fetched: its rows (alto flute, E-flat and bass clarinet,
+- **P16-1** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** adX no longer makes its own sounds; "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Was: Iowa MIS is not fetched: its rows (alto flute, E-flat and bass clarinet,
   soprano and alto sax, bass trombone, crotales) are synthesized and tagged known weak.
   Fixed when: added to fetch_libraries.py, verified, and the rows sampled.
-- **P16-2** · The section-by-section gate and §10's winners are the user's. P12-2 (the bowed
+- **P16-2** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Not passed. Was: The section-by-section gate and §10's winners are the user's. P12-2 (the bowed
   cello) rides on it: fixed when the user hears the solo cello as a cello.
 
 ---
@@ -1924,7 +1924,7 @@ history (phase_17.md correction 9), fixed in the engine. **Listening session:**
 
 **Open issues for Phase 18:**
 
-- **P17-1** · The gate and its listening log are the user's.
+- **P17-1** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Not passed. Was: The gate and its listening log are the user's.
 
 ---
 
@@ -1950,7 +1950,7 @@ onsets, slicer tempo follow, import round trip, odd-meter template, no third-par
 - **P18-1** · `import_break.py` has no browser drop target yet: it writes to
   `%LOCALAPPDATA%/adX/presets/<pack>`, which the user adds under Preferences > Paths.
   Fixed when: dropping a break on the browser slices it into a preset.
-- **P18-2** · The gate and its listening log are the user's.
+- **P18-2** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Not passed. Was: The gate and its listening log are the user's.
 
 ---
 
@@ -1997,7 +1997,7 @@ cleanly. Not run this session: the Debug `[.slow]` suite.
 
 - **P19-1** · **Fixed 2026-11-28** · Teto was found; the voicebank-tagged checks pass locally
   (`pytest -m voicebank` 4 passed, `adx_tests "[teto]"` 4 of 4).
-- **P19-2** · The gate (with Teto) and the listening log are the user's.
+- **P19-2** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Not passed. Was: The gate (with Teto) and the listening log are the user's.
 - **P19-3** · Commit, per-push CI and a full check for Phases 14-19: nothing is committed
   from 2026-11-21. Fixed when: the user asks, and both are green.
 - **P19-4** · An offline render (export) of a project with a Voice channel starts 0.4 s late:
@@ -2006,7 +2006,7 @@ cleanly. Not run this session: the Debug `[.slow]` suite.
   another DAW. Fixed when: an export starts on the timeline whatever the graph's latency, and
   a test renders a Voice note and a synth note at the same tick to the same sample, goldens
   regenerated with the reason.
-- **P19-5** · `pack_hyperpop_cpu` (0.22 of a block, limit 0.20) and `pack_hardcore_cpu` (0.32,
+- **P19-5** · **Withdrawn 2026-12-04, closed in phase_21.md G6:** adX no longer makes its own sounds; "i think the quality of recreation and need for a listening gate is wayyyyy too long" (the owner, 2026-12-04, phase_21.md §0). Was: `pack_hyperpop_cpu` (0.22 of a block, limit 0.20) and `pack_hardcore_cpu` (0.32,
   limit 0.30) failed on 2026-11-28 with a WSL VM holding ~28 cores' worth of this machine;
   `pack_phonk_cpu` passed (0.12). Neither pack changed. Fixed when: rerun on a quiet machine
   and green, or the regression found.
@@ -2023,16 +2023,22 @@ cleanly. Not run this session: the Debug `[.slow]` suite.
 | **Status** | Planned 2026-12-03; 2026-12-04 the owner made workstream G (free stand-ins for FL Studio's plugins, plus VST2, 32-bit and AU hosting) the top priority, and withdrew every listening gate (phase_21.md §0) |
 | **Completed** | — |
 
-**Progress (2026-12-05):** G1 (VST2 hosting) and G2 (32-bit child) built and tested
-locally; see phase_21.md §9. G3/G4 (manifest, fetch script, browser entries) in progress.
+**Progress (2026-12-05):** G1 (VST2 hosting) and G2 (32-bit child) built, tested and
+pushed. G3/G4: 32 stand-ins pinned in `tools/free_plugins_manifest.json`, 31 installed
+(`fetch_free_plugins.py`; Ample Bass P Lite waits on the owner's shop-account download,
+Geonkick's installer is run by hand), browser search by FL name, new projects on Surge XT,
+the missing-plugin dialog with Fetch it. `stand_in_inventory` found and fixed a VST3 host
+bug (null sidechain buffers crashed TDR Nova). G6: packs frozen under one collapsed group,
+listening tools in `tools/legacy/`, junctions gone, gates closed as withdrawn below.
+See phase_21.md §9.
 
-**Next:** phase_21.md §3 G, starting at G1. Read its "Handoff for the agent starting G" first. Workstream H (clones of the simple FL plugins, checked automatically against the FL trial) is optional and comes after G.
+**Next:** tick G's §6 box once `stand_in_inventory` is green and CI is green, then §7 order: B2, B1, C4, C3 ... Workstream H (clones of the simple FL plugins, checked automatically against the FL trial) is optional and comes after G.
 
 **Inherits (to close):** Phase 20's remaining §10 work; P19-3, P19-4, P19-5, P18-1, P16-1,
 P15-2, P13-1 (build the second chain; the pick stays the owner's), P12-1, P11-9, P11-10,
 P11-11, P11-15, P11.6-1, P11.5-1, P11.5-2, P11.5-4, P10.5-3, P20.5-3.
 
-**Withdrawn by the owner 2026-12-04 (phase_21.md §0), closed in G6:** P12-2, P13-1, P14-1,
+**Withdrawn by the owner 2026-12-04 (phase_21.md §0), closed in G6 (done 2026-12-05):** P12-2, P13-1, P14-1,
 P15-1, P16-2, P17-1, P18-2, P19-2, and the work that fed them: P16-1, P15-2, P19-5.
 
 **Stays open after it (by design):** P8-1, P9-1, P9-4, P11, P11.5, P11.5-3, P11.5-5,

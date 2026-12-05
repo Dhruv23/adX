@@ -16,14 +16,19 @@ MANIFEST = Path(__file__).resolve().parents[2] / "tools" / "free_plugins_manifes
 
 
 @cache
-def _table() -> dict[str, list[str]]:
-    """Lower-case plugin name -> the FL plugins it stands in for."""
+def manifest() -> dict[str, Any]:
+    """tools/free_plugins_manifest.json, or an empty one when it cannot be read."""
     try:
-        manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        return dict(json.loads(MANIFEST.read_text(encoding="utf-8")))
     except (OSError, ValueError):
         return {}
+
+
+@cache
+def _table() -> dict[str, list[str]]:
+    """Lower-case plugin name -> the FL plugins it stands in for."""
     table: dict[str, list[str]] = {}
-    for entry in manifest.get("plugins", []):
+    for entry in manifest().get("plugins", []):
         names = [entry["name"], *entry.get("aliases", [])]
         for name in names:
             table.setdefault(name.lower(), []).extend(entry.get("replaces", []))
@@ -47,6 +52,27 @@ def matches(plugin: dict[str, Any], query: str) -> bool:
 
 
 def label(plugin: dict[str, Any]) -> str:
-    """"Sytrus → OctaSine" for a stand-in, the plain name otherwise."""
+    """ "Sytrus → OctaSine" for a stand-in, the plain name otherwise."""
     names = fl_names(plugin)
     return f"{' / '.join(names)} → {plugin['name']}" if names else str(plugin["name"])
+
+
+#: The instrument a new project's first channel starts on: FL Studio's own new project
+#: opens on 3x Osc, and its stand-in is Surge XT (phase_21.md G4).
+NEW_PROJECT_STAND_IN = "Surge XT"
+
+
+def new_project_instrument(listing: list[dict[str, Any]]) -> str:
+    """The INSTRUMENT/PLUGIN lines for a new project's channel: the 3x Osc stand-in when
+    it is scanned (CLAP first, then VST3), else "" for adX's built-in default."""
+    for fmt in ("clap", "vst3", "vst2"):
+        for entry in listing:
+            if entry.get("format") == fmt and entry.get("name") == NEW_PROJECT_STAND_IN:
+                path = str(entry["path"]).replace("\\", "/")
+                return (
+                    f"INSTRUMENT={fmt}\n"
+                    f'PLUGIN="{entry["uid"]}"\n'
+                    f'PLUGIN_NAME="{entry["name"]}"\n'
+                    f'PLUGIN_PATH="{path}"\n'
+                )
+    return ""

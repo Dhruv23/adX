@@ -548,7 +548,7 @@ and after. Any other golden change is a bug.
   `main` (`PeFile.cpp`, plain file reading), so a VST2 folder full of helper DLLs costs no
   scan processes. Search paths now include FL Studio's VST2 folders (`Program Files` and
   `(x86)`: `VstPlugins`, `Steinberg\VstPlugins`, `Common Files\VST2`), the `(x86)` VST3
-  and CLAP folders, and `%LOCALAPPDATA%dX\Plugins\{VST2,VST3,CLAP}`.
+  and CLAP folders, and `%LOCALAPPDATA%\adX\Plugins\{VST2,VST3,CLAP}`.
 - **Real VST2 plugins:** Vital.dll (instrument, 903 params, editor) and Ozone Imager 2.dll
   (effect, 4 params) scan through the new module. `iZOzoneImager2.dll` beside them is
   iZotope's helper, not a plugin, and is correctly not a candidate.
@@ -568,4 +568,65 @@ and after. Any other golden change is a bug.
   32-bit child: within 1e-5 of the 64-bit one), the DLL filter and PE pick, and the folder
   list. The VST2 fixture first ignored deltaFrames and played every event at block start;
   the test caught it and the fixture now renders up to each event.
+- **Swap: Punch BD and Drumatic 3 → Geonkick** (FL Kick, Drumaxx/Drumpad kicks). Punch
+  BD is paid now; Drumatic 3 is no longer hosted anywhere official. Geonkick (GPL-3.0) is
+  a free kick/percussion synth. Its Windows installer is a newer Inno Setup that
+  innoextract 1.9 cannot read, so it is the one installer the owner runs by hand.
+- **Swap: Fruity Granulizer → Argotlunar** (GPL-2.0, granular, VST2 x64 build from the
+  studiorack mirror; the original site no longer serves Windows builds).
+- **Dropped: the TX16Wx and Melda bundles.** TX16Wx downloads only through a JavaScript
+  download manager, and the Melda bundle only through MPluginManager; neither can be
+  pinned. Sitala (DirectWave/FPC drum pads) and Graillon (NewTone) cover their rows.
+- **Ample Bass P Lite stays pending:** it needs a shop account (Best Service or Plugin
+  Boutique), so it is on the owner's download list; its manifest entry is `pending`.
+- **Real 32-bit checks:** juicysfplugin 3.0.0 x86 and Dragonfly Reverb win32 are the
+  32-bit VST2 builds in the manifest. Both scan and play through `adx_plugin_host_x86`.
+- **Manifest and fetch (G4):** 32 plugins in `tools/free_plugins_manifest.json`: 25 `url`
+  (pinned SHA-256, unpacked from zip, MSI admin install, Inno via innoextract 1.9 or
+  NSIS via 7-Zip; nothing runs an installer), 7 `manual` (the owner's account downloads;
+  6 installed, Ample Bass P Lite pending). Two are rolling GitHub releases (Airwindows
+  Consolidated, Shortcircuit XT nightly) whose file name changes: the script finds that
+  day's asset by pattern and re-pins it, trusting TLS to GitHub for the new file.
+  Airwindows' pinned 2026-11-28 file was gone by 2026-12-05, which is how this was found.
+- **Pick bug found by the unit test:** a `*/thing.vst3` pattern also matched the binary
+  inside the bundle (`Contents/x86_64-win/thing.vst3`), copying it over the bundle. Files
+  inside an already-copied bundle are now skipped.
+- **Browser (G4):** the Plugins panel has a search box and a "Stands in for" column, and
+  lists "FL Studio stand-ins" first ("Sytrus → OctaSine"), then Instruments, then
+  Effects. Search matches the name, the maker and every FL name the plugin stands in for.
+- **New projects:** the first channel starts on Surge XT (3x Osc's stand-in, as FL's own
+  new project opens on 3x Osc) when it is scanned, else on adX's built-in default, so
+  tests and machines without it behave as before.
+- **Default state = the plugin's init state.** The owner's rule is "the maker's factory
+  preset closest to the FL default, chosen from its description". Every stand-in's init
+  patch was the closest by description (`default_preset` in the manifest says which),
+  so no preset files are shipped or loaded. Shortcircuit XT, Sitala and the vocoder have
+  no sound until the user gives them a sample or a modulator (`sound_check: none`).
+- **Missing-plugin dialog (A8's Windows half, built here):** on open, a plugin that is
+  neither scanned nor at its saved path is listed (where it is used, the FL plugin it
+  stands in for). Stand-ins get "Fetch it", which runs the fetch script for them and
+  rescans. Non-modal, and the project is untouched: the reference and state blob stay.
+- **VST3 host bug found by `stand_in_inventory`: TDR Nova crashed on its first block.**
+  `HostProcessData::prepare(..., 0, ...)` leaves every bus's channel pointers null and
+  adX set only bus 0; Nova reads its sidechain bus even while it is inactive. Extra input
+  buses now get a zeroed buffer and extra outputs a sink. Nova's VST2 build ran fine,
+  which is what pointed at the VST3 path. Phase 9's fixtures have one bus each, so they
+  never saw it.
+- **States that are not byte-stable by themselves:** Vital regenerates its "White Noise"
+  wavetable samples at random on every load, and Kilohearts' state is a zip whose header
+  holds the save time. adX passes both blobs through untouched; `stand_in_inventory`
+  compares Vital's JSON without the `samples` fields and Kilohearts' zip by its members
+  (`state_compare` in the manifest says why for each). Every other stand-in round-trips
+  bit for bit.
+- **G6:** the built-in packs moved under a collapsed "adX packs (frozen)" group at the end
+  of the browser (Sounds and Presets inside it); the "Plugins arrive in Phase 9"
+  placeholder went with them. `listening_pack.py`, `listen_gui.py` and
+  `listening_session.py` moved to `tools/legacy/` (none had a CI job). The pack build
+  scripts stay in `tools/packs/` for now: another session had uncommitted edits in six
+  of them and in the pack tests, and moving them under it would have clobbered that
+  work. `build/listening-all`'s junctions are deleted; their targets and the owner's
+  `listening_notes.json` are kept. The withdrawn gates are closed in STATE.md, quoting §0.
+- **CI:** the `freeplugins` tests skip themselves when the stand-ins are absent, so CI's
+  `-m` expression did not need changing; `free_plugins_manifest_valid` and the browser,
+  fetch and missing-plugin tests need no plugins and run in CI's normal pytest pass.
 

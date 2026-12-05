@@ -13,6 +13,7 @@ from adx import dnd
 from adx.engine_bridge import PPQ
 from adx.mainwindow import MainWindow
 from adx.panels.browser.model import Entry
+from adx.panels.browser.panel import BrowserPanel
 from ui_input import write_wav
 
 PACKS = pathlib.Path(__file__).resolve().parents[3] / "engine" / "preset" / "packs" / "c418"
@@ -102,10 +103,20 @@ def leaves(entry: Entry) -> list[Any]:
     return [entry] if not entry.children else [x for c in entry.children for x in leaves(c)]
 
 
+def _frozen(browser: BrowserPanel, name: str) -> Entry:
+    """A group under the frozen packs, which is where the built-in sounds live now."""
+    from adx.panels.browser.panel import FROZEN_PACKS
+
+    sections = {entry.label: entry for entry in browser.sections()}
+    assert "Sounds" not in sections
+    assert "Presets" not in sections
+    return {e.label: e for e in sections[FROZEN_PACKS].children}[name]
+
+
 def test_browser_lists_presets_and_filters_by_tag(studio: MainWindow) -> None:
     browser = studio.browser
     browser.refresh()
-    presets = {entry.label: entry for entry in browser.sections()}["Presets"]
+    presets = _frozen(browser, "Presets")
     everything = leaves(presets)
     assert len(everything) >= 7
     assert all(isinstance(e.payload, dnd.Preset) for e in everything)
@@ -114,7 +125,7 @@ def test_browser_lists_presets_and_filters_by_tag(studio: MainWindow) -> None:
     assert index >= 0
     browser.tag.setCurrentIndex(index)
     browser.refresh()
-    filtered = leaves({entry.label: entry for entry in browser.sections()}["Presets"])
+    filtered = leaves(_frozen(browser, "Presets"))
     assert 0 < len(filtered) < len(everything)
     assert all("reverb" in e.tags for e in filtered)
 

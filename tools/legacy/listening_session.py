@@ -32,6 +32,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(HERE.parent / "packs"))
 sys.path.insert(0, str(REPO / "app"))
 
 import audition  # noqa: E402
