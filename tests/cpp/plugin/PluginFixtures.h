@@ -14,6 +14,9 @@ namespace adx::tests::plugins {
 [[nodiscard]] std::string hostExe();
 [[nodiscard]] std::string clapPath();
 [[nodiscard]] std::string vst3Path();
+/// The VST2 fixtures: one plugin per file (Windows only).
+[[nodiscard]] std::string vst2SynthPath();
+[[nodiscard]] std::string vst2EffectPath();
 
 /// Points PluginHost at the built child and a cache file of its own under the temp
 /// directory, so no test sees the user's cache or another test's.
@@ -42,7 +45,8 @@ private:
 
 /// The fixture's own state format (TestCore.h): gain, latency, seed. Base64, ready for a
 /// PluginRef. VST3 wraps it as the host does (Vst3Module.cpp): "AV3S", the component's
-/// bytes and an empty controller's, each length-prefixed.
+/// bytes and an empty controller's, each length-prefixed. VST2 wraps it as Vst2Module.cpp
+/// does: "AXV2", chunk kind 0, program 0, the length, the bytes.
 [[nodiscard]] std::string fixtureState(double gain, std::uint32_t latency, double seed,
                                        plugin::PluginFormat format = plugin::PluginFormat::Clap);
 

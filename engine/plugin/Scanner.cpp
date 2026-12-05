@@ -14,6 +14,7 @@
 #include <thread>
 
 #include "engine/plugin/Bridge/Platform.h"
+#include "engine/plugin/PeFile.h"
 
 namespace adx::plugin {
 
@@ -44,10 +45,25 @@ ScanResult failed(const Candidate& candidate, std::string reason) {
 
 } // namespace
 
+std::string childFor(const std::string& path, const std::string& executable,
+                     const std::string& executableX86) {
+    if (pluginMachine(path) != PeMachine::X86) {
+        return executable;
+    }
+    if (!executableX86.empty()) {
+        return executableX86;
+    }
+    std::filesystem::path exe = fromUtf8(executable);
+    const std::string extension = exe.extension().string();
+    exe.replace_filename(exe.stem().string() + "_x86" + extension);
+    return toUtf8(exe);
+}
+
 ScanResult scanFile(const Candidate& candidate, const ScanOptions& options) {
     bridge::ChildProcess child;
     std::string error;
-    if (!child.spawn(options.executable, {"--scan", toString(candidate.format), candidate.path},
+    const std::string exe = childFor(candidate.path, options.executable, options.executableX86);
+    if (!child.spawn(exe, {"--scan", toString(candidate.format), candidate.path},
                      error)) {
         return failed(candidate, error);
     }
@@ -152,6 +168,11 @@ std::vector<Candidate> findPlugins(const std::vector<std::string>& directories) 
                 out.push_back(Candidate{.format = PluginFormat::Clap, .path = toUtf8(path)});
                 it.disable_recursion_pending();
 #endif
+            } else if (extension == ".dll" && it->is_regular_file(ec)) {
+                // VST2: any DLL, so only one that exports the entry point.
+                if (readPe(toUtf8(path)).vst2Entry) {
+                    out.push_back(Candidate{.format = PluginFormat::Vst2, .path = toUtf8(path)});
+                }
             } else if (extension == ".vst3") {
                 // A bundle is a directory; its insides are the loader's business.
                 out.push_back(Candidate{.format = PluginFormat::Vst3, .path = toUtf8(path)});
@@ -162,6 +183,7 @@ std::vector<Candidate> findPlugins(const std::vector<std::string>& directories) 
         }
     }
     std::ranges::sort(out, {}, &Candidate::path);
+    // The same folder can be reached twice (Common Files\VST2 under both roots).
     const auto [first, last] = std::ranges::unique(out, {}, &Candidate::path);
     out.erase(first, last);
     return out;
@@ -190,6 +212,27 @@ std::vector<std::string> defaultSearchPaths() {
         out.push_back(toUtf8(fromUtf8(local) / "Programs" / "Common" / "CLAP"));
         out.push_back(toUtf8(fromUtf8(local) / "Programs" / "Common" / "VST3"));
     }
+#if defined(_WIN32)
+    // The VST2 folders FL Studio scans, and their 32-bit twins.
+    for (const char* variable : {"ProgramFiles", "ProgramFiles(x86)"}) {
+        const std::string root = environment(variable);
+        if (root.empty()) {
+            continue;
+        }
+        out.push_back(toUtf8(fromUtf8(root) / "VstPlugins"));
+        out.push_back(toUtf8(fromUtf8(root) / "Steinberg" / "VstPlugins"));
+        out.push_back(toUtf8(fromUtf8(root) / "Common Files" / "VST2"));
+    }
+    if (const std::string common86 = environment("CommonProgramFiles(x86)"); !common86.empty()) {
+        out.push_back(toUtf8(fromUtf8(common86) / "VST3"));
+        out.push_back(toUtf8(fromUtf8(common86) / "CLAP"));
+    }
+    if (!local.empty()) {
+        for (const char* format : {"VST2", "VST3", "CLAP"}) {
+            out.push_back(toUtf8(fromUtf8(local) / "adX" / "Plugins" / format));
+        }
+    }
+#endif
     const std::string extra = environment("ADX_PLUGIN_PATH");
     std::size_t start = 0;
     while (start < extra.size()) {

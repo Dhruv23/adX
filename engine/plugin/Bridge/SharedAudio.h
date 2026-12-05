@@ -21,6 +21,7 @@
 
 #include <array>
 #include <atomic>
+#include <cstddef>
 #include <cstdint>
 
 namespace adx::plugin::bridge {
@@ -139,5 +140,19 @@ struct SharedAudio {
 #if defined(_MSC_VER)
 #    pragma warning(pop)
 #endif
+
+// The 32-bit child (adx_plugin_host_x86, phase_21.md G2) maps the same region as the
+// 64-bit host: every type in it has one layout on both, which these pin.
+static_assert(sizeof(WireEvent) == 20);
+static_assert(sizeof(WireParam) == 24 && alignof(WireParam) == 8);
+static_assert(sizeof(WireTransport) == 32 && alignof(WireTransport) == 8);
+static_assert(offsetof(ControlBlock, transport) == 32);
+static_assert(offsetof(ControlBlock, reply) == 64);
+static_assert(offsetof(ControlBlock, processed) == 80);
+static_assert(sizeof(ControlBlock) == 128);
+static_assert(offsetof(SharedAudio, input) == 128);
+static_assert(sizeof(SharedAudio) == 128 + 4 * kMaxChannels * kMaxBlockFrames * 2 +
+                                         20 * kMaxEvents + 24 * kMaxParamChanges +
+                                         24 * kMaxOutParams);
 
 } // namespace adx::plugin::bridge

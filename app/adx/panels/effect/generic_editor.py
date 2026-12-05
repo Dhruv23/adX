@@ -64,7 +64,7 @@ def slot_descriptors(info: dict[str, Any] | None) -> list[dict[str, Any]]:
     if info is None:
         return []
     effect = str(info["type"])
-    if effect in ("clap", "vst3"):
+    if effect in ("clap", "vst3", "vst2"):
         return plugin_descriptors(info.get("plugin"), effect)
     return effect_descriptors(effect)
 
@@ -138,7 +138,7 @@ def generic_for_slot(session: Session, insert: int, slot: int, effect: str) -> G
     list (phase_9.md 4.6: the fallback that is always there)."""
     descriptors = (
         slot_descriptors(slot_info(session, insert, slot))
-        if effect in ("clap", "vst3")
+        if effect in ("clap", "vst3", "vst2")
         else effect_descriptors(effect)
     )
     return GenericEditor(descriptors, slot_target(session, insert, slot), type_name=effect)

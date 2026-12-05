@@ -85,14 +85,19 @@ public:
 
 private:
     PluginHost();
-    [[nodiscard]] std::shared_ptr<bridge::HostProcess> sharedChild(std::string& error);
-    [[nodiscard]] std::shared_ptr<bridge::HostProcess> newChild(std::string& error);
+    /// The child for `pluginPath`: 64-bit, or the 32-bit one for a 32-bit plugin
+    /// (phase_21.md G2). Each bitness has its own shared child.
+    [[nodiscard]] std::shared_ptr<bridge::HostProcess> sharedChild(const std::string& pluginPath,
+                                                                   std::string& error);
+    [[nodiscard]] std::shared_ptr<bridge::HostProcess> newChild(const std::string& pluginPath,
+                                                                std::string& error);
 
     mutable std::mutex m_mutex;
     std::string m_executable;
     PluginCache m_cache;
     bool m_cacheLoaded{false};
     std::weak_ptr<bridge::HostProcess> m_shared;
+    std::weak_ptr<bridge::HostProcess> m_sharedX86;
     std::vector<std::weak_ptr<bridge::HostProcess>> m_children;
     std::vector<std::weak_ptr<bridge::RemoteInstance>> m_instances;
     std::mutex m_noticeMutex;

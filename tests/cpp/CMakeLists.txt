@@ -148,6 +148,7 @@ adx_add_cpp_test(adx_tests
         plugin/test_cache.cpp
         plugin/test_parammap.cpp
         plugin/test_scanner.cpp
+        plugin/test_vst2.cpp
         plugin/test_watchdog.cpp
         plugin/test_plugin_render.cpp
         plugin/test_plugin_automation.cpp
@@ -171,6 +172,13 @@ target_compile_definitions(adx_tests PRIVATE
     ADX_PLUGIN_HOST_EXE="$<TARGET_FILE:adx_plugin_host>"
     ADX_TEST_PLUGIN_CLAP="$<TARGET_FILE:adx_test_plugin_clap>"
     ADX_TEST_PLUGIN_VST3="$<TARGET_FILE:adx_test_plugin_vst3>")
+if(WIN32)
+    add_dependencies(adx_tests adx_test_plugin_vst2_synth adx_test_plugin_vst2_effect)
+    target_compile_definitions(adx_tests PRIVATE
+        ADX_TEST_PLUGIN_VST2_SYNTH="$<TARGET_FILE:adx_test_plugin_vst2_synth>"
+        ADX_TEST_PLUGIN_VST2_EFFECT="$<TARGET_FILE:adx_test_plugin_vst2_effect>"
+        ADX_HOST_X86_DIR="${CMAKE_SOURCE_DIR}/build/host-x86")
+endif()
 
 # With ADX_ENABLE_ONNX the runtime DLL has to sit beside the test binary, and before
 # test discovery runs it, so it is copied at configure time rather than after the link.

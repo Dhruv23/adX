@@ -31,7 +31,7 @@ struct PluginRef {
 
 /// True for the slot and instrument types that name a hosted plugin.
 [[nodiscard]] inline bool isPluginType(std::string_view type) noexcept {
-    return type == "clap" || type == "vst3";
+    return type == "clap" || type == "vst3" || type == "vst2";
 }
 
 } // namespace adx::project

@@ -365,8 +365,10 @@ def _cmd_glitch(args: argparse.Namespace) -> int:
 
 def _plugin_format(path: str) -> str:
     suffix = Path(path).suffix.lower()
+    if suffix == ".dll":
+        return "vst2"
     if suffix not in (".vst3", ".clap"):
-        raise ValueError(f"{path}: a .vst3 or .clap")
+        raise ValueError(f"{path}: a .vst3, .clap or VST2 .dll")
     return suffix[1:]
 
 
@@ -603,7 +605,7 @@ def build_parser() -> argparse.ArgumentParser:
     glitch.add_argument("--reference", metavar="REF", help="also compare against this render")
     glitch.set_defaults(handler=_cmd_glitch)
 
-    plugins = sub.add_parser("plugins", help="scan, list or probe VST3/CLAP plugins")
+    plugins = sub.add_parser("plugins", help="scan, list or probe VST3/VST2/CLAP plugins")
     plugins.add_argument("action", choices=("scan", "list", "probe", "render"))
     plugins.add_argument(
         "paths", nargs="*", metavar="PATH", help="scan: folders; probe: one plugin"

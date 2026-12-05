@@ -131,7 +131,7 @@ work — moving scope between phases is still a change to FINAL_PLAN.md first
 | 19 — Phonk + Vocal | M | Built 2026-11-21 (local); human gate pending (needs a voicebank) |
 | 20 — macOS on Apple Silicon | L | In progress: the Mac build compiles and both Mac CI jobs pass (2026-12-03); the rest of phase_20.md §10 is scheduled in Phase 21 workstream A |
 | 20.5 — FM-1 instrument, builder, `adx.fm1` | XL | Built 2026-12-02; CI green 2026-12-03 on f79aae3 (run 47141499421, all five jobs incl. macOS), P20.5-1 fixed in d1704f3; hardware half pending |
-| 21 — Close the code debt | XL | Planned 2026-12-03 ([phase_21.md](phase_21.md)); leaves only hardware halves and listening gates open |
+| 21 — Close the code debt | XL | Planned 2026-12-03 ([phase_21.md](phase_21.md)); G first (free FL stand-ins, 2026-12-04); leaves only hardware halves open |
 | Final review | — | Not started - after Phase 21; every deferred hardware half, then every Done phase re-checked |
 
 ---
@@ -2020,16 +2020,23 @@ cleanly. Not run this session: the Debug `[.slow]` suite.
 | **Plan** | [phase_21.md](phase_21.md) |
 | **Entry** | Phases 14–19 committed (ebc139f); Phase 20.5 green |
 | **Done when** | [phase_21.md](phase_21.md) §6: every open issue left is a hardware half or the owner's listening gate (phase_21.md §2) |
-| **Status** | Planned 2026-12-03 |
+| **Status** | Planned 2026-12-03; 2026-12-04 the owner made workstream G (free stand-ins for FL Studio's plugins, plus VST2, 32-bit and AU hosting) the top priority, and withdrew every listening gate (phase_21.md §0) |
 | **Completed** | — |
+
+**Progress (2026-12-05):** G1 (VST2 hosting) and G2 (32-bit child) built and tested
+locally; see phase_21.md §9. G3/G4 (manifest, fetch script, browser entries) in progress.
+
+**Next:** phase_21.md §3 G, starting at G1. Read its "Handoff for the agent starting G" first. Workstream H (clones of the simple FL plugins, checked automatically against the FL trial) is optional and comes after G.
 
 **Inherits (to close):** Phase 20's remaining §10 work; P19-3, P19-4, P19-5, P18-1, P16-1,
 P15-2, P13-1 (build the second chain; the pick stays the owner's), P12-1, P11-9, P11-10,
 P11-11, P11-15, P11.6-1, P11.5-1, P11.5-2, P11.5-4, P10.5-3, P20.5-3.
 
+**Withdrawn by the owner 2026-12-04 (phase_21.md §0), closed in G6:** P12-2, P13-1, P14-1,
+P15-1, P16-2, P17-1, P18-2, P19-2, and the work that fed them: P16-1, P15-2, P19-5.
+
 **Stays open after it (by design):** P8-1, P9-1, P9-4, P11, P11.5, P11.5-3, P11.5-5,
-P11.5-6 (FX naming), P20.5-2, Phase 20's real-Mac and trackpad boxes; P12-2, P13-1's pick,
-P14-1, P15-1, P16-2, P17-1, P18-2, P19-2.
+P11.5-6 (FX naming), P20.5-2, Phase 20's real-Mac and trackpad boxes.
 
 ---
 

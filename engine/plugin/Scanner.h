@@ -18,6 +18,9 @@ namespace adx::plugin {
 struct ScanOptions {
     /// adx_plugin_host.exe.
     std::string executable;
+    /// adx_plugin_host_x86.exe, for 32-bit plugins (phase_21.md G2). Empty: beside
+    /// `executable`.
+    std::string executableX86;
     std::uint32_t deadlineMillis{30'000};
     std::uint32_t parallel{4};
     /// Rescan files the cache already has, failed ones included.
@@ -41,11 +44,18 @@ using ScanProgress = std::function<void(std::size_t, std::size_t, const std::str
 std::size_t scanAll(const std::vector<Candidate>& candidates, PluginCache& cache,
                     const ScanOptions& options, const ScanProgress& progress = {});
 
-/// .clap files and .vst3 files or bundles under `directories`, recursively.
+/// The child that can load `path`: the 32-bit one for a 32-bit plugin, else the 64-bit.
+[[nodiscard]] std::string childFor(const std::string& path, const std::string& executable,
+                                   const std::string& executableX86 = {});
+
+/// .clap files, .vst3 files or bundles, and VST2 .dll files (a DLL exporting
+/// VSTPluginMain or main) under `directories`, recursively.
 [[nodiscard]] std::vector<Candidate> findPlugins(const std::vector<std::string>& directories);
 
 /// Where Windows plugins live: the CLAP and VST3 common folders, system-wide and per
-/// user, and anything in ADX_PLUGIN_PATH (separated by ';').
+/// user; the VST2 folders FL Studio scans, with their (x86) twins; adX's own install
+/// folders (%LOCALAPPDATA%\adX\Plugins\{VST2,VST3,CLAP}); and anything in
+/// ADX_PLUGIN_PATH (separated by ';').
 [[nodiscard]] std::vector<std::string> defaultSearchPaths();
 
 } // namespace adx::plugin

@@ -3,7 +3,9 @@ target_sources(adx_engine_static PRIVATE
     Bridge/HostProcess.cpp
     Bridge/Protocol.cpp
     clap/ClapModule.cpp
+    vst2/Vst2Module.cpp
     vst3/Vst3Module.cpp
+    PeFile.cpp
     Json.cpp
     Module.cpp
     PluginBinding.cpp

@@ -12,7 +12,15 @@
 namespace adx::plugin {
 
 const char* toString(PluginFormat format) noexcept {
-    return format == PluginFormat::Vst3 ? "vst3" : "clap";
+    switch (format) {
+    case PluginFormat::Vst3:
+        return "vst3";
+    case PluginFormat::Vst2:
+        return "vst2";
+    case PluginFormat::Clap:
+        break;
+    }
+    return "clap";
 }
 
 bool formatFromString(std::string_view text, PluginFormat& out) noexcept {
@@ -22,6 +30,10 @@ bool formatFromString(std::string_view text, PluginFormat& out) noexcept {
     }
     if (text == "vst3") {
         out = PluginFormat::Vst3;
+        return true;
+    }
+    if (text == "vst2") {
+        out = PluginFormat::Vst2;
         return true;
     }
     return false;

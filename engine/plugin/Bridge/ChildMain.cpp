@@ -2,7 +2,7 @@
 //
 // adx_plugin_host.exe: the sandbox child (phase_9.md §4.2, §4.3).
 //
-//   adx_plugin_host --scan <clap|vst3> <path>
+//   adx_plugin_host --scan <clap|vst3|vst2> <path>
 //       Loads the file, instantiates each plugin in it once, writes a ScanResult as
 //       JSON to stdout and exits. The host gives it a deadline and treats a crash, a
 //       hang or malformed output as a failed scan.
@@ -573,7 +573,7 @@ int run(int argc, char** argv) {
 #endif
         return code;
     }
-    std::fprintf(stderr, "usage: adx_plugin_host --scan <clap|vst3> <path> | --serve\n");
+    std::fprintf(stderr, "usage: adx_plugin_host --scan <clap|vst3|vst2> <path> | --serve\n");
     return 2;
 }
 

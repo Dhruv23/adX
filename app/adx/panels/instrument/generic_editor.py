@@ -109,7 +109,7 @@ def set_curve_callback(session: Session, channel: int) -> SetCurve:
 def generic_for(session: Session, channel: int, instrument: str) -> GenericEditor:
     """The generic editor for a channel's instrument - a hosted plugin's from its own
     parameter list."""
-    if instrument in ("clap", "vst3"):
+    if instrument in ("clap", "vst3", "vst2"):
         info = channel_info(session, channel)
         descriptors = plugin_descriptors(None if info is None else info.get("plugin"), instrument)
     else:

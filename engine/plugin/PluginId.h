@@ -11,10 +11,10 @@
 
 namespace adx::plugin {
 
-enum class PluginFormat : std::uint8_t { Clap, Vst3 };
+enum class PluginFormat : std::uint8_t { Clap, Vst3, Vst2 };
 
 [[nodiscard]] const char* toString(PluginFormat format) noexcept;
-/// "clap" or "vst3", as a slot's type names it.
+/// "clap", "vst3" or "vst2", as a slot's type names it.
 [[nodiscard]] bool formatFromString(std::string_view text, PluginFormat& out) noexcept;
 
 struct PluginId {

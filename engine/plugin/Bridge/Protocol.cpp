@@ -97,6 +97,13 @@ std::vector<std::uint8_t> ByteReader::bytes() {
     return out;
 }
 
+namespace {
+PluginFormat formatFromWire(std::uint32_t value) {
+    return value <= static_cast<std::uint32_t>(PluginFormat::Vst2) ? static_cast<PluginFormat>(value)
+                                                                   : PluginFormat::Clap;
+}
+} // namespace
+
 void LoadRequest::write(ByteWriter& out) const {
     out.u32(instance);
     out.u32(static_cast<std::uint32_t>(format));
@@ -111,8 +118,7 @@ void LoadRequest::write(ByteWriter& out) const {
 
 bool LoadRequest::read(ByteReader& in) {
     instance = in.u32();
-    format = in.u32() == static_cast<std::uint32_t>(PluginFormat::Vst3) ? PluginFormat::Vst3
-                                                                        : PluginFormat::Clap;
+    format = formatFromWire(in.u32());
     path = in.str();
     uid = in.str();
     sampleRate = in.u32();
@@ -150,8 +156,7 @@ void writeDescriptor(ByteWriter& out, const PluginDescriptor& d) {
 
 bool readDescriptor(ByteReader& in, PluginDescriptor& d) {
     d = PluginDescriptor{};
-    d.id.format = in.u32() == static_cast<std::uint32_t>(PluginFormat::Vst3) ? PluginFormat::Vst3
-                                                                             : PluginFormat::Clap;
+    d.id.format = formatFromWire(in.u32());
     d.id.uid = in.str();
     d.id.path = in.str();
     d.id.name = in.str();

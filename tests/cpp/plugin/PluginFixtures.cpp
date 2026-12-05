@@ -39,6 +39,22 @@ std::string vst3Path() {
 #endif
 }
 
+std::string vst2SynthPath() {
+#if defined(ADX_TEST_PLUGIN_VST2_SYNTH)
+    return ADX_TEST_PLUGIN_VST2_SYNTH;
+#else
+    return {};
+#endif
+}
+
+std::string vst2EffectPath() {
+#if defined(ADX_TEST_PLUGIN_VST2_EFFECT)
+    return ADX_TEST_PLUGIN_VST2_EFFECT;
+#else
+    return {};
+#endif
+}
+
 std::string freshDirectory(const std::string& name) {
     const std::filesystem::path dir = std::filesystem::temp_directory_path() / "adx-tests" / name;
     std::error_code ec;
@@ -72,6 +88,13 @@ plugin::PluginId effectId(plugin::PluginFormat format) {
                                 .name = "adX Test Effect",
                                 .version = {}};
     }
+    if (format == plugin::PluginFormat::Vst2) {
+        return plugin::PluginId{.format = format,
+                                .uid = "41445845",
+                                .path = vst2EffectPath(),
+                                .name = "adX Test Effect",
+                                .version = {}};
+    }
     return plugin::PluginId{.format = format,
                             .uid = "54584441464558460000000100000001",
                             .path = vst3Path(),
@@ -84,6 +107,13 @@ plugin::PluginId synthId(plugin::PluginFormat format) {
         return plugin::PluginId{.format = format,
                                 .uid = "com.adx.test.synth",
                                 .path = clapPath(),
+                                .name = "adX Test Synth",
+                                .version = {}};
+    }
+    if (format == plugin::PluginFormat::Vst2) {
+        return plugin::PluginId{.format = format,
+                                .uid = "41445853",
+                                .path = vst2SynthPath(),
                                 .name = "adX Test Synth",
                                 .version = {}};
     }
@@ -113,6 +143,15 @@ std::string fixtureState(double gain, std::uint32_t latency, double seed,
         }
         wrapped.insert(wrapped.end(), bytes.begin(), bytes.end());
         wrapped.insert(wrapped.end(), {0, 0, 0, 0});
+        bytes = std::move(wrapped);
+    }
+    if (format == plugin::PluginFormat::Vst2) {
+        std::vector<std::uint8_t> wrapped{'A', 'X', 'V', '2', 0, 0, 0, 0, 0, 0, 0, 0};
+        const auto size = static_cast<std::uint32_t>(bytes.size());
+        for (unsigned shift = 0; shift < 32; shift += 8) {
+            wrapped.push_back(static_cast<std::uint8_t>((size >> shift) & 0xFFU));
+        }
+        wrapped.insert(wrapped.end(), bytes.begin(), bytes.end());
         bytes = std::move(wrapped);
     }
     return plugin::encodeBase64(bytes);

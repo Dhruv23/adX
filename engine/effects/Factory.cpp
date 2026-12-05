@@ -234,6 +234,9 @@ std::string_view canonicalType(std::string_view type) noexcept {
     if (type == "vst3") {
         return "vst3";
     }
+    if (type == "vst2") {
+        return "vst2";
+    }
     const project::TypeInfo* info = project::findEffectType(type);
     return info != nullptr ? info->name : std::string_view{};
 }

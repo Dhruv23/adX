@@ -145,10 +145,11 @@ const PluginDescriptor* PluginHost::describe(const PluginId& plugin) {
     return m_cache.findPlugin(plugin.format, plugin.uid);
 }
 
-std::shared_ptr<bridge::HostProcess> PluginHost::newChild(std::string& error) {
+std::shared_ptr<bridge::HostProcess> PluginHost::newChild(const std::string& pluginPath,
+                                                          std::string& error) {
     // The caller holds m_mutex.
     auto child = std::make_shared<bridge::HostProcess>(
-        m_executable, [this](const bridge::Notice& n) { notice(n); });
+        childFor(pluginPath, m_executable), [this](const bridge::Notice& n) { notice(n); });
     if (!child->start(error)) {
         return nullptr;
     }
@@ -156,12 +157,15 @@ std::shared_ptr<bridge::HostProcess> PluginHost::newChild(std::string& error) {
     return child;
 }
 
-std::shared_ptr<bridge::HostProcess> PluginHost::sharedChild(std::string& error) {
-    if (auto existing = m_shared.lock(); existing && existing->alive()) {
+std::shared_ptr<bridge::HostProcess> PluginHost::sharedChild(const std::string& pluginPath,
+                                                             std::string& error) {
+    std::weak_ptr<bridge::HostProcess>& shared =
+        childFor(pluginPath, m_executable) == m_executable ? m_shared : m_sharedX86;
+    if (auto existing = shared.lock(); existing && existing->alive()) {
         return existing;
     }
-    auto child = newChild(error);
-    m_shared = child;
+    auto child = newChild(pluginPath, error);
+    shared = child;
     return child;
 }
 
@@ -172,7 +176,7 @@ PluginHost::create(const PluginId& plugin, const StateBlob* state, std::uint32_t
     {
         const std::scoped_lock lock(m_mutex);
         std::erase_if(m_children, [](const auto& weak) { return weak.expired(); });
-        child = isolated ? newChild(error) : sharedChild(error);
+        child = isolated ? newChild(plugin.path, error) : sharedChild(plugin.path, error);
     }
     if (!child) {
         return nullptr;
@@ -241,7 +245,7 @@ std::size_t PluginHost::restart(std::uint32_t instance, std::string& error) {
             std::shared_ptr<bridge::HostProcess> own;
             {
                 const std::scoped_lock lock(m_mutex);
-                own = newChild(error);
+                own = newChild(moved->plugin().path, error);
             }
             if (own && own->adopt(moved, error)) {
                 ++restarted;
@@ -305,6 +309,7 @@ void PluginHost::shutdown() {
         }
         m_children.clear();
         m_shared.reset();
+        m_sharedX86.reset();
     }
     // The last reference to each child ends here unless an instance still holds one,
     // and a child's destructor quits it.

@@ -1103,7 +1103,7 @@ void pluginCommands(py::module_& c) {
         [](std::uint32_t insert, const std::string& format, const std::string& uid,
            const std::string& path, const std::string& name) {
             if (!project::isPluginType(format)) {
-                throw std::invalid_argument("a plugin format is 'clap' or 'vst3'");
+                throw std::invalid_argument("a plugin format is 'clap', 'vst3' or 'vst2'");
             }
             return made("Add " + name, [=](const project::Project&) {
                 project::Slot prototype;
@@ -1120,7 +1120,7 @@ void pluginCommands(py::module_& c) {
         [](std::uint32_t channel, const std::string& format, const std::string& uid,
            const std::string& path, const std::string& name) {
             if (!project::isPluginType(format)) {
-                throw std::invalid_argument("a plugin format is 'clap' or 'vst3'");
+                throw std::invalid_argument("a plugin format is 'clap', 'vst3' or 'vst2'");
             }
             return made("Use " + name, [=](const project::Project&) {
                 project::InstrumentSpec spec;

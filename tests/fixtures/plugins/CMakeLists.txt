@@ -11,7 +11,20 @@ add_library(adx_test_plugin_vst3 MODULE Vst3TestPlugin.cpp)
 target_link_libraries(adx_test_plugin_vst3 PRIVATE adx_vst3sdk)
 target_compile_features(adx_test_plugin_vst3 PRIVATE cxx_std_20)
 
-foreach(target adx_test_plugin_clap adx_test_plugin_vst3)
+# VST2 (phase_21.md G7): one plugin per file, so a synth and an effect. Windows only,
+# like adX's VST2 hosting. Built from adX's own ABI header.
+set(adx_vst2_fixtures)
+if(WIN32)
+    foreach(kind synth effect)
+        add_library(adx_test_plugin_vst2_${kind} MODULE Vst2TestPlugin.cpp)
+        target_include_directories(adx_test_plugin_vst2_${kind} PRIVATE "${CMAKE_SOURCE_DIR}")
+        target_compile_features(adx_test_plugin_vst2_${kind} PRIVATE cxx_std_20)
+        list(APPEND adx_vst2_fixtures adx_test_plugin_vst2_${kind})
+    endforeach()
+    target_compile_definitions(adx_test_plugin_vst2_synth PRIVATE ADX_VST2_SYNTH)
+endif()
+
+foreach(target adx_test_plugin_clap adx_test_plugin_vst3 ${adx_vst2_fixtures})
     set_target_properties(${target} PROPERTIES
         PREFIX ""
         LIBRARY_OUTPUT_DIRECTORY "${adx_fixture_plugins}"
