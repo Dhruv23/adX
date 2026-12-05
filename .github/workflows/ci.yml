@@ -139,6 +139,11 @@ jobs:
         id: build
         run: cmake --build --preset ${{ matrix.preset }}
 
+      # Phase 21 G2: the 32-bit plugin child, its own small x86 project, put beside the
+      # 64-bit child so vst2_fixture_x86 runs rather than skips.
+      - name: Build the 32-bit plugin child
+        run: python tools/build_host_x86.py --config Release --deps .deps/${{ matrix.preset }}
+
       - name: sccache stats
         if: ${{ !cancelled() }}
         run: sccache --show-stats
