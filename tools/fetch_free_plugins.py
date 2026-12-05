@@ -47,7 +47,11 @@ def adx_root() -> Path:
     forced = os.environ.get("ADX_FREE_PLUGINS_ROOT")
     if forced:
         return Path(forced)
-    return Path(os.environ.get("LOCALAPPDATA", str(Path.home()))) / "adX"
+    # adX's own data folder (LOCALAPPDATA/adX on Windows), through its one helper.
+    sys.path.insert(0, str(ROOT / "app"))
+    from adx import paths
+
+    return paths.data_dir()
 
 
 def downloads() -> Path:

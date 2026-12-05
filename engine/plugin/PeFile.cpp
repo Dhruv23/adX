@@ -114,7 +114,7 @@ PeInfo readPe(const std::string& path) {
     std::vector<Section> sections(sectionCount);
     for (std::uint16_t i = 0; i < sectionCount; ++i) {
         std::array<std::uint8_t, 40> header{};
-        if (!file.read(optionalAt + optionalSize + 40ULL * i, header.data(), header.size())) {
+        if (!file.read(optionalAt + optionalSize + (40ULL * i), header.data(), header.size())) {
             return info;
         }
         sections[i] = Section{.virtualAddress = le32(&header[12]),

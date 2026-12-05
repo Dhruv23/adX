@@ -149,7 +149,14 @@ TEST_CASE("vst2_state_roundtrip", "[plugin][vst2][state]") {
                              &bridge::Notice::kind) == 0);
     const auto reloaded = tests::loadText(format::write(project));
     CHECK(fx::peakOf(first) > 0.01F);
-    CHECK(fx::renderPlugin(reloaded->project, 24000) == first);
+    const std::vector<float> second = fx::renderPlugin(reloaded->project, 24000);
+    // CI's Debug job once rendered silence here and it never reproduced locally: name
+    // whatever the host reported, so a recurrence says why.
+    for (const auto& notice : PluginHost::instance().takeNotices()) {
+        UNSCOPED_INFO("notice " << static_cast<int>(notice.kind) << ": " << notice.message);
+    }
+    CHECK(fx::peakOf(second) > 0.01F);
+    CHECK(second == first);
 
     // A live instance's state into a fresh one: the same values, bit for bit.
     std::string error;
