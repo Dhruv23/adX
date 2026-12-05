@@ -376,31 +376,7 @@ public:
             m_data.setChannelBuffer(vst::kOutput, 0, static_cast<st::int32>(c),
                                     c < io.outputs.size() ? io.outputs[c] : m_silence.at(c).data());
         }
-        // Buses past the main one (a sidechain input, extra outputs) get real buffers too:
-        // prepare() left their channel pointers null, and plugins such as TDR Nova read an
-        // inactive sidechain anyway (phase_21.md §9). Inputs hear silence; outputs go to a
-        // sink nobody reads.
-        for (auto& channel : m_sideIn) {
-            std::fill_n(channel.data(), io.frames, 0.0F);
-        }
-        for (st::int32 bus = 1; bus < m_data.numInputs; ++bus) {
-            if (m_data.inputs[bus].channelBuffers32 == nullptr) {
-                continue;
-            }
-            for (st::int32 c = 0; c < m_data.inputs[bus].numChannels; ++c) {
-                m_data.inputs[bus].channelBuffers32[c] =
-                    m_sideIn.at(static_cast<std::size_t>(c) % bridge::kMaxChannels).data();
-            }
-        }
-        for (st::int32 bus = 1; bus < m_data.numOutputs; ++bus) {
-            if (m_data.outputs[bus].channelBuffers32 == nullptr) {
-                continue;
-            }
-            for (st::int32 c = 0; c < m_data.outputs[bus].numChannels; ++c) {
-                m_data.outputs[bus].channelBuffers32[c] =
-                    m_sink.at(static_cast<std::size_t>(c) % bridge::kMaxChannels).data();
-            }
-        }
+        bindExtraBuses(io.frames);
         m_data.numSamples = static_cast<st::int32>(io.frames);
         m_data.inputParameterChanges = &m_inChanges;
         m_data.outputParameterChanges = &m_outChanges;
@@ -436,6 +412,33 @@ public:
         }
     }
 
+    /// Buses past the main one (a sidechain input, extra outputs) get real buffers too:
+    /// prepare() left their channel pointers null, and plugins such as TDR Nova read an
+    /// inactive sidechain anyway (phase_21.md §9). Inputs hear silence; outputs go to a
+    /// sink nobody reads.
+    void bindExtraBuses(std::uint32_t frames) {
+        for (auto& channel : m_sideIn) {
+            std::fill_n(channel.data(), frames, 0.0F);
+        }
+        for (st::int32 bus = 1; bus < m_data.numInputs; ++bus) {
+            if (m_data.inputs[bus].channelBuffers32 == nullptr) {
+                continue;
+            }
+            for (st::int32 c = 0; c < m_data.inputs[bus].numChannels; ++c) {
+                m_data.inputs[bus].channelBuffers32[c] =
+                    m_sideIn.at(static_cast<std::size_t>(c) % bridge::kMaxChannels).data();
+            }
+        }
+        for (st::int32 bus = 1; bus < m_data.numOutputs; ++bus) {
+            if (m_data.outputs[bus].channelBuffers32 == nullptr) {
+                continue;
+            }
+            for (st::int32 c = 0; c < m_data.outputs[bus].numChannels; ++c) {
+                m_data.outputs[bus].channelBuffers32[c] =
+                    m_sink.at(static_cast<std::size_t>(c) % bridge::kMaxChannels).data();
+            }
+        }
+    }
     PluginDescriptor describe() override {
         PluginDescriptor d;
         d.id.format = PluginFormat::Vst3;

@@ -10,6 +10,7 @@
 #include <cstring>
 #include <filesystem>
 #include <thread>
+#include <utility>
 #include <vector>
 
 #include "engine/plugin/Bridge/EditorWindow.h"
@@ -24,12 +25,15 @@ class Vst2Instance;
 
 /// The instance whose VSTPluginMain is running on this thread: a plugin calls back
 /// before its AEffect exists, so before the host can find itself through it.
+// NOLINTNEXTLINE(cppcoreguidelines-avoid-non-const-global-variables,readability-identifier-naming)
 thread_local Vst2Instance* t_constructing = nullptr;
 /// True while this thread is inside setParameter: a plugin that reports the host's own
 /// change back through audioMasterAutomate is not reporting an edit.
+// NOLINTNEXTLINE(cppcoreguidelines-avoid-non-const-global-variables,readability-identifier-naming)
 thread_local bool t_settingParameter = false;
 /// True while this thread is inside process: what the plugin reports goes straight
 /// into the block's output.
+// NOLINTNEXTLINE(cppcoreguidelines-avoid-non-const-global-variables,readability-identifier-naming)
 thread_local bool t_processing = false;
 
 VstIntPtr ADX_VST2_CALL hostCallback(AEffect* effect, VstInt32 opcode, VstInt32 index,
@@ -37,7 +41,7 @@ VstIntPtr ADX_VST2_CALL hostCallback(AEffect* effect, VstInt32 opcode, VstInt32 
 
 /// State blob: "AXV2", a kind, the program number, then the payload.
 constexpr std::array<std::uint8_t, 4> kStateMagic{'A', 'X', 'V', '2'};
-enum StateKind : std::uint32_t { kChunkState = 0, kParamState = 1 };
+enum StateKind : std::uint8_t { kChunkState = 0, kParamState = 1 };
 
 void putU32(StateBlob& out, std::uint32_t v) {
     for (unsigned shift = 0; shift < 32; shift += 8) {
@@ -107,9 +111,9 @@ public:
         m_maxFrames = maxFrames;
         m_inBuffers.assign(static_cast<std::size_t>(m_numInputs), std::vector<float>(maxFrames));
         m_outBuffers.assign(static_cast<std::size_t>(m_numOutputs), std::vector<float>(maxFrames));
-        m_midi.resize(bridge::kMaxEvents + 16 * 2);
+        m_midi.resize(bridge::kMaxEvents + (16 * 2));
         // Events with room for every pointer the block can need.
-        m_eventsStorage.assign(sizeof(Events) + sizeof(MidiEvent*) * m_midi.size(), 0);
+        m_eventsStorage.assign(sizeof(Events) + (sizeof(MidiEvent*) * m_midi.size()), 0);
         const bool canFloat = (m_effect->flags & kFlagCanReplacing) != 0;
         m_double = !canFloat && (m_effect->flags & kFlagCanDoubleReplacing) != 0 &&
                    m_effect->processDoubleReplacing != nullptr;
@@ -247,7 +251,7 @@ public:
     }
 
     bool paramValue(std::uint32_t id, double& out) override {
-        if (static_cast<VstInt32>(id) >= m_effect->numParams) {
+        if (std::cmp_greater_equal(id, m_effect->numParams)) {
             return false;
         }
         out = m_effect->getParameter(m_effect, static_cast<VstInt32>(id));
@@ -283,7 +287,7 @@ public:
         putU32(out, static_cast<std::uint32_t>(dispatch(effGetProgram)));
         if (chunks) {
             void* data = nullptr;
-            const VstIntPtr size = dispatch(effGetChunk, 0, 0, &data);
+            const VstIntPtr size = dispatch(effGetChunk, 0, 0, static_cast<void*>(&data));
             if (size < 0 || (size > 0 && data == nullptr)) {
                 return false;
             }
@@ -323,13 +327,13 @@ public:
             noteLatencyRead();
             return true;
         }
-        if (kind != kParamState || bytes.size() != 16ULL + 4ULL * count) {
+        if (kind != kParamState || bytes.size() != 16ULL + (4ULL * count)) {
             return false;
         }
         dispatch(effSetProgram, 0, static_cast<VstIntPtr>(program));
         const auto n = std::min<VstInt32>(static_cast<VstInt32>(count), m_effect->numParams);
         for (VstInt32 i = 0; i < n; ++i) {
-            const std::uint32_t bits = getU32(bytes, 16 + 4 * static_cast<std::size_t>(i));
+            const std::uint32_t bits = getU32(bytes, 16 + (4 * static_cast<std::size_t>(i)));
             float v = 0.0F;
             std::memcpy(&v, &bits, sizeof v);
             setParam(static_cast<std::uint32_t>(i), v);
@@ -456,9 +460,8 @@ public:
             return 1;
         case audioMasterCanDo:
             return canDo(static_cast<const char*>(ptr)) ? 1 : 0;
-        case audioMasterGetLanguage:
-            return 1; // English
-        case audioMasterUpdateDisplay:
+        case audioMasterGetLanguage:   // 1: English
+        case audioMasterUpdateDisplay: // 1: handled
             return 1;
         default:
             return 0;
@@ -475,18 +478,15 @@ private:
         if (what == nullptr) {
             return false;
         }
-        for (const char* yes :
-             {"sendVstEvents", "sendVstMidiEvent", "sendVstTimeInfo", "receiveVstEvents",
-              "receiveVstMidiEvent", "sizeWindow", "supplyIdle"}) {
-            if (std::strcmp(what, yes) == 0) {
-                return true;
-            }
-        }
-        return false;
+        constexpr std::array<const char*, 7> kYes{
+            "sendVstEvents",       "sendVstMidiEvent", "sendVstTimeInfo", "receiveVstEvents",
+            "receiveVstMidiEvent", "sizeWindow",       "supplyIdle"};
+        return std::ranges::any_of(kYes,
+                                   [what](const char* yes) { return std::strcmp(what, yes) == 0; });
     }
 
     void setParam(std::uint32_t id, double value) noexcept {
-        if (static_cast<VstInt32>(id) >= m_effect->numParams) {
+        if (std::cmp_greater_equal(id, m_effect->numParams)) {
             return;
         }
         t_settingParameter = true;
@@ -572,12 +572,12 @@ private:
             case bridge::WireEventKind::NoteOn:
                 pushMidi(count, delta, static_cast<std::uint8_t>(0x90U | channel), e.key & 0x7FU,
                          static_cast<std::uint8_t>(std::max<int>(1, e.velocity & 0x7F)));
-                m_held.set(static_cast<std::size_t>(channel) * 128 + (e.key & 0x7FU));
+                m_held.set((static_cast<std::size_t>(channel) * 128) + (e.key & 0x7FU));
                 break;
             case bridge::WireEventKind::NoteOff:
                 pushMidi(count, delta, static_cast<std::uint8_t>(0x80U | channel), e.key & 0x7FU,
                          e.velocity & 0x7FU);
-                m_held.reset(static_cast<std::size_t>(channel) * 128 + (e.key & 0x7FU));
+                m_held.reset((static_cast<std::size_t>(channel) * 128) + (e.key & 0x7FU));
                 break;
             case bridge::WireEventKind::AllNotesOff:
                 for (std::size_t n = 0; n < m_held.size(); ++n) {
@@ -711,7 +711,7 @@ private:
     std::vector<std::vector<double>> m_outDouble;
     std::vector<MidiEvent> m_midi;
     std::vector<std::uint8_t> m_eventsStorage;
-    std::bitset<16 * 128> m_held;
+    std::bitset<std::size_t{16} * 128> m_held;
     std::array<std::atomic<bool>, 4096> m_gesture{};
     std::array<bridge::WireParam, 256> m_edits{};
     std::atomic<std::uint32_t> m_editHead{0};
@@ -728,6 +728,7 @@ VstIntPtr ADX_VST2_CALL hostCallback(AEffect* effect, VstInt32 opcode, VstInt32 
                                      VstIntPtr value, void* ptr, float opt) {
     Vst2Instance* self = nullptr;
     if (effect != nullptr && effect->hostReserved != 0) {
+        // NOLINTNEXTLINE(performance-no-int-to-ptr): the ABI's own slot for the host
         self = reinterpret_cast<Vst2Instance*>(effect->hostReserved);
     } else {
         self = t_constructing;
