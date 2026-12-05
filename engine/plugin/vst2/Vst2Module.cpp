@@ -106,8 +106,7 @@ public:
         m_sampleRate = sampleRate;
         m_maxFrames = maxFrames;
         m_inBuffers.assign(static_cast<std::size_t>(m_numInputs), std::vector<float>(maxFrames));
-        m_outBuffers.assign(static_cast<std::size_t>(m_numOutputs),
-                            std::vector<float>(maxFrames));
+        m_outBuffers.assign(static_cast<std::size_t>(m_numOutputs), std::vector<float>(maxFrames));
         m_midi.resize(bridge::kMaxEvents + 16 * 2);
         // Events with room for every pointer the block can need.
         m_eventsStorage.assign(sizeof(Events) + sizeof(MidiEvent*) * m_midi.size(), 0);
@@ -129,6 +128,7 @@ public:
         dispatch(effStartProcess);
         m_held.reset();
         m_active = true;
+        noteLatencyRead();
         static_cast<void>(error);
         return true;
     }
@@ -212,20 +212,19 @@ public:
             d.id.name = cString(text.data(), text.size());
         }
         if (d.id.name.empty()) {
-            d.id.name = std::filesystem::path(std::u8string(m_path.begin(), m_path.end()))
-                            .stem()
-                            .string();
+            d.id.name =
+                std::filesystem::path(std::u8string(m_path.begin(), m_path.end())).stem().string();
         }
         text.fill(0);
         dispatch(effGetVendorString, 0, 0, text.data());
         d.vendor = cString(text.data(), text.size());
         d.id.version = std::to_string(dispatch(effGetVendorVersion));
-        d.instrument = (m_effect->flags & kFlagIsSynth) != 0 ||
-                       dispatch(effGetPlugCategory) == kCategorySynth;
-        d.audioInputs = std::min<std::uint32_t>(static_cast<std::uint32_t>(m_numInputs),
-                                                bridge::kMaxChannels);
-        d.audioOutputs = std::min<std::uint32_t>(static_cast<std::uint32_t>(m_numOutputs),
-                                                 bridge::kMaxChannels);
+        d.instrument =
+            (m_effect->flags & kFlagIsSynth) != 0 || dispatch(effGetPlugCategory) == kCategorySynth;
+        d.audioInputs =
+            std::min<std::uint32_t>(static_cast<std::uint32_t>(m_numInputs), bridge::kMaxChannels);
+        d.audioOutputs =
+            std::min<std::uint32_t>(static_cast<std::uint32_t>(m_numOutputs), bridge::kMaxChannels);
         d.hasEditor = (m_effect->flags & kFlagHasEditor) != 0;
         d.latency = latency();
         for (VstInt32 i = 0; i < m_effect->numParams; ++i) {
@@ -307,7 +306,8 @@ public:
         if (bytes.empty()) {
             return true;
         }
-        if (bytes.size() < 16 || !std::equal(kStateMagic.begin(), kStateMagic.end(), bytes.begin())) {
+        if (bytes.size() < 16 ||
+            !std::equal(kStateMagic.begin(), kStateMagic.end(), bytes.begin())) {
             return false;
         }
         const std::uint32_t kind = getU32(bytes, 4);
@@ -320,6 +320,7 @@ public:
             dispatch(effSetProgram, 0, static_cast<VstIntPtr>(program));
             std::vector<std::uint8_t> copy(bytes.begin() + 16, bytes.end());
             dispatch(effSetChunk, 0, static_cast<VstIntPtr>(copy.size()), copy.data());
+            noteLatencyRead();
             return true;
         }
         if (kind != kParamState || bytes.size() != 16ULL + 4ULL * count) {
@@ -333,11 +334,19 @@ public:
             std::memcpy(&v, &bits, sizeof v);
             setParam(static_cast<std::uint32_t>(i), v);
         }
+        noteLatencyRead();
         return true;
     }
 
     std::uint32_t latency() override {
         return static_cast<std::uint32_t>(std::max(0, m_effect->initialDelay));
+    }
+
+    /// What the child last stored: after activate and after a state load it reads
+    /// latency() itself, so the first block does not report a "change" mid-render (which
+    /// re-planned PDC at a time that depended on scheduling: CI-only mismatches).
+    void noteLatencyRead() {
+        m_reportedLatency = latency();
     }
 
     void idle() override {
@@ -466,9 +475,9 @@ private:
         if (what == nullptr) {
             return false;
         }
-        for (const char* yes : {"sendVstEvents", "sendVstMidiEvent", "sendVstTimeInfo",
-                                "receiveVstEvents", "receiveVstMidiEvent", "sizeWindow",
-                                "supplyIdle"}) {
+        for (const char* yes :
+             {"sendVstEvents", "sendVstMidiEvent", "sendVstTimeInfo", "receiveVstEvents",
+              "receiveVstMidiEvent", "sizeWindow", "supplyIdle"}) {
             if (std::strcmp(what, yes) == 0) {
                 return true;
             }

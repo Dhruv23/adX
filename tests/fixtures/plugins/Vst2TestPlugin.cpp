@@ -127,8 +127,8 @@ v::VstIntPtr ADX_VST2_CALL dispatcher(v::AEffect* e, v::VstInt32 opcode, v::VstI
         return static_cast<v::VstIntPtr>(p.chunk.size());
     }
     case v::effSetChunk: {
-        const bool ok = p.core.load(static_cast<const std::uint8_t*>(ptr),
-                                    static_cast<std::size_t>(value));
+        const bool ok =
+            p.core.load(static_cast<const std::uint8_t*>(ptr), static_cast<std::size_t>(value));
         if (ok) {
             for (std::size_t i = 0; i < kIds.size(); ++i) {
                 p.normalised.at(i) = static_cast<float>(p.core.param(kIds.at(i)) / kMax.at(i));
@@ -178,7 +178,8 @@ void ADX_VST2_CALL processReplacing(v::AEffect* e, float** inputs, float** outpu
     // Render up to each event, then play it: a note starts on its own sample.
     std::uint32_t at = 0;
     for (const v::MidiEvent& m : p.pending) {
-        const auto when = std::min<std::uint32_t>(static_cast<std::uint32_t>(std::max(0, m.deltaFrames)), n);
+        const auto when =
+            std::min<std::uint32_t>(static_cast<std::uint32_t>(std::max(0, m.deltaFrames)), n);
         if (when > at) {
             p.core.render(inputs, outputs, at, when - at);
             at = when;
@@ -203,7 +204,8 @@ __declspec(dllexport)
 #else
 __attribute__((visibility("default")))
 #endif
-v::AEffect* ADX_VST2_CALL VSTPluginMain(v::HostCallback host) {
+v::AEffect* ADX_VST2_CALL
+VSTPluginMain(v::HostCallback host) {
     adxtest::misbehaveAtLoad();
     if (host == nullptr || host(nullptr, v::audioMasterVersion, 0, 0, nullptr, 0.0F) == 0) {
         return nullptr;

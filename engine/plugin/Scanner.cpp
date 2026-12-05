@@ -63,8 +63,7 @@ ScanResult scanFile(const Candidate& candidate, const ScanOptions& options) {
     bridge::ChildProcess child;
     std::string error;
     const std::string exe = childFor(candidate.path, options.executable, options.executableX86);
-    if (!child.spawn(exe, {"--scan", toString(candidate.format), candidate.path},
-                     error)) {
+    if (!child.spawn(exe, {"--scan", toString(candidate.format), candidate.path}, error)) {
         return failed(candidate, error);
     }
     std::string output;

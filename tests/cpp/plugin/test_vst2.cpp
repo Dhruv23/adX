@@ -71,7 +71,8 @@ bridge::BlockResult send(bridge::RemoteInstance& instance, Block& block,
 }
 
 bridge::WireParam param(std::uint32_t offset, std::uint32_t index, double value) {
-    return bridge::WireParam{.offset = offset, .id = index, .value = value, .flags = 0, .reserved = 0};
+    return bridge::WireParam{
+        .offset = offset, .id = index, .value = value, .flags = 0, .reserved = 0};
 }
 
 double frequency(const std::vector<float>& stereo, std::size_t from, std::size_t frames) {
@@ -145,8 +146,8 @@ TEST_CASE("vst2_state_roundtrip", "[plugin][vst2][state]") {
     static_cast<void>(PluginHost::instance().takeNotices());
     const std::vector<float> first = fx::renderPlugin(project, 24000);
     const auto notices = PluginHost::instance().takeNotices();
-    CHECK(std::ranges::count(notices, bridge::Notice::Kind::StateRejected,
-                             &bridge::Notice::kind) == 0);
+    CHECK(std::ranges::count(notices, bridge::Notice::Kind::StateRejected, &bridge::Notice::kind) ==
+          0);
     const auto reloaded = tests::loadText(format::write(project));
     CHECK(fx::peakOf(first) > 0.01F);
     const std::vector<float> second = fx::renderPlugin(reloaded->project, 24000);
@@ -212,8 +213,8 @@ TEST_CASE("vst2_crash_is_isolated", "[plugin][vst2][watchdog]") {
     // Mode 1 (crash on process): 1/8 normalised.
     const std::array<bridge::WireParam, 1> crash{param(0, 1, 1.0 / 8.0)};
     static_cast<void>(send(*crashing, block, crash));
-    REQUIRE(waitFor(
-        [&] { return crashing->health().state.load() == bridge::LinkState::Crashed; }, 3.0));
+    REQUIRE(waitFor([&] { return crashing->health().state.load() == bridge::LinkState::Crashed; },
+                    3.0));
     // This process and the other plugin carry on.
     CHECK(send(*other, block) == bridge::BlockResult::Done);
     CHECK(block.outLeft.front() == 0.25F);
@@ -241,7 +242,8 @@ TEST_CASE("vst2_fixture_x86", "[plugin][vst2][x86]") {
 
     ScanOptions options;
     options.executable = fx::hostExe();
-    const ScanResult scanned = scanFile({.format = PluginFormat::Vst2, .path = copy.string()}, options);
+    const ScanResult scanned =
+        scanFile({.format = PluginFormat::Vst2, .path = copy.string()}, options);
     REQUIRE(scanned.ok);
     CHECK(scanned.plugins.front().id.uid == "41445853");
 
@@ -304,8 +306,7 @@ TEST_CASE("vst2_search_paths_cover_fl_studio_folders", "[plugin][vst2][scanner]"
     const auto has = [&paths](const std::string& tail) {
         return std::ranges::any_of(paths, [&tail](const std::string& p) {
             const std::string norm = fs::path(p).generic_string();
-            return norm.size() >= tail.size() &&
-                   norm.compare(norm.size() - tail.size(), tail.size(), tail) == 0;
+            return norm.ends_with(tail);
         });
     };
     CHECK(has("Program Files/VstPlugins"));

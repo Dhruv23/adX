@@ -87,7 +87,8 @@ PeInfo readPe(const std::string& path) {
     const std::uint32_t peOffset = le32(&dos[0x3C]);
     // Signature (4), COFF header (20), then the optional header.
     std::array<std::uint8_t, 24> coff{};
-    if (!file.read(peOffset, coff.data(), coff.size()) || std::memcmp(coff.data(), "PE\0\0", 4) != 0) {
+    if (!file.read(peOffset, coff.data(), coff.size()) ||
+        std::memcmp(coff.data(), "PE\0\0", 4) != 0) {
         return info;
     }
     info.valid = true;
@@ -158,7 +159,8 @@ PeInfo readPe(const std::string& path) {
         if (!file.read(nameAt, name.data(), name.size() - 1)) {
             static_cast<void>(file.read(nameAt, name.data(), 5));
         }
-        if (std::strcmp(name.data(), "VSTPluginMain") == 0 || std::strcmp(name.data(), "main") == 0) {
+        if (std::strcmp(name.data(), "VSTPluginMain") == 0 ||
+            std::strcmp(name.data(), "main") == 0) {
             info.vst2Entry = true;
             break;
         }

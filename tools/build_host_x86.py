@@ -24,7 +24,7 @@ def vcvars() -> Path:
     found = os.environ.get("ADX_VCVARS_X86")
     if found:
         return Path(found)
-    where = Path(os.environ.get("ProgramFiles(x86)", r"C:\Program Files (x86)"))
+    where = Path(os.environ.get("PROGRAMFILES(X86)", r"C:\Program Files (x86)"))
     vswhere = where / "Microsoft Visual Studio" / "Installer" / "vswhere.exe"
     if vswhere.exists():
         install = subprocess.run(
@@ -52,7 +52,7 @@ def default_deps() -> Path:
 def targets() -> list[Path]:
     found = sorted((ROOT / "build").glob("**/adx_plugin_host.exe"))
     try:
-        import adx_engine  # noqa: PLC0415 - optional: the installed wheel
+        import adx_engine
 
         found.append(Path(adx_engine.__file__).with_name("adx_plugin_host.exe"))
     except ImportError:

@@ -25,13 +25,12 @@ struct AEffect;
 
 using HostCallback = VstIntPtr(ADX_VST2_CALL*)(AEffect* effect, VstInt32 opcode, VstInt32 index,
                                                VstIntPtr value, void* ptr, float opt);
-using DispatcherProc = VstIntPtr(ADX_VST2_CALL*)(AEffect* effect, VstInt32 opcode,
-                                                 VstInt32 index, VstIntPtr value, void* ptr,
-                                                 float opt);
+using DispatcherProc = VstIntPtr(ADX_VST2_CALL*)(AEffect* effect, VstInt32 opcode, VstInt32 index,
+                                                 VstIntPtr value, void* ptr, float opt);
 using ProcessProc = void(ADX_VST2_CALL*)(AEffect* effect, float** inputs, float** outputs,
                                          VstInt32 frames);
-using ProcessDoubleProc = void(ADX_VST2_CALL*)(AEffect* effect, double** inputs,
-                                               double** outputs, VstInt32 frames);
+using ProcessDoubleProc = void(ADX_VST2_CALL*)(AEffect* effect, double** inputs, double** outputs,
+                                               VstInt32 frames);
 using SetParameterProc = void(ADX_VST2_CALL*)(AEffect* effect, VstInt32 index, float value);
 using GetParameterProc = float(ADX_VST2_CALL*)(AEffect* effect, VstInt32 index);
 /// VSTPluginMain, or `main` in older plugins.
