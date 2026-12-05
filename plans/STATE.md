@@ -2032,7 +2032,14 @@ bug (null sidechain buffers crashed TDR Nova). G6: packs frozen under one collap
 listening tools in `tools/legacy/`, junctions gone, gates closed as withdrawn below.
 See phase_21.md §9.
 
-**Next:** tick G's §6 box once `stand_in_inventory` is green and CI is green, then §7 order: B2, B1, C4, C3 ... Workstream H (clones of the simple FL plugins, checked automatically against the FL trial) is optional and comes after G.
+**G status (2026-12-05):** §6 box `[~]`: everything but AU (G5 lands with A).
+`stand_in_inventory` green on this machine (31 of 32 checked; Geonkick skipped until its
+installer is run, Ample Bass P Lite pending the owner's download); `scenario_sytrus_stand_in`
+green; every G test green in CI on dc3de12. Still red in that run, from the B1/B2 engine
+commits and not G: `test_pack_demo_renders`, `test_breaks_render_deterministic`,
+`test_vocal_chain_latency` (Release, both platforms): pack goldens to regenerate per §5.
+
+**Next:** §7 order: B2, B1, C4, C3 ... Workstream H (clones of the simple FL plugins, checked automatically against the FL trial) is optional and comes after G.
 
 **Inherits (to close):** Phase 20's remaining §10 work; P19-3, P19-4, P19-5, P18-1, P16-1,
 P15-2, P13-1 (build the second chain; the pick stays the owner's), P12-1, P11-9, P11-10,

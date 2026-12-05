@@ -466,7 +466,9 @@ and after. Any other golden change is a bug.
 
 ## 6. Definition of done
 
-- [ ] **G:** VST2 and 32-bit hosting pass their CI tests. AU passes on the Mac. Every G3 row has
+- [~] **G** (2026-12-05: everything but AU; G5 waits for workstream A's Mac bridge, as
+      §7 schedules it. CI run on dc3de12: every G test green on Windows and macOS):
+      VST2 and 32-bit hosting pass their CI tests. AU passes on the Mac. Every G3 row has
       a pinned stand-in or a named adX feature, and `stand_in_inventory` is green on this
       machine. The browser finds each one by its FL name. The packs are frozen and hidden. The
       withdrawn gates are closed in STATE.md.
