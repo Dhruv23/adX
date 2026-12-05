@@ -99,8 +99,9 @@ std::vector<std::uint8_t> ByteReader::bytes() {
 
 namespace {
 PluginFormat formatFromWire(std::uint32_t value) {
-    return value <= static_cast<std::uint32_t>(PluginFormat::Vst2) ? static_cast<PluginFormat>(value)
-                                                                   : PluginFormat::Clap;
+    return value <= static_cast<std::uint32_t>(PluginFormat::Vst2)
+               ? static_cast<PluginFormat>(value)
+               : PluginFormat::Clap;
 }
 } // namespace
 

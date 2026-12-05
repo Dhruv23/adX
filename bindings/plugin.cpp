@@ -35,7 +35,8 @@ namespace {
 plugin::PluginFormat formatOf(const std::string& name) {
     plugin::PluginFormat format = plugin::PluginFormat::Clap;
     if (!plugin::formatFromString(name, format)) {
-        throw std::invalid_argument("a plugin format is 'clap', 'vst3' or 'vst2', not '" + name + "'");
+        throw std::invalid_argument("a plugin format is 'clap', 'vst3' or 'vst2', not '" + name +
+                                    "'");
     }
     return format;
 }
