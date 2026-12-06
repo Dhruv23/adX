@@ -52,6 +52,8 @@ enum class Dx7Param : std::uint32_t {
     OutPort,
     OutChannel,
     OutLocal,
+    /// 1: Dexed's measured-DX7 corrections over msfa (RateTables::measured, P11.5-1).
+    Measured,
     Count,
 };
 

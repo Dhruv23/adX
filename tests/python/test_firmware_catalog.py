@@ -8,6 +8,8 @@ import json
 import pathlib
 import random
 
+import pytest
+
 from adx.hardware.fm1.firmware import FirmwareCatalog
 
 IMAGE = bytes(random.Random(3).randrange(256) for _ in range(80000))
@@ -85,3 +87,24 @@ def test_firmware_catalog(tmp_path: pathlib.Path) -> None:
     # The last package flashed is kept.
     kept = catalog.remember_flashed(skiff, IMAGE)
     assert kept.read_bytes() == IMAGE
+
+
+def test_checked_in_manifest(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """P11.5-4: the checked-in manifest passes its own checks and installs into the cache
+    the app reads, where every entry without a pinned download is a link card."""
+    import importlib.util
+
+    path = pathlib.Path(__file__).resolve().parents[2] / "tools" / "fetch_fm1_firmware_catalog.py"
+    spec = importlib.util.spec_from_file_location("fetch_fm1_firmware_catalog", path)
+    assert spec is not None
+    assert spec.loader is not None
+    tool = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(tool)
+    manifest = json.loads(tool.MANIFEST.read_text(encoding="utf-8"))
+    assert tool.problems(manifest) == []
+    assert tool.problems({"version": 1, "entries": [{"name": "x", "version": "1", "url": "u"}]})
+    monkeypatch.setenv("ADX_FM1_CACHE", str(tmp_path))
+    assert tool.main([]) == 0
+    entries = FirmwareCatalog(cache=tmp_path).load()
+    assert len(entries) == len(manifest["entries"])
+    assert all(e.installable == bool(e.url) for e in entries)

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "source": "tools/fm1_firmware_manifest.json, checked in and pinned by hand (phase_21.md F2): thefirmwarehub.com publishes no machine-readable list",
+  "entries": [
+    {
+      "name": "M-VAVE FM-1 V15",
+      "version": "15",
+      "source": "m-vave.com",
+      "license": "proprietary",
+      "open_source": false,
+      "risk": "Official firmware. Install it with M-VAVE's own updater; adX only links to it.",
+      "page": "https://www.m-vave.com/product?id=fm-1"
+    },
+    {
+      "name": "FM-1 Open",
+      "version": "browser",
+      "source": "m-vave.com",
+      "license": "M-VAVE open firmware SDK",
+      "open_source": false,
+      "risk": "Runs in M-VAVE's browser workbench; also the documented way to recover units the flashers do not recognise (miniFM_015).",
+      "page": "https://www.m-vave.com/product?id=fm-1"
+    },
+    {
+      "name": "The FM-1 Firmware Hub",
+      "version": "catalog",
+      "source": "thefirmwarehub.com",
+      "license": "per firmware",
+      "open_source": false,
+      "risk": "Community firmwares, each with its own author and licence. Back up first; a failed flash needs recovery.",
+      "page": "https://thefirmwarehub.com/"
+    },
+    {
+      "name": "Adafruit FM-1 Firmware Flasher",
+      "version": "guide",
+      "source": "learn.adafruit.com",
+      "license": "MIT",
+      "open_source": false,
+      "risk": "Flashes Hub firmwares without a computer.",
+      "page": "https://learn.adafruit.com/fm-1-firmware-flasher"
+    }
+  ]
+}

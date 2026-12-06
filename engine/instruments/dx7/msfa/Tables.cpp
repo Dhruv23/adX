@@ -105,6 +105,7 @@ void buildRateTables(RateTables& out, double sampleRate) {
     out.pitchEnvUnit = static_cast<std::int32_t>((kN * (1 << 24) / (21.3 * sampleRate)) + 0.5);
     // NOLINTEND(bugprone-incorrect-roundings)
     out.sampleRate = sampleRate;
+    out.srMultiplier = static_cast<std::int32_t>(std::llround(44100.0 / sampleRate * (1 << 24)));
 }
 
 } // namespace adx::dx7::msfa

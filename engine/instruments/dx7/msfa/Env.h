@@ -31,7 +31,9 @@ namespace adx::dx7::msfa {
 class Env {
 public:
     void init(const std::array<int, 4>& rates, const std::array<int, 4>& levels, int outlevel,
-              int rateScaling) noexcept {
+              int rateScaling, const RateTables* tables = nullptr) noexcept {
+        m_tables = tables;
+        m_staticCount = 0;
         m_rates = rates;
         m_levels = levels;
         m_outlevel = outlevel;
@@ -44,7 +46,8 @@ public:
     /// adX: new parameters on a sounding note; the level and stage are kept and the
     /// current stage's target and rate recomputed.
     void update(const std::array<int, 4>& rates, const std::array<int, 4>& levels, int outlevel,
-                int rateScaling) noexcept {
+                int rateScaling, const RateTables* tables = nullptr) noexcept {
+        m_tables = tables;
         m_rates = rates;
         m_levels = levels;
         m_outlevel = outlevel;
@@ -55,6 +58,15 @@ public:
     }
 
     std::int32_t getsample() noexcept {
+        if (m_staticCount > 0) {
+            // A segment that does not move still takes its time (the measured mode).
+            m_staticCount -= kN;
+            if (m_staticCount <= 0) {
+                m_staticCount = 0;
+                advance(m_ix + 1);
+            }
+            return m_level;
+        }
         if (m_ix < 3 || ((m_ix < 4) && !m_down)) {
             if (m_rising) {
                 constexpr int kJumpTarget = 1716;
@@ -109,8 +121,43 @@ private:
             qrate += m_rateScaling;
             qrate = qrate < 63 ? qrate : 63;
             m_inc = (4 + (qrate & 3)) << (2 + kLgN + (qrate >> 2));
+            m_staticCount = 0;
+            if (m_tables != nullptr && m_tables->measured) {
+                measuredTiming(newlevel);
+            }
         }
     }
+
+    /// The measured mode's timing for the stage just entered: rates scaled to the
+    /// sample rate, and a hold where the level does not move (or the attack starts at 0).
+    void measuredTiming(int newlevel) noexcept {
+        const std::int64_t multiplier = m_tables->srMultiplier;
+        if (m_targetLevel == m_level || (m_ix == 0 && newlevel == 0)) {
+            int rate = m_rates[static_cast<std::size_t>(m_ix)] + m_rateScaling;
+            rate = rate < 99 ? rate : 99;
+            int count = rate < 77 ? kStatics[static_cast<std::size_t>(rate)] : 20 * (99 - rate);
+            if (rate < 77 && m_ix == 0 && newlevel == 0) {
+                count /= 20; // an attack's hold is shorter
+            }
+            m_staticCount = static_cast<int>((count * multiplier) >> 24);
+        }
+        m_inc = static_cast<int>((static_cast<std::int64_t>(m_inc) * multiplier) >> 24);
+    }
+
+    /// Samples at 44.1 kHz a DX7 holds a segment that does not move, by rate (0..76):
+    /// measured on hardware, as Dexed 1.1.0 has them.
+    static constexpr std::array<int, 77> kStatics = {
+        1764000, 1764000, 1411200, 1411200, 1190700, 1014300, 992250, 882000, 705600, 705600,
+        584325,  507150,  502740,  441000,  418950,  352800,  308700, 286650, 253575, 220500,
+        220500,  176400,  145530,  145530,  125685,  110250,  110250, 88200,  88200,  74970,
+        61740,   61740,   55125,   48510,   44100,   37485,   31311,  30870,  27562,  27562,
+        22050,   18522,   17640,   15435,   14112,   13230,   11025,  9261,   9261,   7717,
+        6615,    6615,    5512,    5512,    4410,    3969,    3969,   3439,   2866,   2690,
+        2249,    1984,    1896,    1808,    1411,    1367,    1234,   1146,   926,    837,
+        837,     705,     573,     573,     529,     441,     441};
+
+    const RateTables* m_tables{nullptr};
+    int m_staticCount{0};
 
     std::array<int, 4> m_rates{};
     std::array<int, 4> m_levels{};

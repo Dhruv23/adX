@@ -50,6 +50,13 @@ struct RateTables {
     std::uint32_t lfoUnit{0};
     std::int32_t pitchEnvUnit{0};
     double sampleRate{0.0};
+    /// adX, the dx7 `measured` mode (P11.5-1): the corrections Dexed makes to msfa from a
+    /// DX7's measured behaviour - envelope rates scaled to the sample rate (msfa's are
+    /// set for 44.1 kHz), the hold on an envelope segment that does not move, and the
+    /// pitch-dependent detune. Off, the port is upstream msfa bit for bit.
+    bool measured{false};
+    /// 44100 / sampleRate in Q24, for the envelope rates and holds.
+    std::int32_t srMultiplier{1 << 24};
 };
 
 /// Main thread: the tables for `sampleRate`, as upstream's Freqlut::init, Lfo::init and

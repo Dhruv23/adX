@@ -55,7 +55,8 @@ constexpr std::array<std::int32_t, 100> kFineLog = {
     16655890,
 };
 
-std::int32_t oscFreq(int midinote, int mode, int coarse, int fine, int detune) noexcept {
+std::int32_t oscFreq(int midinote, int mode, int coarse, int fine, int detune,
+                     bool measured) noexcept {
     std::int32_t logfreq = 0;
     if (mode == 0) {
         logfreq = midinoteToLogfreq(midinote);
@@ -65,7 +66,15 @@ std::int32_t oscFreq(int midinote, int mode, int coarse, int fine, int detune) n
             // per fine step, written out (see kFineLog).
             logfreq += kFineLog[static_cast<std::size_t>(std::clamp(fine, 0, 99))];
         }
-        logfreq += 12606 * (detune - 7);
+        if (measured) {
+            // The measured mode: a DX7's detune step shrinks as the pitch rises (Dexed's
+            // fit to a DX7, 1.1.0) where msfa's is one step for every pitch.
+            const double ratio =
+                0.0209 * std::exp(-0.396 * (static_cast<double>(logfreq) / (1 << 24))) / 7.0;
+            logfreq += static_cast<std::int32_t>(ratio * logfreq * (detune - 7));
+        } else {
+            logfreq += 12606 * (detune - 7);
+        }
     } else {
         // ((1 << 24) * log(10) / log(2) * .01) << 3
         logfreq = (4458616 * (((coarse & 3) * 100) + fine)) >> 3;
@@ -147,15 +156,16 @@ void Dx7Note::setOperators(const std::uint8_t* patch, bool retrigger) noexcept {
         outlevel = std::max(0, outlevel);
         const int rateScaling = scaleRate(m_midinote, patch[off + 13]);
         if (retrigger) {
-            m_env[op].init(rates, levels, outlevel, rateScaling);
+            m_env[op].init(rates, levels, outlevel, rateScaling, m_rate);
         } else {
-            m_env[op].update(rates, levels, outlevel, rateScaling); // adX
+            m_env[op].update(rates, levels, outlevel, rateScaling, m_rate); // adX
         }
         const int mode = patch[off + 17];
         const int coarse = patch[off + 18];
         const int fine = patch[off + 19];
         const int detune = patch[off + 20];
-        m_basepitch[op] = oscFreq(m_midinote, mode, coarse, fine, detune);
+        m_basepitch[op] = oscFreq(m_midinote, mode, coarse, fine, detune,
+                                  m_rate != nullptr && m_rate->measured);
         m_ampmodsens[op] = patch[off + 14] & 3; // adX
         if (retrigger) {
             m_params[op].phase = 0;

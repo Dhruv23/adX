@@ -387,6 +387,8 @@ inline constexpr std::array<project::ParamDescriptor, kDx7ParamCount> kDx7Params
          CurvePart::None},
         {"out.local", 0.0F, 1.0F, 1.0F, Unit::Boolean, ScaleKind::Stepped, RateClass::Block,
          CurvePart::None},
+        {"measured", 0.0F, 1.0F, 0.0F, Unit::Boolean, ScaleKind::Stepped, RateClass::Block,
+         CurvePart::None},
     });
 }();
 // NOLINTEND(modernize-use-designated-initializers)

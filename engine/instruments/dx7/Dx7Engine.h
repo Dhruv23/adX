@@ -44,6 +44,10 @@ public:
 
     /// Main thread.
     void prepare(double sampleRate);
+    /// The measured-DX7 corrections (msfa::RateTables::measured); a new note picks it up.
+    void setMeasured(bool on) noexcept {
+        m_rate.measured = on;
+    }
 
     void setVoice(const Dx7Voice& voice) noexcept;
     void setFunction(const Dx7Function& function) noexcept;

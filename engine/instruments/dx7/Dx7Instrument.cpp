@@ -208,6 +208,10 @@ bool Dx7Instrument::renderWhole(const graph::ProcessContext& context, std::span<
         }
     }
     m_ratio = m_mode == 0 ? 1.0 : kFm1Rate / m_hostRate;
+    const bool measured = param(context, Dx7Param::Measured, 0) >= 0.5F;
+    for (Dx7Engine& engine : m_engines) {
+        engine.setMeasured(measured);
+    }
     // The notes to the FM-1 as well, when the channel points at its port.
     m_forward.process(
         context.events, midi::liveOutputs().blockFrame.load(std::memory_order_acquire),
