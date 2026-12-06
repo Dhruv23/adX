@@ -21,6 +21,7 @@
 
 #include "engine/core/Curve.h"
 #include "engine/core/TempoMath.h"
+#include "engine/format/audio/SampleView.h"
 #include "engine/graph/RenderGraph.h"
 #include "engine/midi/MidiLearn.h"
 #include "engine/midi/MidiRouter.h"
@@ -79,6 +80,9 @@ struct SessionClip {
     std::uint8_t follow{0};
     std::uint8_t followRepeats{1};
     float gain{1.0F};
+    /// An audio cell's sample (P11-9), pinned by the snapshot; null for a pattern cell.
+    /// It plays from its start on the clip's own time source, silent until decoded.
+    const format::SampleHandle* audio{nullptr};
 };
 
 struct Snapshot {

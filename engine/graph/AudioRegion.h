@@ -53,6 +53,20 @@ struct AudioRegion {
 
 static_assert(std::is_trivially_copyable_v<AudioRegion>);
 
+/// A launched audio cell playing into its channel (P11-9): the sample from frame 0 at
+/// the lane's source position, scaled by `gain`, silent from frame `cut` of the call.
+struct LaneAudio {
+    const format::SampleHandle* handle;
+    /// The lane's position at the call's first frame, in samples.
+    std::int64_t position;
+    /// The lane's loop end in samples (0: no loop): the sample restarts there.
+    std::int64_t loopEnd;
+    float gain;
+    std::uint32_t cut;
+};
+
+static_assert(std::is_trivially_copyable_v<LaneAudio>);
+
 /// One audio track's regions, sorted by start.
 struct AudioTrackTable {
     std::span<const AudioRegion> regions;

@@ -872,11 +872,20 @@ void writeSession(Emitter& emitter, const Project& project) {
                 continue;
             }
             const project::ClipSlot& slot = *track.slots[row];
-            const project::Pattern* pattern = project.find(slot.pattern);
-            if (pattern == nullptr) {
-                continue;
+            std::string cell = std::to_string(row + 1);
+            if (slot.sample.valid()) {
+                const project::SampleRef* sample = project.resources.find(slot.sample);
+                if (sample == nullptr) {
+                    continue;
+                }
+                cell += " AUDIO " + quoteAlways(sample->path);
+            } else {
+                const project::Pattern* pattern = project.find(slot.pattern);
+                if (pattern == nullptr) {
+                    continue;
+                }
+                cell += " " + quoteIfNeeded(pattern->name);
             }
-            std::string cell = std::to_string(row + 1) + " " + quoteIfNeeded(pattern->name);
             if (slot.length.value > 0) {
                 cell += " length=" + formatPosition(slot.length, project.tempo);
             }

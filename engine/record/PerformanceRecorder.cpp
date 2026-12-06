@@ -229,7 +229,22 @@ PerformanceSummary PerformanceRecorder::commit(project::Project& project,
     for (const Placed& p : placed) {
         const core::PatternId pattern = own[std::pair{p.track, p.row}];
         const auto row = rows.find(p.track);
-        if (!pattern.valid() || row == rows.end()) {
+        if (row == rows.end()) {
+            continue;
+        }
+        if (const project::ClipSlot* slot = session.slot(p.track, p.row);
+            slot != nullptr && slot->sample.valid()) {
+            // An audio cell's pass is its file placed there (P11-9).
+            project::PlaylistItem item;
+            item.start = core::Ticks{p.start};
+            item.length = core::Ticks{p.length};
+            item.sourceOffset = core::Ticks{p.offset};
+            item.content = project::audioClipOf(slot->sample);
+            stack.execute(std::make_unique<project::AddPlaylistItem>(row->second, item), project);
+            ++summary.items;
+            continue;
+        }
+        if (!pattern.valid()) {
             continue;
         }
         project::PlaylistItem item;

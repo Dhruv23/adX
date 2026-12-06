@@ -4,10 +4,13 @@
 | Payload     | Valid drop targets                                                  |
 |-------------|---------------------------------------------------------------------|
 | sample file | playlist (an audio clip), channel rack (a sampler channel),          |
-|             | sampler zone editor (one more zone)                                 |
+|             | sampler zone editor (one more zone), session cell (an audio cell)   |
 | preset      | channel (replaces its instrument), effect slot                      |
-| pattern     | playlist                                                            |
+| pattern     | playlist, session cell                                              |
 | effect type | mixer slot                                                          |
+
+A playlist item dragged out of the playlist travels as its pattern or sample, with its
+length; so does a session cell. That is all the playlist <-> session drag is (P11-9).
 
 Every drop is one command - or one group, which is one undo step - through the session.
 :func:`perform` returns the name of what it did, which is what ``browser_drag_creates_
@@ -16,10 +19,13 @@ command`` asserts for every payload x target pair.
 
 from __future__ import annotations
 
+import copy
 import json
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Any
+
+import numpy as np
 
 if TYPE_CHECKING:
     from adx.engine_bridge import Project
@@ -34,9 +40,10 @@ MIME = "application/x-adx-payload"
 
 @dataclass(frozen=True, slots=True)
 class SampleFile:
-    """An audio file."""
+    """An audio file; ``length`` in ticks when it comes from a placement or a cell."""
 
     path: str
+    length: int = 0
 
 
 @dataclass(frozen=True, slots=True)
@@ -49,9 +56,10 @@ class Preset:
 
 @dataclass(frozen=True, slots=True)
 class PatternRef:
-    """A pattern of the open project."""
+    """A pattern of the open project; ``length`` as for SampleFile."""
 
     pattern: int
+    length: int = 0
 
 
 @dataclass(frozen=True, slots=True)
@@ -117,7 +125,15 @@ class SlotTarget:
     slot: int
 
 
-Target = PlaylistTarget | RackTarget | ChannelTarget | ZoneTarget | SlotTarget
+@dataclass(frozen=True, slots=True)
+class SessionTarget:
+    """A cell of the session grid."""
+
+    track: int
+    row: int
+
+
+Target = PlaylistTarget | RackTarget | ChannelTarget | ZoneTarget | SlotTarget | SessionTarget
 
 
 def encode(payload: Payload) -> QMimeData:
@@ -156,13 +172,13 @@ def decode(data: QMimeData) -> Payload | None:
 def accepts(payload: Payload, target: Target) -> bool:
     """Whether ``target`` takes ``payload`` (the table above)."""
     if isinstance(payload, SampleFile):
-        return isinstance(target, PlaylistTarget | RackTarget | ZoneTarget)
+        return isinstance(target, PlaylistTarget | RackTarget | ZoneTarget | SessionTarget)
     if isinstance(payload, Preset):
         if payload.kind == "effect":
             return isinstance(target, SlotTarget)
         return isinstance(target, ChannelTarget | RackTarget)
     if isinstance(payload, PatternRef):
-        return isinstance(target, PlaylistTarget)
+        return isinstance(target, PlaylistTarget | SessionTarget)
     if isinstance(payload, RackFile):
         return isinstance(target, RackTarget | ChannelTarget)
     return isinstance(target, SlotTarget)
@@ -174,9 +190,26 @@ def perform(session: Session, payload: Payload, target: Target) -> str:
     if not accepts(payload, target):
         return ""
     project = session.require()
+    if isinstance(target, SessionTarget):
+        assert isinstance(payload, SampleFile | PatternRef)
+        cell: dict[str, Any]
+        if isinstance(payload, SampleFile):
+            cell = {"audio": payload.path}
+        else:
+            names = {int(p["id"]): str(p["name"]) for p in project.patterns_info()}
+            cell = {"pattern": names[payload.pattern]}
+        if payload.length > 0:
+            cell["length"] = payload.length
+        set_session_cell(session, target.track, target.row, cell)
+        return "set_session"
     if isinstance(payload, SampleFile):
         if isinstance(target, PlaylistTarget):
-            session.call(project.add_audio_item, target.track, payload.path, target.tick)
+            if payload.length > 0:
+                with session.group("Add audio"):
+                    session.call(project.add_audio_item, target.track, payload.path, target.tick)
+                    _set_last_item_length(session, target.track, payload.length)
+            else:
+                session.call(project.add_audio_item, target.track, payload.path, target.tick)
             return "add_audio_item"
         if isinstance(target, ZoneTarget):
             session.call(project.add_zone, target.channel, payload.path)
@@ -202,7 +235,9 @@ def perform(session: Session, payload: Payload, target: Target) -> str:
         return "apply_preset"
     if isinstance(payload, PatternRef):
         assert isinstance(target, PlaylistTarget)
-        session.build_and_execute("AddPatternItem", target.track, payload.pattern, target.tick, 0)
+        session.build_and_execute(
+            "AddPatternItem", target.track, payload.pattern, target.tick, payload.length
+        )
         return "AddPatternItem"
     if isinstance(payload, RackFile):
         # A rack is new channels wherever it is dropped: it never replaces one.
@@ -216,6 +251,47 @@ def perform(session: Session, payload: Payload, target: Target) -> str:
         return "set_slot_effect"
     session.build_and_execute("AddSlot", target.insert, payload.name)
     return "AddSlot"
+
+
+def set_session_cell(session: Session, track: int, row: int, cell: dict[str, Any] | None) -> None:
+    """Put a clip (or nothing) in a session cell, as one undoable edit."""
+    project = session.require()
+    info = copy.deepcopy(dict(project.session_info()))
+    slots = info["tracks"][track]["slots"]
+    while len(slots) <= row:
+        slots.append(None)
+    slots[row] = cell
+    session.call(project.set_session, info)
+
+
+def payload_of_cell(cell: dict[str, Any], project: Project) -> Payload:
+    """A session cell as what dragging it carries."""
+    length = int(cell.get("length", 0))
+    if "audio" in cell:
+        return SampleFile(str(cell["audio"]), length)
+    ids = {str(p["name"]): int(p["id"]) for p in project.patterns_info()}
+    return PatternRef(ids[str(cell["pattern"])], length)
+
+
+def payload_of_item(row: np.void, project: Project) -> Payload | None:
+    """A playlist placement (a playlist_items row) as what dragging it carries: its
+    pattern or its sample, at its length. None for an automation clip."""
+    kind, ref, length = int(row["kind"]), int(row["ref"]), int(row["length"])
+    if kind == 0:
+        return PatternRef(ref, length)
+    if kind == 1:
+        paths = {int(i): str(path) for i, path, _full in project.samples()}
+        return SampleFile(paths[ref], length) if ref in paths else None
+    return None
+
+
+def _set_last_item_length(session: Session, track: int, length: int) -> None:
+    """The placement just added to ``track`` (the highest id) at ``length`` ticks."""
+    items = session.require().playlist_items()
+    rows = items[items["track"] == track]
+    if len(rows):
+        last = rows[rows["item"].argmax()]
+        session.build_and_execute("SetPlaylistItem", track, int(last["item"]), {"length": length})
 
 
 def _channel_name(session: Session, source: str) -> str:

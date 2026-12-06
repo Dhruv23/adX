@@ -2,7 +2,9 @@
 each cell. Click a cell to launch it (an empty one stops its track), a track's square
 to stop it, a scene's arrow to fire the row. Right-click a cell to put a pattern in it,
 clear it or set how it launches; the toolbar adds tracks and scenes and sets the global
-quantize.
+quantize. A pattern, a sample or a playlist item dropped on a cell fills it (an audio cell
+plays its file through the track's channel); Alt-drag a cell to the playlist to place it
+there (P11-9).
 
 The grid is the same geometry pipeline as every other hot surface: SessionGeometry
 builds every cell, the playing cells' progress rings and the queued cells' marks from
@@ -16,12 +18,13 @@ text as [SESSION].
 
 from __future__ import annotations
 
-import copy
 from functools import partial
+from pathlib import Path
 from typing import Any
 
 import numpy as np
-from PySide6.QtCore import QPoint, Qt, QTimer
+from PySide6.QtCore import QEvent, QMimeData, QObject, QPoint, Qt, QTimer
+from PySide6.QtGui import QDrag, QDragMoveEvent, QDropEvent
 from PySide6.QtWidgets import (
     QComboBox,
     QGridLayout,
@@ -34,6 +37,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
+from adx import dnd
 from adx.engine_bridge import SessionGeometry
 from adx.panels.base import DockPanel
 from adx.panels.geometry_view import LEFT, RIGHT, WORLD_TRIANGLES, GeometryView, Pointer
@@ -44,6 +48,15 @@ FOLLOWS = ("none", "stop", "next", "previous", "first", "random", "repeat")
 #: A cell's size in pixels.
 CELL_W = 96
 CELL_H = 28
+#: How far an Alt-press moves before it becomes a drag, in pixels.
+DRAG_START = 6
+
+
+def cell_label(cell: dict[str, Any]) -> str:
+    """What a cell shows: its pattern's name, or its file's."""
+    if "audio" in cell:
+        return Path(str(cell["audio"])).stem
+    return str(cell["pattern"])
 
 
 class SessionGrid:
@@ -59,6 +72,12 @@ class SessionGrid:
         self.filled = np.zeros(0, dtype=np.uint8)
         self.builds = 0
         self.last: tuple[int, int] = (0, 0)
+        #: An Alt-pressed cell: what a drag from it carries, and where the press was.
+        self.drag_from: tuple[int, int] | None = None
+        self.pressed_at: tuple[float, float] = (0.0, 0.0)
+        self.view.setAcceptDrops(True)
+        self.view.installEventFilter(panel)
+        self.view.drag_mime = self.drag_mime  # type: ignore[attr-defined]
 
     def layout(self, tracks: int, rows: int, cells: dict[tuple[int, int], Any]) -> None:
         self.tracks, self.rows = tracks, rows
@@ -67,7 +86,7 @@ class SessionGrid:
         for (t, r), cell in cells.items():
             if cell is not None:
                 self.filled[t * rows + r] = 1
-                labels.append([t * CELL_W + 6, r * CELL_H + 6, CELL_W - 30, str(cell["pattern"])])
+                labels.append([t * CELL_W + 6, r * CELL_H + 6, CELL_W - 30, cell_label(cell)])
         self.view.setFixedSize(max(tracks * CELL_W, 1), max(rows * CELL_H, 1))
         self.view.set_view(0.0, 0.0, float(CELL_W), float(CELL_H))
         self.view.set_labels(labels)
@@ -94,9 +113,24 @@ class SessionGrid:
 
     # --- input ----------------------------------------------------------------------
 
+    def drag_mime(self) -> QMimeData | None:
+        """The Alt-pressed cell as drag data (the driver's drag-source hook too)."""
+        if self.drag_from is None:
+            return None
+        cell = self.panel.cells.get(self.drag_from)
+        project = self.panel.session.project
+        if cell is None or project is None:
+            return None
+        return dnd.encode(dnd.payload_of_cell(cell, project))
+
     def on_press(self, pointer: Pointer) -> None:
         cell = self.cell_at(pointer.x, pointer.y)
         if cell is None:
+            return
+        if pointer.button == LEFT and pointer.alt:
+            # Alt: the cell is picked up, not launched; moving drags it out.
+            self.drag_from = cell if self.panel.cells.get(cell) is not None else None
+            self.pressed_at = (pointer.x, pointer.y)
             return
         if pointer.button == LEFT:
             self.panel.launch(*cell)
@@ -105,7 +139,16 @@ class SessionGrid:
             self.panel.cell_menu(cell[0], cell[1], at)
 
     def on_move(self, pointer: Pointer) -> None:
-        pass
+        if self.drag_from is None:
+            return
+        x0, y0 = self.pressed_at
+        if abs(pointer.x - x0) + abs(pointer.y - y0) < DRAG_START:
+            return
+        mime = self.drag_mime()
+        if mime is not None:
+            drag = QDrag(self.view)
+            drag.setMimeData(mime)
+            drag.exec(Qt.DropAction.CopyAction)
 
     def on_release(self, pointer: Pointer) -> None:
         pass
@@ -234,16 +277,44 @@ class SessionPanel(DockPanel):
 
     def set_cell(self, track: int, row: int, cell: dict[str, Any] | None) -> None:
         """Put a clip (or nothing) in a cell, as one undoable edit."""
-        info = copy.deepcopy(self.info())
-        slots = info["tracks"][track]["slots"]
-        while len(slots) <= row:
-            slots.append(None)
-        slots[row] = cell
-        self._apply(info)
+        if self.session.project is not None:
+            dnd.set_session_cell(self.session, track, row, cell)
+
+    def eventFilter(self, watched: QObject, event: QEvent) -> bool:  # noqa: N802 - Qt's name
+        """Drops on the grid: a pattern, a sample or a playlist item fills a cell."""
+        if watched is self.grid.view and event.type() in (
+            QEvent.Type.DragEnter,
+            QEvent.Type.DragMove,
+        ):
+            assert isinstance(event, QDragMoveEvent)
+            payload = dnd.decode(event.mimeData())
+            position = event.position()
+            cell = self.grid.cell_at(position.x(), position.y())
+            if (
+                payload is not None
+                and cell is not None
+                and dnd.accepts(payload, dnd.SessionTarget(*cell))
+            ):
+                event.acceptProposedAction()
+                return True
+        if watched is self.grid.view and event.type() == QEvent.Type.Drop:
+            assert isinstance(event, QDropEvent)
+            payload = dnd.decode(event.mimeData())
+            position = event.position()
+            cell = self.grid.cell_at(position.x(), position.y())
+            if (
+                payload is not None
+                and cell is not None
+                and self.session.project is not None
+                and dnd.perform(self.session, payload, dnd.SessionTarget(*cell))
+            ):
+                event.acceptProposedAction()
+                return True
+        return super().eventFilter(watched, event)
 
     def set_scene_tempo(self, row: int, bpm: float | None) -> None:
         """A scene's tempo, taken over when it fires; None keeps the tempo."""
-        info = copy.deepcopy(self.info())
+        info = dict(self.info())
         info["scenes"][row]["tempo"] = bpm
         self._apply(info)
 
@@ -259,7 +330,7 @@ class SessionPanel(DockPanel):
 
     def cell_text(self, track: int, row: int) -> str:
         cell = self.cells.get((track, row))
-        return str(cell["pattern"]) if cell else ""
+        return cell_label(cell) if cell else ""
 
     def rebuild(self) -> None:
         """Re-lay the grid from the model."""

@@ -5,10 +5,14 @@
 #include <catch2/catch_test_macros.hpp>
 
 #include <cmath>
+#include <filesystem>
 #include <cstdint>
 #include <string>
 #include <vector>
 
+#include "engine/format/adx/Writer.h"
+#include "engine/format/audio/SamplePool.h"
+#include "engine/render/OfflineRender.h"
 #include "engine/session/ClipState.h"
 #include "tests/cpp/render/RenderFixtures.h"
 
@@ -253,4 +257,47 @@ TEST_CASE("follow_into_empty_and_stop_beats_follow", "[session][engine]") {
         CHECK(set.state(0, 0) == ClipState::Stopped);
         CHECK(set.state(0, 1) == ClipState::Stopped); // B never followed
     }
+}
+
+namespace {
+
+/// A set whose Lead track holds one audio cell (P11-9): a quarter second of a
+/// constant 0.5 in a WAV, looped at `length`.
+std::string audioSetText(const std::string& quantize, const std::string& length) {
+    const std::filesystem::path dir = std::filesystem::temp_directory_path() / "adx_session_audio";
+    std::filesystem::create_directories(dir);
+    const std::filesystem::path wav = dir / "cell.wav";
+    const std::vector<float> samples(12000, 0.5F);
+    REQUIRE(adx::render::writeWavFloat32(wav.string(), samples, 1, 48000));
+    return "[PROJECT]\nADX_VERSION=2\n\n[TEMPO]\n0:0:0 120\n"
+           "\n[CHANNEL Lead]\nINSTRUMENT=testtone\nOUTPUT=insert.1\n"
+           "\n[PLAYLIST]\nTRACK 1 name=\"Lead\"\n"
+           "\n[MIXER]\nINSERT 1 name=\"Master\"\n"
+           "\n[SESSION]\nQUANTIZE=" +
+           quantize + "\nSCENE \"One\"\nTRACK Lead linked=1\n  1 AUDIO \"" +
+           wav.generic_string() + "\" length=" + length + "\n";
+}
+
+} // namespace
+
+TEST_CASE("audio_cell_launches_quantized", "[session][engine]") {
+    // An audio cell launches on its quantize boundary like a pattern cell, on the exact
+    // sample, plays its file through the channel and loops at its length.
+    Set set{audioSetText("bar", "0:2:0")};
+    adx::format::SamplePool::global().waitAll();
+    set.rig.engine->play();
+    set.render(kBlock * 37);
+    set.rig.engine->launchClip(0, 0);
+    set.render(48000ULL * 4);
+    const std::vector<std::size_t> found = onsets(set.out);
+    REQUIRE(found.size() >= 2);
+    // The next bar at 120 bpm is 2 s; the two-beat loop restarts the file every 1 s.
+    CHECK(found[0] == 96000);
+    CHECK(found[1] == 96000 + 48000);
+    CHECK(set.out[(96000 + 100) * 2] != 0.0F);
+    CHECK(set.out[(96000 + 13000) * 2] == 0.0F); // the file ended; the loop has not
+    CHECK(set.state(0, 0) == ClipState::Playing);
+    // The cell round-trips through the text.
+    const std::string written = adx::format::write(set.loaded->project);
+    CHECK(written.find("1 AUDIO \"") != std::string::npos);
 }

@@ -725,6 +725,44 @@ void SnapshotBuilder::compileSession(const Project& project, core::Ticks miniCyc
                 continue;
             }
             const ClipSlot& slot = *track.slots[row];
+            const session::LaunchQuantize cellQuantize =
+                slot.quantize == session::LaunchQuantize::Global ? model.quantize : slot.quantize;
+            if (slot.sample.valid()) {
+                // An audio cell (P11-9): the sample through the track's channel, looped at
+                // its length - the slot's, or the file's at the tempo at tick 0.
+                const SampleRef* sample = project.resources.find(slot.sample);
+                if (sample == nullptr || channel == nullptr) {
+                    continue;
+                }
+                const std::shared_ptr<const format::SampleEntry> entry =
+                    storage.pool.request(storage.pool.resolve(project.resources, sample->path));
+                std::int64_t length = slot.length.value;
+                if (length <= 0 && entry->handle().ready()) {
+                    const format::SampleView& view = entry->handle().view();
+                    const auto samples = static_cast<std::int64_t>(std::llround(
+                        static_cast<double>(view.frames) * storage.sampleRate /
+                        std::max<double>(1.0, static_cast<double>(view.sampleRate))));
+                    length = project.tempo.toTicks(core::Samples{samples}, storage.sampleRate).value;
+                }
+                if (length <= 0) {
+                    length = sessionBar(project);
+                }
+                storage.sessionClips.push_back(SessionClip{
+                    .track = static_cast<std::uint32_t>(t),
+                    .row = static_cast<std::uint32_t>(row),
+                    .channel = channel->id.value,
+                    .events = EventTrack{},
+                    .length = std::max<std::int64_t>(length, 1),
+                    .loop = slot.loop,
+                    .legato = slot.legato,
+                    .quantize = static_cast<std::uint8_t>(cellQuantize),
+                    .follow = static_cast<std::uint8_t>(slot.follow),
+                    .followRepeats = slot.followRepeats,
+                    .gain = slot.gain,
+                    .audio = &entry->handle()});
+                storage.keepAlive.push_back(entry);
+                continue;
+            }
             const Pattern* pattern = project.find(slot.pattern);
             if (pattern == nullptr || channel == nullptr) {
                 continue;
@@ -954,7 +992,10 @@ SnapshotBuildResult SnapshotBuilder::build(const Project& project, std::uint64_t
                        .sceneTempo = storage->sceneTempo,
                        .trackStopOnEmpty = storage->trackStopOnEmpty,
                        .sessionChannels = storage->sessionChannels,
-                       .keepAlive = storage->keepAlive};
+                       .keepAlive = storage->keepAlive,
+                       .pool = m_nodes.samplePool() != nullptr ? *m_nodes.samplePool()
+                                                              : format::SamplePool::global(),
+                       .sampleRate = m_sampleRate};
         compileSession(project, mini::cycleLength(project.tempo), out);
     }
     snapshot.midiRoutes = storage->midiRoutes;

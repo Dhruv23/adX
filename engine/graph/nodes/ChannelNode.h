@@ -192,6 +192,8 @@ private:
     void renderSegment(std::span<float> left, std::span<float> right, std::span<float> scratchLeft,
                        std::span<float> scratchRight, std::span<float> cents,
                        const ProcessContext& context, VoiceRender& render) noexcept;
+    /// Adds the channel's launched audio cells (P11-9), before its volume and pan.
+    static void mixLaneAudio(const ProcessContext& context) noexcept;
     static void applyChannelStrip(const ProcessContext& context) noexcept;
     void ringOutOld(ProcessContext& context) noexcept;
     /// One block of this node's own: events, voices, strip. process() is this plus the

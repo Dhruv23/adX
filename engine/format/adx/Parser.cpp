@@ -552,6 +552,7 @@ void V2Parser::parseMarkers(Section& section) {
 //   SCENE "Drop"
 //   TRACK "Lead" linked=2 stop_on_empty=yes
 //     1 "A" length=4:0:0 loop=yes quantize=global follow=next repeats=2 legato=no gain=1
+//     2 AUDIO "loops/break.wav" length=2:0:0
 //
 // Scenes are rows in the order written; a track names its channel; each cell line is a
 // scene row (from 1) and a pattern (phase_11.md §4.1).
@@ -651,15 +652,29 @@ void V2Parser::parseSessionTrack(const BlockNode& node, const std::vector<Token>
                        "a session cell is '<scene row> <pattern> [key=value...]'");
             continue;
         }
-        const project::Pattern* pattern = m_project.findPatternByName(cell[1].text);
-        if (pattern == nullptr) {
-            m_diag.add(code::kUnknownPatternRef, cell[1].span,
-                       "no pattern named '" + cell[1].text + "'");
-            continue;
-        }
         project::ClipSlot slot;
-        slot.pattern = pattern->id;
-        for (std::size_t i = 2; i < cell.size(); ++i) {
+        std::size_t first = 2;
+        if (cell[1].text == "AUDIO" && !cell[1].isKeyValue()) {
+            if (cell.size() < 3 || cell[2].isKeyValue()) {
+                m_diag.add(code::kWrongFieldCount, line.contentSpan(),
+                           "an audio cell is '<scene row> AUDIO <path> [key=value...]'");
+                continue;
+            }
+            auto sample = std::make_unique<project::AddSample>(cell[2].text);
+            const project::AddSample* raw = sample.get();
+            execute(std::move(sample));
+            slot.sample = raw->created();
+            first = 3;
+        } else {
+            const project::Pattern* pattern = m_project.findPatternByName(cell[1].text);
+            if (pattern == nullptr) {
+                m_diag.add(code::kUnknownPatternRef, cell[1].span,
+                           "no pattern named '" + cell[1].text + "'");
+                continue;
+            }
+            slot.pattern = pattern->id;
+        }
+        for (std::size_t i = first; i < cell.size(); ++i) {
             const Token& token = cell[i];
             if (token.text == "length") {
                 static_cast<void>(parsePosition(token.value, m_project.tempo, token.valueSpan,

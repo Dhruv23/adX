@@ -82,6 +82,8 @@ struct SessionLane {
     std::uint32_t stopAt{kNoStop};
     /// The clip's gain times its pad's: scales the lane's note velocities.
     float gain{1.0F};
+    /// An audio cell's sample, mixed into the channel at the lane's position (P11-9).
+    const format::SampleHandle* audio{nullptr};
 };
 
 /// A contiguous run of a track's events that fall in one sub-block.
@@ -223,6 +225,12 @@ private:
                               std::uint32_t first) noexcept;
     /// One lane's events for the piece, its release, wrap and stop among them, from
     /// index `written`; returns the index after the last.
+    /// The launched audio cells on `step`'s channel, for its ProcessContext (P11-9).
+    [[nodiscard]] std::span<const LaneAudio> laneAudioFor(const NodeStep& step,
+                                                          const project::Snapshot& snapshot,
+                                                          transport::TransportSet& transport,
+                                                          rt::BlockArena& arena,
+                                                          std::uint32_t frames) const noexcept;
     std::uint32_t fillLane(SchedulerStats& stats, transport::TransportSet& transport,
                            const SessionLane& lane, EventRange range, std::uint32_t frames,
                            std::span<BlockEvent> events, std::uint32_t written) const noexcept;

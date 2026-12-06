@@ -28,6 +28,7 @@
 #include <vector>
 
 #include "engine/clip/ClipEdit.h"
+#include "engine/format/audio/SamplePool.h"
 #include "engine/graph/CompiledGraph.h"
 #include "engine/graph/GraphBuilder.h"
 #include "engine/project/Note.h"
@@ -177,6 +178,9 @@ private:
         std::vector<std::uint8_t>& trackStopOnEmpty;
         std::vector<std::uint32_t>& sessionChannels;
         std::vector<std::shared_ptr<const void>>& keepAlive;
+        /// Where an audio cell's sample comes from.
+        format::SamplePool& pool;
+        std::uint32_t sampleRate;
     };
     /// The session's cells as the audio thread plays them (phase_11.md §4.4).
     static void compileSession(const Project& project, core::Ticks miniCycle, SessionOut& out);

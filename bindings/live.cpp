@@ -7,6 +7,7 @@
 #include <memory>
 #include <stdexcept>
 #include <string>
+#include <vector>
 
 #include <pybind11/pybind11.h>
 #include <pybind11/stl.h>
@@ -14,8 +15,11 @@
 #include "bindings/Bindings.h"
 #include "bindings/EngineHandle.h"
 #include "bindings/ProjectHandle.h"
+#include "engine/format/audio/AudioFileLoader.h"
+#include "engine/format/audio/SamplePool.h"
 #include "engine/project/Project.h"
 #include "engine/project/commands/CommandStack.h"
+#include "engine/project/commands/ProjectCommands.h"
 #include "engine/project/commands/SessionCommands.h"
 #include "engine/session/ClipState.h"
 
@@ -50,13 +54,19 @@ py::dict sessionInfo(const ProjectHandle& handle) {
         for (const std::optional<adx::project::ClipSlot>& slot : track.slots) {
             const adx::project::Pattern* pattern =
                 slot.has_value() ? project.find(slot.value().pattern) : nullptr;
-            if (!slot.has_value() || pattern == nullptr) {
+            const adx::project::SampleRef* sample =
+                slot.has_value() ? project.resources.find(slot.value().sample) : nullptr;
+            if (!slot.has_value() || (pattern == nullptr && sample == nullptr)) {
                 slots.append(py::none());
                 continue;
             }
             const adx::project::ClipSlot& cell = slot.value();
             py::dict c;
-            c["pattern"] = pattern->name;
+            if (sample != nullptr) {
+                c["audio"] = sample->path;
+            } else {
+                c["pattern"] = pattern->name;
+            }
             c["length"] = cell.length.value;
             c["loop"] = cell.loop;
             c["quantize"] = adx::session::toString(cell.quantize);
@@ -117,13 +127,25 @@ adx::project::SessionModel modelOf(const ProjectHandle& handle, const py::dict& 
                         continue;
                     }
                     const auto c = cell.cast<py::dict>();
-                    const auto patternName = c["pattern"].cast<std::string>();
-                    const adx::project::Pattern* pattern = project.findPatternByName(patternName);
-                    if (pattern == nullptr) {
-                        throw py::value_error("no pattern named '" + patternName + "'");
-                    }
                     adx::project::ClipSlot slot;
-                    slot.pattern = pattern->id;
+                    if (c.contains("audio")) {
+                        // set_session added the file to the resources before this.
+                        const auto path = c["audio"].cast<std::string>();
+                        const adx::project::SampleRef* sample =
+                            project.resources.findByPath(path);
+                        if (sample == nullptr) {
+                            throw py::value_error("no sample '" + path + "'");
+                        }
+                        slot.sample = sample->id;
+                    } else {
+                        const auto patternName = c["pattern"].cast<std::string>();
+                        const adx::project::Pattern* pattern =
+                            project.findPatternByName(patternName);
+                        if (pattern == nullptr) {
+                            throw py::value_error("no pattern named '" + patternName + "'");
+                        }
+                        slot.pattern = pattern->id;
+                    }
                     if (c.contains("length")) {
                         slot.length = adx::core::Ticks{c["length"].cast<std::int64_t>()};
                     }
@@ -180,14 +202,71 @@ void defineProjectLive(py::class_<ProjectHandle>& project) {
         // GIL: trivial - a grid of a few dozen cells
         .def("session_info", &sessionInfo,
              "The session: quantize, scenes [{name, tempo}], tracks [{channel, linked, "
-             "stop_on_empty, slots: [None | {pattern, length, loop, quantize, follow, repeats, "
-             "legato, gain}]}].")
+             "stop_on_empty, slots: [None | {pattern | audio, length, loop, quantize, follow, "
+             "repeats, legato, gain}]}]. An audio cell names its file's path.")
         // GIL: trivial - one command
         .def(
             "set_session",
             [](ProjectHandle& handle, const py::dict& info) {
-                handle.stack.execute(std::make_unique<project::SetSession>(modelOf(handle, info)),
-                                     handle.project);
+                // Audio cells' files join the resources in the same undo step.
+                std::vector<std::string> added;
+                if (info.contains("tracks")) {
+                    for (const py::handle item : info["tracks"].cast<py::list>()) {
+                        const auto t = item.cast<py::dict>();
+                        if (!t.contains("slots")) {
+                            continue;
+                        }
+                        for (const py::handle cell : t["slots"].cast<py::list>()) {
+                            if (cell.is_none() || !cell.cast<py::dict>().contains("audio")) {
+                                continue;
+                            }
+                            auto c = cell.cast<py::dict>();
+                            auto path = c["audio"].cast<std::string>();
+                            if (!c.contains("length") || c["length"].cast<std::int64_t>() <= 0) {
+                                // The file's own length at the tempo at tick 0: decoded once
+                                // here, so the cell's loop is right before the pool has it.
+                                format::SampleBuffer buffer;
+                                std::string error;
+                                if (format::decodeFile(format::SamplePool::global().resolve(
+                                                           handle.project.resources, path),
+                                                       buffer, error) &&
+                                    buffer.sampleRate > 0) {
+                                    constexpr std::uint32_t kRate = 48000;
+                                    const auto samples = static_cast<std::int64_t>(
+                                        static_cast<double>(buffer.frames) * kRate /
+                                        static_cast<double>(buffer.sampleRate));
+                                    c["length"] = handle.project.tempo
+                                                      .toTicks(core::Samples{samples}, kRate)
+                                                      .value;
+                                }
+                            }
+                            if (handle.project.resources.findByPath(path) == nullptr &&
+                                std::ranges::find(added, path) == added.end()) {
+                                added.push_back(std::move(path));
+                            }
+                        }
+                    }
+                }
+                if (added.empty()) {
+                    handle.stack.execute(
+                        std::make_unique<project::SetSession>(modelOf(handle, info)),
+                        handle.project);
+                    return;
+                }
+                handle.stack.beginGroup("Session");
+                for (std::string& path : added) {
+                    handle.stack.execute(std::make_unique<project::AddSample>(std::move(path)),
+                                         handle.project);
+                }
+                try {
+                    handle.stack.execute(
+                        std::make_unique<project::SetSession>(modelOf(handle, info)),
+                        handle.project);
+                } catch (...) {
+                    handle.stack.endGroup();
+                    throw;
+                }
+                handle.stack.endGroup();
             },
             py::arg("info"), "Replace the session (session_info's shape), one undo step.");
 }

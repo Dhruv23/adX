@@ -332,7 +332,8 @@ void SessionEngine::start(const project::Snapshot& snapshot, transport::Transpor
                                       .track = &clip.events,
                                       .cursor = &runtime.cursor,
                                       .stopAt = graph::SessionLane::kNoStop,
-                                      .gain = runtime.gain};
+                                      .gain = runtime.gain,
+                                      .audio = clip.audio};
     setState(clip.track, clip.row, ClipState::Playing);
     log(PerformanceEvent{.kind = PerformanceEvent::Kind::Pass,
                          .track = clip.track,

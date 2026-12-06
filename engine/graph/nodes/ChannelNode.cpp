@@ -240,12 +240,45 @@ void ChannelNode::renderSegment(std::span<float> left, std::span<float> right,
     }
 }
 
+void ChannelNode::mixLaneAudio(const ProcessContext& context) noexcept {
+    const std::span<float> left = context.outputs[0];
+    const std::span<float> right = context.outputs[1];
+    for (const LaneAudio& lane : context.laneAudio) {
+        if (lane.handle == nullptr || !lane.handle->ready()) {
+            continue;
+        }
+        const format::SampleView& view = lane.handle->view();
+        // The file at its own rate: source frames per output frame.
+        const double rate = static_cast<double>(view.sampleRate) /
+                            static_cast<double>(std::max<std::uint32_t>(context.sampleRate, 1));
+        const std::uint32_t frames = std::min(lane.cut, context.frames);
+        for (std::uint32_t f = 0; f < frames; ++f) {
+            std::int64_t at = lane.position + f;
+            if (lane.loopEnd > 0) {
+                at %= lane.loopEnd;
+            }
+            const double source = static_cast<double>(at) * rate;
+            const auto index = static_cast<std::int64_t>(source);
+            if (index < 0 || index + 1 >= static_cast<std::int64_t>(view.frames)) {
+                continue;
+            }
+            const auto i = static_cast<std::size_t>(index);
+            const auto fraction = static_cast<float>(source - static_cast<double>(index));
+            const float l = view.left[i] + ((view.left[i + 1] - view.left[i]) * fraction);
+            const float r = view.right[i] + ((view.right[i + 1] - view.right[i]) * fraction);
+            left[f] += l * lane.gain;
+            right[f] += r * lane.gain;
+        }
+    }
+}
+
 void ChannelNode::applyChannelStrip(const ProcessContext& context) noexcept {
     constexpr auto kVolume = static_cast<std::uint32_t>(ChannelParam::Volume);
     constexpr auto kPan = static_cast<std::uint32_t>(ChannelParam::Pan);
     constexpr auto kAudible = static_cast<std::uint32_t>(ChannelParam::Audible);
     const std::span<float> left = context.outputs[0];
     const std::span<float> right = context.outputs[1];
+    mixLaneAudio(context);
 
     if (!paramMoves(context, kVolume) && !paramMoves(context, kPan)) {
         applyGainPan(left, right, context.params[kVolume] * context.params[kAudible],

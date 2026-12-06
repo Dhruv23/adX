@@ -117,6 +117,8 @@ struct ProcessContext {
     /// An audio track's clips, sorted by start (AudioRegion.h). Empty for every other
     /// node.
     std::span<const AudioRegion> regions{};
+    /// A channel's launched audio cells (P11-9). Empty for every other node.
+    std::span<const LaneAudio> laneAudio{};
     /// The device input, interleaved `inputChannels` wide, for the one audio track being
     /// monitored through its insert (phase_8.md §3.1, software monitoring). Empty for
     /// every other node.

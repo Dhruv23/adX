@@ -12,8 +12,8 @@ from __future__ import annotations
 from pathlib import Path
 
 import numpy as np
-from PySide6.QtCore import QEvent, QObject, Qt, QTimer, Signal
-from PySide6.QtGui import QAction, QActionGroup, QDragMoveEvent, QDropEvent
+from PySide6.QtCore import QEvent, QMimeData, QObject, Qt, QTimer, Signal
+from PySide6.QtGui import QAction, QActionGroup, QDrag, QDragMoveEvent, QDropEvent
 from PySide6.QtWidgets import QHBoxLayout, QVBoxLayout, QWidget
 
 from adx import dnd, engine_bridge
@@ -119,6 +119,9 @@ class PlaylistPanel(DockPanel):
         self.canvas.setObjectName("playlist.canvas")
         self.canvas.setAcceptDrops(True)
         self.canvas.installEventFilter(self)
+        #: An Alt-pressed placement (P11-9): moving drags it out, to the session grid.
+        self._drag_item: tuple[int, float, float] | None = None
+        self.canvas.drag_mime = self.drag_mime  # type: ignore[attr-defined]
         middle.addWidget(self.canvas, 1)
         outer.addLayout(middle, 1)
         self.timeline = Timeline()
@@ -369,7 +372,21 @@ class PlaylistPanel(DockPanel):
             if item:
                 self.session.build_and_execute("RemovePlaylistItem", track, item)
             return
+        if pointer.alt:
+            # Alt: the placement is picked up to drag out of the playlist, not edited.
+            _track, item, _part = self.hit(pointer.x, pointer.y)
+            self._drag_item = (item, pointer.x, pointer.y) if item else None
+            return
+        self._drag_item = None
         self.tool.press(pointer)
+
+    def drag_mime(self) -> QMimeData | None:
+        """The Alt-pressed placement as drag data (the driver's drag-source hook too)."""
+        if self._drag_item is None or self.session.project is None:
+            return None
+        row = self.item_row(self._drag_item[0])
+        payload = dnd.payload_of_item(row, self.session.project) if row is not None else None
+        return dnd.encode(payload) if payload is not None else None
 
     def on_move(self, pointer: Pointer) -> None:
         if self._pan is not None:
@@ -377,6 +394,16 @@ class PlaylistPanel(DockPanel):
             self.view.tick_start = max(0.0, tick0 - (pointer.x - x0) / self.view.pixels_per_tick)
             self.view.row_start = max(0.0, row0 - (pointer.y - y0) / self.view.pixels_per_row)
             self.apply_view()
+            return
+        if self._drag_item is not None:
+            _item, x0, y0 = self._drag_item
+            if abs(pointer.x - x0) + abs(pointer.y - y0) >= 6:
+                mime = self.drag_mime()
+                self._drag_item = None
+                if mime is not None:
+                    drag = QDrag(self.canvas)
+                    drag.setMimeData(mime)
+                    drag.exec(Qt.DropAction.CopyAction)
             return
         self.tool.move(pointer)
 

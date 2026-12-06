@@ -446,6 +446,47 @@ EventView Scheduler::eventsFor(const NodeStep& step, project::Snapshot& snapshot
     return EventView{events.data(), written};
 }
 
+std::span<const LaneAudio> Scheduler::laneAudioFor(const NodeStep& step,
+                                                   const project::Snapshot& snapshot,
+                                                   transport::TransportSet& transport,
+                                                   rt::BlockArena& arena,
+                                                   std::uint32_t frames) const noexcept {
+    if (step.eventTrack >= snapshot.trackChannels.size()) {
+        return {};
+    }
+    const std::uint32_t channel = snapshot.trackChannels[step.eventTrack];
+    std::uint32_t count = 0;
+    for (const SessionLane& lane : m_lanes) {
+        count += lane.channel == channel && lane.audio != nullptr ? 1U : 0U;
+    }
+    if (count == 0) {
+        return {};
+    }
+    const std::span<LaneAudio> out = arena.allocate<LaneAudio>(count);
+    if (out.size() != count) {
+        return {};
+    }
+    std::uint32_t written = 0;
+    for (const SessionLane& lane : m_lanes) {
+        if (lane.channel != channel || lane.audio == nullptr) {
+            continue;
+        }
+        const transport::TimeSource& time = transport.get(transport::TimeSourceId{lane.source});
+        std::uint32_t cut = time.rolling() ? frames : 0;
+        if (lane.stopAt != SessionLane::kNoStop) {
+            cut = lane.stopAt < m_pieceStart ? 0 : std::min(lane.stopAt - m_pieceStart, cut);
+        }
+        const std::int64_t loopEnd =
+            time.loop().enabled ? time.samplesAt(time.loop().end) : std::int64_t{0};
+        out[written++] = LaneAudio{.handle = lane.audio,
+                                   .position = time.positionSamples(),
+                                   .loopEnd = loopEnd,
+                                   .gain = lane.gain,
+                                   .cut = cut};
+    }
+    return {out.data(), written};
+}
+
 std::uint32_t Scheduler::fillLane(SchedulerStats& stats, transport::TransportSet& transport,
                                   const SessionLane& lane, EventRange range, std::uint32_t frames,
                                   std::span<BlockEvent> events,
@@ -634,6 +675,7 @@ void Scheduler::runPiece(project::Snapshot& snapshot, transport::TransportSet& t
             contextFor(step, ports, snapshot, transport, arena, inputs, outputs, events, automation,
                        offset, frames, m_input, m_inputChannels);
         context.sounding = m_sounding.data();
+        context.laneAudio = laneAudioFor(step, snapshot, transport, arena, frames);
         if (profiling && stepIndex < NodeProfile::kSteps) {
             const auto began = std::chrono::steady_clock::now();
             step.node->process(context);
@@ -805,6 +847,7 @@ void Scheduler::runParallelStep(std::uint32_t stepIndex, std::uint32_t lane) noe
         contextFor(step, ports, snapshot, transport, arena, inputs, outputs, events, automation,
                    offset, frames, m_input, m_inputChannels);
     context.sounding = m_sounding.data();
+    context.laneAudio = laneAudioFor(step, snapshot, transport, arena, frames);
     step.node->process(context);
     if (float value = 0.0F;
         step.modulates < snapshot.params.size() && step.node->modulation(value)) {

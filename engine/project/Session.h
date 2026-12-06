@@ -5,8 +5,8 @@
 // diffed and scripted like everything else.
 //
 // One session track is one channel (the clip's notes play through it) and is linked to
-// one playlist track (where performance recording writes). Cells hold a pattern for
-// now; audio and mini-notation launchables are open work (STATE.md, Phase 11).
+// one playlist track (where performance recording writes). A cell holds a pattern, or
+// a sample that plays through the track's channel (an audio cell, P11-9).
 #pragma once
 
 #include <cstdint>
@@ -23,6 +23,8 @@ namespace adx::project {
 
 struct ClipSlot {
     core::PatternId pattern;
+    /// Set for an audio cell: the sample it plays, from its start, at unit speed.
+    core::SampleId sample;
     /// The loop length; zero means the pattern's own length.
     core::Ticks length;
     bool loop{true};
