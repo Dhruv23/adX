@@ -27,6 +27,14 @@ def always() -> bool:
     return True
 
 
+#: The actions a Mac puts in the application menu, by id.
+MENU_ROLES = {
+    "file.quit": QAction.MenuRole.QuitRole,
+    "file.preferences": QAction.MenuRole.PreferencesRole,
+    "help.about": QAction.MenuRole.AboutRole,
+}
+
+
 @dataclass(frozen=True, slots=True)
 class ActionSpec:
     """One operation, declared once."""
@@ -70,6 +78,9 @@ class ActionRegistry(QObject):
         action = QAction(spec.label, self)
         action.setObjectName(spec.id)
         action.setCheckable(spec.checkable)
+        # On a Mac these three move to the application menu (phase_20.md 4.6); elsewhere
+        # the role does nothing.
+        action.setMenuRole(MENU_ROLES.get(spec.id, QAction.MenuRole.NoRole))
         action.setToolTip(spec.tooltip or spec.label)
         action.setShortcutContext(
             Qt.ShortcutContext.WidgetWithChildrenShortcut

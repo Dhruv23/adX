@@ -3,6 +3,8 @@ next start), and the latency readout - the buffer plus the graph's own plugin de
 
 from __future__ import annotations
 
+import sys
+
 from PySide6.QtWidgets import QCheckBox, QComboBox, QFormLayout, QLabel, QWidget
 
 from adx.preferences import Preferences
@@ -54,7 +56,12 @@ class AudioPage(QWidget):
             "of the Windows mixer's tens. Other applications cannot play while adX runs, "
             "and there is no recording input. Use a buffer of 128 or less."
         )
-        form.addRow("Low latency", self.exclusive)
+        # WASAPI exclusive mode exists only on Windows (phase_20.md 4.3): no row elsewhere.
+        if sys.platform == "win32":
+            form.addRow("Low latency", self.exclusive)
+        else:
+            self.exclusive.setChecked(False)
+            self.exclusive.hide()
         buffer_ms = prefs.buffer_frames / prefs.sample_rate * 1000.0
         form.addRow(
             "Latency", QLabel(f"{buffer_ms:.1f} ms buffer + {latency_ms:.1f} ms plugin delay")

@@ -14,7 +14,8 @@ import sys
 import traceback
 from types import TracebackType
 
-from PySide6.QtCore import QSettings, QTimer
+from PySide6.QtCore import QEvent, QObject, QSettings, QTimer
+from PySide6.QtGui import QFileOpenEvent
 from PySide6.QtWidgets import QApplication, QMessageBox
 
 from adx import engine_bridge, frame_clock
@@ -95,6 +96,20 @@ def _install_excepthook() -> None:
     sys.excepthook = hook
 
 
+class FileOpenFilter(QObject):
+    """Opens a project Finder hands the app (double-click, Open With, drop on the Dock)."""
+
+    def __init__(self, window: MainWindow) -> None:
+        super().__init__(window)
+        self.window = window
+
+    def eventFilter(self, watched: QObject, event: QEvent) -> bool:  # noqa: N802 - Qt's name
+        if isinstance(event, QFileOpenEvent) and event.file():
+            self.window.open_project(event.file())
+            return True
+        return False
+
+
 def create(
     null_audio: bool = False, settings: QSettings | None = None
 ) -> tuple[QApplication, MainWindow]:
@@ -146,6 +161,8 @@ def run(
         window.open_project(project)
     else:
         window.new_project()
+    opener = FileOpenFilter(window)
+    app.installEventFilter(opener)
     place_on_screen(window)
     window.show()
     servers: list[control_server.ControlServer] = []

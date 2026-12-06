@@ -81,3 +81,25 @@ def test_shared_mode_uses_the_preferred_rate_and_buffer(fake_engine: type[_Engin
         {"null_backend": False, "sample_rate": 96000, "block_frames": 512, "input_channels": 0}
     ]
     assert note == "audio device open"
+
+
+def test_no_exclusive_row_off_windows(
+    qapp: object, tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """phase_20.md 4.3 (P21 A2): WASAPI exclusive mode is Windows only; a Mac shows no row."""
+    from PySide6.QtWidgets import QFormLayout
+
+    monkeypatch.setattr("sys.platform", "darwin")
+    prefs = Preferences.load(QSettings(str(tmp_path / "s.ini"), QSettings.Format.IniFormat))
+    page = AudioPage(prefs, 0.0)
+    form = page.layout()
+    assert isinstance(form, QFormLayout)
+    labels = [
+        form.itemAt(i, QFormLayout.ItemRole.LabelRole).widget().text()
+        for i in range(form.rowCount())
+        if form.itemAt(i, QFormLayout.ItemRole.LabelRole) is not None
+    ]
+    assert "Low latency" not in labels
+    page.apply()
+    assert not prefs.exclusive_audio
+    page.deleteLater()
