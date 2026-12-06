@@ -47,6 +47,10 @@ class DriverError(RuntimeError):
         self.response = response or {}
 
 
+#: Seconds a request waits for its reply on a socket.
+REPLY_TIMEOUT = 120.0
+
+
 class _Channel:
     """One connection: lines out, lines in, nothing else."""
 
@@ -66,6 +70,9 @@ class _Channel:
         else:
             self._socket = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
             self._socket.connect(address)
+            # A reply that never comes fails the request instead of hanging the test
+            # (the pipe on Windows has no timeout; its tests are guarded by conftest's).
+            self._socket.settimeout(REPLY_TIMEOUT)
 
     def send(self, message: dict[str, Any]) -> None:
         data = (json.dumps(message, separators=(",", ":")) + "\n").encode("utf-8")
@@ -275,7 +282,12 @@ class Driver:
             {"id": request_id, "op": op, **{k: v for k, v in fields.items() if v is not None}}
         )
         while True:
-            reply = self._early.pop(request_id, None) or self._channel.receive()
+            try:
+                reply = self._early.pop(request_id, None) or self._channel.receive()
+            except TimeoutError as error:
+                raise DriverError(
+                    f"{op}: no reply within {REPLY_TIMEOUT:.0f} s (the app is stuck)", "timeout"
+                ) from error
             if reply.get("id") != request_id:
                 self._early[int(reply.get("id", -1))] = reply
                 continue

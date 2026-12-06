@@ -5,8 +5,8 @@
 #include <catch2/catch_test_macros.hpp>
 
 #include <cmath>
-#include <filesystem>
 #include <cstdint>
+#include <filesystem>
 #include <string>
 #include <vector>
 
@@ -274,8 +274,8 @@ std::string audioSetText(const std::string& quantize, const std::string& length)
            "\n[PLAYLIST]\nTRACK 1 name=\"Lead\"\n"
            "\n[MIXER]\nINSERT 1 name=\"Master\"\n"
            "\n[SESSION]\nQUANTIZE=" +
-           quantize + "\nSCENE \"One\"\nTRACK Lead linked=1\n  1 AUDIO \"" +
-           wav.generic_string() + "\" length=" + length + "\n";
+           quantize + "\nSCENE \"One\"\nTRACK Lead linked=1\n  1 AUDIO \"" + wav.generic_string() +
+           "\" length=" + length + "\n";
 }
 
 } // namespace

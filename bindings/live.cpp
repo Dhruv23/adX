@@ -131,8 +131,7 @@ adx::project::SessionModel modelOf(const ProjectHandle& handle, const py::dict& 
                     if (c.contains("audio")) {
                         // set_session added the file to the resources before this.
                         const auto path = c["audio"].cast<std::string>();
-                        const adx::project::SampleRef* sample =
-                            project.resources.findByPath(path);
+                        const adx::project::SampleRef* sample = project.resources.findByPath(path);
                         if (sample == nullptr) {
                             throw py::value_error("no sample '" + path + "'");
                         }
@@ -235,9 +234,9 @@ void defineProjectLive(py::class_<ProjectHandle>& project) {
                                     const auto samples = static_cast<std::int64_t>(
                                         static_cast<double>(buffer.frames) * kRate /
                                         static_cast<double>(buffer.sampleRate));
-                                    c["length"] = handle.project.tempo
-                                                      .toTicks(core::Samples{samples}, kRate)
-                                                      .value;
+                                    c["length"] =
+                                        handle.project.tempo.toTicks(core::Samples{samples}, kRate)
+                                            .value;
                                 }
                             }
                             if (handle.project.resources.findByPath(path) == nullptr &&
