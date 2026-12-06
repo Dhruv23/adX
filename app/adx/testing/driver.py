@@ -268,10 +268,20 @@ class Driver:
                 force = True
         self._channel.close()
         deadline = time.monotonic() + timeout
-        while _alive(self.pid) and time.monotonic() < deadline:
+        while self._running() and time.monotonic() < deadline:
             time.sleep(0.1)
-        if _alive(self.pid):
+        if self._running():
             _kill(self.pid)
+            if self.process is not None:
+                with contextlib.suppress(subprocess.TimeoutExpired):
+                    self.process.wait(timeout=5)
+
+    def _running(self) -> bool:
+        # Our own child is asked through poll(), which also reaps it: on POSIX an exited
+        # child stays a zombie until then, and kill(pid, 0) still finds a zombie.
+        if self.process is not None and self.process.pid == self.pid:
+            return self.process.poll() is None
+        return _alive(self.pid)
 
     # --- requests ------------------------------------------------------------------------
 

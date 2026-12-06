@@ -294,8 +294,8 @@ TEST_CASE("audio_cell_launches_quantized", "[session][engine]") {
     // The next bar at 120 bpm is 2 s; the two-beat loop restarts the file every 1 s.
     CHECK(found[0] == 96000);
     CHECK(found[1] == 96000 + 48000);
-    CHECK(set.out[(96000 + 100) * 2] != 0.0F);
-    CHECK(set.out[(96000 + 13000) * 2] == 0.0F); // the file ended; the loop has not
+    CHECK(set.out[std::size_t{96000 + 100} * 2] != 0.0F);
+    CHECK(set.out[std::size_t{96000 + 13000} * 2] == 0.0F); // the file ended; the loop has not
     CHECK(set.state(0, 0) == ClipState::Playing);
     // The cell round-trips through the text.
     const std::string written = adx::format::write(set.loaded->project);
