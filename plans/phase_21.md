@@ -634,3 +634,48 @@ and after. Any other golden change is a bug.
 
 
 - 2026-12-05: Geonkick and Ample Bass P Lite installed by the owner; both now `installed` in the manifest. Geonkick passes the inventory. Ample Bass P Lite renders silence offline (peak 5e-9): it loads its .ascf library asynchronously after instantiation, so its sound check is off with that reason; state round-trip passes. TX16Wx and the Melda MFreeFXBundle still wait on the owner's download.
+
+### B–F and A, 2026-12-06 (overnight run)
+
+- **Dexed's state format (F1):** Dexed 1.1.0 keeps a voice as named parameters in its
+  XML state. A 0.9-style `dexedState` carrying the cartridge as SysEx loads without an
+  error and is ignored. `test_dx7_matches_dexed` writes the voice into Dexed's own default
+  state instead, and fixes the two size fields in front of the XML (the VST3 wrapper's
+  `AV3S` at offset 4 and JUCE's `VC2!` at offset 12).
+- **The measured mode, and what still differs (F1):** dx7 gains a `measured` parameter
+  carrying Dexed's corrections to msfa from a real DX7: envelope rates scaled to the
+  sample rate, the hold on a segment whose level does not move (77-entry static table,
+  checked against Dexed's binary), and the pitch-dependent detune curve. One feature at a
+  time on INIT VOICE (two operators, a hold, a coarse ratio, detune, the pitch LFO) it
+  matches Dexed within the plan's thresholds. The five full fixture voices still miss:
+  Dexed's FM core sums detuned operators differently from msfa. That test is `xfail`
+  against **P11.5-1, which stays open**.
+- **Centroid measure:** Dexed's output carries a broadband floor near -40 dB that a
+  magnitude-weighted spectral centroid reads as brightness. The comparison uses a
+  power-weighted centroid.
+- **No machine-readable firmware list (F2):** thefirmwarehub.com publishes no feed or
+  index. The catalog is `tools/fm1_firmware_manifest.json`, pinned by hand, four link
+  cards and no downloads; `tools/fetch_fm1_firmware_catalog.py` checks it and installs it
+  into the firmware cache. An entry becomes installable only with a URL and its SHA-256.
+- **fm1-emu not tried:** there is no pinned image to run, so the emulator check stays
+  with the FM-1 hardware tests after this phase.
+- **GPU perf tests with the monitors off:** when every physical monitor is off, Windows
+  stops presenting even on the virtual display, and the frame drivers hung. They now fail
+  fast with "display asleep". Rerun on the ASUS with the monitors on, or on the virtual
+  monitor (`ADX_SCREEN=VDD`) while they are on.
+- **Font lookup before the application exists:** Qt 6.11 aborts the process (0xC0000409)
+  when `QFontDatabase.families()` runs before a `QGuiApplication`. A stylesheet test that
+  ran first on a fresh xdist worker took the worker down. `pick_font` now skips the lookup
+  without an application and does not cache that answer.
+- **File-open on the Mac (A5):** Finder's `QFileOpenEvent` is handled in
+  `AdxApplication.event`, not an app-wide event filter: a Python filter sees every event
+  in the application and slowed the GUI tests badly.
+- **Driver shutdown on POSIX:** `close()` checked the app with `kill(pid, 0)`, which a
+  zombie passes, so each close on the Mac waited its full 30 s and the ten-launch
+  `test_dock_layout_deterministic` ran past the watchdog. The driver now polls its own
+  child, which also reaps it. Requests on a socket time out after 120 s.
+- **MIDI device names (A8):** a route or binding whose `device=` matches no open input now
+  listens to any input; the file keeps the name and the status bar says so on open. On a
+  Mac, a channel on `system:gm.dls` warns that it plays GeneralUser GS.
+- **Git Bash and native crashes:** a test process that crashes natively shows up in Git
+  Bash as exit 127 with an empty log. PowerShell shows the real code.
