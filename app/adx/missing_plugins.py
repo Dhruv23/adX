@@ -157,3 +157,27 @@ class MissingPluginsDialog(QDialog):
         self.status.setText("Installed and scanned. Reopen the project to load them.")
         self.fetch_button.setEnabled(False)
         return True
+
+
+def portability_warnings(
+    project: Project, inputs: list[str], platform: str = sys.platform
+) -> list[str]:
+    """What sounds or plays differently here than where the project was made
+    (phase_20.md 4.11 4 and 6). The project itself is left as written."""
+    found = []
+    if platform != "win32":
+        for channel in project.channels_info():
+            if channel.get("instrument") == "gm" and channel.get("voicebank", "") in (
+                "",
+                "system:gm.dls",
+            ):
+                found.append(
+                    f"Channel {channel['name']} uses Windows' GM bank; here it plays "
+                    "GeneralUser GS and will sound different"
+                )
+    named = [r.get("device", "") for r in project.midi_routes()]
+    named += [b.get("device", "") for b in project.midi_bindings()]
+    for device in dict.fromkeys(d for d in named if d):
+        if device not in inputs:
+            found.append(f"MIDI input {device!r} is not connected; listening to any input")
+    return found

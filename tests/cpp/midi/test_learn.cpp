@@ -191,3 +191,25 @@ TEST_CASE("midi_project_routes_play_their_channel", "[midi][router][render]") {
     CHECK(rms(heard, 2048, heard.size()) > 0.01); // Pad played it
     rig.engine->core().setMidiInput(0, nullptr);
 }
+
+TEST_CASE("midi_route_unknown_device_listens_to_any", "[midi][router][render]") {
+    // A project from another machine names a port this one does not have
+    // (phase_20.md 4.11 6): the route plays from any input, and the file keeps the name.
+    const auto loaded = tests::loadText(learnText("ROUTE Pad device=\"PC Keys\"\n"));
+    REQUIRE(loaded->project.midi.routes.size() == 1);
+    CHECK(format::write(loaded->project).find("device=\"PC Keys\"") != std::string::npos);
+
+    project::Project project = loaded->project;
+    project.patterns.front().noteClips.clear();
+    tests::OfflineRig const rig(256);
+    REQUIRE(rig.engine->setProject(project, 0).rebuilt);
+    MidiInput input(rig.engine->core().midiClock(), kRate, 256, 0);
+    rig.engine->core().setMidiInput(0, &input);
+    rig.engine->play();
+    static_cast<void>(rig.render(512));
+    REQUIRE(
+        input.push(MidiEvent{.timestampSamples = 1024, .status = 0x90, .data1 = 72, .data2 = 100}));
+    const std::vector<float> heard = rig.render(8192);
+    CHECK(rms(heard, 2048, heard.size()) > 0.01);
+    rig.engine->core().setMidiInput(0, nullptr);
+}

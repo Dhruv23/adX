@@ -78,10 +78,17 @@ struct SnapshotStorage {
     std::vector<std::uint32_t> sessionChannels;
 };
 
+/// A device= name that matches no open input listens to any input (phase_20.md 4.11 6):
+/// a project from another machine names that machine's ports. The file keeps the name.
+std::uint8_t routeDevice(const std::string& name) {
+    const std::uint8_t slot = midi::deviceSlot(name);
+    return slot == midi::kNoDevice ? midi::kAnyDevice : slot;
+}
+
 /// The project's [MIDI] section as the audio thread reads it.
 void compileMidi(const Project& project, SnapshotStorage& storage) {
     for (const MidiRouteSetting& route : project.midi.routes) {
-        storage.midiRoutes.push_back(midi::MidiRoute{.device = midi::deviceSlot(route.device),
+        storage.midiRoutes.push_back(midi::MidiRoute{.device = routeDevice(route.device),
                                                      .channels = route.channels,
                                                      .keyLow = route.keyLow,
                                                      .keyHigh = route.keyHigh,
@@ -96,7 +103,7 @@ void compileMidi(const Project& project, SnapshotStorage& storage) {
             continue; // kept in the file, inert until its target exists again
         }
         storage.midiBindings.push_back(
-            midi::CompiledBinding{.device = midi::deviceSlot(binding.device),
+            midi::CompiledBinding{.device = routeDevice(binding.device),
                                   .channel = binding.channel,
                                   .kind = binding.kind,
                                   .number = binding.number,

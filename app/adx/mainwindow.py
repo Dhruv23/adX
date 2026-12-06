@@ -385,6 +385,7 @@ class MainWindow(QMainWindow):
             )
         self._adopt(project, path)
         self.report_missing_plugins(project)
+        self.report_portability(project)
         return True
 
     def report_missing_plugins(self, project: Project) -> list[dict[str, str]]:
@@ -398,6 +399,19 @@ class MainWindow(QMainWindow):
             self.missing_dialog.show()
             self.status(f"{len(gone)} plugin(s) in this project are not installed")
         return gone
+
+    def report_portability(self, project: Project) -> list[str]:
+        """Warn about what plays differently on this machine (phase_20.md 4.11)."""
+        from adx import missing_plugins
+
+        try:
+            inputs = [] if self.engine.null_backend else self.engine.midi_inputs()
+        except RuntimeError:
+            inputs = []
+        warnings = missing_plugins.portability_warnings(project, inputs)
+        if warnings:
+            self.status("; ".join(warnings))
+        return warnings
 
     def save(self) -> bool:
         """Save in place (asking for a name the first time)."""
