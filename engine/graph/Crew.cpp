@@ -50,8 +50,9 @@ void Crew::configure(std::uint32_t lanes, std::span<float> scratch,
     m_arenas = arenas;
 }
 
-void Crew::run(Task task, void* user) noexcept {
-    if (m_lanes <= 1) {
+void Crew::run(Task task, void* user, std::uint32_t width) noexcept {
+    const std::uint32_t lanes = std::min(m_lanes, std::max(width, 1U));
+    if (lanes <= 1) {
         task(user, 0);
         return;
     }
@@ -61,12 +62,19 @@ void Crew::run(Task task, void* user) noexcept {
     m_task = task;
     m_user = user;
     m_csr = readControlWord();
+    m_width.store(lanes, std::memory_order_seq_cst);
     m_open.store(true, std::memory_order_seq_cst);
     m_generation.fetch_add(1, std::memory_order_seq_cst);
-    // A helper registers as a sleeper before its last look at the generation, so either
-    // it sees the new one or this sees it asleep (seq_cst on both sides).
-    if (m_sleepers.load(std::memory_order_seq_cst) > 0) {
-        m_generation.notify_all();
+    // A helper marks itself asleep before its last look at the generation, so either it
+    // sees the new one or this sees it asleep (seq_cst on both sides). Only the lanes the
+    // job can use are rung; the rest sleep on.
+    for (std::uint32_t lane = 1; lane < lanes; ++lane) {
+        Bell& bell = m_bells.at(lane);
+        if (bell.asleep.load(std::memory_order_seq_cst)) {
+            bell.rung.fetch_add(1, std::memory_order_seq_cst);
+            bell.rung.notify_one();
+            m_wakes.fetch_add(1, std::memory_order_relaxed);
+        }
     }
 
     task(user, 0);
@@ -81,7 +89,14 @@ void Crew::run(Task task, void* user) noexcept {
 
 std::uint64_t Crew::helpOnce(std::uint32_t lane, std::uint64_t seen,
                              const std::atomic<bool>& stopping) noexcept {
+    Bell& bell = m_bells.at(std::min(lane, kMaxLanes - 1));
+    // A job this lane is in: one newer than `seen` that is wide enough to use it.
+    const auto mine = [&](std::uint64_t now) {
+        return now != seen && lane < m_width.load(std::memory_order_seq_cst);
+    };
     std::uint64_t now = m_generation.load(std::memory_order_acquire);
+    // Spin only between pieces this lane works in: a lane a narrow job leaves out goes
+    // straight back to sleep instead of burning 50 us (P11-15).
     if (now == seen) {
         const auto until = std::chrono::steady_clock::now() + kSpin;
         std::uint32_t spins = 0;
@@ -93,21 +108,28 @@ std::uint64_t Crew::helpOnce(std::uint32_t lane, std::uint64_t seen,
             }
         }
     }
-    while (now == seen) {
+    while (!mine(now)) {
+        // A newer generation that is not for this lane - a job too narrow for it, or
+        // wakeAll's bump - is passed over.
+        seen = now;
         if (stopping.load(std::memory_order_acquire)) {
             return seen;
         }
-        m_sleepers.fetch_add(1, std::memory_order_seq_cst);
+        const std::uint32_t rung = bell.rung.load(std::memory_order_seq_cst);
+        bell.asleep.store(true, std::memory_order_seq_cst);
         now = m_generation.load(std::memory_order_seq_cst);
-        if (now == seen) {
-            m_generation.wait(seen, std::memory_order_seq_cst);
+        if (!mine(now) && !stopping.load(std::memory_order_seq_cst)) {
+            bell.rung.wait(rung, std::memory_order_seq_cst);
         }
-        m_sleepers.fetch_sub(1, std::memory_order_seq_cst);
+        bell.asleep.store(false, std::memory_order_seq_cst);
         now = m_generation.load(std::memory_order_acquire);
+        if (stopping.load(std::memory_order_acquire)) {
+            return now;
+        }
     }
 
     m_inFlight.fetch_add(1, std::memory_order_seq_cst);
-    if (m_open.load(std::memory_order_seq_cst)) {
+    if (m_open.load(std::memory_order_seq_cst) && lane < m_width.load(std::memory_order_seq_cst)) {
         m_joins.fetch_add(1, std::memory_order_relaxed);
         if (readControlWord() != m_csr) {
             writeControlWord(m_csr);
@@ -120,11 +142,14 @@ std::uint64_t Crew::helpOnce(std::uint32_t lane, std::uint64_t seen,
 }
 
 void Crew::wakeAll() noexcept {
-    // A new generation with the job closed: a sleeper wakes, finds nothing to join, and
-    // reads its stop flag. Bumping the value rather than only notifying means a helper
-    // that was about to sleep cannot miss it.
+    // A new generation with the job closed, and every bell rung: a sleeper wakes, finds
+    // nothing to join, and reads its stop flag. Ringing (bumping) rather than only
+    // notifying means a helper that was about to sleep cannot miss it.
     m_generation.fetch_add(1, std::memory_order_seq_cst);
-    m_generation.notify_all();
+    for (Bell& bell : m_bells) {
+        bell.rung.fetch_add(1, std::memory_order_seq_cst);
+        bell.rung.notify_all();
+    }
 }
 
 } // namespace adx::graph

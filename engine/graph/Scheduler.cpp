@@ -583,8 +583,9 @@ void Scheduler::runPiece(project::Snapshot& snapshot, transport::TransportSet& t
     const RenderGraph& graph = snapshot.graph;
     NodeProfile& profile = nodeProfile();
     const bool profiling = profile.enabled.load(std::memory_order_relaxed);
+    // A piece no wider than one lane runs inline: helpers could only wait on it.
     if (m_crew != nullptr && m_crew->lanes() > 1 && !profiling && graph.parallel.available() &&
-        graph.steps.size() >= kParallelMinSteps) {
+        graph.parallel.width > 1 && graph.steps.size() >= kParallelMinSteps) {
         runPieceParallel(snapshot, transport, arena, out, offset, frames, outChannels);
         return;
     }
@@ -837,7 +838,7 @@ void Scheduler::runPieceParallel(project::Snapshot& snapshot, transport::Transpo
 
     // Publishes everything above to the helpers (Crew::run stores with seq_cst after it),
     // and returns once every step has run and every helper is out.
-    m_crew->run(&Scheduler::parallelTask, this);
+    m_crew->run(&Scheduler::parallelTask, this, plan.width);
 
     for (std::uint32_t lane = 0; lane < m_crew->lanes(); ++lane) {
         drainStats(m_laneStats[lane], m_stats);

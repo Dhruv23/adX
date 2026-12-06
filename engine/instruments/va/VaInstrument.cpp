@@ -142,7 +142,9 @@ void VaInstrument::startVoice(graph::Voice& voice, const graph::BlockEvent& /*ev
     state.velocity = static_cast<float>(voice.velocity) / 127.0F;
     state.released = false;
 
-    const double seconds = static_cast<double>(pool().clock()) / static_cast<double>(sampleRate());
+    // The note's own sample, not its block's: a free LFO's phase must not depend on where
+    // the block boundaries fall (the export's latency preroll moves them).
+    const double seconds = static_cast<double>(voice.startedAt) / static_cast<double>(sampleRate());
     modStart(state.mod, voice, render, kVaMod, voiceSeed(voice), seconds);
     state.ampEnv.reset();
     state.filterEnv.reset();

@@ -76,9 +76,10 @@ public:
         return m_arenas[lane - 1];
     }
 
-    /// AUDIO THREAD. Runs `task` here as lane 0 and on every helper that joins, and
-    /// returns once lane 0's call has returned and no helper is still inside it.
-    void run(Task task, void* user) noexcept;
+    /// AUDIO THREAD. Runs `task` here as lane 0 and on the helpers below `width` that
+    /// join, and returns once lane 0's call has returned and no helper is still inside
+    /// it. Only those helpers are woken; `width` 1 runs inline (P11-15).
+    void run(Task task, void* user, std::uint32_t width = kMaxLanes) noexcept;
 
     // --- helper side (RenderWorkers' threads) --------------------------------------
 
@@ -98,6 +99,10 @@ public:
     [[nodiscard]] std::uint64_t helperJoins() const noexcept {
         return m_joins.load(std::memory_order_relaxed);
     }
+    /// Times a sleeping helper was woken for a job (not for wakeAll).
+    [[nodiscard]] std::uint64_t helperWakes() const noexcept {
+        return m_wakes.load(std::memory_order_relaxed);
+    }
 
 private:
     std::uint32_t m_lanes{1};
@@ -113,7 +118,16 @@ private:
     alignas(64) std::atomic<std::uint64_t> m_generation{0};
     alignas(64) std::atomic<bool> m_open{false};
     alignas(64) std::atomic<std::uint32_t> m_inFlight{0};
-    alignas(64) std::atomic<std::uint32_t> m_sleepers{0};
+    // The lanes this job may use, written before m_generation moves.
+    alignas(64) std::atomic<std::uint32_t> m_width{kMaxLanes};
+    // Per helper lane: asleep, and the word it sleeps on, so a job rings only the
+    // lanes it can use.
+    struct alignas(64) Bell {
+        std::atomic<bool> asleep{false};
+        std::atomic<std::uint32_t> rung{0};
+    };
+    std::array<Bell, kMaxLanes> m_bells{};
+    alignas(64) std::atomic<std::uint64_t> m_wakes{0};
     alignas(64) std::atomic<std::uint64_t> m_joins{0};
 };
 

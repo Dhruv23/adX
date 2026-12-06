@@ -113,7 +113,7 @@ void FmInstrument::startVoice(graph::Voice& voice, const graph::BlockEvent& /*ev
                               const graph::VoiceRender& render) noexcept {
     FmVoice& state = stateOf(voice);
     modStart(state.mod, voice, render, kFmMod, modVoiceSeed(voice),
-             static_cast<double>(pool().clock()) / static_cast<double>(sampleRate()));
+             static_cast<double>(voice.startedAt) / static_cast<double>(sampleRate()));
     const float velocity = static_cast<float>(voice.velocity) / 127.0F;
     for (std::uint32_t o = 0; o < kFmOperators; ++o) {
         state.phase[o] = 0.0F;

@@ -78,7 +78,7 @@ void FmxInstrument::startVoice(graph::Voice& voice, const graph::BlockEvent& /*e
     FmxVoice& state = stateOf(voice);
     const std::uint32_t seed = modVoiceSeed(voice);
     modStart(state.mod, voice, render, kFmxMod, seed,
-             static_cast<double>(pool().clock()) / static_cast<double>(sampleRate()));
+             static_cast<double>(voice.startedAt) / static_cast<double>(sampleRate()));
     const float velocity = static_cast<float>(voice.velocity) / 127.0F;
     for (std::uint32_t o = 0; o < kFmxOperators; ++o) {
         state.phase[o] = 0.0F;

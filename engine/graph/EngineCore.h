@@ -178,6 +178,12 @@ public:
     [[nodiscard]] bool takeMidi(midi::TakeEvent& out) noexcept {
         return m_take.tryPop(out);
     }
+    /// Main thread: how late, in samples, a live input is logged against what its player
+    /// heard - the output latency plus the one block an input is scheduled ahead by.
+    /// A take is moved back by it (P11.5-2); 0 for inputs pushed with exact times.
+    void setTakeCompensation(std::uint32_t samples) noexcept {
+        m_takeCompensation.store(samples, std::memory_order_release);
+    }
     /// Take messages lost to a full log. Any thread.
     [[nodiscard]] std::uint64_t takeLost() const noexcept {
         return m_takeLost.load(std::memory_order_acquire);
@@ -318,6 +324,7 @@ private:
     /// 32 KB, drained at UI rate: 2048 messages per 50 ms is far more than hands play.
     rt::SpscRing<midi::TakeEvent, 2048> m_take;
     std::atomic<std::uint64_t> m_takeLost{0};
+    std::atomic<std::uint32_t> m_takeCompensation{0};
     std::array<midi::BlockMidi, kMaxLiveEvents> m_blockRaw{};
     std::size_t m_blockRawCount{0};
 

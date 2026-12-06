@@ -1,7 +1,9 @@
 // adx-thread: main
 #include <algorithm>
 #include <chrono>
+#include <cmath>
 #include <exception>
+#include <limits>
 #include <span>
 
 #include <RtMidi.h>
@@ -122,6 +124,12 @@ bool MidiDevices::open(const std::string& name, std::string& error, bool sysex) 
     open->input = std::make_unique<MidiInput>(
         m_engine.core().midiClock(), m_engine.options().sampleRate, m_engine.options().blockFrames,
         static_cast<std::uint8_t>(slot));
+    // A take lands where its player heard it (P11.5-2): one block of input scheduling
+    // plus the device's output latency, as the clock sender also uses it.
+    m_engine.core().setTakeCompensation(static_cast<std::uint32_t>(
+        std::llround((m_engine.audio().info().outputLatencyMs * 1e-3 *
+                      static_cast<double>(m_engine.options().sampleRate)) +
+                     static_cast<double>(m_engine.options().blockFrames))));
     if (sysex) {
         open->sysex = std::make_unique<SysexQueue>();
         open->assembler = std::make_unique<SysexAssembler>(*open->sysex);
@@ -368,7 +376,9 @@ std::uint64_t MidiDevices::lostOut() const {
 
 void MidiDevices::sendLoop() {
     const double rate = m_engine.options().sampleRate;
+    constexpr std::int64_t kNoneDue = std::numeric_limits<std::int64_t>::max();
     while (!m_stop.load(std::memory_order_acquire)) {
+        std::int64_t soonest = kNoneDue;
         {
             const std::scoped_lock lock(m_outLock);
             std::uint64_t frame = 0;
@@ -392,6 +402,7 @@ void MidiDevices::sendLoop() {
                                 : now;
                     if (at > now) {
                         out->waiting[kept++] = due;
+                        soonest = std::min(soonest, at);
                         continue;
                     }
                     std::string ignored;
@@ -410,8 +421,17 @@ void MidiDevices::sendLoop() {
                 }
             }
         }
-        // A millisecond: MIDI clock at 300 bpm is a pulse every 8 ms.
-        std::this_thread::sleep_for(std::chrono::milliseconds(1));
+        // A message due within 1.5 ms is waited for by yielding, not sleeping: a 1 ms
+        // sleep is 1-2 ms on Windows, which made a clocked device's notes come back about
+        // a millisecond late and wander as much (P11.5-2). Otherwise a millisecond: MIDI
+        // clock at 300 bpm is a pulse every 8 ms.
+        if (soonest != kNoneDue && soonest - nowNanos() < 1'500'000) {
+            while (nowNanos() < soonest && !m_stop.load(std::memory_order_acquire)) {
+                std::this_thread::yield();
+            }
+        } else {
+            std::this_thread::sleep_for(std::chrono::milliseconds(1));
+        }
     }
 }
 

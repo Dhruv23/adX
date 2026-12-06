@@ -216,7 +216,7 @@ void AdditiveInstrument::startVoice(graph::Voice& voice, const graph::BlockEvent
                                     const graph::VoiceRender& render) noexcept {
     AdditiveVoice& state = stateOf(voice);
     modStart(state.mod, voice, render, kAdditiveMod, modVoiceSeed(voice),
-             static_cast<double>(pool().clock()) / static_cast<double>(sampleRate()));
+             static_cast<double>(voice.startedAt) / static_cast<double>(sampleRate()));
     state.modCutoff = 0.0F;
     state.modResonance = 0.0F;
     for (std::uint32_t k = 0; k < kAdditiveHarmonics; ++k) {

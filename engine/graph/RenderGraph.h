@@ -111,6 +111,9 @@ struct ParallelPlan {
     BufferPool buffers;
     /// The master's post-fader buffer in `buffers`.
     std::uint32_t outputBuffer{kNone};
+    /// The most steps that share a depth (longest path from a root): how many lanes
+    /// the piece can keep busy at once, so how many helpers are worth waking (P11-15).
+    std::uint32_t width{1};
     /// Per step, predecessors still running in the piece being run. Reset at the start
     /// of every piece; written only by whoever is running the graph.
     std::span<std::atomic<std::uint32_t>> pending;

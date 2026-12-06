@@ -169,6 +169,25 @@ TEST_CASE("slide_block_size_independent", "[graph][a0]") {
     CHECK_FALSE(hashOf(renderText(plain, 64, frames)) == hashOf(reference));
 }
 
+TEST_CASE("free_lfo_block_size_independent", "[graph][a0]") {
+    // A free-running LFO's phase at a note comes from the note's own sample, not from
+    // the block it lands in: a note off the block grid renders the same at any block
+    // size, as a live capture and the export (whose latency preroll moves every block
+    // boundary) must agree.
+    const std::string text =
+        "[PROJECT]\nADX_VERSION=2\n\n[TEMPO]\n0:0:0 120\n\n"
+        "[CHANNEL Pad]\nINSTRUMENT=va\nOUTPUT=insert.1\nPARAM lfo2.rate=3\n"
+        "PARAM lfo2.target=2\nPARAM lfo2.depth=0.5\n\n"
+        "[PATTERN P]\nLENGTH=2:0:0\nNOTES Pad\n"
+        "  A3 0:0:0 0:2:0 100\n"
+        "  E4 0:2:37 0:2:0 100\n"
+        "\n[PLAYLIST]\nTRACK 1\n  PATTERN P 0:0:0\n\n[MIXER]\nINSERT 1 name=\"Master\"\n";
+    const std::uint64_t frames = std::uint64_t{48000} * 3;
+    const std::vector<float> reference = renderText(text, 64, frames);
+    CHECK(hashOf(renderText(text, 40, frames)) == hashOf(reference));
+    CHECK(hashOf(renderText(text, 256, frames)) == hashOf(reference));
+}
+
 TEST_CASE("slide_seek_midway_matches_continuous", "[graph][a0]") {
     // A note whose slide is half done when a seek lands exactly on the next note. The
     // second note's slide, rendered after the seek, matches the continuous render

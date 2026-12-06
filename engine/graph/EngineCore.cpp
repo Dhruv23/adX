@@ -309,11 +309,14 @@ void EngineCore::logTake() noexcept {
         return;
     }
     const transport::TimeSource& arrangement = m_transport.arrangement();
+    // Where the player was in what they heard: the input is logged an output latency
+    // and a block after it (a device following adX's clock answers the clock it heard).
+    const auto heard = static_cast<double>(m_takeCompensation.load(std::memory_order_acquire));
     for (std::size_t i = 0; i < count; ++i) {
         const midi::BlockMidi& raw = m_blockRaw.at(i);
-        const auto at =
-            m_scheduler.blockStart() +
-            static_cast<std::int64_t>(static_cast<double>(raw.offset) * arrangement.rate());
+        const auto at = m_scheduler.blockStart() +
+                        static_cast<std::int64_t>((static_cast<double>(raw.offset) - heard) *
+                                                  arrangement.rate());
         const std::int64_t tick =
             arrangement.tempo().toTicks(core::Samples{at}, arrangement.sampleRate()).value;
         if (!m_take.tryPush(midi::TakeEvent{.tick = tick,

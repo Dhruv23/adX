@@ -271,7 +271,7 @@ void PhysicalInstrument::startVoice(graph::Voice& voice, const graph::BlockEvent
     state.released = false;
     state.decayScale = 1.0F;
     modStart(state.mod, voice, render, kPhysicalMod, voiceSeed(voice),
-             static_cast<double>(pool().clock()) / static_cast<double>(sampleRate()));
+             static_cast<double>(voice.startedAt) / static_cast<double>(sampleRate()));
     const float hz = dsp::midiToHz(static_cast<float>(voice.pitch));
     tune(state, render, 0, hz, dsp::neutralModFrame());
     setBody(state, static_cast<std::uint8_t>(choice(render, P::BodyType, kPhysicalBodies - 1)));

@@ -314,6 +314,18 @@ void CompiledGraph::buildParallel(const Graph& graph, const std::vector<std::siz
             m_roots.push_back(s);
         }
     }
+    // Every edge runs forward in step order, so one pass gives each step its depth.
+    std::vector<std::uint32_t> depth(stepCount, 0);
+    std::vector<std::uint32_t> atDepth(stepCount + 1, 0);
+    std::uint32_t width = stepCount == 0 ? 0 : 1;
+    for (std::uint32_t s = 0; s < stepCount; ++s) {
+        width = std::max(width, ++atDepth[depth[s]]);
+        for (const std::uint32_t t : after[s]) {
+            const auto next = static_cast<std::uint32_t>(
+                std::min<std::size_t>(std::size_t{depth[s]} + 1U, stepCount));
+            depth[t] = std::max(depth[t], next);
+        }
+    }
 
     m_parallelStorage.assign(static_cast<std::size_t>(bufferCount) * kFloatsPerBuffer, 0.0F);
     m_pending = std::vector<std::atomic<std::uint32_t>>(stepCount);
@@ -324,6 +336,7 @@ void CompiledGraph::buildParallel(const Graph& graph, const std::vector<std::siz
     plan.gathers = m_gathers;
     plan.successors = m_successors;
     plan.roots = m_roots;
+    plan.width = std::max(width, 1U);
     plan.buffers = BufferPool{m_parallelStorage, bufferCount};
     plan.pending = m_pending;
     plan.ready = m_ready;

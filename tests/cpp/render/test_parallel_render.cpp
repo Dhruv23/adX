@@ -11,11 +11,13 @@
 
 #include <array>
 #include <atomic>
+#include <chrono>
 #include <cstdint>
 #include <filesystem>
 #include <fstream>
 #include <iterator>
 #include <string>
+#include <thread>
 
 #include "engine/format/adx/Parser.h"
 #include "engine/graph/Crew.h"
@@ -130,6 +132,54 @@ TEST_CASE("crew_runs_every_job_to_completion", "[graph][parallel]") {
         REQUIRE(job.done.load(std::memory_order_relaxed) == job.items);
     }
     CHECK(crew->jobs() >= 5000);
+}
+
+TEST_CASE("crew_wakes_only_plan_width", "[graph][parallel]") {
+    // P11-15: a job two lanes wide wakes at most one helper, and no lane above its width
+    // ever joins it; a job one lane wide runs inline and wakes none. Jobs are spaced so
+    // the helpers are asleep (past their 50 us spin) when each one starts.
+    adx::render::RenderWorkers workers(7, false);
+    adx::graph::Crew* crew = workers.crew();
+    REQUIRE(crew != nullptr);
+    REQUIRE(crew->lanes() == 8);
+
+    struct Job {
+        std::atomic<std::uint32_t> highestLane{0};
+    };
+    Job job;
+    const auto task = [](void* user, std::uint32_t lane) noexcept {
+        Job& j = *static_cast<Job*>(user);
+        std::uint32_t seen = j.highestLane.load(std::memory_order_relaxed);
+        while (lane > seen && !j.highestLane.compare_exchange_weak(seen, lane)) {
+        }
+    };
+    const auto settle = [] { std::this_thread::sleep_for(std::chrono::milliseconds(2)); };
+
+    settle();
+    const std::uint64_t wakesBefore = crew->helperWakes();
+    const std::uint64_t joinsBefore = crew->helperJoins();
+    constexpr std::uint32_t kRounds = 200;
+    for (std::uint32_t round = 0; round < kRounds; ++round) {
+        crew->run(task, &job, 1);
+        settle();
+    }
+    CHECK(crew->helperWakes() == wakesBefore);
+    CHECK(crew->helperJoins() == joinsBefore);
+    CHECK(job.highestLane.load() == 0);
+
+    for (std::uint32_t round = 0; round < kRounds; ++round) {
+        crew->run(task, &job, 2);
+        settle();
+    }
+    CHECK(crew->helperWakes() - wakesBefore <= kRounds);
+    CHECK(job.highestLane.load() <= 1);
+
+    // The full width still reaches every lane that wakes in time.
+    for (std::uint32_t round = 0; round < kRounds; ++round) {
+        crew->run(task, &job, adx::graph::Crew::kMaxLanes);
+        settle();
+    }
+    CHECK(crew->helperWakes() - wakesBefore > kRounds);
 }
 
 TEST_CASE("crew_fpcr_propagates", "[graph][parallel]") {

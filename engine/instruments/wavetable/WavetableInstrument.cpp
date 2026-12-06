@@ -213,7 +213,7 @@ void WavetableInstrument::startVoice(graph::Voice& voice, const graph::BlockEven
     state.velocity = static_cast<float>(voice.velocity) / 127.0F;
     state.released = false;
     modStart(state.mod, voice, render, kWavetableMod, modVoiceSeed(voice),
-             static_cast<double>(pool().clock()) / static_cast<double>(sampleRate()));
+             static_cast<double>(voice.startedAt) / static_cast<double>(sampleRate()));
     state.env.reset();
     refresh(state, render, 0, dsp::neutralModFrame());
     state.env.trigger(state.shape, sampleRate());
