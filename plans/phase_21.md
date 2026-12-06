@@ -632,3 +632,5 @@ and after. Any other golden change is a bug.
   `-m` expression did not need changing; `free_plugins_manifest_valid` and the browser,
   fetch and missing-plugin tests need no plugins and run in CI's normal pytest pass.
 
+
+- 2026-12-05: Geonkick and Ample Bass P Lite installed by the owner; both now `installed` in the manifest. Geonkick passes the inventory. Ample Bass P Lite renders silence offline (peak 5e-9): it loads its .ascf library asynchronously after instantiation, so its sound check is off with that reason; state round-trip passes. TX16Wx and the Melda MFreeFXBundle still wait on the owner's download.

@@ -663,7 +663,7 @@
       ],
       "default_preset": "Soft Piano (the former LABS Soft Piano; closest to FL Keys' default grand)",
       "sound_check": "none: the init state has no preset loaded until signed in",
-      "swap": "Spitfire LABS was discontinued 2026-10-31; its presets moved here (\u00a79)"
+      "swap": "Spitfire LABS was discontinued 2026-10-31; its presets moved here (§9)"
     },
     {
       "source": "manual",
@@ -792,7 +792,7 @@
       "default_preset": "the init state (width 0: a pass-through, like Stereo Shaper's default)"
     },
     {
-      "source": "manual",
+      "source": "installed",
       "id": "geonkick",
       "name": "Geonkick",
       "kind": "instrument",
@@ -809,11 +809,11 @@
         "Drumaxx"
       ],
       "default_preset": "the default kick (a sine with a pitch sweep: Fruity Kick's default)",
-      "note": "no account: its Inno Setup 6.4 installer is newer than innoextract reads, so it runs once by hand",
-      "swap": "Punch BD is paid (Rob Papen) and Drumatic 3 is no longer hosted (\u00a79)"
+      "note": "installer run by hand by the owner 2026-12-05 (newer Inno Setup than innoextract 1.9 reads)",
+      "swap": "Punch BD is paid (Rob Papen) and Drumatic 3 is no longer hosted (§9)"
     },
     {
-      "source": "manual",
+      "source": "installed",
       "id": "ample-bass-p-lite",
       "name": "Ample Bass P Lite",
       "aliases": [
@@ -826,14 +826,16 @@
       "file": "",
       "sha256": "",
       "install": "installer",
-      "pending": true,
       "formats": {
-        "vst3": "%COMMONPROGRAMFILES%/VST3/ABPL4.vst3"
+        "vst3": "%COMMONPROGRAMFILES%/VST3/ABPL.vst3",
+        "vst2": "%PROGRAMFILES%/Steinberg/VstPlugins/Ample Bass P Lite.dll"
       },
       "replaces": [
         "BooBass"
       ],
-      "default_preset": "the default P-bass patch (BooBass' only instrument)"
+      "default_preset": "the default P-bass patch (BooBass' only instrument)",
+      "note": "installed by the owner 2026-12-05 from the shop download (account needed)",
+      "sound_check": "none: loads its sample library asynchronously after instantiation, so an offline render straight after load is silent; state round-trip is still checked"
     }
   ],
   "fl_rows": {
