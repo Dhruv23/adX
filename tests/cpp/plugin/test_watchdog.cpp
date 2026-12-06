@@ -218,7 +218,7 @@ TEST_CASE("watchdog_hang_restarts", "[plugin][watchdog]") {
     CHECK(worstMicros < 20'000);
 }
 
-TEST_CASE("watchdog_late_block_silences", "[plugin][watchdog]") {
+TEST_CASE("watchdog_late_block_silences", "[plugin][watchdog][.slow]") {
     fx::useTestHost();
     auto host = std::make_shared<bridge::HostProcess>(fx::hostExe(), nullptr);
     std::string error;

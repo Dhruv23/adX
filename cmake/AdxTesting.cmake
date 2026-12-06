@@ -51,7 +51,8 @@ function(adx_add_cpp_test name)
         "scanner_survives_hang_at_the_real_deadline"
         "overwrite_ring_concurrent"
         "decode_async_does_not_block"
-        "visualizer_no_audio_thread_work")
+        "visualizer_no_audio_thread_work"
+        "watchdog_late_block_silences")
     set(_parallel
         "render_bit_identical_200x100k"
         "undo_to_empty_random 100 seeds"
