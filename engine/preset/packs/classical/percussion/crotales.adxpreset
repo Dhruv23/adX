@@ -1,0 +1,38 @@
+# phase_16.md: Crotales. Sustain.
+[PRESET]
+NAME="Crotales"
+TYPE=sampler
+PACK=classical
+CATEGORY=Keys/Mallet
+TAGS=percussion, sustain, sampled
+ROOT_HINT=F#3
+FALLBACK="classical/Crotales (Synth)"
+
+[PARAMS]
+
+[ZONES]
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.C6.stereo.wav" key=0..84 root=84 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.Db6.stereo.wav" key=85 root=85 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.D6.stereo.wav" key=86 root=86 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.Eb6.stereo.wav" key=87 root=87 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.E6.stereo.wav" key=88 root=88 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.F6.stereo.wav" key=89 root=89 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.Gb6.stereo.wav" key=90 root=90 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.G6.stereo.wav" key=91 root=91 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.Ab6.stereo.wav" key=92 root=92 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.A6.stereo.wav" key=93 root=93 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.Bb6.stereo.wav" key=94 root=94 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.B6.stereo.wav" key=95 root=95 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.C7.stereo.wav" key=96 root=96 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.Db7.stereo.wav" key=97 root=97 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.D7.stereo.wav" key=98 root=98 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.Eb7.stereo.wav" key=99 root=99 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.E7.stereo.wav" key=100 root=100 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.F7.stereo.wav" key=101 root=101 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.Gb7.stereo.wav" key=102 root=102 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.G7.stereo.wav" key=103 root=103 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.Ab7.stereo.wav" key=104 root=104 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.A7.stereo.wav" key=105 root=105 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.Bb7.stereo.wav" key=106 root=106 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.B7.stereo.wav" key=107 root=107 vel=0..127
+ZONE "lib://iowamis/Crotales/Hit/Crotale.ff.C8.stereo.wav" key=108..127 root=108 vel=0..127

@@ -1,0 +1,42 @@
+# phase_16.md: Bass Trombone. Sustain.
+[PRESET]
+NAME="Bass Trombone"
+TYPE=sampler
+PACK=classical
+CATEGORY=Brass
+TAGS=brass, sustain, sampled
+ROOT_HINT=C#1
+FALLBACK="classical/Bass Trombone (Synth)"
+
+[PARAMS]
+gain=12.00
+xfade.source=1
+
+[ZONES]
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Db1.stereo.wav" key=0..25 root=25 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.D1.stereo.wav" key=26 root=26 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Eb1.stereo.wav" key=27 root=27 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.E1.stereo.wav" key=28 root=28 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.F1.stereo.wav" key=29 root=29 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Gb1.stereo.wav" key=30 root=30 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.G1.stereo.wav" key=31 root=31 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Ab1.stereo.wav" key=32 root=32 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.A1.stereo.wav" key=33 root=33 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Bb1.stereo.wav" key=34 root=34 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.B1.stereo.wav" key=35 root=35 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.C2.stereo.wav" key=36 root=36 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Db2.stereo.wav" key=37 root=37 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.D2.stereo.wav" key=38 root=38 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Eb2.stereo.wav" key=39 root=39 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.E2.stereo.wav" key=40 root=40 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.F2.stereo.wav" key=41 root=41 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Gb2.stereo.wav" key=42 root=42 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.G2.stereo.wav" key=43 root=43 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Ab2.stereo.wav" key=44 root=44 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.A2.stereo.wav" key=45 root=45 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Bb2.stereo.wav" key=46 root=46 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.B2.stereo.wav" key=47 root=47 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.C3.stereo.wav" key=48 root=48 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Db3.stereo.wav" key=49 root=49 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.D3.stereo.wav" key=50 root=50 vel=0..127 gain=7.53
+ZONE "lib://iowamis/Bass Trombone/Sustain/BassTrombone.ff.Eb3.stereo.wav" key=51..127 root=51 vel=0..127 gain=7.53

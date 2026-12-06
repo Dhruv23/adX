@@ -1,0 +1,47 @@
+# phase_16.md: Alto Sax Vibrato. Vibrato.
+[PRESET]
+NAME="Alto Sax Vibrato"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=band, vibrato, sampled
+ROOT_HINT=E2
+FALLBACK="classical/Alto Sax (Synth)"
+
+[PARAMS]
+gain=12.00
+xfade.source=1
+
+[ZONES]
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Db3.stereo.wav" key=0..49 root=49 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.D3.stereo.wav" key=50 root=50 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Eb3.stereo.wav" key=51 root=51 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.E3.stereo.wav" key=52 root=52 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.F3.stereo.wav" key=53 root=53 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Gb3.stereo.wav" key=54 root=54 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.G3.stereo.wav" key=55 root=55 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Ab3.stereo.wav" key=56 root=56 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.A3.stereo.wav" key=57 root=57 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Bb3.stereo.wav" key=58 root=58 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.B3.stereo.wav" key=59 root=59 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.C4.stereo.wav" key=60 root=60 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Db4.stereo.wav" key=61 root=61 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.D4.stereo.wav" key=62 root=62 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Eb4.stereo.wav" key=63 root=63 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.E4.stereo.wav" key=64 root=64 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.F4.stereo.wav" key=65 root=65 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Gb4.stereo.wav" key=66 root=66 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.G4.stereo.wav" key=67 root=67 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Ab4.stereo.wav" key=68 root=68 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.A4.stereo.wav" key=69 root=69 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Bb4.stereo.wav" key=70 root=70 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.B4.stereo.wav" key=71 root=71 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.C5.stereo.wav" key=72 root=72 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Db5.stereo.wav" key=73 root=73 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.D5.stereo.wav" key=74 root=74 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Eb5.stereo.wav" key=75 root=75 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.E5.stereo.wav" key=76 root=76 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.F5.stereo.wav" key=77 root=77 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Gb5.stereo.wav" key=78 root=78 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.G5.stereo.wav" key=79 root=79 vel=0..127 gain=0.63
+ZONE "lib://iowamis/Alto Sax/Vibrato/AltoSax.vib.ff.Ab5.stereo.wav" key=80..127 root=80 vel=0..127 gain=0.63

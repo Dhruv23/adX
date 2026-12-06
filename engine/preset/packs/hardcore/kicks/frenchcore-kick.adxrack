@@ -11,7 +11,7 @@ VERSION=1
 [LAYER punch]
 TYPE=drumsynth
 KEYS=0..127
-GAIN=-4
+GAIN=-4.00
 PARAM model=0
 PARAM character=1
 PARAM pitchDrop=30
@@ -38,7 +38,7 @@ PARAM filter.cutoff=20000
 [LAYER resonance]
 TYPE=va
 KEYS=0..127
-GAIN=-10
+GAIN=-10.00
 PARAM osc1.wave=0
 PARAM osc2.level=0
 PARAM env.attack=0.002

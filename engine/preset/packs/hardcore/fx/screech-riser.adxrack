@@ -39,4 +39,4 @@ SLOT Resonator voices=2 note1=0 note2=12 feedback=0.7 mix=0.3
 SLOT Clipper mode=1 drive=16
 SLOT Shaper drive=8 knot2=-0.9 knot6=0.9
 SLOT OTT depth=0.5
-SLOT ParametricEq output=0
+SLOT ParametricEq output=0.00

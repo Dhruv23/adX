@@ -1,0 +1,54 @@
+# phase_16.md: Clarinet Eb. Sustain.
+[PRESET]
+NAME="Clarinet Eb"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, sustain, sampled
+ROOT_HINT=A#2
+FALLBACK="classical/Clarinet Eb (Synth)"
+
+[PARAMS]
+gain=8.21
+xfade.source=1
+
+[ZONES]
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.G3.stereo.wav" key=0..55 root=55 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Ab3.stereo.wav" key=56 root=56 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.A3.stereo.wav" key=57 root=57 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Bb3.stereo.wav" key=58 root=58 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.B3.stereo.wav" key=59 root=59 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.C4.stereo.wav" key=60 root=60 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Db4.stereo.wav" key=61 root=61 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.D4.stereo.wav" key=62 root=62 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Eb4.stereo.wav" key=63 root=63 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.E4.stereo.wav" key=64 root=64 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.F4.stereo.wav" key=65 root=65 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Gb4.stereo.wav" key=66 root=66 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.G4.stereo.wav" key=67 root=67 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Ab4.stereo.wav" key=68 root=68 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.A4.stereo.wav" key=69 root=69 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Bb4.stereo.wav" key=70 root=70 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.B4.stereo.wav" key=71 root=71 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.C5.stereo.wav" key=72 root=72 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Db5.stereo.wav" key=73 root=73 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.D5.stereo.wav" key=74 root=74 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Eb5.stereo.wav" key=75 root=75 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.E5.stereo.wav" key=76 root=76 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.F5.stereo.wav" key=77 root=77 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Gb5.stereo.wav" key=78 root=78 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.G5.stereo.wav" key=79 root=79 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Ab5.stereo.wav" key=80 root=80 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.A5.stereo.wav" key=81 root=81 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Bb5.stereo.wav" key=82 root=82 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.B5.stereo.wav" key=83 root=83 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.C6.stereo.wav" key=84 root=84 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Db6.stereo.wav" key=85 root=85 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.D6.stereo.wav" key=86 root=86 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Eb6.stereo.wav" key=87 root=87 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.E6.stereo.wav" key=88 root=88 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.F6.stereo.wav" key=89 root=89 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Gb6.stereo.wav" key=90 root=90 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.G6.stereo.wav" key=91 root=91 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.Ab6.stereo.wav" key=92 root=92 vel=0..127
+ZONE "lib://iowamis/Eb Clarinet/Sustain/EbClarinet.ff.A6.stereo.wav" key=93..127 root=93 vel=0..127

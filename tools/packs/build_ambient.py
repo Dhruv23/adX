@@ -505,7 +505,9 @@ RACKS += [
         [Layer("clav", f"{CL}Clavinet")],
         [
             "Filter type=2 cutoff=600 resonance=0.5 "
-            "follow.amount=2.5 follow.attack=2 follow.release=120"
+            "follow.amount=2.5 follow.attack=2 follow.release=120",
+            # The wah follows its input, so the level goes after it, not into it.
+            "ParametricEq output=0",
         ],
         fallback=f"{CL}Clavinet (Synth)",
         root="C4",

@@ -1,0 +1,61 @@
+# phase_16.md: Bass Clarinet. Sustain.
+[PRESET]
+NAME="Bass Clarinet"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=woodwinds, sustain, sampled
+ROOT_HINT=F2
+FALLBACK="classical/Bass Clarinet (Synth)"
+
+[PARAMS]
+gain=7.68
+xfade.source=1
+
+[ZONES]
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Db2.stereo.wav" key=0..37 root=37 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.D2.stereo.wav" key=38 root=38 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Eb2.stereo.wav" key=39 root=39 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.E2.stereo.wav" key=40 root=40 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.F2.stereo.wav" key=41 root=41 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Gb2.stereo.wav" key=42 root=42 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.G2.stereo.wav" key=43 root=43 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Ab2.stereo.wav" key=44 root=44 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.A2.stereo.wav" key=45 root=45 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Bb2.stereo.wav" key=46 root=46 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.B2.stereo.wav" key=47 root=47 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.C3.stereo.wav" key=48 root=48 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Db3.stereo.wav" key=49 root=49 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.D3.stereo.wav" key=50 root=50 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Eb3.stereo.wav" key=51 root=51 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.E3.stereo.wav" key=52 root=52 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.F3.stereo.wav" key=53 root=53 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Gb3.stereo.wav" key=54 root=54 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.G3.stereo.wav" key=55 root=55 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Ab3.stereo.wav" key=56 root=56 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.A3.stereo.wav" key=57 root=57 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Bb3.stereo.wav" key=58 root=58 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.B3.stereo.wav" key=59 root=59 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.C4.stereo.wav" key=60 root=60 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Db4.stereo.wav" key=61 root=61 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.D4.stereo.wav" key=62 root=62 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Eb4.stereo.wav" key=63 root=63 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.E4.stereo.wav" key=64 root=64 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.F4.stereo.wav" key=65 root=65 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Gb4.stereo.wav" key=66 root=66 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.G4.stereo.wav" key=67 root=67 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Ab4.stereo.wav" key=68 root=68 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.A4.stereo.wav" key=69 root=69 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Bb4.stereo.wav" key=70 root=70 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.B4.stereo.wav" key=71 root=71 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.C5.stereo.wav" key=72 root=72 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Db5.stereo.wav" key=73 root=73 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.D5.stereo.wav" key=74 root=74 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Eb5.stereo.wav" key=75 root=75 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.E5.stereo.wav" key=76 root=76 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.F5.stereo.wav" key=77 root=77 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Gb5.stereo.wav" key=78 root=78 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.G5.stereo.wav" key=79 root=79 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Ab5.stereo.wav" key=80 root=80 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.A5.stereo.wav" key=81 root=81 vel=0..127
+ZONE "lib://iowamis/Bass Clarinet/Sustain/BassClarinet.ff.Bb5.stereo.wav" key=82..127 root=82 vel=0..127

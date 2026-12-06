@@ -28,7 +28,7 @@ PARAM voice.mode=2
 [LAYER reese]
 TYPE=va
 KEYS=0..127
-GAIN=-6
+GAIN=-6.00
 PARAM osc1.wave=1
 PARAM osc1.fine=-25
 PARAM osc2.wave=1
@@ -46,7 +46,7 @@ PARAM glide=0.08
 [LAYER sub]
 PRESET="core/Sub Sine"
 KEYS=0..127
-GAIN=-3
+GAIN=-3.00
 
 [CHAIN]
 SLOT Filter type=5 cutoff=500 resonance=0.6 lfo.sync=2 lfo.depth=1.5
@@ -54,7 +54,7 @@ SLOT Clipper mode=1 drive=12
 SLOT OTT depth=0.5
 SLOT ParametricEq band1.type=6 band1.freq=800 band1.q=4
 SLOT Clipper mode=0 drive=3
-SLOT ParametricEq output=0
+SLOT ParametricEq output=0.00
 
 [MACRO Drive]
 VALUE=0.5

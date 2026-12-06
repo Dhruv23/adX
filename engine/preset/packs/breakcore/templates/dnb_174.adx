@@ -36,23 +36,24 @@ PARAM choke=1
 PARAM oneShot=1
 PARAM env.release=0.01
 PARAM tune=0
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=48 root=48 end=2048
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=49 root=49 start=2048 end=8704
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=50 root=50 start=8704 end=15104
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=51 root=51 start=15104 end=23296
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=52 root=52 start=23296 end=29440
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=53 root=53 start=29440 end=37632
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=48 root=48 end=3328
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=49 root=49 start=3328 end=8704
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=50 root=50 start=8704 end=14848
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=51 root=51 start=14848 end=23296
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=52 root=52 start=23296 end=29184
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=53 root=53 start=29184 end=37632
 ZONE "lib://rendered/breakcore/tight-funk.wav" key=54 root=54 start=37632 end=43520
 ZONE "lib://rendered/breakcore/tight-funk.wav" key=55 root=55 start=43520 end=52224
 ZONE "lib://rendered/breakcore/tight-funk.wav" key=56 root=56 start=52224 end=58112
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=57 root=57 start=58112 end=66560
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=58 root=58 start=66560 end=72448
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=59 root=59 start=72448 end=80896
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=60 root=60 start=80896 end=87040
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=61 root=61 start=87040 end=95488
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=62 root=62 start=95488 end=101120
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=63 root=63 start=101120 end=109568
-ZONE "lib://rendered/breakcore/tight-funk.wav" key=64 root=64 start=109568 end=115200
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=57 root=57 start=58112 end=61696
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=58 root=58 start=61696 end=66560
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=59 root=59 start=66560 end=72448
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=60 root=60 start=72448 end=80896
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=61 root=61 start=80896 end=86784
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=62 root=62 start=86784 end=95232
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=63 root=63 start=95232 end=101120
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=64 root=64 start=101120 end=109568
+ZONE "lib://rendered/breakcore/tight-funk.wav" key=65 root=65 start=109568 end=115200
 
 [CHANNEL Reese Classic/reese]
 INSTRUMENT=va

@@ -39,7 +39,8 @@
     "celesta": -10.03
   },
   "keys/clav-funk.adxrack": {
-    "clav": 24.0
+    "@trim": 9.89,
+    "clav": 0.0
   },
   "keys/felt-piano.adxrack": {
     "@trim": -4.41,

@@ -31,7 +31,17 @@ sys.path.insert(0, str(REPO / "app"))
 
 from wavio import read_any, write_wav  # noqa: E402
 
-MIN_SLICE = 0.020  # seconds
+# The slicing itself is the app's (the browser's drop target, P18-1).
+from adx.breaks import (  # noqa: E402
+    MIN_SLICE,
+    estimate,
+    file_name,
+    preset_text,
+    slice_points,
+    zones_for,
+)
+
+__all__ = ["MIN_SLICE", "estimate", "import_break", "preset_text", "slice_points", "zones_for"]
 
 
 def note_number(name: str) -> int:
@@ -40,39 +50,6 @@ def note_number(name: str) -> int:
         return int(name)
     base = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}[m.group(1)]
     return base + {"#": 1, "b": -1, "": 0}[m.group(2)] + (int(m.group(3)) + 1) * 12
-
-
-def slice_points(path: Path) -> tuple[list[int], int, int]:
-    """Onset frames (the first at 0), the frame count, the rate."""
-    from adx import engine_bridge
-
-    audio, rate = read_any(path)
-    frames = len(audio)
-    onsets = sorted(float(t) for t in engine_bridge.detect_onsets(str(path)))
-    points = [0]
-    for t in onsets:
-        frame = round(t * rate)
-        if frame - points[-1] >= MIN_SLICE * rate and frames - frame >= MIN_SLICE * rate:
-            points.append(frame)
-    return points, frames, rate
-
-
-def estimate(path: Path) -> float:
-    from adx import engine_bridge
-
-    bpm = engine_bridge.estimate_bpm(str(path))
-    return float(bpm) if bpm else 120.0
-
-
-def zones_for(lib_path: str, points: list[int], frames: int, base: int) -> list[str]:
-    zones = []
-    for i, start in enumerate(points):
-        end = points[i + 1] if i + 1 < len(points) else frames
-        key = base + i
-        if key > 127:
-            break
-        zones.append(f'ZONE "{lib_path}" key={key} root={key} start={start} end={end}')
-    return zones
 
 
 def variants(
@@ -105,26 +82,6 @@ def variants(
             zones.append(f'ZONE "{lib_dir}/{path.stem}-variants/{name}.wav" key={key} root={key}')
             key += 1
     return zones
-
-
-def preset_text(
-    name: str, pack: str, bpm: float, zones: list[str], fallback: str, comment: str
-) -> str:
-    lines = [
-        f"# {comment}",
-        "[PRESET]",
-        f'NAME="{name}"',
-        "TYPE=slicer",
-        f"PACK={pack}",
-        "CATEGORY=Drums/Break",
-        "TAGS=break, sliced",
-        "ROOT_HINT=C3",
-        f"TEMPO_HINT={bpm:g}",
-    ]
-    if fallback:
-        lines.append(f'FALLBACK="{fallback}"')
-    lines += ["", "[PARAMS]", "choke=1", "oneShot=1", "env.release=0.01", "", "[ZONES]", *zones]
-    return "\n".join(lines) + "\n"
 
 
 def import_break(
@@ -178,7 +135,7 @@ def main(argv: list[str] | None = None) -> int:
     else:
         out = args.out
     out.mkdir(parents=True, exist_ok=True)
-    target = out / (re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") + ".adxpreset")
+    target = out / file_name(name)
     target.write_text(text, encoding="utf-8", newline="\n")
     print(f"{len(points)} slices at {bpm:.1f} BPM -> {target}")
     return 0

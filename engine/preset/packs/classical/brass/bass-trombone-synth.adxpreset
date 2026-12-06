@@ -1,10 +1,10 @@
-# phase_16.md: Bass Trombone (Synth). Known weak until a CC0 recording appears.
+# phase_16.md: Bass Trombone (Synth). The fallback.
 [PRESET]
 NAME="Bass Trombone (Synth)"
 TYPE=fm
 PACK=classical
 CATEGORY=Brass
-TAGS=brass, synthesized, known weak
+TAGS=brass, synthesized
 ROOT_HINT=E3
 
 [PARAMS]

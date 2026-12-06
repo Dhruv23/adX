@@ -1073,7 +1073,7 @@ INSERT 9 name="Euphoric Lead/air"
   SLOT 21 Compressor threshold=-16 ratio=4 attack=3 release=60
   SLOT 22 Clipper mode=0 drive=4
 INSERT 10 name="Raw Kick"
-  SLOT 23 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 23 ParametricEq band1.type=4 band1.freq=30 band1.q=0.5 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
   SLOT 24 Clipper mode=1 drive=18
   SLOT 25 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
   SLOT 26 Clipper mode=1 drive=14

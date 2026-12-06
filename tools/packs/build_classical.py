@@ -64,7 +64,7 @@ ARTICULATION_KEYS: dict[str, int] = {
 SWITCHES = f"{min(ARTICULATION_KEYS.values())}..{max(ARTICULATION_KEYS.values())}"
 SUSTAINS = {"Sustain", "Non-Vibrato", "Vibrato", "Expressive", "Tremolo"}
 
-V, VC, S = "vsco2ce", "vcsl", "salamander"
+V, VC, S, IM = "vsco2ce", "vcsl", "salamander", "iowamis"
 VCSL = {
     "edge": "Aerophones/Edge-blown Aerophones/",
     "free": "Aerophones/Free Aerophones/",
@@ -83,6 +83,11 @@ def vc(kind: str, name: str) -> tuple[str, str]:
 
 def vs(name: str) -> tuple[str, str]:
     return V, name + ".sfz"
+
+
+def im(name: str) -> tuple[str, str]:
+    """An Iowa MIS articulation (iowa_mis.py writes one SFZ per zip)."""
+    return IM, name + ".sfz"
 
 
 # --- the synthesized voices (fallbacks and gap-fillers) ---------------------------------------
@@ -411,13 +416,11 @@ MATRIX: list[Row] = [
         "Woodwind",
         "woodwinds",
         tube(0, 0.65, 0.14),
-        {},
+        {"Vibrato": im("Alto Flute/Vibrato")},
         "G3",
         "G6",
         -10,
         tune_synth=-5,
-        note="Iowa MIS is not fetched yet (STATE.md P16-1): synthesized.",
-        known_weak=True,
     ),
     Row(
         "Oboe",
@@ -457,24 +460,22 @@ MATRIX: list[Row] = [
         "Woodwind",
         "woodwinds",
         tube(1, 0.75, 0.08, 0.6),
-        {},
+        {"Sustain": im("Eb Clarinet/Sustain")},
         "G3",
         "C7",
         10,
         tune_synth=5,
-        known_weak=True,
     ),
     Row(
         "Bass Clarinet",
         "Woodwind",
         "woodwinds",
         tube(1, 0.7, 0.08, 0.4),
-        {},
+        {"Sustain": im("Bass Clarinet/Sustain")},
         "Bb1",
         "F5",
         10,
         tune_synth=-12,
-        known_weak=True,
     ),
     Row(
         "Bassoon",
@@ -631,12 +632,11 @@ MATRIX: list[Row] = [
         "Brass",
         "brass",
         brass(0.6),
-        {},
+        {"Sustain": im("Bass Trombone/Sustain")},
         "Bb1",
         "Bb4",
         35,
         tune_synth=-5,
-        known_weak=True,
     ),
     Row(
         "Euphonium",
@@ -803,11 +803,9 @@ MATRIX: list[Row] = [
         "Keys/Mallet",
         "percussion",
         modal(1, 0.9, 4.0),
-        {},
+        {"Sustain": im("Crotales/Hit")},
         "C6",
         "C8",
-        note="Iowa MIS not fetched (P16-1): synthesized.",
-        known_weak=True,
     ),
     Row(
         "Celesta",
@@ -1014,23 +1012,26 @@ MATRIX: list[Row] = [
         "Woodwind",
         "band",
         tube(2, 0.75, 0.08, 0.55),
-        {},
+        {
+            "Vibrato": im("Soprano Sax/Vibrato"),
+            "Non-Vibrato": im("Soprano Sax/Non-Vibrato"),
+        },
         "Ab3",
         "E6",
         tune_synth=0,
-        note="Iowa MIS not fetched (P16-1): synthesized.",
-        known_weak=True,
     ),
     Row(
         "Alto Sax",
         "Woodwind",
         "band",
         tube(2, 0.75, 0.08, 0.5),
-        {},
+        {
+            "Vibrato": im("Alto Sax/Vibrato"),
+            "Non-Vibrato": im("Alto Sax/Non-Vibrato"),
+        },
         "Db3",
         "A5",
         tune_synth=-5,
-        known_weak=True,
     ),
     Row(
         "Tenor Sax",
@@ -1990,13 +1991,15 @@ def make_pack() -> Pack:
         "the orchestra, concert and marching band, rock and jazz band; articulations, "
         "sections, seating, orchestral templates.",
         requires=["core"],
-        libraries=["vsco2ce", "vcsl", "salamander"],
+        libraries=["vsco2ce", "vcsl", "salamander", "iowamis"],
         licence="CC0-1.0",
         assets=[
             'ASSET "lib://vsco2ce/" licence=CC0-1.0 redistributable=yes credit="Versilian Studios"',
             'ASSET "lib://vcsl/" licence=CC0-1.0 redistributable=yes credit="Versilian Studios"',
             'ASSET "lib://salamander/" licence=CC-BY-3.0 redistributable=yes '
             'credit="Alexander Holm"',
+            'ASSET "lib://iowamis/" licence=Iowa-MIS-unrestricted redistributable=no '
+            'credit="University of Iowa Electronic Music Studios"',
         ],
         presets=presets
         + [

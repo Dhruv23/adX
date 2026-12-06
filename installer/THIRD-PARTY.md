@@ -50,6 +50,7 @@ Fetched by `tools/packs/fetch_libraries.py` into the user's library store at a p
 | Versilian Community Sample Library (SFZ) | dfcf4a491877 | CC0-1.0 | Versilian Studios |
 | Salamander Grand Piano V3 | 3382bf9496bb | CC-BY-3.0 | Alexander Holm |
 | GeneralUser GS (SoundFont) | 684543d5e5ef | GeneralUser-GS-2.0 | S. Christian Collins |
+| University of Iowa Musical Instrument Samples (2012-2014) | mis2014-ff-s | Iowa-MIS-unrestricted | University of Iowa Electronic Music Studios |
 
 | Pack | Asset | Licence | Shipped | Credit |
 |---|---|---|---|---|
@@ -59,6 +60,7 @@ Fetched by `tools/packs/fetch_libraries.py` into the user's library store at a p
 | classical | `lib://vsco2ce/` | CC0-1.0 | yes | Versilian Studios |
 | classical | `lib://vcsl/` | CC0-1.0 | yes | Versilian Studios |
 | classical | `lib://salamander/` | CC-BY-3.0 | yes | Alexander Holm |
+| classical | `lib://iowamis/` | Iowa-MIS-unrestricted | no (fetched only) | University of Iowa Electronic Music Studios |
 | core | `lib://vcsl/` | CC0-1.0 | yes | Versilian Studios |
 | hardcore | `lib://salamander/` | CC-BY-3.0 | yes | Alexander Holm |
 | hardcore | `lib://rendered/hardcore/` | CC0-1.0 | yes | adX (rendered) |

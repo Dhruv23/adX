@@ -11,7 +11,7 @@ VERSION=1
 [LAYER click]
 TYPE=drumsynth
 KEYS=0..127
-GAIN=-6
+GAIN=-6.00
 PARAM model=0
 PARAM click=1
 PARAM decay=0.01
@@ -23,7 +23,7 @@ SLOT ParametricEq band1.type=4 band1.freq=1000 band1.q=0.9
 [LAYER punch]
 TYPE=drumsynth
 KEYS=0..127
-GAIN=-4
+GAIN=-4.00
 PARAM model=0
 PARAM character=1
 PARAM pitchDrop=30

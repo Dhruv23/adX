@@ -441,6 +441,7 @@ def kit(
     tags: str,
     params: dict[str, float] | None = None,
     synth: bool = True,
+    bus: list[str] | None = None,
 ) -> Rack:
     """A GM-mapped kit: one layer per voice on its keys, the Drum Bus, Drums' macros
     (taxonomy.MACRO_SLOTS). `params` go on every layer; a sampled kit gets Drive only."""
@@ -454,7 +455,7 @@ def kit(
             "Drums/Kit",
             tags,
             layers,
-            chain + DRUM_BUS,
+            chain + (bus or DRUM_BUS),
             macros={"Drive": [f"chain.{len(chain) + 2}.drive range=0..12"]},
             tempo=96,
             root="C2",
@@ -478,7 +479,14 @@ def kit(
         ],
     }
     return Rack(
-        name, "Drums/Kit", tags, layers, chain + DRUM_BUS, macros=macros, tempo=96, root="C2"
+        name,
+        "Drums/Kit",
+        tags,
+        layers,
+        chain + (bus or DRUM_BUS),
+        macros=macros,
+        tempo=96,
+        root="C2",
     )
 
 
@@ -486,6 +494,15 @@ DRUM_BUS = [
     "Compressor threshold=-12 ratio=4 attack=10 release=80",
     "Saturation model=0 drive=4",
     "Clipper mode=0 drive=0 ceiling=-1",
+]
+# phase_21.md E2 (P13-1): the louder bus for the kits the -1 dB clipper holds under
+# Drums/Kit's -10 LUFS. The clipper's ceiling at 0 and a true-peak limiter at -1 dBTP
+# after it: the limiter, not the clipper, sets the peak, so gain reaches the window.
+LOUD_BUS = [
+    "Compressor threshold=-12 ratio=4 attack=10 release=80",
+    "Saturation model=0 drive=4",
+    "Clipper mode=0 drive=0 ceiling=0",
+    "Limiter ceiling=-1 truePeak=1 release=60",
 ]
 
 # General MIDI's toms sit between its hats (41, 43, 45, 47, 48, 50), so each is its own
@@ -613,6 +630,26 @@ RACKS: list[Rack] = [
         synth=False,
     ),
     kit("Hyper Kit", KIT_909, ["Clipper mode=1 drive=10", "OTT depth=0.3"], "hyperpop, kit, hard"),
+    # The approved kits stay the default; these are the louder variant (P13-1), for
+    # the owner to pick between by ear.
+    kit(
+        "Hyper Kit (Loud)",
+        KIT_909,
+        ["Clipper mode=1 drive=10", "OTT depth=0.3"],
+        "hyperpop, kit, hard, loud",
+        bus=LOUD_BUS,
+    ),
+    kit(
+        "Lo-Fi Kit (Loud)",
+        KIT_808,
+        [
+            "Tape age=0.85 hiss=0.25 saturation=0.5 wow.depth=0.3 flutter.depth=0.2",
+            "Filter type=0 cutoff=5500",
+            "Bitcrush bits=9",
+        ],
+        "lofi, kit, tape, loud",
+        bus=LOUD_BUS,
+    ),
     Rack(
         "808 Distorted",
         "Bass/808",

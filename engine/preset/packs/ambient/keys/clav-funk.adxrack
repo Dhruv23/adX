@@ -11,7 +11,8 @@ VERSION=1
 [LAYER clav]
 PRESET="classical/Clavinet"
 KEYS=0..127
-GAIN=24.00
+GAIN=0.00
 
 [CHAIN]
 SLOT Filter type=2 cutoff=600 resonance=0.5 follow.amount=2.5 follow.attack=2 follow.release=120
+SLOT ParametricEq output=9.89

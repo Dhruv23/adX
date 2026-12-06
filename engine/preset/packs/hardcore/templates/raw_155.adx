@@ -225,7 +225,7 @@ TRACK 2 name="Rawstyle Screech 2a"
 [MIXER]
 INSERT 1 name="Master"
 INSERT 2 name="Raw Kick"
-  SLOT 1 ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
+  SLOT 1 ParametricEq band1.type=4 band1.freq=30 band1.q=0.5 band2.type=1 band2.freq=700 band2.gain=9 band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2
   SLOT 2 Clipper mode=1 drive=18
   SLOT 3 ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq=700 band2.gain=6 band2.q=1
   SLOT 4 Clipper mode=1 drive=14

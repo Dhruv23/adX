@@ -10,6 +10,7 @@ TEMPO_HINT=165
 FALLBACK="hardcore/Synth Kick"
 
 [PARAMS]
+gain=2.13
 env.attack=0
 env.release=0.01
 oneShot=1

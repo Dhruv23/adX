@@ -1,10 +1,10 @@
-# phase_16.md: Soprano Sax (Synth). Iowa MIS not fetched (P16-1): synthesized. Known weak until a CC0 recording appears.
+# phase_16.md: Soprano Sax (Synth). The fallback.
 [PRESET]
 NAME="Soprano Sax (Synth)"
 TYPE=physical
 PACK=classical
 CATEGORY=Woodwind
-TAGS=band, synthesized, known weak
+TAGS=band, synthesized
 ROOT_HINT=C5
 
 [PARAMS]

@@ -15,7 +15,7 @@ KEYS=0..127
 [LAYER felt]
 TYPE=va
 KEYS=0..127
-GAIN=-30
+GAIN=-30.00
 PARAM osc1.level=0
 PARAM osc2.level=0
 PARAM noise.level=1

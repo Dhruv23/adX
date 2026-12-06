@@ -1,0 +1,111 @@
+# phase_16.md: Soprano Sax. Keyswitches (C0 = 12): Vibrato 19, Non-Vibrato 17; C0 plays Vibrato.
+[PRESET]
+NAME="Soprano Sax"
+TYPE=sampler
+PACK=classical
+CATEGORY=Woodwind
+TAGS=band, keyswitch, sampled
+ROOT_HINT=G#2
+FALLBACK="classical/Soprano Sax (Synth)"
+
+[PARAMS]
+gain=8.64
+xfade.source=1
+
+[ZONES]
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Ab3.stereo.wav" key=0..56 root=56 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.A3.stereo.wav" key=57 root=57 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Bb3.stereo.wav" key=58 root=58 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.B3.stereo.wav" key=59 root=59 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.C4.stereo.wav" key=60 root=60 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Db4.stereo.wav" key=61 root=61 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.D4.stereo.wav" key=62 root=62 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Eb4.stereo.wav" key=63 root=63 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.E4.stereo.wav" key=64 root=64 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.F4.stereo.wav" key=65 root=65 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Gb4.stereo.wav" key=66 root=66 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.G4.stereo.wav" key=67 root=67 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Ab4.stereo.wav" key=68 root=68 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.A4.stereo.wav" key=69 root=69 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Bb4.stereo.wav" key=70 root=70 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.B4.stereo.wav" key=71 root=71 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.C5.stereo.wav" key=72 root=72 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Db5.stereo.wav" key=73 root=73 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.D5.stereo.wav" key=74 root=74 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Eb5.stereo.wav" key=75 root=75 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.E5.stereo.wav" key=76 root=76 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.F5.stereo.wav" key=77 root=77 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Gb5.stereo.wav" key=78 root=78 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.G5.stereo.wav" key=79 root=79 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Ab5.stereo.wav" key=80 root=80 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.A5.stereo.wav" key=81 root=81 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Bb5.stereo.wav" key=82 root=82 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.B5.stereo.wav" key=83 root=83 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.C6.stereo.wav" key=84..85 root=84 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.D6.stereo.wav" key=86 root=86 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Eb6.stereo.wav" key=87 root=87 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.E6.stereo.wav" key=88..127 root=88 vel=0..127 sw=12..23:19
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Ab3.stereo.wav" key=0..56 root=56 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.A3.stereo.wav" key=57 root=57 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Bb3.stereo.wav" key=58 root=58 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.B3.stereo.wav" key=59 root=59 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.C4.stereo.wav" key=60 root=60 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Db4.stereo.wav" key=61 root=61 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.D4.stereo.wav" key=62 root=62 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Eb4.stereo.wav" key=63 root=63 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.E4.stereo.wav" key=64 root=64 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.F4.stereo.wav" key=65 root=65 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Gb4.stereo.wav" key=66 root=66 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.G4.stereo.wav" key=67 root=67 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Ab4.stereo.wav" key=68 root=68 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.A4.stereo.wav" key=69 root=69 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Bb4.stereo.wav" key=70 root=70 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.B4.stereo.wav" key=71 root=71 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.C5.stereo.wav" key=72 root=72 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Db5.stereo.wav" key=73 root=73 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.D5.stereo.wav" key=74 root=74 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Eb5.stereo.wav" key=75 root=75 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.E5.stereo.wav" key=76 root=76 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.F5.stereo.wav" key=77 root=77 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Gb5.stereo.wav" key=78 root=78 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.G5.stereo.wav" key=79 root=79 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Ab5.stereo.wav" key=80 root=80 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.A5.stereo.wav" key=81 root=81 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Bb5.stereo.wav" key=82 root=82 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.B5.stereo.wav" key=83 root=83 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.C6.stereo.wav" key=84..85 root=84 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.D6.stereo.wav" key=86 root=86 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.Eb6.stereo.wav" key=87 root=87 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Non-Vibrato/SopSax.nonvib.ff.E6.stereo.wav" key=88..127 root=88 vel=0..127 sw=12..23:17
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Ab3.stereo.wav" key=0..56 root=56 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.A3.stereo.wav" key=57 root=57 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Bb3.stereo.wav" key=58 root=58 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.B3.stereo.wav" key=59 root=59 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.C4.stereo.wav" key=60 root=60 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Db4.stereo.wav" key=61 root=61 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.D4.stereo.wav" key=62 root=62 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Eb4.stereo.wav" key=63 root=63 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.E4.stereo.wav" key=64 root=64 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.F4.stereo.wav" key=65 root=65 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Gb4.stereo.wav" key=66 root=66 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.G4.stereo.wav" key=67 root=67 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Ab4.stereo.wav" key=68 root=68 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.A4.stereo.wav" key=69 root=69 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Bb4.stereo.wav" key=70 root=70 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.B4.stereo.wav" key=71 root=71 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.C5.stereo.wav" key=72 root=72 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Db5.stereo.wav" key=73 root=73 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.D5.stereo.wav" key=74 root=74 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Eb5.stereo.wav" key=75 root=75 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.E5.stereo.wav" key=76 root=76 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.F5.stereo.wav" key=77 root=77 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Gb5.stereo.wav" key=78 root=78 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.G5.stereo.wav" key=79 root=79 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Ab5.stereo.wav" key=80 root=80 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.A5.stereo.wav" key=81 root=81 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Bb5.stereo.wav" key=82 root=82 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.B5.stereo.wav" key=83 root=83 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.C6.stereo.wav" key=84..85 root=84 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.D6.stereo.wav" key=86 root=86 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.Eb6.stereo.wav" key=87 root=87 vel=0..127 sw=12..23:12
+ZONE "lib://iowamis/Soprano Sax/Vibrato/SopSax.vib.ff.E6.stereo.wav" key=88..127 root=88 vel=0..127 sw=12..23:12

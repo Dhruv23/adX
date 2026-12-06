@@ -38,7 +38,7 @@ SLOT Clipper mode=0 drive=4
 [LAYER air]
 TYPE=va
 KEYS=0..127
-GAIN=-9
+GAIN=-9.00
 PARAM osc1.wave=1
 PARAM osc2.wave=1
 PARAM osc2.fine=0
@@ -68,7 +68,7 @@ SLOT Clipper mode=0 drive=4
 [LAYER noise]
 TYPE=va
 KEYS=0..127
-GAIN=-18
+GAIN=-18.00
 PARAM osc1.level=0
 PARAM osc2.level=0
 PARAM noise.level=1

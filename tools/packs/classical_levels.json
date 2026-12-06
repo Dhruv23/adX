@@ -5,8 +5,149 @@
   "band/acoustic-guitar-steel.adxpreset": {
     "level": -1.09
   },
+  "band/alto-sax-non-vibrato.adxpreset": {
+    "gain": 10.64
+  },
   "band/alto-sax-synth.adxpreset": {
     "level": -2.36
+  },
+  "band/alto-sax-vibrato.adxpreset": {
+    "@zones": [
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63
+    ],
+    "gain": 12.0
+  },
+  "band/alto-sax.adxpreset": {
+    "@zones": [
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63,
+      0.63
+    ],
+    "gain": 12.0
   },
   "band/baritone-sax-synth.adxpreset": {
     "level": -1.08
@@ -120,8 +261,17 @@
   "band/saxello.adxpreset": {
     "gain": -8.45
   },
+  "band/soprano-sax-non-vibrato.adxpreset": {
+    "gain": 10.74
+  },
   "band/soprano-sax-synth.adxpreset": {
     "level": -2.36
+  },
+  "band/soprano-sax-vibrato.adxpreset": {
+    "gain": 8.64
+  },
+  "band/soprano-sax.adxpreset": {
+    "gain": 8.64
   },
   "band/sousaphone-staccato.adxpreset": {
     "gain": 9.18
@@ -170,6 +320,38 @@
   },
   "brass/bass-trombone-synth.adxpreset": {
     "level": -15.02
+  },
+  "brass/bass-trombone.adxpreset": {
+    "@zones": [
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53,
+      7.53
+    ],
+    "gain": 12.0
   },
   "brass/cornet-synth.adxpreset": {
     "level": -15.8
@@ -778,6 +960,47 @@
   "woodwinds/alto-flute-synth.adxpreset": {
     "level": -7.15
   },
+  "woodwinds/alto-flute.adxpreset": {
+    "@zones": [
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93,
+      2.93
+    ],
+    "gain": 12.0
+  },
   "woodwinds/alto-recorder-staccato.adxpreset": {
     "gain": -2.47
   },
@@ -795,6 +1018,9 @@
   },
   "woodwinds/bass-clarinet-synth.adxpreset": {
     "level": -2.38
+  },
+  "woodwinds/bass-clarinet.adxpreset": {
+    "gain": 7.68
   },
   "woodwinds/bass-recorder-staccato.adxpreset": {
     "gain": 5.1
@@ -825,6 +1051,9 @@
   },
   "woodwinds/clarinet-eb-synth.adxpreset": {
     "level": -0.93
+  },
+  "woodwinds/clarinet-eb.adxpreset": {
+    "gain": 8.21
   },
   "woodwinds/clarinet-staccato.adxpreset": {
     "gain": 2.63

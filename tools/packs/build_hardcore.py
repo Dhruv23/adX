@@ -31,6 +31,7 @@ from packlib import (
     Sampled,
     Song,
     Track,
+    calibrate,
     line,
     main,
     midi,
@@ -97,9 +98,15 @@ def click(gain: float = -8, tone: float = 0.8) -> Layer:
     )
 
 
-def stages(s1: str, s2: str, boost: float = 9, tone_hz: float = 700, ott: float = 0.2) -> list[str]:
+def stages(
+    s1: str, s2: str, boost: float = 9, tone_hz: float = 700, ott: float = 0.2, hp_q: float = 0
+) -> list[str]:
+    # hp_q: the 30 Hz high-pass's Q when not the default 0.707. Raw Kick's is 0.5: at 0.707
+    # the high-pass, ahead of two hard clips, left its tail 5.2 cents sharp at G1 in the
+    # 0.1 s the tuning test reads (STATE.md P15-2); with no chain it is within 0.1 cent.
+    q = f" band1.q={hp_q:g}" if hp_q else ""
     return [
-        "ParametricEq band1.type=4 band1.freq=30 band2.type=1 band2.freq=700 "
+        f"ParametricEq band1.type=4 band1.freq=30{q} band2.type=1 band2.freq=700 "
         f"band2.gain={boost:g} band2.q=1 band3.type=1 band3.freq=170 band3.gain=-4 band3.q=1.2",
         s1,
         f"ParametricEq band1.type=6 band1.freq=1800 band1.q=4 band2.type=1 band2.freq={tone_hz:g} "
@@ -180,7 +187,7 @@ RACKS: list[Rack] = [
         "Raw Kick",
         "raw",
         [click(-6), punch(0.09), tail(36, 0.045, 0.4, wave=3)],
-        stages(HARD(d=18), HARD(d=14), boost=9),
+        stages(HARD(d=18), HARD(d=14), boost=9, hp_q=0.5),
         kick_macros(36, 0.045, 0.4, "10..28", "8..24"),
         157,
     ),
@@ -1534,6 +1541,8 @@ def lab_presets() -> list[Path]:
         )
         target = out_dir / f"{slug(name)}.adxpreset"
         target.write_text(text, encoding="utf-8", newline="\n")
+        # A render is not leveled by the rack's calibration: level the sampler itself.
+        calibrate(ID, [target])
         written.append(target)
         for f in result["files"]:
             digest = hashlib.sha256(Path(f).read_bytes()).hexdigest()

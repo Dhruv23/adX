@@ -10,6 +10,9 @@ SHA-256 manifest committed under engine/preset/libraries/. A file that does not 
 is restored from the clone's own objects and checked again; a file that still does not
 match fails the run. The store is <adx.paths.data_dir()>/libraries, or ADX_LIBRARY_STORE.
 
+Iowa MIS is the exception: zip files off its site, pinned by hash in iowa_mis.py and
+unpacked to WAV and SFZ there (`archives=True`); the same manifest checks the result.
+
 ``fetch --write-manifest`` writes the manifest from what was fetched: the first fetch of
 a newly pinned commit, whose git object ids are already the upstream's word for it.
 """
@@ -27,6 +30,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 MANIFESTS = REPO / "engine" / "preset" / "libraries"
 
 
@@ -40,6 +44,8 @@ class Library:
     redistributable: bool
     gigabytes: float
     credit: str = ""
+    #: Fetched by iowa_mis.py from zip files, not cloned; `commit` is a version label.
+    archives: bool = False
 
     @property
     def folder(self) -> str:
@@ -92,6 +98,20 @@ LIBRARIES: dict[str, Library] = {
             0.04,
             "S. Christian Collins",
         ),
+        # phase_21.md E1 (P16-1): the 2012-2014 recordings of the rows VSCO and VCSL lack.
+        # "May be downloaded and used for any projects, without restrictions"; fetched,
+        # not bundled, since the site states no redistribution terms beyond that.
+        Library(
+            "iowamis",
+            "University of Iowa Musical Instrument Samples (2012-2014)",
+            "https://theremin.music.uiowa.edu/MIS.html",
+            "mis2014-ff-stereo",
+            "Iowa-MIS-unrestricted",
+            False,
+            0.6,
+            "University of Iowa Electronic Music Studios",
+            archives=True,
+        ),
     )
 }
 
@@ -136,7 +156,8 @@ def library_files(folder: Path) -> list[str]:
     """Every file of the checkout, as forward-slash paths, sorted."""
     out = []
     for path in folder.rglob("*"):
-        if path.is_file() and ".git" not in path.relative_to(folder).parts:
+        parts = path.relative_to(folder).parts
+        if path.is_file() and ".git" not in parts and ".archives" not in parts:
             out.append(path.relative_to(folder).as_posix())
     return sorted(out)
 
@@ -167,6 +188,11 @@ def write_manifest(lib: Library, folder: Path, path: Path) -> int:
 
 def clone(lib: Library, folder: Path) -> None:
     folder.mkdir(parents=True, exist_ok=True)
+    if lib.archives:
+        import iowa_mis
+
+        iowa_mis.install(folder, only_missing=True)
+        return
     if not (folder / ".git").exists():
         git(["init", "-q"], folder)
         git(["remote", "add", "origin", lib.url], folder)
@@ -193,6 +219,15 @@ def verify(lib: Library, folder: Path, manifest: Path, *, repair: bool = True) -
     bad = sorted(name for name in wanted if actual.get(name) != wanted[name])
     repaired: list[str] = []
     failed: list[str] = []
+    if bad and repair and lib.archives:
+        # Unpacked again from the kept zips: every file is rewritten the same way.
+        import iowa_mis
+
+        iowa_mis.install(folder)
+        again = hash_all(folder, [n for n in bad if (folder / n).is_file()])
+        repaired = [n for n in bad if again.get(n) == wanted[n]]
+        failed = [n for n in bad if again.get(n) != wanted[n]]
+        return VerifyResult(checked=len(wanted), repaired=repaired, failed=failed)
     for name in bad:
         if repair and (folder / ".git").exists():
             try:
