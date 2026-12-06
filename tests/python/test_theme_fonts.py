@@ -36,5 +36,5 @@ def test_mac_equivalents_follow_the_windows_names() -> None:
     assert qss._mac_equivalents(("Bahnschrift SemiBold", "Segoe UI"))[0] == "SF Pro Display"
     assert qss._mac_equivalents(("Segoe UI",))[0] == "SF Pro Text"
     if sys.platform == "win32":
-        qss.pick_font.cache_clear()
+        qss._pick_installed.cache_clear()
         assert qss.pick_font(("Segoe UI",)) == "Segoe UI"

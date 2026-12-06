@@ -14,7 +14,7 @@ import sys
 import traceback
 from types import TracebackType
 
-from PySide6.QtCore import QEvent, QObject, QSettings, QTimer
+from PySide6.QtCore import QEvent, QSettings, QTimer
 from PySide6.QtGui import QFileOpenEvent
 from PySide6.QtWidgets import QApplication, QMessageBox
 
@@ -96,18 +96,23 @@ def _install_excepthook() -> None:
     sys.excepthook = hook
 
 
-class FileOpenFilter(QObject):
-    """Opens a project Finder hands the app (double-click, Open With, drop on the Dock)."""
+class AdxApplication(QApplication):
+    """The application object. Finder hands it projects as QFileOpenEvent (double-click,
+    Open With, drop on the Dock); they open like a command-line path. Overriding event()
+    sees only events sent to the application, not every widget's."""
 
-    def __init__(self, window: MainWindow) -> None:
-        super().__init__(window)
-        self.window = window
+    window: MainWindow | None = None
 
-    def eventFilter(self, watched: QObject, event: QEvent) -> bool:  # noqa: N802 - Qt's name
-        if isinstance(event, QFileOpenEvent) and event.file():
+    def event(self, event: QEvent) -> bool:
+        if (
+            event.type() == QEvent.Type.FileOpen
+            and isinstance(event, QFileOpenEvent)
+            and self.window is not None
+            and event.file()
+        ):
             self.window.open_project(event.file())
             return True
-        return False
+        return super().event(event)
 
 
 def create(
@@ -115,7 +120,7 @@ def create(
 ) -> tuple[QApplication, MainWindow]:
     """The application and its window, not yet shown. Tests drive this directly."""
     existing = QApplication.instance()
-    app = existing if isinstance(existing, QApplication) else QApplication(sys.argv[:1])
+    app = existing if isinstance(existing, QApplication) else AdxApplication(sys.argv[:1])
     app.setApplicationName("adX")
     app.setOrganizationName("adX")
     keep_windows_on_screen(app)
@@ -161,8 +166,8 @@ def run(
         window.open_project(project)
     else:
         window.new_project()
-    opener = FileOpenFilter(window)
-    app.installEventFilter(opener)
+    if isinstance(app, AdxApplication):
+        app.window = window
     place_on_screen(window)
     window.show()
     servers: list[control_server.ControlServer] = []

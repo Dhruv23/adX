@@ -14,7 +14,7 @@ import tempfile
 from functools import cache
 from pathlib import Path
 
-from PySide6.QtGui import QColor, QFontDatabase
+from PySide6.QtGui import QColor, QFontDatabase, QGuiApplication
 
 from adx.theme.base import Theme, accent2
 
@@ -48,16 +48,21 @@ def _mac_equivalents(candidates: tuple[str, ...]) -> tuple[str, ...]:
     return ("SF Pro Text", ".AppleSystemUIFont")
 
 
-@cache
 def pick_font(candidates: tuple[str, ...]) -> str:
     """The first installed family of ``candidates`` (the last one if none are). On a
     Mac the stack is extended with its Mac equivalents, after the Windows names."""
     if sys.platform == "darwin":
         candidates = candidates + _mac_equivalents(candidates)
-    try:
-        installed = set(QFontDatabase.families())
-    except RuntimeError:
-        installed = set()
+    if QGuiApplication.instance() is None:
+        # Qt 6.11 aborts the process on a font lookup before the application exists;
+        # this answer is not cached, so the first call with one looks properly.
+        return candidates[-1] if candidates else "Segoe UI"
+    return _pick_installed(candidates)
+
+
+@cache
+def _pick_installed(candidates: tuple[str, ...]) -> str:
+    installed = set(QFontDatabase.families())
     for family in candidates:
         if family in installed:
             return family

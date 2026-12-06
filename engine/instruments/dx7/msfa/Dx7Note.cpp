@@ -16,6 +16,8 @@
 // Ported from msfa's dx7note.cc. Changes: see Dx7Note.h; each is marked "adX:".
 #include "engine/instruments/dx7/msfa/Dx7Note.h"
 
+#include "engine/dsp/Math.h"
+
 #include <algorithm>
 #include <cmath>
 
@@ -70,7 +72,7 @@ std::int32_t oscFreq(int midinote, int mode, int coarse, int fine, int detune,
             // The measured mode: a DX7's detune step shrinks as the pitch rises (Dexed's
             // fit to a DX7, 1.1.0) where msfa's is one step for every pitch.
             const double ratio =
-                0.0209 * std::exp(-0.396 * (static_cast<double>(logfreq) / (1 << 24))) / 7.0;
+                0.0209 * dsp::exp(-0.396 * (static_cast<double>(logfreq) / (1 << 24))) / 7.0;
             logfreq += static_cast<std::int32_t>(ratio * logfreq * (detune - 7));
         } else {
             logfreq += 12606 * (detune - 7);
@@ -164,8 +166,8 @@ void Dx7Note::setOperators(const std::uint8_t* patch, bool retrigger) noexcept {
         const int coarse = patch[off + 18];
         const int fine = patch[off + 19];
         const int detune = patch[off + 20];
-        m_basepitch[op] = oscFreq(m_midinote, mode, coarse, fine, detune,
-                                  m_rate != nullptr && m_rate->measured);
+        m_basepitch[op] =
+            oscFreq(m_midinote, mode, coarse, fine, detune, m_rate != nullptr && m_rate->measured);
         m_ampmodsens[op] = patch[off + 14] & 3; // adX
         if (retrigger) {
             m_params[op].phase = 0;
