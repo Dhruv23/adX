@@ -112,10 +112,29 @@ def test_edit_undo_save_and_theme(window: object, tmp_path: pathlib.Path) -> Non
     window.path = str(target)
     assert window.save()
     assert "NOTES Lead" in target.read_text(encoding="utf-8")
-    # Classic -> designed -> classic covers both title-bar paths. Restyling all six
-    # themes stalled inside app.setStyleSheet on the Windows Release runner (4 min+).
-    for name in ("light", "graphite", "dark"):
-        window.set_theme(THEMES[name])
+    # Every theme, each switch timed (P20.5-3: six switches once stalled inside
+    # app.setStyleSheet on the Windows Release runner for over 4 minutes). A switch that
+    # takes a minute dumps every thread's stack; ADX_THEME_TIMES names a file that gets
+    # the timings, which the CI theme soak reports.
+    import faulthandler
+    import json
+    import os
+
+    times: dict[str, float] = {}
+    for name in THEMES:
+        faulthandler.dump_traceback_later(60, exit=False)
+        began = time.perf_counter()
+        try:
+            window.set_theme(THEMES[name])
+            QApplication.processEvents()
+        finally:
+            faulthandler.cancel_dump_traceback_later()
+        times[name] = round(time.perf_counter() - began, 3)
+    if os.environ.get("ADX_THEME_TIMES"):
+        with open(os.environ["ADX_THEME_TIMES"], "a", encoding="utf-8") as out:
+            out.write(json.dumps(times) + "\n")
+    assert len(times) == 6
+    assert max(times.values()) < 30, times
     window.reset_layout()
     window.save_layout()
     assert window.settings.value("window/state") is not None

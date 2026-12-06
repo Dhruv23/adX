@@ -58,7 +58,9 @@ VOCAL = [
 @pytest.mark.parametrize("chain", VOCAL, ids=lambda p: p.stem)
 def test_vocal_chain_latency(chain: pathlib.Path, tmp_path: pathlib.Path) -> None:
     """The chain's delay is reported (the engine's slowest path), and compensated: a
-    dry channel beside it is held back by exactly that much (Phase 3's PDC)."""
+    dry channel beside it is held back by exactly that much (Phase 3's PDC), and the
+    export trims that much from its start (P19-4), so the dry note lands where it
+    would with no chain at all."""
     slots = chain_slots(chain)
     plain, diagnostics = Project.loads(project_text([], wet=False))
     assert not diagnostics
@@ -72,7 +74,7 @@ def test_vocal_chain_latency(chain: pathlib.Path, tmp_path: pathlib.Path) -> Non
     engine_bridge.render_to_file(beside, str(b), tail_seconds=0.5)
     shift = onset(b) - onset(a)
     assert reported >= 0
-    assert shift == reported, f"{chain.stem}: reported {reported}, dry moved {shift}"
+    assert shift == 0, f"{chain.stem}: reported {reported}, dry moved {shift}"
 
 
 def test_gm_set_rendered_deterministic(tmp_path: pathlib.Path) -> None:

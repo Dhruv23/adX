@@ -104,21 +104,7 @@ def keyed(preset: pathlib.Path) -> bool:
     return live.is_file() and "TYPE=va" in live.read_text("utf-8").split("[LAYER tail]", 1)[-1][:40]
 
 
-#: STATE.md P15-2: the raw kick's two hard-clip stages read 5.2 cents sharp at G1 only.
-KNOWN_SHARP = {"raw-kick-lab"}
-
-
-@pytest.mark.parametrize(
-    "preset",
-    [
-        pytest.param(p, marks=pytest.mark.xfail(reason="STATE.md P15-2", strict=False))
-        if p.stem in KNOWN_SHARP
-        else p
-        for p in LAB
-        if keyed(p)
-    ],
-    ids=lambda p: p.stem,
-)
+@pytest.mark.parametrize("preset", [p for p in LAB if keyed(p)], ids=lambda p: p.stem)
 def test_kick_lab_per_key_tuning(preset: pathlib.Path) -> None:
     """Each Lab zone's tail fundamental is within +-5 cents of its key, E1..E2 (kicks
     whose tail is the note: 0.25 s or longer; a shorter one is a punch, not a pitch)."""

@@ -257,3 +257,32 @@ def test_inspector_survives_enter_in_its_own_field(studio: MainWindow) -> None:
     QTest.keyClick(spin, Qt.Key.Key_Return)
     QCoreApplication.processEvents()
     assert int(project.notes("P1", "Lead")["velocity"][0]) == 88
+
+
+#: The dock tree as a launch leaves it: per dock, its area, the docks tabbed with it, and
+#: whether it is the tab in front.
+DOCK_TREE = (
+    "from PySide6.QtWidgets import QDockWidget\n"
+    "docks = sorted(window.findChildren(QDockWidget), key=lambda d: d.objectName())\n"
+    "result = [[d.objectName(), window.dockWidgetArea(d).value, d.isFloating(), d.isVisible(),\n"
+    "    sorted(t.objectName() for t in window.tabifiedDockWidgets(d)),\n"
+    "    not d.visibleRegion().isEmpty()] for d in docks]"
+)
+
+
+def test_dock_layout_deterministic(tmp_path: pathlib.Path) -> None:
+    """P10.5-3: ten fresh launches come up with the same dock tree - the same docks in the
+    same areas, tabbed in the same groups, the same tab in front of each."""
+    trees = []
+    for run in range(10):
+        with Driver.launch(via="gui", settings_dir=tmp_path / f"s{run}") as app:
+            time.sleep(1.0)  # the deferred sizing and focus timers run first
+            app.script(
+                "from PySide6.QtWidgets import QApplication\n"
+                "QApplication.processEvents()\nresult = None"
+            )
+            trees.append(app.script(DOCK_TREE))
+    for run, tree in enumerate(trees[1:], start=1):
+        assert tree == trees[0], f"launch {run} differs: " + json.dumps(
+            [a for a, b in zip(tree, trees[0], strict=True) if a != b]
+        )

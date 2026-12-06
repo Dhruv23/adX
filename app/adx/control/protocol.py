@@ -38,6 +38,7 @@ OPS: tuple[str, ...] = (
     "double_click",
     "drag",
     "drop",
+    "drop_files",
     "type",
     "key",
     "scroll",

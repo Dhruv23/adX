@@ -27,6 +27,7 @@ import math
 import os
 import pathlib
 import sys
+import threading
 import time
 
 os.environ.pop("QT_QPA_PLATFORM", None)
@@ -64,6 +65,13 @@ def main(frames: int) -> int:
     panel.apply_view()
 
     quick_window = panel.quick.quickWindow()
+    # P12-1: a display that has gone to sleep gives no vsync and Qt Quick renders
+    # nothing; say so in seconds instead of waiting for a frame that never comes.
+    from display_awake import ASLEEP, display_awake
+
+    if not display_awake(quick_window):
+        print(json.dumps({"error": ASLEEP}))
+        return 2
     stamps: list[float] = []
     work: list[float] = []
     step_ms = [0.0]
@@ -106,7 +114,38 @@ def main(frames: int) -> int:
     quick_window.afterRendering.connect(rendered, Qt.ConnectionType.DirectConnection)
     QTimer.singleShot(500, step)
     QTimer.singleShot(120_000, app.quit)  # a hung renderer is a failure, not a hang
+    # Frames stop when the monitor sleeps mid-run; that is an asleep display, not a slow one.
+    stalled = [False]
+    last_count = [-1]
+    last_change = [time.perf_counter()]
+
+    def watch() -> None:
+        if len(stamps) != last_count[0]:
+            last_count[0] = len(stamps)
+            last_change[0] = time.perf_counter()
+        elif time.perf_counter() - last_change[0] > 10.0:
+            stalled[0] = True
+            app.quit()
+
+    watchdog = QTimer()
+    watchdog.timeout.connect(watch)
+    watchdog.start(1000)
+
+    # A swap blocked on a sleeping panel stalls the event loop too, so the Qt timer
+    # never fires; a plain thread still can.
+    def backstop() -> None:
+        print(json.dumps({"error": ASLEEP}), flush=True)
+        os._exit(1)
+
+    hard_stop = threading.Timer(150.0, backstop)
+    hard_stop.daemon = True
+    hard_stop.start()
     app.exec()
+    hard_stop.cancel()
+    watchdog.stop()
+    if stalled[0]:
+        print(json.dumps({"error": ASLEEP}))
+        return 1
     # Read once the scene graph exists: before the first frame it reports no backend.
     api = str(quick_window.rendererInterface().graphicsApi()).split(".")[-1]
 

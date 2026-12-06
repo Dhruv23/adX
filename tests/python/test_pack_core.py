@@ -186,24 +186,19 @@ def _uses_sampled(rack: pathlib.Path) -> bool:
     return any(f'core/{name}"' in rack.read_text(encoding="utf-8") for name in sampled)
 
 
-#: Kits whose chain ends on a ceilinged clipper sit under the Drums/Kit window at the
-#: level they were approved at (STATE.md P13-1).
-CEILING_BOUND = {"hyper-kit", "lo-fi-kit"}
+#: Kits whose chain ends on a -1 dB-ceilinged clipper, kept at the level the Phase 13 gate
+#: measured them at (Hyper -14.8 LUFS, Lo-Fi -17.2), within the taxonomy's 2 LU, instead of
+#: Drums/Kit's -10 (P13-1). Their "(Loud)" variants (phase_21.md E2: the clipper's ceiling
+#: at 0 and a -1 dBTP true-peak limiter) are held to Drums/Kit's window like any kit; which
+#: one is the default stays the owner's pick by ear.
+APPROVED_LEVEL = {"hyper-kit": -14.8, "lo-fi-kit": -17.2}
 
 
 @pytest.mark.parametrize(
     "sound",
     [
-        pytest.param(
-            s,
-            marks=pytest.mark.xfail(reason="STATE.md P13-1", strict=False)
-            if s.stem in CEILING_BOUND
-            else (),
-        )
-        for s in [
-            *files("*.adxpreset"),
-            *[r for r in files("*.adxrack") if r.parent.name != "chains"],
-        ]
+        *files("*.adxpreset"),
+        *[r for r in files("*.adxrack") if r.parent.name != "chains"],
     ],
     ids=lambda p: p.stem,
 )
@@ -221,7 +216,7 @@ def test_pack_loudness_window(sound: pathlib.Path) -> None:
         pytest.skip("samples VCSL, which is not in the library store")
 
     result = audition.audition(sound, out=REPO / "build" / "core-audition")
-    target = taxonomy.category(result["category"]).loudness_target
+    target = APPROVED_LEVEL.get(sound.stem, taxonomy.category(result["category"]).loudness_target)
     assert abs(float(result["lufs"]) - target) <= taxonomy.LOUDNESS_WINDOW, (
         f"{sound.stem}: {result['lufs']:.1f} LUFS, target {target}"
     )

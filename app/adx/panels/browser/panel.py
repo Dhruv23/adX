@@ -55,6 +55,8 @@ class BrowserPanel(DockPanel):
 
     project_activated = Signal(str)
     audio_activated = Signal(str)
+    #: A dropped break was sliced: the preset's path, or an error to show.
+    break_imported = Signal(str)
 
     def __init__(
         self, root: str = "", parent: QWidget | None = None, session: Session | None = None
@@ -65,6 +67,10 @@ class BrowserPanel(DockPanel):
         self.favorites: list[str] = []
         self._sounds: dict[str, dict[str, object]] = {}
         self.preset_dirs: list[str] = [str(PACKS)]
+        # Where a break dropped on the browser is sliced to (P18-1); always browsed.
+        from adx import paths
+
+        self.breaks_dir: Path = paths.data_dir() / "presets" / "user"
         self._root = root or str(Path.cwd())
         body = QWidget()
         layout = QVBoxLayout(body)
@@ -85,6 +91,7 @@ class BrowserPanel(DockPanel):
         self.tree.itemActivated.connect(self._activated)
         self.tree.setContextMenuPolicy(Qt.ContextMenuPolicy.CustomContextMenu)
         self.tree.customContextMenuRequested.connect(self._context_menu)
+        self.tree.audio_dropped.connect(self.import_breaks)
         layout.addWidget(self.tree, 1)
         self.setWidget(body)
         if session is not None:
@@ -102,10 +109,35 @@ class BrowserPanel(DockPanel):
         """The folder being browsed."""
         return self._root
 
+    def scanned_dirs(self) -> list[str]:
+        """The preset folders read: Preferences' list and the dropped breaks' folder."""
+        dirs = list(self.preset_dirs)
+        if self.breaks_dir.is_dir() and str(self.breaks_dir) not in dirs:
+            dirs.append(str(self.breaks_dir))
+        return dirs
+
+    def import_breaks(self, files: list[str]) -> list[Path]:
+        """Each dropped audio file sliced into a Slicer preset in `breaks_dir`, then the
+        browser re-read so the presets show (P18-1). The presets written."""
+        from adx import breaks
+
+        made: list[Path] = []
+        for file in files:
+            try:
+                target, slices, bpm = breaks.import_dropped(Path(file), self.breaks_dir)
+            except (OSError, ValueError, RuntimeError) as error:
+                self.break_imported.emit(f"Could not slice {Path(file).name}: {error}")
+                continue
+            made.append(target)
+            self.break_imported.emit(f"{target.stem}: {slices} slices at {bpm:.1f} BPM")
+        if made:
+            self.refresh()
+        return made
+
     def sections(self) -> tuple[Entry, ...]:
         """Every section, read now."""
-        presets = engine_bridge.scan_presets(self.preset_dirs)
-        racks = engine_bridge.scan_racks(self.preset_dirs)
+        presets = engine_bridge.scan_presets(self.scanned_dirs())
+        racks = engine_bridge.scan_racks(self.scanned_dirs())
         self._sounds = {_key(str(p["path"])): p for p in [*presets, *racks]}
         tags = all_tags(presets)
         if [self.tag.itemText(i) for i in range(1, self.tag.count())] != tags:

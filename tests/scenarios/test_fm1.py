@@ -419,9 +419,10 @@ def test_fm1_capture_sequencer(device: virtual_fm1.VirtualFm1, evidence: pathlib
         )
         # Arming MIDI record starts the transport itself (record/toolbar.py); play is a
         # toggle, so pressing it as well stopped it again at 0 s (STATE P20.5-1).
+        # The start can land a turn of the event loop after the click, so wait for it
+        # rather than reading the state once.
         app.click("record_midi")
-        if not app.state()["transport"]["playing"]:
-            app.trigger("transport.play")
+        app.wait_for("transport.playing", timeout=5)
         app.wait_for("transport.position_seconds", predicate="gt", value=8.2, timeout=20)
         app.trigger("transport.stop")
         app.click("record_midi")
@@ -440,11 +441,11 @@ def test_fm1_capture_sequencer(device: virtual_fm1.VirtualFm1, evidence: pathlib
     starts = sorted(s for s, _v, _k in take)
     assert len(starts) >= 12, take
     ppq = 3840
-    # Every note on a beat. Measured 2026-11-09 against the emulator: the whole take sits
-    # about 90 ticks (11.7 ms at 120 bpm) late - adX's clock-out latency plus the MIDI
-    # input's one block - and the onsets spread over about 11 ticks (1.4 ms), from the
-    # sender thread's 1 ms loop and a Python device. The plan's 1 ms is the hardware's
-    # to check (final review); compensating the constant part is STATE.md P11.5-2.
+    # Every note on a beat. The take is moved back by the output latency and the input's
+    # one block (P11.5-2: it sat about 90 ticks, 11.7 ms, late before), so its median
+    # sits within 1 ms of the beat. The onsets still spread over about 11 ticks (1.4 ms),
+    # from the sender thread's 1 ms loop and a Python device; the real device's spread is
+    # the final review's to check.
     offsets = [s % ppq if s % ppq < ppq / 2 else s % ppq - ppq for s in starts]
     shift = sorted(offsets)[len(offsets) // 2]
     spread = max(abs(o - shift) for o in offsets)
@@ -452,7 +453,7 @@ def test_fm1_capture_sequencer(device: virtual_fm1.VirtualFm1, evidence: pathlib
         json.dumps({"starts": starts, "shift_ticks": shift, "spread_ticks": spread}), "utf-8"
     )
     assert spread <= 2 * 7.68, f"onsets wander {spread} ticks: {offsets}"  # 2 ms
-    assert abs(shift) <= 20 * 7.68, f"the take sits {shift} ticks off the beat"  # 20 ms
+    assert abs(shift) <= 7.68, f"the take sits {shift} ticks off the beat"  # 1 ms
     assert flagged is False  # 16 notes at velocity 100: "device sent fixed velocity"
 
 

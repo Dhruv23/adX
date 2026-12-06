@@ -49,6 +49,7 @@ Requests run on the app's main thread, between events, so they see what you woul
 | `click`, `double_click`, `drag`, `scroll`, `type`, `key`, `choose` | synthesized input at the widget's coordinates, through the same handlers a mouse or keyboard reaches |
 | `context_menu`, `menu` | right-click for a context menu, then click one of its items |
 | `drop` | a drag from one widget's drag data onto another, through Qt's drop events |
+| `drop_files` | files dropped from outside the app (a file manager) on a widget, as file URLs |
 | `trigger`, `actions` | a menu action by id (`transport.play`, `file.save`, `view.mixer`), and the list of them |
 | `state`, `wait_for` | the probes, and a predicate on one of them with a timeout |
 | `screenshot` | a widget or the window to PNG; `screen: true` takes it off the screen, so a plugin's native editor shows |

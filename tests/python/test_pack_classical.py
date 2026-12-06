@@ -280,16 +280,38 @@ def test_pack_memory_budget() -> None:
 
 
 def test_licence_gate(tmp_path: pathlib.Path) -> None:
-    """No asset of the pack is unshippable (no Iowa MIS file can reach the installer),
-    and Salamander's credit is carried."""
+    """Only Iowa MIS is unshippable, and it is fetched, never staged (no Iowa MIS file can
+    reach the installer); Salamander's and Iowa's credits are carried."""
     import licence_report
 
     manifest = (PACK / "pack.adxpack").read_text("utf-8")
     assert 'credit="Alexander Holm"' in manifest
     pack = next(p for p in licence_report.packs() if p.id == "classical")
-    assert all(a.redistributable for a in pack.assets)
-    assert "iowa" not in manifest.lower()
+    assert all(a.redistributable for a in pack.assets if "iowamis" not in a.prefix)
+    assert 'lib://iowamis/" licence=Iowa-MIS-unrestricted redistributable=no' in manifest
     stage = tmp_path / "stage"
     stage.mkdir()
     assert licence_report.gate(stage) == []
     assert "Alexander Holm" in licence_report.section()
+    assert "University of Iowa" in licence_report.section()
+
+
+def test_iowa_mis_rows_sampled() -> None:
+    """P16-1 (phase_21.md E1): the rows VSCO and VCSL lack play Iowa MIS recordings,
+    with their synthesized voices kept as fallbacks, and none is tagged known weak."""
+    rows = {
+        "woodwinds/alto-flute": 1,
+        "woodwinds/clarinet-eb": 1,
+        "woodwinds/bass-clarinet": 1,
+        "band/soprano-sax": 2,
+        "band/alto-sax": 2,
+        "brass/bass-trombone": 1,
+        "percussion/crotales": 1,
+    }
+    for row, articulations in rows.items():
+        text = (PACK / f"{row}.adxpreset").read_text("utf-8")
+        assert 'ZONE "lib://iowamis/' in text, row
+        folders = set(re.findall(r'ZONE "lib://iowamis/([^"]+)/[^/"]+"', text))
+        assert len(folders) == articulations, (row, folders)
+        assert "known weak" not in text, row
+        assert (PACK / f"{row}-synth.adxpreset").is_file(), row

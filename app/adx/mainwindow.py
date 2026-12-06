@@ -272,6 +272,10 @@ class MainWindow(QMainWindow):
         self.transport.perform_record_toggled.connect(self.record_performance)
         self.browser.project_activated.connect(self.open_project)
         self.browser.audio_activated.connect(self.waveform.waveform.open)
+        self.browser.break_imported.connect(self.status)
+        if self.settings.format() == QSettings.Format.IniFormat:
+            # A run with its own settings file (tests) keeps its breaks beside it.
+            self.browser.breaks_dir = self.settings_dir() / "presets" / "user"
         self.piano_roll.seek = self.engine.seek
         self.piano_roll.on_selection = self._roll_selection
         self.channel_rack.open_roll.connect(self._open_roll)

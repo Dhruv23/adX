@@ -151,6 +151,7 @@ class ControlServer(QObject):
             "double_click": lambda m: self._click({**m, "double": True}),
             "drag": self._drag,
             "drop": self._drop,
+            "drop_files": self._drop_files,
             "type": lambda m: inputs.type_text(
                 self._target(m) if m.get("target") else self._focus(), str(m["text"])
             ),
@@ -292,6 +293,17 @@ class ControlServer(QObject):
         accepted = inputs.drop(mime, self._target(message), message.get("x"), message.get("y"))
         if not accepted:
             raise ControlError(f"{message.get('target')} refused the drop", FAILED)
+        return True
+
+    def _drop_files(self, message: dict[str, Any]) -> bool:
+        """Files dropped from outside the app (a file manager) on a widget."""
+        from PySide6.QtCore import QMimeData, QUrl
+
+        mime = QMimeData()
+        mime.setUrls([QUrl.fromLocalFile(str(p)) for p in message["paths"]])
+        accepted = inputs.drop(mime, self._target(message), message.get("x"), message.get("y"))
+        if not accepted:
+            raise ControlError(f"{message.get('target')} refused the files", FAILED)
         return True
 
     def _trigger(self, message: dict[str, Any]) -> bool:

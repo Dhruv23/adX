@@ -232,6 +232,8 @@ def test_pack_demo_renders(pack: str, tmp_path: pathlib.Path) -> None:
     offline, _rate = read_wav(path)
     engine = Engine(loopback=0)
     engine.set_project(project)
+    # The export starts on the timeline (P19-4); the live output is the graph's latency late.
+    latency = engine.latency_samples()
     engine.wait_samples()  # as the offline render does: no zone may still be loading
     engine.start()
     try:
@@ -257,4 +259,5 @@ def test_pack_demo_renders(pack: str, tmp_path: pathlib.Path) -> None:
     if all((store_root() / f).is_dir() for f in folders):
         # Without its libraries (CI) a sampled demo may be silent; it must still match.
         assert float(np.abs(captured).max()) > 0.01
+    captured = captured[latency:]
     assert glitch.bit_identical(captured, offline[: len(captured)])

@@ -14,11 +14,34 @@ import os
 import pathlib
 import subprocess
 import sys
+import time
+from typing import Any
 
 import pytest
 
+from display_awake import ASLEEP
+
 DRIVER = pathlib.Path(__file__).with_name("perf_frames_driver.py")
 FRAME_BUDGET_MS = 1000.0 / 60.0
+
+
+def _run_gpu_driver(
+    driver: pathlib.Path, frames: str
+) -> tuple[subprocess.CompletedProcess[str], dict[str, Any]]:
+    """Run a frame-time driver. With every panel powered off Windows can freeze the
+    present call in the kernel, past any in-process timer, so a timeout means asleep."""
+    try:
+        result = subprocess.run(
+            [sys.executable, str(driver), frames],
+            capture_output=True,
+            text=True,
+            timeout=180,
+            check=False,
+        )
+    except subprocess.TimeoutExpired:
+        pytest.fail("display asleep: the GPU present froze; wake the ASUS monitor and rerun")
+    stats = json.loads(result.stdout.strip().splitlines()[-1]) if result.stdout.strip() else {}
+    return result, stats
 
 
 @pytest.mark.gpu
@@ -26,15 +49,9 @@ def test_perf_frames_gpu() -> None:
     """p99 frame time under 16.6 ms while panning and zooming 10,000 notes."""
     if os.environ.get("CI"):
         pytest.skip("no usable GPU on CI runners (phase_5.md 4.9)")
-    result = subprocess.run(
-        [sys.executable, str(DRIVER), "1200"],
-        capture_output=True,
-        text=True,
-        timeout=300,
-        check=False,
-    )
+    result, stats = _run_gpu_driver(DRIVER, "1200")
+    assert stats.get("error") != ASLEEP, "display asleep: wake the ASUS monitor and rerun"
     assert result.returncode == 0, result.stderr
-    stats = json.loads(result.stdout.strip().splitlines()[-1])
     print(f"perf_frames_gpu: {stats}")
     if stats["api"] in ("Software", "Null"):
         pytest.skip(f"Qt Quick is on the {stats['api']} backend: no GPU to measure")
@@ -54,15 +71,9 @@ def test_perf_mixer_gpu() -> None:
     under 16.6 ms, one engine call per frame - same protocol as the piano roll above."""
     if os.environ.get("CI"):
         pytest.skip("no usable GPU on CI runners (phase_5.md 4.9)")
-    result = subprocess.run(
-        [sys.executable, str(MIXER_DRIVER), "1200"],
-        capture_output=True,
-        text=True,
-        timeout=300,
-        check=False,
-    )
+    result, stats = _run_gpu_driver(MIXER_DRIVER, "1200")
+    assert stats.get("error") != ASLEEP, "display asleep: wake the ASUS monitor and rerun"
     assert result.returncode == 0, result.stderr
-    stats = json.loads(result.stdout.strip().splitlines()[-1])
     print(f"perf_mixer_gpu: {stats}")
     if stats["api"] in ("Software", "Null"):
         pytest.skip(f"Qt Quick is on the {stats['api']} backend: no GPU to measure")
@@ -72,3 +83,29 @@ def test_perf_mixer_gpu() -> None:
     assert stats["engine_calls_per_step"] == 1.0
     assert stats["p99_ms"] < FRAME_BUDGET_MS, stats
     assert stats["interval_p99_ms"] < FRAME_BUDGET_MS * 1.5, stats
+
+
+def test_driver_display_awake_check() -> None:
+    """P12-1: the drivers' display check gives up in its timeout when no frame comes,
+    and passes as soon as frames do - on a stand-in window, so it runs offscreen."""
+    from PySide6.QtCore import QObject, QTimer, Signal
+    from PySide6.QtWidgets import QApplication
+
+    from display_awake import display_awake
+
+    _ = QApplication.instance() or QApplication([])
+
+    class Asleep(QObject):
+        frameSwapped = Signal()  # noqa: N815 - Qt's name
+
+        def update(self) -> None:
+            pass
+
+    class Awake(Asleep):
+        def update(self) -> None:
+            QTimer.singleShot(0, self.frameSwapped.emit)
+
+    began = time.monotonic()
+    assert not display_awake(Asleep(), seconds=0.5)
+    assert time.monotonic() - began < 2.0
+    assert display_awake(Awake(), seconds=5.0)

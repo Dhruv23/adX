@@ -359,6 +359,10 @@ class Driver:
     ) -> None:
         self.request("drop", source=source, target=target, item=item, row=row, x=x, y=y)
 
+    def drop_files(self, paths: list[str | Path], target: str) -> None:
+        """Drop files on ``target`` as a file manager would."""
+        self.request("drop_files", paths=[str(p) for p in paths], target=target)
+
     def type(self, target: str | None, text: str) -> None:
         """Type into ``target``, or with None into whatever has the focus."""
         self.request("type", target=target, text=text)
