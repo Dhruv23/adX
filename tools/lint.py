@@ -737,6 +737,67 @@ def cmd_plans(args: argparse.Namespace) -> int:
     return 0
 
 
+# phase_21.md 4: an xfail, or a skip with no condition, is debt; it names the STATE.md issue
+# that pays it, and that issue is still open. A skip on a condition (a missing library, the
+# wrong platform) is the environment, not debt, and is not checked.
+_STATE_ID = re.compile(r"\bP\d+(?:\.\d+)?-\d+\b")
+_DEBT_MARK = re.compile(
+    r"\bxfail\s*\(|\bmark\.skip\s*\(|\bpytest\.skip\s*\(\s*reason\s*=|\bSKIP\s*\("
+)
+
+
+def open_state_ids(state: Path) -> set[str]:
+    """Ids with an entry ("- **P13-1** · ...") and no entry that says Fixed or Closed."""
+    opened: set[str] = set()
+    closed: set[str] = set()
+    for m in re.finditer(
+        r"^- \*\*(P\d+(?:\.\d+)?-\d+)\*\* · (.*)$", state.read_text("utf-8"), re.M
+    ):
+        (closed if re.match(r"\*\*(Fixed|Closed)", m.group(2)) else opened).add(m.group(1))
+    return opened - closed
+
+
+def debt_findings(roots: Sequence[Path], state: Path) -> list[str]:
+    """Each xfail or unconditional skip whose reason names no open STATE.md id."""
+    open_ids = open_state_ids(state)
+    out = []
+    for root in roots:
+        for path in sorted([*root.rglob("*.py"), *root.rglob("*.cpp")]):
+            if "__pycache__" in path.parts:
+                continue
+            lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
+            for index, line in enumerate(lines):
+                code = line.split("#", 1)[0] if path.suffix == ".py" else line.split("//", 1)[0]
+                if not _DEBT_MARK.search(code):
+                    continue
+                if path.suffix == ".cpp" and not re.search(r"\bSKIP\s*\(", code):
+                    continue
+                # A skip under an `if` is the environment's (a missing bank, a Release build).
+                if "xfail" not in code and index and re.match(r"\s*(if|elif)\b", lines[index - 1]):
+                    continue
+                # The reason may run onto the next lines of the call.
+                window = " ".join(lines[index : index + 4])
+                ids = _STATE_ID.findall(window)
+                where = f"{_relative(path)}:{index + 1}"
+                if not ids:
+                    out.append(f"{where}: xfail/skip names no STATE.md id")
+                elif not any(i in open_ids for i in ids):
+                    out.append(f"{where}: {', '.join(ids)} is not open in STATE.md")
+    return out
+
+
+def cmd_debt(args: argparse.Namespace) -> int:
+    roots = [Path(r) for r in args.root] if args.root else [REPO_ROOT / "tests", REPO_ROOT / "app"]
+    state = Path(args.state) if args.state else REPO_ROOT / "plans" / "STATE.md"
+    findings = debt_findings(roots, state)
+    for finding in findings:
+        print(finding, file=sys.stderr)
+    if findings:
+        return _fail(f"{len(findings)} xfail/skip without an open STATE.md id (phase_21.md 4).")
+    print("debt: every xfail and unconditional skip names an open STATE.md id")
+    return 0
+
+
 _GATES = {
     "rules": cmd_rules,
     "format": cmd_format,
@@ -746,6 +807,7 @@ _GATES = {
     "positions": cmd_positions,
     "dsp-math": cmd_dsp_math,
     "plans": cmd_plans,
+    "debt": cmd_debt,
 }
 
 
@@ -783,6 +845,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     plans_parser.add_argument(
         "--root", help="a plans folder other than plans/ (the gate's own test)"
     )
+
+    debt_parser = subparsers.add_parser(
+        "debt", help="xfail and unconditional skip name an open STATE.md id"
+    )
+    debt_parser.add_argument("--root", nargs="*", help="folders to scan (the gate's own test)")
+    debt_parser.add_argument("--state", help="a STATE.md other than plans/STATE.md")
 
     args = parser.parse_args(argv)
     return _GATES[str(args.gate)](args)

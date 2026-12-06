@@ -205,6 +205,20 @@ jobs:
           # Time-budget tests alone, with the CPU to themselves.
           pytest -m "serial and not gpu"
 
+      # Phase 21 C4 (P20.5-3): six theme switches once stalled in app.setStyleSheet on
+      # this runner for over 4 minutes. The theme test, ten times, each switch timed;
+      # a stall dumps every thread's stack at 60 s. The timings are a notice.
+      - name: theme soak
+        if: ${{ matrix.python && !cancelled() && steps.install.outcome == 'success' }}
+        timeout-minutes: 25
+        run: |
+          $env:ADX_THEME_TIMES = "$env:RUNNER_TEMP\theme-times.jsonl"
+          for ($i = 1; $i -le 10; $i++) {
+            pytest tests/python/test_app.py::test_edit_undo_save_and_theme -q -p no:cacheprovider
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+          python -c "import json,os; rows=[json.loads(l) for l in open(os.environ['ADX_THEME_TIMES'])]; worst={k: max(r[k] for r in rows) for k in rows[0]}; print(f'::notice title=theme soak::{len(rows)} runs, slowest switch per theme (s): {worst}')"
+
       # Steps 7-14 are the lint gates, and they all carry `if: !cancelled()`.
       #
       # By default Actions stops a job at the first failing step, which means a run
@@ -284,6 +298,10 @@ jobs:
       - name: Plans gate
         if: ${{ matrix.python && !cancelled() }}
         run: python tools/lint.py plans
+      # 17. Phase 21: an xfail or an unconditional skip names an open STATE.md issue.
+      - name: Debt gate
+        if: ${{ matrix.python && !cancelled() }}
+        run: python tools/lint.py debt
 
   # phase_20.md 4.10: Apple Silicon. macos-15 rather than the plan's macos-14: its
   # Xcode 16 libc++ has std::jthread without -fexperimental-library (the Voice render
